@@ -79,10 +79,17 @@ git clone https://github.com/314-ia/q-monitor-314.git
 cd q-monitor-314
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
-.venv/bin/python reproduce/reproduce.py check                  # OpenSSL 3.5+, CA store, target list
-.venv/bin/python reproduce/reproduce.py measure --country AR   # or --industry BANKING, or everything
-.venv/bin/python reproduce/reproduce.py aggregate              # same code that builds the dashboard
-.venv/bin/python reproduce/reproduce.py compare                # yours against the published figures
+# 1. Is everything in place? OpenSSL 3.5+, CA store, target list
+.venv/bin/python reproduce/reproduce.py check
+
+# 2. Measure one country (or --industry BANKING, or no option: the whole list)
+.venv/bin/python reproduce/reproduce.py measure --country AR
+
+# 3. Compute the indicators with the code that builds the dashboard
+.venv/bin/python reproduce/reproduce.py aggregate
+
+# 4. Yours against the published figures
+.venv/bin/python reproduce/reproduce.py compare
 ```
 
 - Needs Linux, Python 3.11+ and **OpenSSL 3.5 or newer**. No account, no key.
