@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "sources": {
+    "ct_crtsh": {
+      "enabled": false,
+      "kind": "CT_ONLINE",
+      "countries": [],
+      "legal_ref": "",
+      "license_ref": "",
+      "approved_by": "",
+      "valid_until": "",
+      "collection_allowed": false,
+      "aggregate_publication_allowed": false,
+      "allowed_source_hosts": [
+        "crt.sh"
+      ]
+    },
+    "ct_file": {
+      "enabled": false,
+      "kind": "CT_FILE",
+      "countries": [],
+      "legal_ref": "",
+      "license_ref": "",
+      "approved_by": "",
+      "valid_until": "",
+      "collection_allowed": false,
+      "aggregate_publication_allowed": false,
+      "allowed_source_hosts": []
+    },
+    "tls_dataset": {
+      "enabled": false,
+      "kind": "TLS_FILE",
+      "countries": [],
+      "legal_ref": "",
+      "license_ref": "",
+      "approved_by": "",
+      "valid_until": "",
+      "collection_allowed": false,
+      "aggregate_publication_allowed": false,
+      "allowed_source_hosts": []
+    },
+    "document_file": {
+      "enabled": false,
+      "kind": "DOCUMENT_FILE",
+      "countries": [],
+      "legal_ref": "",
+      "license_ref": "",
+      "approved_by": "",
+      "valid_until": "",
+      "collection_allowed": false,
+      "aggregate_publication_allowed": false,
+      "allowed_source_hosts": [],
+      "ai_processing_allowed": false,
+      "ai_processing_ref": ""
+    },
+    "provider_file": {
+      "enabled": false,
+      "kind": "PROVIDER_FILE",
+      "countries": [],
+      "legal_ref": "",
+      "license_ref": "",
+      "approved_by": "",
+      "valid_until": "",
+      "collection_allowed": false,
+      "aggregate_publication_allowed": false,
+      "allowed_source_hosts": []
+    }
+  }
+}

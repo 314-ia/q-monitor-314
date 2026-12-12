@@ -1,0 +1,9 @@
+# Public TLS pilot science — v0.9.7
+
+Private read-only integration of locally verified PUBLIC-TLS-PILOT-1.0 records. The acquisition implementation and its five-domain rolling 24-hour limit are unchanged. No new network operations, dependencies or permissions are introduced.
+
+`python -m qmonitor.scientific_integration status` exposes a separate `public_tls_pilot` block; the existing `native`, `imported`, documentary and control-cohort channels retain their meanings. RESEARCH `/scientific-integration` renders the new block. It does not alter PUBLIC, signed releases or the main legacy dashboard.
+
+Records are reverified against the current local signing key trust, original plan and review, certificate object and deterministic classification. The current catalogue hash must match the original plan exactly; after any catalogue change those records are excluded until a future reviewed reconciliation mechanism exists. A 30-day default window applies to capture completion UTC. For each domain, only the latest eligible record counts; equal-time conflicts are indeterminate, as are newer valid failed observations. Rejected signatures/objects are counted separately. Individual pilot-record revocation is not implemented; key-level revocation is supported. Current local trust is not independent timestamping or proof of capture by an external observer. Peer certificate revocation is not checked.
+
+MCI uses all unique enabled catalogue domains in the respective cell; PQAI uses conclusive observed domains only; zero denominators are N/D. Shared domains are counted once per cell, and cells need not be additive. The pilot is nonprobabilistic and not a population estimate. It cannot establish institutional deployment, provider or origin protection, or full algorithm support. No automatic publication. Existing historical files remain untouched.

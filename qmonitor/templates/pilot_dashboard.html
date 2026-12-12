@@ -1,0 +1,16 @@
+<article class="panel" id="verified-tls-pilot">
+<div class="sectionhead"><h2>Observaciones TLS verificadas</h2><span>RESEARCH PRIVADO · PILOTO</span></div>
+<p>Selección actual: {{ region or 'Todas las regiones' }} / {{ countries.get(c,c) if c else 'Todos los países' }} / {{ sectors.get(s,s) if s else 'Todas las industrias' }}.</p>
+{% if pilot_error or not pilot %}<p>Histórico firmado o catálogo no disponible. Revisar Scientific Integration o CLI.</p>
+{% else %}{% set v=pilot.cell %}
+{% macro pct(r) %}{{ r.percent|string+'%' if r.percent is not none else 'N/D' }}{% endmacro %}
+<div class="kpis">
+<article><small>DOMINIOS CON OBSERVACIÓN RECIENTE</small><strong>{{ v.domains_with_recent_record }}/{{ v.domains }}</strong><p>{{ v.domains_without_recent_record }} sin observación reciente</p></article>
+<article><small>COBERTURA CONCLUYENTE · INTERCAMBIO</small><strong>{{ pct(v.MCI_exchange) }}</strong><p>{{ v.MCI_exchange.numerator }}/{{ v.MCI_exchange.denominator }} dominios</p></article>
+<article><small>INTERCAMBIO HÍBRIDO OBSERVADO</small><strong>{{ pct(v.PQAI_exchange_observed) }}</strong><p>{{ v.PQAI_exchange_observed.numerator }}/{{ v.PQAI_exchange_observed.denominator }} concluyentes</p></article>
+<article><small>AUTENTICACIÓN ML-DSA OBSERVADA</small><strong>{{ pct(v.PQAI_authentication_observed) }}</strong><p>{{ v.PQAI_authentication_observed.numerator }}/{{ v.PQAI_authentication_observed.denominator }} concluyentes</p></article>
+</div><p>Híbrido con autenticación clásica: {{ v.hybrid_with_classical_auth }}/{{ v.joint_conclusive }} observaciones conjuntas concluyentes. Corte {{ pilot.as_of_utc }} · ventana {{ pilot.window_days }} días · registros o lotes rechazados (global): {{ pilot.rejected_records_or_batches }}.</p>
+{% endif %}
+<p>Resultados descriptivos del piloto, no tasas de adopción institucional o poblacional. No se infiere protección del origen. N/D significa denominador cero. No apto para publicación automática.</p>
+<a class="textlink" href="{{ url_for('scientific_integration_center') }}">Ver distribución de algoritmos y segmentos</a>
+</article>

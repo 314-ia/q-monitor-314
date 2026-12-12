@@ -1,0 +1,4026 @@
+institution,country,industry
+Abu Dhabi Commercial Bank,AE,BANKING
+Abu Dhabi Islamic Bank,AE,BANKING
+Ajman Bank,AE,BANKING
+Al Maryah Community Bank,AE,BANKING
+Bank of Sharjah,AE,BANKING
+Commercial Bank International,AE,BANKING
+Commercial Bank of Dubai,AE,BANKING
+Dubai Islamic Bank,AE,BANKING
+Emirates Development Bank,AE,BANKING
+Emirates Investment Bank,AE,BANKING
+Emirates Islamic,AE,BANKING
+Emirates NBD,AE,BANKING
+First Abu Dhabi Bank,AE,BANKING
+Invest Bank,AE,BANKING
+Mashreq Bank,AE,BANKING
+National Bank of Fujairah,AE,BANKING
+National Bank of Umm Al Qaiwain,AE,BANKING
+RAKBANK,AE,BANKING
+ruya Community Islamic Bank,AE,BANKING
+Sharjah Islamic Bank,AE,BANKING
+United Arab Bank,AE,BANKING
+Wio Bank,AE,BANKING
+Zand Bank,AE,BANKING
+Abu Dhabi Department of Energy,AE,ENERGY
+ACWA Power UAE,AE,ENERGY
+Al Shirawi Solar,AE,ENERGY
+AMEA Power,AE,ENERGY
+Dubai Electricity and Water Authority,AE,ENERGY
+Dubai Supreme Council of Energy,AE,ENERGY
+Emirates Nuclear Energy Corporation,AE,ENERGY
+Emirates Water and Electricity Company,AE,ENERGY
+Enerwhere,AE,ENERGY
+Etihad Water and Electricity,AE,ENERGY
+Federal Authority for Nuclear Regulation,AE,ENERGY
+Masdar,AE,ENERGY
+Nawah Energy Company,AE,ENERGY
+Sharjah Electricity Water and Gas Authority,AE,ENERGY
+SirajPower,AE,ENERGY
+TAQA,AE,ENERGY
+Yellow Door Energy,AE,ENERGY
+Alaan,AE,FINTECH
+Baraka,AE,FINTECH
+Bayzat,AE,FINTECH
+Beehive,AE,FINTECH
+BitOasis,AE,FINTECH
+botim,AE,FINTECH
+CredibleX,AE,FINTECH
+FlapKap,AE,FINTECH
+Foloosi,AE,FINTECH
+Hubpay,AE,FINTECH
+Magnati,AE,FINTECH
+Mamo,AE,FINTECH
+Network International,AE,FINTECH
+Nomod,AE,FINTECH
+NOW Money,AE,FINTECH
+PayTabs,AE,FINTECH
+Pemo,AE,FINTECH
+Pluto,AE,FINTECH
+Qashio,AE,FINTECH
+Rain,AE,FINTECH
+Sarwa,AE,FINTECH
+Stake,AE,FINTECH
+Tabby,AE,FINTECH
+Telr,AE,FINTECH
+Ziina,AE,FINTECH
+Abu Dhabi Department of Municipalities and Transport,AE,GOV
+Abu Dhabi Government Services,AE,GOV
+Ajman Government,AE,GOV
+Digital Dubai,AE,GOV
+Dubai Courts,AE,GOV
+Dubai Customs,AE,GOV
+Dubai Government,AE,GOV
+Dubai Land Department,AE,GOV
+Dubai Municipality,AE,GOV
+Federal Authority for Government Human Resources,AE,GOV
+Federal Competitiveness and Statistics Centre,AE,GOV
+Federal National Council,AE,GOV
+Federal Tax Authority,AE,GOV
+Fujairah Government,AE,GOV
+Ministry of Economy,AE,GOV
+Ministry of Education,AE,GOV
+Ministry of Energy and Infrastructure,AE,GOV
+Ministry of Finance,AE,GOV
+Ministry of Foreign Affairs,AE,GOV
+Ministry of Human Resources and Emiratisation,AE,GOV
+Ministry of Justice,AE,GOV
+Ras Al Khaimah Government,AE,GOV
+Roads and Transport Authority Dubai,AE,GOV
+Sharjah Government,AE,GOV
+UAE Cabinet,AE,GOV
+UAE Government Portal,AE,GOV
+Umm Al Quwain Government,AE,GOV
+Al Zahra Hospital Dubai,AE,HEALTH
+American Hospital Dubai,AE,HEALTH
+Aster DM Healthcare,AE,HEALTH
+Burjeel Holdings,AE,HEALTH
+Canadian Specialist Hospital,AE,HEALTH
+Cleveland Clinic Abu Dhabi,AE,HEALTH
+Dubai Health,AE,HEALTH
+Emirates Health Services,AE,HEALTH
+Julphar,AE,HEALTH
+King's College Hospital London Dubai,AE,HEALTH
+M42,AE,HEALTH
+Medcare,AE,HEALTH
+Mediclinic Middle East,AE,HEALTH
+Neopharma,AE,HEALTH
+NMC Healthcare,AE,HEALTH
+Prime Healthcare Group,AE,HEALTH
+PureHealth,AE,HEALTH
+Saudi German Health UAE,AE,HEALTH
+SEHA,AE,HEALTH
+Sheikh Shakhbout Medical City,AE,HEALTH
+Thumbay Group,AE,HEALTH
+ADNOC,AE,OIL_GAS
+ADNOC Distribution,AE,OIL_GAS
+ADNOC Drilling,AE,OIL_GAS
+ADNOC Gas,AE,OIL_GAS
+ADNOC Logistics & Services,AE,OIL_GAS
+AlMansoori Specialized Engineering,AE,OIL_GAS
+Crescent Petroleum,AE,OIL_GAS
+Dana Gas,AE,OIL_GAS
+Dolphin Energy,AE,OIL_GAS
+Dragon Oil,AE,OIL_GAS
+Dubai Petroleum,AE,OIL_GAS
+Emarat,AE,OIL_GAS
+ENOC,AE,OIL_GAS
+Gulf Energy Maritime,AE,OIL_GAS
+Mubadala Energy,AE,OIL_GAS
+National Petroleum Construction Company (NMDC Energy),AE,OIL_GAS
+Petrofac UAE,AE,OIL_GAS
+Ras Al Khaimah Gas,AE,OIL_GAS
+Sharjah National Oil Corporation,AE,OIL_GAS
+Tristar Group,AE,OIL_GAS
+du,AE,TELECOM
+e& enterprise,AE,TELECOM
+e& UAE,AE,TELECOM
+Equinix UAE,AE,TELECOM
+Gulf Bridge International UAE,AE,TELECOM
+Khazna Data Centers,AE,TELECOM
+Nedaa,AE,TELECOM
+Thuraya,AE,TELECOM
+Virgin Mobile UAE,AE,TELECOM
+Yahsat (Space42),AE,TELECOM
+Banco BICA,AR,BANKING
+Banco Ciudad,AR,BANKING
+Banco CMF,AR,BANKING
+Banco Coinag,AR,BANKING
+Banco Comafi,AR,BANKING
+Banco Credicoop,AR,BANKING
+Banco de Comercio,AR,BANKING
+Banco de Corrientes,AR,BANKING
+Banco de Córdoba,AR,BANKING
+Banco de Formosa,AR,BANKING
+Banco de Inversión y Comercio Exterior,AR,BANKING
+Banco de la Nación Argentina,AR,BANKING
+Banco de La Pampa,AR,BANKING
+Banco de Servicios y Transacciones,AR,BANKING
+Banco de Tierra del Fuego,AR,BANKING
+Banco de Valores,AR,BANKING
+Banco del Chubut,AR,BANKING
+Banco del Sol,AR,BANKING
+Banco Entre Ríos,AR,BANKING
+Banco Galicia,AR,BANKING
+Banco Hipotecario,AR,BANKING
+Banco Industrial,AR,BANKING
+Banco Interfinanzas,AR,BANKING
+Banco Macro,AR,BANKING
+Banco Mariva,AR,BANKING
+Banco Meridian,AR,BANKING
+Banco Patagonia,AR,BANKING
+Banco Piano,AR,BANKING
+Banco Provincia,AR,BANKING
+Banco Provincia del Neuquén,AR,BANKING
+Banco Rioja,AR,BANKING
+Banco Roela,AR,BANKING
+Banco San Juan,AR,BANKING
+Banco Santa Cruz,AR,BANKING
+Banco Santiago del Estero,AR,BANKING
+Banco Supervielle,AR,BANKING
+Banco Sáenz,AR,BANKING
+Banco Voii,AR,BANKING
+Bank of China Argentina,AR,BANKING
+BBVA Argentina,AR,BANKING
+Brubank,AR,BANKING
+Citibank Argentina,AR,BANKING
+ICBC Argentina,AR,BANKING
+JPMorgan Chase Argentina,AR,BANKING
+Nuevo Banco de Santa Fe,AR,BANKING
+Santander Argentina,AR,BANKING
+AES Argentina,AR,ENERGY
+Arauco Parque Eólico,AR,ENERGY
+CAMMESA,AR,ENERGY
+Central Puerto,AR,ENERGY
+Distrocuyo,AR,ENERGY
+DPEC Corrientes,AR,ENERGY
+EDEA,AR,ENERGY
+EDELAP,AR,ENERGY
+EDEMSA,AR,ENERGY
+EDEN,AR,ENERGY
+Edenor,AR,ENERGY
+EDERSA,AR,ENERGY
+EDES,AR,ENERGY
+Edesa,AR,ENERGY
+Edesur,AR,ENERGY
+EDET,AR,ENERGY
+EEDSA,AR,ENERGY
+EJESA,AR,ENERGY
+Electricidad de Misiones,AR,ENERGY
+Empresa Provincial de la Energía de Santa Fe,AR,ENERGY
+Energía San Juan,AR,ENERGY
+Ente Binacional Yacyretá,AR,ENERGY
+EPEC,AR,ENERGY
+EPEN,AR,ENERGY
+Genneia,AR,ENERGY
+IMPSA,AR,ENERGY
+INVAP,AR,ENERGY
+Nucleoeléctrica Argentina,AR,ENERGY
+SECHEEP,AR,ENERGY
+Servicios Públicos Santa Cruz,AR,ENERGY
+Transener,AR,ENERGY
+Afluenta,AR,FINTECH
+Alprestamo,AR,FINTECH
+AstroPay,AR,FINTECH
+Balanz,AR,FINTECH
+belo,AR,FINTECH
+Bitso Argentina,AR,FINTECH
+Buenbit,AR,FINTECH
+Bull Market Brokers,AR,FINTECH
+Cocos Capital,AR,FINTECH
+Decrypto,AR,FINTECH
+Fiwind,AR,FINTECH
+Geopagos,AR,FINTECH
+Getnet Argentina,AR,FINTECH
+Increase,AR,FINTECH
+Inviu Argentina,AR,FINTECH
+IOL Inversiones,AR,FINTECH
+Lemon,AR,FINTECH
+Let'sBit,AR,FINTECH
+Mercado Pago,AR,FINTECH
+Mobbex,AR,FINTECH
+MODO,AR,FINTECH
+MONI,AR,FINTECH
+N5,AR,FINTECH
+Naranja X,AR,FINTECH
+Nubi,AR,FINTECH
+Pagos360,AR,FINTECH
+Payway,AR,FINTECH
+Personal Pay,AR,FINTECH
+Poincenot,AR,FINTECH
+Pomelo,AR,FINTECH
+Prex Argentina,AR,FINTECH
+Ripio,AR,FINTECH
+Satoshi Tango,AR,FINTECH
+tapi,AR,FINTECH
+Ualá,AR,FINTECH
+Administración Nacional de la Seguridad Social,AR,GOV
+Agencia de Recaudación y Control Aduanero,AR,GOV
+Auditoría General de la Nación,AR,GOV
+Boletín Oficial,AR,GOV
+Corte Suprema de Justicia,AR,GOV
+Cámara de Diputados,AR,GOV
+Gobierno de la Ciudad de Buenos Aires,AR,GOV
+Gobierno Nacional,AR,GOV
+INDEC,AR,GOV
+Ministerio Público de la Defensa,AR,GOV
+Ministerio Público Fiscal,AR,GOV
+Municipalidad de Córdoba,AR,GOV
+Municipalidad de Rosario,AR,GOV
+Poder Judicial de la Nación,AR,GOV
+Presidencia de la Nación,AR,GOV
+Provincia de Buenos Aires,AR,GOV
+Provincia de Chaco,AR,GOV
+Provincia de Chubut,AR,GOV
+Provincia de Corrientes,AR,GOV
+Provincia de Córdoba,AR,GOV
+Provincia de Entre Ríos,AR,GOV
+Provincia de Jujuy,AR,GOV
+Provincia de La Pampa,AR,GOV
+Provincia de Mendoza,AR,GOV
+Provincia de Misiones,AR,GOV
+Provincia de Río Negro,AR,GOV
+Provincia de Salta,AR,GOV
+Provincia de San Juan,AR,GOV
+Provincia de San Luis,AR,GOV
+Provincia de Santa Fe,AR,GOV
+Provincia de Tierra del Fuego,AR,GOV
+Provincia de Tucumán,AR,GOV
+Provincia del Neuquén,AR,GOV
+Senado de la Nación,AR,GOV
+CEMIC,AR,HEALTH
+Centro Rossi,AR,HEALTH
+CIBIC Laboratorios,AR,HEALTH
+Diagnóstico Maipú,AR,HEALTH
+FLENI,AR,HEALTH
+Fundación Favaloro,AR,HEALTH
+Gador,AR,HEALTH
+Galeno,AR,HEALTH
+Grupo Oroño,AR,HEALTH
+Hospital Alemán,AR,HEALTH
+Hospital Británico de Buenos Aires,AR,HEALTH
+Hospital El Cruce,AR,HEALTH
+Hospital Garrahan,AR,HEALTH
+Hospital Italiano de Buenos Aires,AR,HEALTH
+Hospital Italiano de Córdoba,AR,HEALTH
+Hospital Posadas,AR,HEALTH
+Hospital Privado Universitario de Córdoba,AR,HEALTH
+Hospital Universitario Austral,AR,HEALTH
+Instituto Alexander Fleming,AR,HEALTH
+Instituto Cardiovascular de Buenos Aires,AR,HEALTH
+Laboratorio Elea,AR,HEALTH
+Laboratorio Hidalgo,AR,HEALTH
+Laboratorios Bagó,AR,HEALTH
+Laboratorios Richmond,AR,HEALTH
+Laboratorios Roemmers,AR,HEALTH
+Medicus,AR,HEALTH
+OMINT,AR,HEALTH
+OSDE,AR,HEALTH
+PAMI,AR,HEALTH
+Sanatorio Allende,AR,HEALTH
+Sanatorio Mater Dei,AR,HEALTH
+Sanatorio Otamendi,AR,HEALTH
+SanCor Salud,AR,HEALTH
+Swiss Medical,AR,HEALTH
+Baker Hughes Argentina,AR,OIL_GAS
+Calfrac Argentina,AR,OIL_GAS
+Camuzzi Gas,AR,OIL_GAS
+CAPEX,AR,OIL_GAS
+Chevron Argentina,AR,OIL_GAS
+Compañía General de Combustibles,AR,OIL_GAS
+Ecogas,AR,OIL_GAS
+Energía Argentina,AR,OIL_GAS
+Equinor Argentina,AR,OIL_GAS
+Gas NEA,AR,OIL_GAS
+Gasnor,AR,OIL_GAS
+Halliburton Argentina,AR,OIL_GAS
+Litoral Gas,AR,OIL_GAS
+Metrogas,AR,OIL_GAS
+Naturgy Argentina,AR,OIL_GAS
+Oleoductos del Valle,AR,OIL_GAS
+Pampa Energía,AR,OIL_GAS
+Pan American Energy,AR,OIL_GAS
+PCR,AR,OIL_GAS
+Pecom,AR,OIL_GAS
+Phoenix Global Resources,AR,OIL_GAS
+Pluspetrol,AR,OIL_GAS
+Raízen Argentina,AR,OIL_GAS
+Refinor,AR,OIL_GAS
+Shell Argentina,AR,OIL_GAS
+SLB Argentina,AR,OIL_GAS
+Tecpetrol,AR,OIL_GAS
+Tenaris Argentina,AR,OIL_GAS
+TotalEnergies Argentina,AR,OIL_GAS
+Transportadora de Gas del Norte,AR,OIL_GAS
+Transportadora de Gas del Sur,AR,OIL_GAS
+Vista Energy,AR,OIL_GAS
+Weatherford Argentina,AR,OIL_GAS
+YPF,AR,OIL_GAS
+ARSAT,AR,TELECOM
+Cablevideo Digital,AR,TELECOM
+Cirion Technologies Argentina,AR,TELECOM
+Claro Argentina,AR,TELECOM
+COLSECOR,AR,TELECOM
+DIB Telecomunicaciones,AR,TELECOM
+DIRECTV Argentina,AR,TELECOM
+Express,AR,TELECOM
+Gigared,AR,TELECOM
+Hughes Argentina,AR,TELECOM
+IFX Networks Argentina,AR,TELECOM
+IPLAN,AR,TELECOM
+Metrotel,AR,TELECOM
+Movistar Argentina,AR,TELECOM
+Nubenet,AR,TELECOM
+Orbith,AR,TELECOM
+Red Intercable,AR,TELECOM
+Sencinet Argentina,AR,TELECOM
+SES Argentina,AR,TELECOM
+Silica Networks,AR,TELECOM
+Sion,AR,TELECOM
+Starlink Argentina,AR,TELECOM
+Supercanal,AR,TELECOM
+Telecentro,AR,TELECOM
+Telecom Argentina,AR,TELECOM
+Telxius Argentina,AR,TELECOM
+Ufinet Argentina,AR,TELECOM
+Velocom,AR,TELECOM
+Ver TV,AR,TELECOM
+Anadi Bank,AT,BANKING
+Bank Austria,AT,BANKING
+Bank für Tirol und Vorarlberg,AT,BANKING
+Bank Gutmann,AT,BANKING
+BAWAG,AT,BANKING
+BKS Bank,AT,BANKING
+Erste Bank,AT,BANKING
+Erste Group,AT,BANKING
+HYPO NOE,AT,BANKING
+Hypo Salzburg,AT,BANKING
+Hypo Tirol Bank,AT,BANKING
+Hypo Vorarlberg,AT,BANKING
+Kathrein Privatbank,AT,BANKING
+Kommunalkredit Austria,AT,BANKING
+Oberbank,AT,BANKING
+Raiffeisen Bank International,AT,BANKING
+Raiffeisenlandesbank Niederösterreich-Wien,AT,BANKING
+Raiffeisenlandesbank Oberösterreich,AT,BANKING
+Salzburger Sparkasse,AT,BANKING
+Schelhammer Capital,AT,BANKING
+Sparkasse Oberösterreich,AT,BANKING
+Steiermärkische Sparkasse,AT,BANKING
+Volksbank Wien,AT,BANKING
+Austrian Power Grid,AT,ENERGY
+Burgenland Energie,AT,ENERGY
+E-Control,AT,ENERGY
+Energienetze Steiermark,AT,ENERGY
+illwerke vkw,AT,ENERGY
+KELAG,AT,ENERGY
+Netz Oberösterreich,AT,ENERGY
+oekostrom AG,AT,ENERGY
+OeMAG,AT,ENERGY
+TINETZ,AT,ENERGY
+TIWAG,AT,ENERGY
+Verbund,AT,ENERGY
+Vorarlberger Übertragungsnetz,AT,ENERGY
+WEB Windenergie,AT,ENERGY
+Wiener Netze,AT,ENERGY
+Baningo,AT,FINTECH
+Bitpanda,AT,FINTECH
+Blockpit,AT,FINTECH
+Bluecode,AT,FINTECH
+bsurance,AT,FINTECH
+cashpresso,AT,FINTECH
+Coinfinity,AT,FINTECH
+CONDA,AT,FINTECH
+Durchblicker,AT,FINTECH
+hobex,AT,FINTECH
+PayLife,AT,FINTECH
+PSA Payment Services Austria,AT,FINTECH
+Rendity,AT,FINTECH
+wikifolio,AT,FINTECH
+Arbeitsmarktservice,AT,GOV
+Bundeskanzleramt,AT,GOV
+Bundesministerium für europäische und internationale Angelegenheiten,AT,GOV
+Bundesministerium für Finanzen,AT,GOV
+Bundesministerium für Justiz,AT,GOV
+Bundespräsident,AT,GOV
+Datenschutzbehörde,AT,GOV
+Land Burgenland,AT,GOV
+Land Kärnten,AT,GOV
+Land Niederösterreich,AT,GOV
+Land Oberösterreich,AT,GOV
+Land Salzburg,AT,GOV
+Land Steiermark,AT,GOV
+Land Tirol,AT,GOV
+Land Vorarlberg,AT,GOV
+Parlament Österreich,AT,GOV
+Rechnungshof,AT,GOV
+Stadt Graz,AT,GOV
+Stadt Linz,AT,GOV
+Stadt Wien,AT,GOV
+Statistik Austria,AT,GOV
+Verfassungsgerichtshof,AT,GOV
+Verwaltungsgerichtshof,AT,GOV
+Volksanwaltschaft,AT,GOV
+Österreichisches Verwaltungsportal,AT,GOV
+AOP Health,AT,HEALTH
+Barmherzige Brüder Österreich,AT,HEALTH
+Gesundheit Burgenland,AT,HEALTH
+KABEG,AT,HEALTH
+KAGes,AT,HEALTH
+NÖ Landesgesundheitsagentur,AT,HEALTH
+Oberösterreichische Gesundheitsholding,AT,HEALTH
+Octapharma,AT,HEALTH
+PremiQaMed Group,AT,HEALTH
+Privatklinik Confraternität,AT,HEALTH
+Privatklinik Döbling,AT,HEALTH
+Privatklinik Goldenes Kreuz,AT,HEALTH
+SALK,AT,HEALTH
+Tirol Kliniken,AT,HEALTH
+VAMED,AT,HEALTH
+Vinzenz Gruppe,AT,HEALTH
+Vorarlberger Landeskrankenhäuser,AT,HEALTH
+Wiener Gesundheitsverbund,AT,HEALTH
+Wiener Privatklinik,AT,HEALTH
+Energie AG Oberösterreich,AT,OIL_GAS
+Energie Steiermark,AT,OIL_GAS
+ENI Austria,AT,OIL_GAS
+EVN,AT,OIL_GAS
+Gas Connect Austria,AT,OIL_GAS
+MOL Austria,AT,OIL_GAS
+OMV,AT,OIL_GAS
+RAG Austria,AT,OIL_GAS
+Salzburg AG,AT,OIL_GAS
+TAG GmbH,AT,OIL_GAS
+TIGAS,AT,OIL_GAS
+Wien Energie,AT,OIL_GAS
+A1 Telekom Austria,AT,TELECOM
+bob,AT,TELECOM
+Citycom,AT,TELECOM
+Drei Austria,AT,TELECOM
+fonira,AT,TELECOM
+HoT Telekom,AT,TELECOM
+Kabelplus,AT,TELECOM
+Lidl Connect Austria,AT,TELECOM
+LIWEST,AT,TELECOM
+Magenta Telekom,AT,TELECOM
+Mass Response,AT,TELECOM
+next layer,AT,TELECOM
+spusu,AT,TELECOM
+yesss!,AT,TELECOM
+Banco Andbank (Brasil) S.A.,BR,BANKING
+Banco BTG Pactual S.A.,BR,BANKING
+Banco Central do Brasil,BR,BANKING
+Banco Cooperativo Sicoob S.A. - Banco Sicoob,BR,BANKING
+Banco do Brasil S.A.,BR,BANKING
+Banco Hyundai Capital Brasil S.A.,BR,BANKING
+Banco Industrial do Brasil S.A.,BR,BANKING
+Banco KEB Hana do Brasil S.A.,BR,BANKING
+Banco Rabobank International Brasil S.A.,BR,BANKING
+Banco Safra S.A.,BR,BANKING
+Bank of America Merrill Lynch Banco Múltiplo S.A.,BR,BANKING
+Caixa Econômica Federal,BR,BANKING
+Itaú Unibanco S.A.,BR,BANKING
+CEEE Equatorial Distribuição S.A.,BR,ENERGY
+Celesc Distribuição S.A.,BR,ENERGY
+Cemig Distribuição S.A.,BR,ENERGY
+Copel Distribuição S.A.,BR,ENERGY
+Equatorial Alagoas Distribuidora de Energia S.A.,BR,ENERGY
+Equatorial Amapá Distribuidora de Energia S.A.,BR,ENERGY
+Equatorial Goiás Distribuidora de Energia S.A.,BR,ENERGY
+Equatorial Maranhão Distribuidora de Energia S.A.,BR,ENERGY
+Equatorial Pará Distribuidora de Energia S.A.,BR,ENERGY
+Equatorial Piauí Distribuidora de Energia S.A.,BR,ENERGY
+Light Serviços de Eletricidade S.A.,BR,ENERGY
+Âmbar Energia Amazonas S.A.,BR,ENERGY
+Agência Nacional do Petróleo Gás Natural e Biocombustíveis,BR,GOV
+Conselho Nacional de Justiça,BR,GOV
+Câmara dos Deputados,BR,GOV
+Instituto Brasileiro de Geografia e Estatística,BR,GOV
+Senado Federal,BR,GOV
+Superior Tribunal de Justiça,BR,GOV
+Superior Tribunal Militar,BR,GOV
+Supremo Tribunal Federal,BR,GOV
+Tribunal de Contas da União,BR,GOV
+Tribunal Superior do Trabalho,BR,GOV
+Tribunal Superior Eleitoral,BR,GOV
+Amil Assistência Médica Internacional S.A.,BR,HEALTH
+Bradesco Saúde S.A.,BR,HEALTH
+Caixa de Assistência dos Funcionários do Banco do Brasil,BR,HEALTH
+Central Nacional Unimed,BR,HEALTH
+Dasa S.A.,BR,HEALTH
+Fleury S.A.,BR,HEALTH
+Hapvida Assistência Médica S.A.,BR,HEALTH
+Hospital Israelita Albert Einstein,BR,HEALTH
+Hospital Sírio-Libanês,BR,HEALTH
+Prevent Senior Private Operadora de Saúde Ltda.,BR,HEALTH
+Qualicorp Consultoria e Corretora de Seguros S.A.,BR,HEALTH
+Rede D'Or São Luiz S.A.,BR,HEALTH
+Unimed Belo Horizonte Cooperativa de Trabalho Médico,BR,HEALTH
+Brava Energia S.A.,BR,OIL_GAS
+Companhia de Gás de São Paulo,BR,OIL_GAS
+Equinor Brasil Energia Ltda.,BR,OIL_GAS
+Ipiranga Produtos de Petróleo S.A.,BR,OIL_GAS
+PetroRecôncavo S.A.,BR,OIL_GAS
+Petróleo Brasileiro S.A. - Petrobras,BR,OIL_GAS
+PRIO S.A.,BR,OIL_GAS
+Pré-Sal Petróleo S.A.,BR,OIL_GAS
+Raízen S.A.,BR,OIL_GAS
+Repsol Sinopec Brasil S.A.,BR,OIL_GAS
+Shell Brasil Petróleo Ltda.,BR,OIL_GAS
+TotalEnergies EP Brasil Ltda.,BR,OIL_GAS
+Vibra Energia S.A.,BR,OIL_GAS
+Algar Telecom S/A,BR,TELECOM
+Brisanet Serviços de Telecomunicações S.A.,BR,TELECOM
+Claro S.A.,BR,TELECOM
+Desktop S.A.,BR,TELECOM
+Oi S.A.,BR,TELECOM
+Sky Brasil Serviços Ltda.,BR,TELECOM
+Telefônica Brasil S.A.,BR,TELECOM
+TIM S.A.,BR,TELECOM
+Unifique Telecomunicações S.A.,BR,TELECOM
+Vero S.A.,BR,TELECOM
+B2B Bank,CA,BANKING
+Bank of Canada,CA,BANKING
+Bank of Montreal,CA,BANKING
+Bridgewater Bank,CA,BANKING
+Caisse populaire acadienne ltée,CA,BANKING
+Canadian Imperial Bank of Commerce,CA,BANKING
+Canadian Tire Bank,CA,BANKING
+Cidel Bank Canada,CA,BANKING
+Coast Capital Savings Federal Credit Union,CA,BANKING
+CS Alterna Bank,CA,BANKING
+CTBC Bank Corp. (Canada),CA,BANKING
+The Bank of Nova Scotia,CA,BANKING
+British Columbia Hydro and Power Authority,CA,ENERGY
+Canada Energy Regulator,CA,ENERGY
+Canadian Niagara Power Inc.,CA,ENERGY
+FortisAlberta Inc.,CA,ENERGY
+FortisBC Inc.,CA,ENERGY
+Hydro One Inc.,CA,ENERGY
+Hydro-Québec,CA,ENERGY
+Manitoba Hydro,CA,ENERGY
+New Brunswick Power Corporation,CA,ENERGY
+Nova Scotia Power Inc.,CA,ENERGY
+Ontario Power Generation Inc.,CA,ENERGY
+SaskPower,CA,ENERGY
+Agriculture and Agri-Food Canada,CA,GOV
+Atlantic Pilotage Authority,CA,GOV
+Atomic Energy of Canada Limited,CA,GOV
+Canada Agricultural Review Tribunal,CA,GOV
+Canada Border Services Agency,CA,GOV
+Cour supreme du Canada,CA,GOV
+Department of Justice Canada,CA,GOV
+Global Affairs Canada,CA,GOV
+Innovation Science and Economic Development Canada,CA,GOV
+Natural Resources Canada,CA,GOV
+Parliament of Canada,CA,GOV
+Transport Canada,CA,GOV
+Alberta Health Services,CA,HEALTH
+Hamilton Health Sciences Corporation,CA,HEALTH
+Kingston Health Sciences Centre,CA,HEALTH
+London Health Sciences Centre,CA,HEALTH
+Nova Scotia Health,CA,HEALTH
+St. Joseph's Health Care London,CA,HEALTH
+St. Joseph's Healthcare Hamilton,CA,HEALTH
+Sunnybrook Health Sciences Centre,CA,HEALTH
+The Hospital for Sick Children,CA,HEALTH
+The Ottawa Hospital,CA,HEALTH
+Trillium Health Partners,CA,HEALTH
+University Health Network,CA,HEALTH
+Vancouver Coastal Health,CA,HEALTH
+Canadian Natural Resources Limited,CA,OIL_GAS
+Cenovus Energy Inc.,CA,OIL_GAS
+Enbridge Pipelines Inc.,CA,OIL_GAS
+Imperial Oil Limited,CA,OIL_GAS
+Maritimes & Northeast Pipeline Management Ltd.,CA,OIL_GAS
+Pembina Pipeline Corporation,CA,OIL_GAS
+South Bow Corporation,CA,OIL_GAS
+Suncor Energy Inc.,CA,OIL_GAS
+Tourmaline Oil Corp.,CA,OIL_GAS
+Trans Mountain Pipeline ULC,CA,OIL_GAS
+Trans-Northern Pipelines Inc.,CA,OIL_GAS
+TransCanada PipeLines Limited,CA,OIL_GAS
+Bell Canada,CA,TELECOM
+Bragg Communications Incorporated,CA,TELECOM
+Brooke Telecom Co-operative Ltd.,CA,TELECOM
+Canadian Radio-television and Telecommunications Commission,CA,TELECOM
+Cogeco Connexion Inc.,CA,TELECOM
+Distributel Communications Limited,CA,TELECOM
+Rogers Communications Inc.,CA,TELECOM
+Saskatchewan Telecommunications,CA,TELECOM
+TekSavvy Solutions Inc.,CA,TELECOM
+Telesat Canada,CA,TELECOM
+Telus Communications Inc.,CA,TELECOM
+Videotron Ltd.,CA,TELECOM
+Banco Bci,CL,BANKING
+Banco BICE,CL,BANKING
+Banco BTG Pactual Chile,CL,BANKING
+Banco Consorcio,CL,BANKING
+Banco de Chile,CL,BANKING
+Banco Falabella,CL,BANKING
+Banco Internacional,CL,BANKING
+Banco Itaú Chile,CL,BANKING
+Banco Ripley,CL,BANKING
+Banco Santander Chile,CL,BANKING
+BancoEstado,CL,BANKING
+Bank of China Chile,CL,BANKING
+China Construction Bank Chile,CL,BANKING
+HSBC Chile,CL,BANKING
+JPMorgan Chase Chile,CL,BANKING
+Scotiabank Chile,CL,BANKING
+Tanner Banco Digital,CL,BANKING
+Tenpo Bank Chile,CL,BANKING
+Acciona Energía Chile,CL,ENERGY
+AES Andes,CL,ENERGY
+Atlas Renewable Energy,CL,ENERGY
+CGE,CL,ENERGY
+Chilquinta,CL,ENERGY
+Colbún,CL,ENERGY
+Coordinador Eléctrico Nacional,CL,ENERGY
+CVE Chile,CL,ENERGY
+Empresa Eléctrica Puente Alto,CL,ENERGY
+Enel Chile,CL,ENERGY
+Energía Llaima,CL,ENERGY
+Engie Energía Chile,CL,ENERGY
+Generadora Metropolitana,CL,ENERGY
+Grenergy,CL,ENERGY
+Grupo Saesa,CL,ENERGY
+Guacolda Energía,CL,ENERGY
+Innergex Chile,CL,ENERGY
+Mainstream Renewable Power,CL,ENERGY
+Pacific Hydro Chile,CL,ENERGY
+Sonnedix,CL,ENERGY
+Statkraft Chile,CL,ENERGY
+Transelec,CL,ENERGY
+Betterfly,CL,FINTECH
+Buda.com,CL,FINTECH
+Chek,CL,FINTECH
+Chipax,CL,FINTECH
+CryptoMarket,CL,FINTECH
+Cumplo,CL,FINTECH
+Destácame,CL,FINTECH
+DLocal Chile,CL,FINTECH
+Duemint,CL,FINTECH
+ETpay,CL,FINTECH
+Fingo,CL,FINTECH
+Fintoc,CL,FINTECH
+Fintual,CL,FINTECH
+Flow,CL,FINTECH
+Getnet Chile,CL,FINTECH
+Global66,CL,FINTECH
+Khipu,CL,FINTECH
+Klap,CL,FINTECH
+Maxxa,CL,FINTECH
+Mercado Pago Chile,CL,FINTECH
+Payku,CL,FINTECH
+Prex Chile,CL,FINTECH
+Racional,CL,FINTECH
+RedCapital,CL,FINTECH
+Shinkansen,CL,FINTECH
+Toku,CL,FINTECH
+Transbank,CL,FINTECH
+Xepelin,CL,FINTECH
+Biblioteca del Congreso Nacional,CL,GOV
+ChileAtiende,CL,GOV
+ChileCompra,CL,GOV
+Contraloría General de la República,CL,GOV
+Cámara de Diputadas y Diputados,CL,GOV
+Dirección del Trabajo,CL,GOV
+Gobierno de Chile,CL,GOV
+Gobierno Regional Metropolitano,CL,GOV
+Instituto Nacional de Estadísticas,CL,GOV
+Ministerio de Economía,CL,GOV
+Ministerio de Educación,CL,GOV
+Ministerio de Hacienda,CL,GOV
+Ministerio de Justicia,CL,GOV
+Ministerio de Obras Públicas,CL,GOV
+Ministerio de Relaciones Exteriores,CL,GOV
+Ministerio de Transportes y Telecomunicaciones,CL,GOV
+Ministerio de Vivienda y Urbanismo,CL,GOV
+Ministerio del Medio Ambiente,CL,GOV
+Municipalidad de Santiago,CL,GOV
+Poder Judicial,CL,GOV
+Senado,CL,GOV
+Servicio de Impuestos Internos,CL,GOV
+Servicio de Registro Civil e Identificación,CL,GOV
+Servicio Nacional del Consumidor,CL,GOV
+Tesorería General de la República,CL,GOV
+ACHS,CL,HEALTH
+Andes Salud,CL,HEALTH
+Clínica Alemana,CL,HEALTH
+Clínica Biobío,CL,HEALTH
+Clínica Bupa Santiago,CL,HEALTH
+Clínica Ciudad del Mar,CL,HEALTH
+Clínica Dávila,CL,HEALTH
+Clínica Indisa,CL,HEALTH
+Clínica Las Condes,CL,HEALTH
+Clínica MEDS,CL,HEALTH
+Clínica Puerto Varas,CL,HEALTH
+Clínica Reñaca,CL,HEALTH
+Clínica Santa María,CL,HEALTH
+Clínica Universidad de los Andes,CL,HEALTH
+FONASA,CL,HEALTH
+Hospital Barros Luco Trudeau,CL,HEALTH
+Hospital Clínico Universidad de Chile,CL,HEALTH
+Hospital San Juan de Dios Santiago,CL,HEALTH
+Hospital Sótero del Río,CL,HEALTH
+Instituto de Seguridad del Trabajo,CL,HEALTH
+IntegraMédica,CL,HEALTH
+Isapre Banmédica,CL,HEALTH
+Isapre Colmena,CL,HEALTH
+Isapre Consalud,CL,HEALTH
+Isapre Cruz Blanca,CL,HEALTH
+Isapre Nueva Masvida,CL,HEALTH
+Isapre Vida Tres,CL,HEALTH
+Laboratorio Chile,CL,HEALTH
+Laboratorios Saval,CL,HEALTH
+Mutual de Seguridad,CL,HEALTH
+Red de Salud UC CHRISTUS,CL,HEALTH
+RedSalud,CL,HEALTH
+Abastible,CL,OIL_GAS
+Copec,CL,OIL_GAS
+ENAP,CL,OIL_GAS
+Enex,CL,OIL_GAS
+Esmax,CL,OIL_GAS
+GasAndes,CL,OIL_GAS
+Gasco,CL,OIL_GAS
+Gasmar,CL,OIL_GAS
+Gasoducto del Pacífico,CL,OIL_GAS
+GasSur,CL,OIL_GAS
+Gasvalpo,CL,OIL_GAS
+GNL Mejillones,CL,OIL_GAS
+GNL Quintero,CL,OIL_GAS
+Intergas,CL,OIL_GAS
+Lipigas,CL,OIL_GAS
+Metrogas,CL,OIL_GAS
+Oxiquim,CL,OIL_GAS
+Sonacol,CL,OIL_GAS
+TotalEnergies Chile,CL,OIL_GAS
+Uligas,CL,OIL_GAS
+Cirion Technologies Chile,CL,TELECOM
+Claro Chile,CL,TELECOM
+DIRECTV Chile,CL,TELECOM
+Entel Chile,CL,TELECOM
+Gallyas Telecom,CL,TELECOM
+GTD,CL,TELECOM
+Gtd Manquehue,CL,TELECOM
+Hispasat Chile,CL,TELECOM
+HughesNet Chile,CL,TELECOM
+IFX Networks Chile,CL,TELECOM
+Movistar Chile,CL,TELECOM
+Mundo,CL,TELECOM
+Netline,CL,TELECOM
+OnNet Fibra Chile,CL,TELECOM
+Silica Networks Chile,CL,TELECOM
+Starlink Chile,CL,TELECOM
+Telsur,CL,TELECOM
+Telxius Chile,CL,TELECOM
+Tuves,CL,TELECOM
+Ufinet Chile,CL,TELECOM
+Virgin Mobile Chile,CL,TELECOM
+VTR,CL,TELECOM
+WOM Chile,CL,TELECOM
+Zapping,CL,TELECOM
+Agricultural Bank of China,CN,BANKING
+Agricultural Development Bank of China,CN,BANKING
+Bank of Beijing,CN,BANKING
+Bank of Changsha,CN,BANKING
+Bank of Chengdu,CN,BANKING
+Bank of China,CN,BANKING
+Bank of Chongqing,CN,BANKING
+Bank of Communications,CN,BANKING
+Bank of Hangzhou,CN,BANKING
+Bank of Jiangsu,CN,BANKING
+Bank of Nanjing,CN,BANKING
+Bank of Ningbo,CN,BANKING
+Bank of Qingdao,CN,BANKING
+Bank of Shanghai,CN,BANKING
+China CITIC Bank,CN,BANKING
+China Construction Bank,CN,BANKING
+China Development Bank,CN,BANKING
+China Everbright Bank,CN,BANKING
+China Guangfa Bank,CN,BANKING
+China Merchants Bank,CN,BANKING
+China Minsheng Bank,CN,BANKING
+Chongqing Rural Commercial Bank,CN,BANKING
+Export-Import Bank of China,CN,BANKING
+Guangzhou Rural Commercial Bank,CN,BANKING
+Huaxia Bank,CN,BANKING
+Industrial and Commercial Bank of China,CN,BANKING
+Industrial Bank,CN,BANKING
+MYbank,CN,BANKING
+Ping An Bank,CN,BANKING
+Postal Savings Bank of China,CN,BANKING
+Shanghai Pudong Development Bank,CN,BANKING
+Shanghai Rural Commercial Bank,CN,BANKING
+WeBank,CN,BANKING
+China Datang Corporation,CN,ENERGY
+China Energy Engineering Corporation,CN,ENERGY
+China Energy Investment Corporation,CN,ENERGY
+China General Nuclear Power Group,CN,ENERGY
+China Huadian Corporation,CN,ENERGY
+China Huaneng Group,CN,ENERGY
+China Longyuan Power,CN,ENERGY
+China National Nuclear Corporation,CN,ENERGY
+China Resources Power,CN,ENERGY
+China Southern Power Grid,CN,ENERGY
+China Three Gorges Corporation,CN,ENERGY
+China Yangtze Power,CN,ENERGY
+Datang International Power Generation,CN,ENERGY
+Dongfang Electric,CN,ENERGY
+Envision Energy,CN,ENERGY
+GCL Technology,CN,ENERGY
+Goldwind,CN,ENERGY
+Harbin Electric,CN,ENERGY
+Huadian Power International,CN,ENERGY
+Huaneng Power International,CN,ENERGY
+JA Solar,CN,ENERGY
+JinkoSolar,CN,ENERGY
+LONGi,CN,ENERGY
+Mingyang Smart Energy,CN,ENERGY
+PowerChina,CN,ENERGY
+Shanghai Electric,CN,ENERGY
+State Grid Corporation of China,CN,ENERGY
+State Power Investment Corporation,CN,ENERGY
+Sungrow,CN,ENERGY
+Trina Solar,CN,ENERGY
+99Bill,CN,FINTECH
+Airwallex China,CN,FINTECH
+Alipay,CN,FINTECH
+Allinpay,CN,FINTECH
+Ant Group,CN,FINTECH
+China UMS,CN,FINTECH
+Du Xiaoman,CN,FINTECH
+East Money,CN,FINTECH
+FinVolution,CN,FINTECH
+Futu,CN,FINTECH
+JD Technology,CN,FINTECH
+Lakala Payment,CN,FINTECH
+Lexin,CN,FINTECH
+LianLian Global,CN,FINTECH
+Lufax,CN,FINTECH
+PingPong,CN,FINTECH
+Qifu Technology,CN,FINTECH
+Tiger Brokers,CN,FINTECH
+UnionPay,CN,FINTECH
+Waterdrop,CN,FINTECH
+YeePay,CN,FINTECH
+Yiren Digital,CN,FINTECH
+ZhongAn Insurance,CN,FINTECH
+Beijing Municipal Government,CN,GOV
+China National Intellectual Property Administration,CN,GOV
+Chinese People's Political Consultative Conference,CN,GOV
+Chongqing Municipal Government,CN,GOV
+Guangdong Provincial Government,CN,GOV
+Jiangsu Provincial Government,CN,GOV
+Ministry of Civil Affairs,CN,GOV
+Ministry of Commerce,CN,GOV
+Ministry of Culture and Tourism,CN,GOV
+Ministry of Ecology and Environment,CN,GOV
+Ministry of Education,CN,GOV
+Ministry of Finance,CN,GOV
+Ministry of Foreign Affairs,CN,GOV
+Ministry of Industry and Information Technology,CN,GOV
+Ministry of Natural Resources,CN,GOV
+Ministry of Science and Technology,CN,GOV
+Ministry of Transport,CN,GOV
+National Audit Office,CN,GOV
+National Bureau of Statistics,CN,GOV
+National Development and Reform Commission,CN,GOV
+National People's Congress,CN,GOV
+Shanghai Municipal Government,CN,GOV
+Shenzhen Municipal Government,CN,GOV
+Sichuan Provincial Government,CN,GOV
+State Administration for Market Regulation,CN,GOV
+State Council of China,CN,GOV
+State Taxation Administration,CN,GOV
+Supreme People's Court,CN,GOV
+Tianjin Municipal Government,CN,GOV
+Zhejiang Provincial Government,CN,GOV
+Aier Eye Hospital,CN,HEALTH
+Beijing Anzhen Hospital,CN,HEALTH
+Beijing Tiantan Hospital,CN,HEALTH
+BGI Genomics,CN,HEALTH
+Hengrui Pharmaceuticals,CN,HEALTH
+Huashan Hospital,CN,HEALTH
+Hygeia Healthcare,CN,HEALTH
+Jinxin Fertility,CN,HEALTH
+KingMed Diagnostics,CN,HEALTH
+Mindray,CN,HEALTH
+Peking Union Medical College Hospital,CN,HEALTH
+Peking University First Hospital,CN,HEALTH
+Peking University People's Hospital,CN,HEALTH
+Ruijin Hospital,CN,HEALTH
+Shanghai Pharmaceuticals,CN,HEALTH
+Sinopharm,CN,HEALTH
+Sun Yat-sen University Cancer Center,CN,HEALTH
+Tongji Hospital,CN,HEALTH
+Union Hospital Wuhan,CN,HEALTH
+United Family Healthcare,CN,HEALTH
+West China Hospital,CN,HEALTH
+WuXi AppTec,CN,HEALTH
+WuXi Biologics,CN,HEALTH
+Xiangya Hospital,CN,HEALTH
+Zhongshan Hospital Fudan University,CN,HEALTH
+Anton Oilfield Services,CN,OIL_GAS
+China Gas Holdings,CN,OIL_GAS
+China National Petroleum Corporation,CN,OIL_GAS
+China Oilfield Services,CN,OIL_GAS
+China Resources Gas,CN,OIL_GAS
+CNOOC,CN,OIL_GAS
+CNOOC Limited,CN,OIL_GAS
+ENN Energy,CN,OIL_GAS
+Guanghui Energy,CN,OIL_GAS
+Hengli Petrochemical,CN,OIL_GAS
+Honghua Group,CN,OIL_GAS
+Jereh Group,CN,OIL_GAS
+Kunlun Energy,CN,OIL_GAS
+PetroChina,CN,OIL_GAS
+PipeChina,CN,OIL_GAS
+Rongsheng Petrochemical,CN,OIL_GAS
+Sinochem,CN,OIL_GAS
+Sinopec,CN,OIL_GAS
+Towngas Smart Energy,CN,OIL_GAS
+AsiaInfo,CN,TELECOM
+China Broadnet,CN,TELECOM
+China Mobile,CN,TELECOM
+China Satellite Communications,CN,TELECOM
+China Telecom,CN,TELECOM
+China Tower,CN,TELECOM
+China Unicom,CN,TELECOM
+Comba Telecom,CN,TELECOM
+FiberHome,CN,TELECOM
+GDS Holdings,CN,TELECOM
+Hengtong Group,CN,TELECOM
+Huawei,CN,TELECOM
+VNET Group,CN,TELECOM
+YOFC,CN,TELECOM
+ZTE,CN,TELECOM
+Bancamía,CO,BANKING
+Banco Agrario,CO,BANKING
+Banco AV Villas,CO,BANKING
+Banco BTG Pactual Colombia,CO,BANKING
+Banco Caja Social,CO,BANKING
+Banco Contactar,CO,BANKING
+Banco Cooperativo Coopcentral,CO,BANKING
+Banco Davivienda,CO,BANKING
+Banco de Bogotá,CO,BANKING
+Banco de Occidente,CO,BANKING
+Banco Falabella Colombia,CO,BANKING
+Banco Finandina,CO,BANKING
+Banco GNB Sudameris,CO,BANKING
+Banco Itaú Colombia,CO,BANKING
+Banco Mundo Mujer,CO,BANKING
+Banco Pichincha Colombia,CO,BANKING
+Banco Popular,CO,BANKING
+Banco Santander Colombia,CO,BANKING
+Banco Serfinanza,CO,BANKING
+Banco Unión,CO,BANKING
+Banco W,CO,BANKING
+Bancolombia,CO,BANKING
+Bancoomeva,CO,BANKING
+BBVA Colombia,CO,BANKING
+Citibank Colombia,CO,BANKING
+Davibank (Lambda Bank),CO,BANKING
+JPMorgan Colombia,CO,BANKING
+Lulo Bank,CO,BANKING
+Mibanco Colombia,CO,BANKING
+Afinia,CO,ENERGY
+Air-e,CO,ENERGY
+Celsia,CO,ENERGY
+CENS,CO,ENERGY
+CHEC,CO,ENERGY
+EBSA,CO,ENERGY
+EDEQ,CO,ENERGY
+Electrificadora del Meta,CO,ENERGY
+Electrocaquetá,CO,ENERGY
+Electrohuila,CO,ENERGY
+Enel Colombia,CO,ENERGY
+Energía de Pereira,CO,ENERGY
+EPM,CO,ENERGY
+ESSA,CO,ENERGY
+GECELCA,CO,ENERGY
+Gen+,CO,ENERGY
+Grupo Energía Bogotá,CO,ENERGY
+ISA,CO,ENERGY
+ISAGEN,CO,ENERGY
+Prime Energía,CO,ENERGY
+Termobarranquilla,CO,ENERGY
+Termocandelaria,CO,ENERGY
+URRÁ,CO,ENERGY
+XM,CO,ENERGY
+A2censo,CO,FINTECH
+Addi,CO,FINTECH
+Aflore,CO,FINTECH
+Avista,CO,FINTECH
+Bitso Colombia,CO,FINTECH
+Bold,CO,FINTECH
+Cobre,CO,FINTECH
+Coink,CO,FINTECH
+Dale!,CO,FINTECH
+Efecty,CO,FINTECH
+ePayco,CO,FINTECH
+Finaktiva,CO,FINTECH
+Finkargo,CO,FINTECH
+Global66 Colombia,CO,FINTECH
+Juancho Te Presta,CO,FINTECH
+Kushki Colombia,CO,FINTECH
+Lineru,CO,FINTECH
+Mercado Pago Colombia,CO,FINTECH
+Mesfix,CO,FINTECH
+Movii,CO,FINTECH
+Nequi,CO,FINTECH
+Nu Colombia,CO,FINTECH
+PayU Colombia,CO,FINTECH
+Payválida,CO,FINTECH
+Puntored,CO,FINTECH
+RapiCredit,CO,FINTECH
+RappiPay,CO,FINTECH
+Sempli,CO,FINTECH
+Solventa Colombia,CO,FINTECH
+Su Red,CO,FINTECH
+Tpaga,CO,FINTECH
+Trii,CO,FINTECH
+Tyba Colombia,CO,FINTECH
+Ualá Colombia,CO,FINTECH
+Wompi,CO,FINTECH
+Alcaldía de Barranquilla,CO,GOV
+Alcaldía de Cali,CO,GOV
+Alcaldía de Medellín,CO,GOV
+Bogotá Distrito Capital,CO,GOV
+Cancillería,CO,GOV
+Colombia Compra Eficiente,CO,GOV
+Contraloría General,CO,GOV
+Corte Constitucional,CO,GOV
+Cámara de Representantes,CO,GOV
+DANE,CO,GOV
+Defensoría del Pueblo,CO,GOV
+Departamento Nacional de Planeación,CO,GOV
+DIAN,CO,GOV
+Función Pública,CO,GOV
+Gobernación de Antioquia,CO,GOV
+Ministerio de Ambiente,CO,GOV
+Ministerio de Comercio Industria y Turismo,CO,GOV
+Ministerio de Educación,CO,GOV
+Ministerio de Hacienda,CO,GOV
+Ministerio de Justicia,CO,GOV
+Ministerio de Tecnologías de la Información y las Comunicaciones,CO,GOV
+Ministerio de Transporte,CO,GOV
+Portal del Estado Colombiano,CO,GOV
+Presidencia de la República,CO,GOV
+Rama Judicial,CO,GOV
+Registraduría Nacional,CO,GOV
+Senado de la República,CO,GOV
+Clínica CES,CO,HEALTH
+Clínica de Marly,CO,HEALTH
+Clínica del Country,CO,HEALTH
+Clínica del Occidente,CO,HEALTH
+Clínica Imbanaco,CO,HEALTH
+Clínica Las Américas Auna,CO,HEALTH
+Clínica Las Vegas,CO,HEALTH
+Clínica Medellín,CO,HEALTH
+Clínica Portoazul Auna,CO,HEALTH
+Clínica Shaio,CO,HEALTH
+Clínica Universidad de La Sabana,CO,HEALTH
+Colmédica,CO,HEALTH
+Colsanitas,CO,HEALTH
+Compensar,CO,HEALTH
+Coomeva Medicina Prepagada,CO,HEALTH
+Coosalud EPS,CO,HEALTH
+EPS Sura,CO,HEALTH
+Famisanar,CO,HEALTH
+Fundación Cardioinfantil La Cardio,CO,HEALTH
+Fundación Cardiovascular de Colombia,CO,HEALTH
+Fundación Santa Fe de Bogotá,CO,HEALTH
+Fundación Valle del Lili,CO,HEALTH
+Hospital General de Medellín,CO,HEALTH
+Hospital Pablo Tobón Uribe,CO,HEALTH
+Hospital San Vicente Fundación,CO,HEALTH
+Hospital Universitario de Santander,CO,HEALTH
+Hospital Universitario del Valle,CO,HEALTH
+Hospital Universitario San Ignacio,CO,HEALTH
+Instituto Nacional de Cancerología,CO,HEALTH
+Instituto Roosevelt,CO,HEALTH
+Laboratorio Clínico Colcan,CO,HEALTH
+Laboratorio Clínico Hematológico,CO,HEALTH
+MedPlus,CO,HEALTH
+Mutual SER,CO,HEALTH
+Nueva EPS,CO,HEALTH
+Salud Total EPS,CO,HEALTH
+Sanitas EPS,CO,HEALTH
+Tecnoquímicas,CO,HEALTH
+Alcanos de Colombia,CO,OIL_GAS
+Baker Hughes Colombia,CO,OIL_GAS
+Canacol Energy,CO,OIL_GAS
+Cenit Transporte y Logística,CO,OIL_GAS
+Chevron Colombia,CO,OIL_GAS
+Ecopetrol,CO,OIL_GAS
+Efigas,CO,OIL_GAS
+Emerald Energy,CO,OIL_GAS
+Frontera Energy,CO,OIL_GAS
+Gases de Occidente,CO,OIL_GAS
+Gases del Caribe,CO,OIL_GAS
+GeoPark Colombia,CO,OIL_GAS
+Gran Tierra Energy,CO,OIL_GAS
+Halliburton Colombia,CO,OIL_GAS
+Hocol,CO,OIL_GAS
+Lewis Energy Colombia,CO,OIL_GAS
+Mansarovar Energy,CO,OIL_GAS
+Montagas,CO,OIL_GAS
+Oleoducto Bicentenario,CO,OIL_GAS
+Oleoducto Central (Ocensa),CO,OIL_GAS
+Oleoducto de Colombia,CO,OIL_GAS
+Parex Resources Colombia,CO,OIL_GAS
+Perenco Colombia,CO,OIL_GAS
+Petrobras Colombia,CO,OIL_GAS
+Primax Colombia,CO,OIL_GAS
+Promigas,CO,OIL_GAS
+SierraCol Energy,CO,OIL_GAS
+SLB Colombia,CO,OIL_GAS
+Surtigas,CO,OIL_GAS
+Terpel,CO,OIL_GAS
+Transportadora de Gas Internacional (TGI),CO,OIL_GAS
+Vanti,CO,OIL_GAS
+Weatherford Colombia,CO,OIL_GAS
+Azteca Comunicaciones Colombia,CO,TELECOM
+Cirion Technologies Colombia,CO,TELECOM
+Claro Colombia,CO,TELECOM
+DIRECTV Colombia,CO,TELECOM
+Emcali,CO,TELECOM
+ETB,CO,TELECOM
+Flash Mobile Colombia,CO,TELECOM
+GTD Colombia,CO,TELECOM
+Hispasat Colombia,CO,TELECOM
+HughesNet Colombia,CO,TELECOM
+HV Televisión,CO,TELECOM
+IFX Networks,CO,TELECOM
+Internexa,CO,TELECOM
+Kalley Móvil,CO,TELECOM
+Media Commerce,CO,TELECOM
+Movil Exito,CO,TELECOM
+Movistar Colombia,CO,TELECOM
+OnNet Fibra Colombia,CO,TELECOM
+Sencinet Colombia,CO,TELECOM
+Somos Internet,CO,TELECOM
+Starlink Colombia,CO,TELECOM
+Telxius Colombia,CO,TELECOM
+Tigo Colombia,CO,TELECOM
+Ufinet Colombia,CO,TELECOM
+Virgin Mobile Colombia,CO,TELECOM
+WOM Colombia,CO,TELECOM
+Aareal Bank,DE,BANKING
+BayernLB,DE,BANKING
+Berenberg,DE,BANKING
+Berliner Sparkasse,DE,BANKING
+BW-Bank,DE,BANKING
+Commerzbank,DE,BANKING
+DekaBank,DE,BANKING
+Deutsche Bank,DE,BANKING
+Deutsche Pfandbriefbank,DE,BANKING
+DKB,DE,BANKING
+DZ Bank,DE,BANKING
+EthikBank,DE,BANKING
+Frankfurter Sparkasse,DE,BANKING
+GLS Bank,DE,BANKING
+Hamburg Commercial Bank,DE,BANKING
+Hamburger Sparkasse,DE,BANKING
+Helaba,DE,BANKING
+HypoVereinsbank,DE,BANKING
+ING Deutschland,DE,BANKING
+KfW,DE,BANKING
+LBBW,DE,BANKING
+M.M.Warburg,DE,BANKING
+Metzler,DE,BANKING
+N26,DE,BANKING
+NordLB,DE,BANKING
+Oldenburgische Landesbank,DE,BANKING
+Postbank,DE,BANKING
+Quirin Privatbank,DE,BANKING
+Santander Deutschland,DE,BANKING
+Solaris,DE,BANKING
+Sparda-Bank Berlin,DE,BANKING
+Targobank,DE,BANKING
+UmweltBank,DE,BANKING
+50Hertz,DE,ENERGY
+ABO Energy,DE,ENERGY
+Amprion,DE,ENERGY
+Avacon,DE,ENERGY
+Bayernwerk,DE,ENERGY
+BayWa r.e.,DE,ENERGY
+Bundesnetzagentur,DE,ENERGY
+E.ON,DE,ENERGY
+Encavis,DE,ENERGY
+enercity,DE,ENERGY
+ENERTRAG,DE,ENERGY
+Hamburger Energiewerke,DE,ENERGY
+juwi,DE,ENERGY
+LEAG,DE,ENERGY
+Mainova,DE,ENERGY
+MVV Energie,DE,ENERGY
+Netze BW,DE,ENERGY
+PNE,DE,ENERGY
+RWE,DE,ENERGY
+SMA Solar,DE,ENERGY
+Stadtwerke München,DE,ENERGY
+TenneT Germany,DE,ENERGY
+TransnetBW,DE,ENERGY
+Vattenfall Germany,DE,ENERGY
+Westnetz,DE,ENERGY
+WPD,DE,ENERGY
+auxmoney,DE,FINTECH
+Billie,DE,FINTECH
+BISON,DE,FINTECH
+Clark,DE,FINTECH
+Finanzguru,DE,FINTECH
+finAPI,DE,FINTECH
+Finom,DE,FINTECH
+Getsafe,DE,FINTECH
+Mondu,DE,FINTECH
+Moss,DE,FINTECH
+Payone,DE,FINTECH
+Pliant,DE,FINTECH
+Raisin,DE,FINTECH
+Ratepay,DE,FINTECH
+Scalable Capital,DE,FINTECH
+smava,DE,FINTECH
+SumUp Germany,DE,FINTECH
+Tangany,DE,FINTECH
+Trade Republic,DE,FINTECH
+Unzer,DE,FINTECH
+wefox,DE,FINTECH
+Auswärtiges Amt,DE,GOV
+Bundesagentur für Arbeit,DE,GOV
+Bundesbeauftragte für den Datenschutz,DE,GOV
+Bundesgerichtshof,DE,GOV
+Bundeskartellamt,DE,GOV
+Bundesministerium der Finanzen,DE,GOV
+Bundesministerium der Justiz,DE,GOV
+Bundesministerium des Innern,DE,GOV
+Bundesministerium für Verkehr,DE,GOV
+Bundesportal,DE,GOV
+Bundespräsident,DE,GOV
+Bundesrat,DE,GOV
+Bundesrechnungshof,DE,GOV
+Bundesregierung,DE,GOV
+Bundestag,DE,GOV
+Bundesverfassungsgericht,DE,GOV
+Bundeszentralamt für Steuern,DE,GOV
+Deutsches Patent- und Markenamt,DE,GOV
+Freie und Hansestadt Hamburg,DE,GOV
+Freistaat Bayern,DE,GOV
+Freistaat Sachsen,DE,GOV
+Land Baden-Württemberg,DE,GOV
+Land Berlin,DE,GOV
+Land Hessen,DE,GOV
+Land Niedersachsen,DE,GOV
+Land Nordrhein-Westfalen,DE,GOV
+Stadt Frankfurt am Main,DE,GOV
+Stadt München,DE,GOV
+Statistisches Bundesamt,DE,GOV
+AMEOS,DE,HEALTH
+Asklepios Kliniken,DE,HEALTH
+B. Braun,DE,HEALTH
+Bayer,DE,HEALTH
+BioNTech,DE,HEALTH
+Boehringer Ingelheim,DE,HEALTH
+Charité,DE,HEALTH
+Fresenius,DE,HEALTH
+Fresenius Medical Care,DE,HEALTH
+Helios Kliniken,DE,HEALTH
+LMU Klinikum,DE,HEALTH
+Medizinische Hochschule Hannover,DE,HEALTH
+Merck KGaA,DE,HEALTH
+Rhön-Klinikum,DE,HEALTH
+Sana Kliniken,DE,HEALTH
+Schön Klinik,DE,HEALTH
+Siemens Healthineers,DE,HEALTH
+Universitätsklinikum Bonn,DE,HEALTH
+Universitätsklinikum Düsseldorf,DE,HEALTH
+Universitätsklinikum Essen,DE,HEALTH
+Universitätsklinikum Frankfurt,DE,HEALTH
+Universitätsklinikum Freiburg,DE,HEALTH
+Universitätsklinikum Hamburg-Eppendorf,DE,HEALTH
+Universitätsklinikum Heidelberg,DE,HEALTH
+Universitätsklinikum Köln,DE,HEALTH
+Universitätsklinikum Münster,DE,HEALTH
+Vivantes,DE,HEALTH
+Bayernets,DE,OIL_GAS
+EnBW,DE,OIL_GAS
+EWE,DE,OIL_GAS
+GASCADE,DE,OIL_GAS
+Gasunie Deutschland,DE,OIL_GAS
+H&R Group,DE,OIL_GAS
+Harbour Energy Germany,DE,OIL_GAS
+MiRO,DE,OIL_GAS
+Nowega,DE,OIL_GAS
+ONTRAS,DE,OIL_GAS
+Open Grid Europe,DE,OIL_GAS
+PCK Raffinerie,DE,OIL_GAS
+Raffinerie Heide,DE,OIL_GAS
+RheinEnergie,DE,OIL_GAS
+SEFE,DE,OIL_GAS
+terranets bw,DE,OIL_GAS
+Thyssengas,DE,OIL_GAS
+Uniper,DE,OIL_GAS
+Vermilion Energy Germany,DE,OIL_GAS
+VNG,DE,OIL_GAS
+1&1,DE,TELECOM
+Colt Deutschland,DE,TELECOM
+Deutsche Glasfaser,DE,TELECOM
+Deutsche Telekom,DE,TELECOM
+DNS:NET,DE,TELECOM
+Freenet,DE,TELECOM
+htp,DE,TELECOM
+M-net,DE,TELECOM
+NetCologne,DE,TELECOM
+Plusnet,DE,TELECOM
+PŸUR,DE,TELECOM
+Sewikom,DE,TELECOM
+Tele Columbus,DE,TELECOM
+Telefónica Deutschland,DE,TELECOM
+TNG Stadtnetz,DE,TELECOM
+United Internet,DE,TELECOM
+Versatel,DE,TELECOM
+Vodafone Deutschland,DE,TELECOM
+Westconnect,DE,TELECOM
+wilhelm.tel,DE,TELECOM
+willy.tel,DE,TELECOM
+AL Sydbank,DK,BANKING
+Danske Andelskassers Bank,DK,BANKING
+Danske Bank,DK,BANKING
+Djurslands Bank,DK,BANKING
+DLR Kredit,DK,BANKING
+Fynske Bank,DK,BANKING
+Jyske Bank,DK,BANKING
+Lollands Bank,DK,BANKING
+Lunar Bank,DK,BANKING
+Lån & Spar Bank,DK,BANKING
+Lægernes Bank,DK,BANKING
+Merkur Andelskasse,DK,BANKING
+Middelfart Sparekasse,DK,BANKING
+Møns Bank,DK,BANKING
+Nordea Danmark,DK,BANKING
+Nykredit Bank,DK,BANKING
+Ringkjøbing Landbobank,DK,BANKING
+Saxo Bank,DK,BANKING
+Skjern Bank,DK,BANKING
+Sparekassen Danmark,DK,BANKING
+Sparekassen Kronjylland,DK,BANKING
+Sparekassen Sjælland-Fyn,DK,BANKING
+Andel,DK,ENERGY
+AURA Energi,DK,ENERGY
+Better Energy,DK,ENERGY
+Cerius,DK,ENERGY
+Copenhagen Infrastructure Partners,DK,ENERGY
+Danish Energy Agency,DK,ENERGY
+European Energy,DK,ENERGY
+EWII,DK,ENERGY
+Forsyningstilsynet,DK,ENERGY
+HOFOR,DK,ENERGY
+N1,DK,ENERGY
+NRGi,DK,ENERGY
+Radius Elnet,DK,ENERGY
+TREFOR,DK,ENERGY
+Verdo,DK,ENERGY
+Vestas,DK,ENERGY
+Ørsted,DK,ENERGY
+Ageras,DK,FINTECH
+Aiia,DK,FINTECH
+Cardlay,DK,FINTECH
+Clearhaus,DK,FINTECH
+Concordium,DK,FINTECH
+Endavu,DK,FINTECH
+Flatpay,DK,FINTECH
+Flex Funding,DK,FINTECH
+Lendino,DK,FINTECH
+MobilePay,DK,FINTECH
+Monthio,DK,FINTECH
+Nets,DK,FINTECH
+Pleo,DK,FINTECH
+Quickpay,DK,FINTECH
+Spiir,DK,FINTECH
+Undo,DK,FINTECH
+Vibrant,DK,FINTECH
+Aalborg Municipality,DK,GOV
+Aarhus Municipality,DK,GOV
+Citizen Services,DK,GOV
+City of Copenhagen,DK,GOV
+Danish Agency for Digital Government,DK,GOV
+Danish Business Authority,DK,GOV
+Danish Competition and Consumer Authority,DK,GOV
+Danish Courts,DK,GOV
+Danish Data Protection Agency,DK,GOV
+Danish National Audit Office,DK,GOV
+Danish Parliament,DK,GOV
+Danish Tax Agency,DK,GOV
+Frederiksberg Municipality,DK,GOV
+Government of Denmark,DK,GOV
+Ministry of Children and Education,DK,GOV
+Ministry of Employment,DK,GOV
+Ministry of Finance,DK,GOV
+Ministry of Foreign Affairs,DK,GOV
+Ministry of Justice,DK,GOV
+Odense Municipality,DK,GOV
+Parliamentary Ombudsman,DK,GOV
+Prime Minister's Office,DK,GOV
+Statistics Denmark,DK,GOV
+Aalborg Universitetshospital,DK,HEALTH
+Aarhus Universitetshospital,DK,HEALTH
+Aleris Danmark,DK,HEALTH
+ALK,DK,HEALTH
+Ambu,DK,HEALTH
+Bavarian Nordic,DK,HEALTH
+Bispebjerg og Frederiksberg Hospital,DK,HEALTH
+Capio Danmark,DK,HEALTH
+Coloplast,DK,HEALTH
+Genmab,DK,HEALTH
+Herlev og Gentofte Hospital,DK,HEALTH
+Hvidovre Hospital,DK,HEALTH
+LEO Pharma,DK,HEALTH
+Lundbeck,DK,HEALTH
+Novo Nordisk,DK,HEALTH
+Odense Universitetshospital,DK,HEALTH
+Privathospitalet Danmark,DK,HEALTH
+Privathospitalet Mølholm,DK,HEALTH
+Regionshospitalet Gødstrup,DK,HEALTH
+Rigshospitalet,DK,HEALTH
+BlueNord,DK,OIL_GAS
+Circle K Danmark,DK,OIL_GAS
+DCC Energi,DK,OIL_GAS
+Energinet,DK,OIL_GAS
+Evida,DK,OIL_GAS
+Gas Storage Denmark,DK,OIL_GAS
+INEOS Energy Denmark,DK,OIL_GAS
+OK,DK,OIL_GAS
+Q8 Danmark,DK,OIL_GAS
+TotalEnergies Denmark,DK,OIL_GAS
+Uno-X Danmark,DK,OIL_GAS
+3 Danmark,DK,TELECOM
+BornFiber,DK,TELECOM
+CBB Mobil,DK,TELECOM
+eesy,DK,TELECOM
+Fastspeed,DK,TELECOM
+Fibia,DK,TELECOM
+GlobalConnect Danmark,DK,TELECOM
+Hiper,DK,TELECOM
+Norlys,DK,TELECOM
+Nuuday,DK,TELECOM
+OiSTER,DK,TELECOM
+TDC NET,DK,TELECOM
+Telenor Danmark,DK,TELECOM
+Telmore,DK,TELECOM
+Waoo,DK,TELECOM
+YouSee,DK,TELECOM
+ABANCA,ES,BANKING
+Andbank España,ES,BANKING
+Arquia Banca,ES,BANKING
+Banca March,ES,BANKING
+Banco Alcalá,ES,BANKING
+Banco BiG España,ES,BANKING
+Banco Caminos,ES,BANKING
+Banco Cetelem España,ES,BANKING
+Banco Cooperativo Español,ES,BANKING
+Banco Finantia España,ES,BANKING
+Banco Inversis,ES,BANKING
+Banco Mediolanum,ES,BANKING
+Banco Pueyo,ES,BANKING
+Banco Sabadell,ES,BANKING
+Banco Santander,ES,BANKING
+Bancofar,ES,BANKING
+Bank of America España,ES,BANKING
+Bankinter,ES,BANKING
+BBVA,ES,BANKING
+BNP Paribas España,ES,BANKING
+CACEIS Bank Spain,ES,BANKING
+Caixa Guissona,ES,BANKING
+Caixa Ontinyent,ES,BANKING
+Caixa Popular,ES,BANKING
+Caixa Rural Galega,ES,BANKING
+CaixaBank,ES,BANKING
+Caja de Ingenieros,ES,BANKING
+Caja Rural Central,ES,BANKING
+Caja Rural de Asturias,ES,BANKING
+Caja Rural de Extremadura,ES,BANKING
+Caja Rural de Granada,ES,BANKING
+Caja Rural de Jaén,ES,BANKING
+Caja Rural de Navarra,ES,BANKING
+Caja Rural de Salamanca,ES,BANKING
+Caja Rural de Soria,ES,BANKING
+Caja Rural de Teruel,ES,BANKING
+Caja Rural de Zamora,ES,BANKING
+Caja Rural del Sur,ES,BANKING
+Cajamar Caja Rural,ES,BANKING
+Cajasiete,ES,BANKING
+Cajasur Banco,ES,BANKING
+Cajaviva Caja Rural,ES,BANKING
+Citibank España,ES,BANKING
+Colonya Caixa Pollença,ES,BANKING
+Crédit Agricole CIB España,ES,BANKING
+Deutsche Bank España,ES,BANKING
+Eurocaja Rural,ES,BANKING
+Globalcaja,ES,BANKING
+Goldman Sachs España,ES,BANKING
+HSBC España,ES,BANKING
+Ibercaja Banco,ES,BANKING
+ING España,ES,BANKING
+JPMorgan España,ES,BANKING
+Kutxabank,ES,BANKING
+Laboral Kutxa,ES,BANKING
+MyInvestor Banco,ES,BANKING
+N26 Bank España,ES,BANKING
+Openbank,ES,BANKING
+Revolut Bank España,ES,BANKING
+Société Générale España,ES,BANKING
+UBS España,ES,BANKING
+Unicaja Banco,ES,BANKING
+Acciona Energía,ES,ENERGY
+Audax Renovables,ES,ENERGY
+Capital Energy,ES,ENERGY
+CNMC,ES,ENERGY
+Consejo de Seguridad Nuclear,ES,ENERGY
+E-distribución,ES,ENERGY
+E-Redes,ES,ENERGY
+Ecoener,ES,ENERGY
+EDP España,ES,ENERGY
+Ence,ES,ENERGY
+Endesa,ES,ENERGY
+Enérgya-VM,ES,ENERGY
+Estabanell,ES,ENERGY
+Factorenergia,ES,ENERGY
+Feníe Energía,ES,ENERGY
+Forestalia,ES,ENERGY
+FRV,ES,ENERGY
+Gesternova,ES,ENERGY
+Grenergy,ES,ENERGY
+Holaluz,ES,ENERGY
+i-DE,ES,ENERGY
+Iberdrola,ES,ENERGY
+IDAE,ES,ENERGY
+Opdenergy,ES,ENERGY
+Red Eléctrica,ES,ENERGY
+Redeia,ES,ENERGY
+Solaria,ES,ENERGY
+Som Energia,ES,ENERGY
+UFD,ES,ENERGY
+Viesgo Distribución,ES,ENERGY
+X-Elio,ES,ENERGY
+Adyen España,ES,FINTECH
+Bdeo,ES,FINTECH
+Bit2Me,ES,FINTECH
+Bizum,ES,FINTECH
+Civislend,ES,FINTECH
+Coinscrap Finance,ES,FINTECH
+Colectual,ES,FINTECH
+Coverfy,ES,FINTECH
+Criptan,ES,FINTECH
+Finizens,ES,FINTECH
+Fintonic,ES,FINTECH
+GoCardless España,ES,FINTECH
+Goin,ES,FINTECH
+Grow.ly,ES,FINTECH
+Heymondo,ES,FINTECH
+Housers,ES,FINTECH
+ID Finance,ES,FINTECH
+inbestMe,ES,FINTECH
+Indexa Capital,ES,FINTECH
+Kantox,ES,FINTECH
+Mangopay España,ES,FINTECH
+MONEI,ES,FINTECH
+MytripleA,ES,FINTECH
+Novicap,ES,FINTECH
+PAYCOMET,ES,FINTECH
+Payflow,ES,FINTECH
+PaynoPain,ES,FINTECH
+Qonto España,ES,FINTECH
+seQura,ES,FINTECH
+Sipay,ES,FINTECH
+StockCrowd IN,ES,FINTECH
+Stripe España,ES,FINTECH
+SumUp España,ES,FINTECH
+Tuio,ES,FINTECH
+Unnax,ES,FINTECH
+Urbanitae,ES,FINTECH
+Weecover,ES,FINTECH
+Wise España,ES,FINTECH
+Agencia Española de Protección de Datos,ES,GOV
+Agencia Tributaria,ES,GOV
+Ayuntamiento de Barcelona,ES,GOV
+Ayuntamiento de Madrid,ES,GOV
+Boletín Oficial del Estado,ES,GOV
+Comunidad de Madrid,ES,GOV
+Congreso de los Diputados,ES,GOV
+Consejo General del Poder Judicial,ES,GOV
+Defensor del Pueblo,ES,GOV
+Dirección General de Tráfico,ES,GOV
+Generalitat de Catalunya,ES,GOV
+Generalitat Valenciana,ES,GOV
+Gobierno de Aragón,ES,GOV
+Gobierno de Canarias,ES,GOV
+Gobierno de Cantabria,ES,GOV
+Gobierno de España - La Moncloa,ES,GOV
+Gobierno de Navarra,ES,GOV
+Gobierno Vasco,ES,GOV
+Instituto Nacional de Estadística,ES,GOV
+Junta de Andalucía,ES,GOV
+Junta de Castilla y León,ES,GOV
+Junta de Extremadura,ES,GOV
+Ministerio de Asuntos Exteriores,ES,GOV
+Ministerio de Ciencia,ES,GOV
+Ministerio de Educación,ES,GOV
+Ministerio de Hacienda,ES,GOV
+Ministerio de Transportes,ES,GOV
+Ministerio para la Transición Ecológica,ES,GOV
+Punto de Acceso General,ES,GOV
+Seguridad Social,ES,GOV
+Senado,ES,GOV
+Tribunal Constitucional,ES,GOV
+Tribunal de Cuentas,ES,GOV
+Xunta de Galicia,ES,GOV
+Almirall,ES,HEALTH
+Asepeyo,ES,HEALTH
+ASISA,ES,HEALTH
+AXA Salud España,ES,HEALTH
+Clínica CEMTRO,ES,HEALTH
+Clínica Corachan,ES,HEALTH
+Clínica Universidad de Navarra,ES,HEALTH
+DKV España,ES,HEALTH
+Eurofins Megalab,ES,HEALTH
+FAES Farma,ES,HEALTH
+FIATC,ES,HEALTH
+FREMAP,ES,HEALTH
+Grifols,ES,HEALTH
+Grupo HLA,ES,HEALTH
+Hermanas Hospitalarias,ES,HEALTH
+HM Hospitales,ES,HEALTH
+Hospital Clínic Barcelona,ES,HEALTH
+Hospital de Barcelona,ES,HEALTH
+Hospital General de Granollers,ES,HEALTH
+Hospital San Rafael Madrid,ES,HEALTH
+Hospital Sant Joan de Déu Barcelona,ES,HEALTH
+Hospital Universitario de Torrejón,ES,HEALTH
+Hospital Universitario Fundación Jiménez Díaz,ES,HEALTH
+Hospital Universitario Vall d'Hebron,ES,HEALTH
+Hospitales Parque,ES,HEALTH
+Hospiten,ES,HEALTH
+Ibermutua,ES,HEALTH
+IMED Hospitales,ES,HEALTH
+Laboratorio Echevarne,ES,HEALTH
+MAPFRE Salud,ES,HEALTH
+MGC Mutua,ES,HEALTH
+Mutua Madrileña,ES,HEALTH
+Mutua Universal,ES,HEALTH
+Quirónsalud,ES,HEALTH
+Recoletas Salud,ES,HEALTH
+Ribera Salud,ES,HEALTH
+Rovi,ES,HEALTH
+Sanitas,ES,HEALTH
+SegurCaixa Adeslas,ES,HEALTH
+SYNLAB España,ES,HEALTH
+Viamed Salud,ES,HEALTH
+Vithas,ES,HEALTH
+Bahía de Bizkaia Gas,ES,OIL_GAS
+Ballenoil,ES,OIL_GAS
+BonÀrea Energía,ES,OIL_GAS
+bp España,ES,OIL_GAS
+DISA,ES,OIL_GAS
+Enagás,ES,OIL_GAS
+Esergui - AVIA,ES,OIL_GAS
+Exolum,ES,OIL_GAS
+Galp España,ES,OIL_GAS
+Grupo Hafesa,ES,OIL_GAS
+Madrileña Red de Gas,ES,OIL_GAS
+Meroil,ES,OIL_GAS
+Moeve,ES,OIL_GAS
+Molgas Energía,ES,OIL_GAS
+Naturgy,ES,OIL_GAS
+Nedgia,ES,OIL_GAS
+Nortegas,ES,OIL_GAS
+Petronor,ES,OIL_GAS
+Petroprix,ES,OIL_GAS
+Q8 España,ES,OIL_GAS
+Redexis,ES,OIL_GAS
+Reganosa,ES,OIL_GAS
+Repsol,ES,OIL_GAS
+Shell España,ES,OIL_GAS
+Tamoil España,ES,OIL_GAS
+Adamo,ES,TELECOM
+Aire Networks,ES,TELECOM
+Avatel Telecom,ES,TELECOM
+Axent Infraestructuras de Telecomunicaciones,ES,TELECOM
+Cellnex Telecom,ES,TELECOM
+Colt Technology Services España,ES,TELECOM
+DIGI España,ES,TELECOM
+Eurona,ES,TELECOM
+Euskaltel,ES,TELECOM
+Finetwork,ES,TELECOM
+Guuk,ES,TELECOM
+Hispasat,ES,TELECOM
+Jazztel,ES,TELECOM
+Lebara España,ES,TELECOM
+Lobster,ES,TELECOM
+Lowi,ES,TELECOM
+Lycamobile España,ES,TELECOM
+Lyntia,ES,TELECOM
+MasOrange,ES,TELECOM
+MásMóvil,ES,TELECOM
+Nethits,ES,TELECOM
+O2 España,ES,TELECOM
+Olin,ES,TELECOM
+Onivia,ES,TELECOM
+Parlem Telecom,ES,TELECOM
+Pepephone,ES,TELECOM
+PTV Telecom,ES,TELECOM
+R Cable,ES,TELECOM
+Reintel,ES,TELECOM
+Silbö Telecom,ES,TELECOM
+Simyo,ES,TELECOM
+Suop,ES,TELECOM
+Telecable,ES,TELECOM
+Telefónica España,ES,TELECOM
+Telxius España,ES,TELECOM
+Ufinet España,ES,TELECOM
+Vodafone España,ES,TELECOM
+Wifinova,ES,TELECOM
+Yoigo,ES,TELECOM
+Aktia,FI,BANKING
+Alisa Bank,FI,BANKING
+Danske Bank Finland,FI,BANKING
+Evli,FI,BANKING
+Handelsbanken Finland,FI,BANKING
+Hypo,FI,BANKING
+Municipality Finance,FI,BANKING
+Nordea Finland,FI,BANKING
+Oma Savings Bank,FI,BANKING
+OP Financial Group,FI,BANKING
+POP Pankki,FI,BANKING
+S-Pankki,FI,BANKING
+Säästöpankki,FI,BANKING
+Ålandsbanken,FI,BANKING
+Caruna,FI,ENERGY
+Elenia,FI,ENERGY
+Energiavirasto,FI,ENERGY
+Fingrid,FI,ENERGY
+Fortum,FI,ENERGY
+Helen,FI,ENERGY
+Ilmatar,FI,ENERGY
+KSS Energia,FI,ENERGY
+Kuopion Energia,FI,ENERGY
+Lahti Energia,FI,ENERGY
+Lumme Energia,FI,ENERGY
+Oomi,FI,ENERGY
+Oulun Energia,FI,ENERGY
+Pohjolan Voima,FI,ENERGY
+STUK,FI,ENERGY
+Suomen Hyötytuuli,FI,ENERGY
+Tampereen Energia,FI,ENERGY
+Turku Energia,FI,ENERGY
+TVO,FI,ENERGY
+Vaasan Sähkö,FI,ENERGY
+Vantaan Energia,FI,ENERGY
+Väre,FI,ENERGY
+Coinmotion,FI,FINTECH
+Crosskey,FI,FINTECH
+Enfuce,FI,FINTECH
+Epassi,FI,FINTECH
+Holvi,FI,FINTECH
+Invesdor,FI,FINTECH
+MobilePay Finland,FI,FINTECH
+Northcrypto,FI,FINTECH
+Paytrail,FI,FINTECH
+Taaleri,FI,FINTECH
+Zervant,FI,FINTECH
+City of Espoo,FI,GOV
+City of Helsinki,FI,GOV
+City of Oulu,FI,GOV
+City of Tampere,FI,GOV
+City of Turku,FI,GOV
+City of Vantaa,FI,GOV
+Digital and Population Data Services Agency,FI,GOV
+Finnish Competition and Consumer Authority,FI,GOV
+Finnish Courts,FI,GOV
+Finnish Government,FI,GOV
+Finnish Patent and Registration Office,FI,GOV
+Finnish Tax Administration,FI,GOV
+Kela,FI,GOV
+Ministry for Foreign Affairs,FI,GOV
+Ministry of Economic Affairs and Employment,FI,GOV
+Ministry of Education and Culture,FI,GOV
+Ministry of Finance,FI,GOV
+Ministry of the Environment,FI,GOV
+Ministry of Transport and Communications,FI,GOV
+National Audit Office,FI,GOV
+Office of the Data Protection Ombudsman,FI,GOV
+Parliament of Finland,FI,GOV
+President of Finland,FI,GOV
+Statistics Finland,FI,GOV
+Suomi.fi public services,FI,GOV
+Aava,FI,HEALTH
+Docrates,FI,HEALTH
+Faron Pharmaceuticals,FI,HEALTH
+HUS,FI,HEALTH
+KYS,FI,HEALTH
+Mehiläinen,FI,HEALTH
+Orion,FI,HEALTH
+OYS,FI,HEALTH
+Pihlajalinna,FI,HEALTH
+Planmeca,FI,HEALTH
+Revenio Group,FI,HEALTH
+Tays,FI,HEALTH
+Terveystalo,FI,HEALTH
+Tyks,FI,HEALTH
+Gasgrid Finland,FI,OIL_GAS
+Gasum,FI,OIL_GAS
+Hamina LNG,FI,OIL_GAS
+Manga LNG,FI,OIL_GAS
+Neste,FI,OIL_GAS
+St1 Finland,FI,OIL_GAS
+Suomen Kaasuenergia,FI,OIL_GAS
+Teboil,FI,OIL_GAS
+Cinia,FI,TELECOM
+Digita,FI,TELECOM
+DNA,FI,TELECOM
+Elisa,FI,TELECOM
+FNE-Finland,FI,TELECOM
+GlobalConnect Finland,FI,TELECOM
+JNT,FI,TELECOM
+Kaisanet,FI,TELECOM
+Lounea,FI,TELECOM
+MPY,FI,TELECOM
+Pohjois-Hämeen Puhelin,FI,TELECOM
+Telia Finland,FI,TELECOM
+Valokuitunen,FI,TELECOM
+Ålcom,FI,TELECOM
+Banque Chaabi du Maroc France,FR,BANKING
+Banque Delubac,FR,BANKING
+Banque Hottinguer,FR,BANKING
+Banque Palatine,FR,BANKING
+Banque Populaire,FR,BANKING
+Banque Transatlantique,FR,BANKING
+Banque Wormser Frères,FR,BANKING
+BNP Paribas,FR,BANKING
+BoursoBank,FR,BANKING
+BRED Banque Populaire,FR,BANKING
+Caisse d'Épargne,FR,BANKING
+CIC,FR,BANKING
+Crédit Agricole,FR,BANKING
+Crédit Coopératif,FR,BANKING
+Crédit Mutuel,FR,BANKING
+Fortuneo,FR,BANKING
+Groupe BPCE,FR,BANKING
+Hello bank!,FR,BANKING
+La Banque Postale,FR,BANKING
+LCL,FR,BANKING
+Monabanq,FR,BANKING
+ODDO BHF,FR,BANKING
+Rothschild & Co,FR,BANKING
+Société Générale,FR,BANKING
+Akuo,FR,ENERGY
+Alpiq France,FR,ENERGY
+Alterna énergie,FR,ENERGY
+CEA,FR,ENERGY
+CNR,FR,ENERGY
+CRE,FR,ENERGY
+EDF,FR,ENERGY
+Enedis,FR,ENERGY
+Enercoop,FR,ENERGY
+Framatome,FR,ENERGY
+GazelEnergie,FR,ENERGY
+Groupe ÉS,FR,ENERGY
+La Bellenergie,FR,ENERGY
+Neoen,FR,ENERGY
+Octopus Energy France,FR,ENERGY
+Orano,FR,ENERGY
+Qair,FR,ENERGY
+RTE,FR,ENERGY
+Soregies,FR,ENERGY
+Valorem,FR,ENERGY
+Voltalia,FR,ENERGY
+Volterres,FR,ENERGY
+VSB France,FR,ENERGY
+Alan,FR,FINTECH
+Alma,FR,FINTECH
+Bridge,FR,FINTECH
+Budget Insight (Powens),FR,FINTECH
+Coinhouse,FR,FINTECH
+HiPay,FR,FINTECH
+KissKissBankBank,FR,FINTECH
+Ledger,FR,FINTECH
+Lemonway,FR,FINTECH
+Linxea,FR,FINTECH
+Lita.co,FR,FINTECH
+Luko,FR,FINTECH
+Lydia,FR,FINTECH
+Mangopay,FR,FINTECH
+Nalo,FR,FINTECH
+October,FR,FINTECH
+Paymium,FR,FINTECH
+PayPlug,FR,FINTECH
+Qonto,FR,FINTECH
+Shift Technology,FR,FINTECH
+Swan,FR,FINTECH
+Treezor,FR,FINTECH
+Worldline,FR,FINTECH
+Yomoni,FR,FINTECH
+Younited,FR,FINTECH
+Assemblée nationale,FR,GOV
+CNIL,FR,GOV
+Conseil constitutionnel,FR,GOV
+Conseil d'État,FR,GOV
+Cour de cassation,FR,GOV
+Cour des comptes,FR,GOV
+Direction générale des finances publiques,FR,GOV
+Défenseur des droits,FR,GOV
+France Travail,FR,GOV
+Gouvernement français,FR,GOV
+INSEE,FR,GOV
+Légifrance,FR,GOV
+Ministère de l'Europe et des Affaires étrangères,FR,GOV
+Ministère de l'Économie,FR,GOV
+Ministère de l'Éducation nationale,FR,GOV
+Ministère de la Culture,FR,GOV
+Ministère de la Justice,FR,GOV
+Ministère de la Transition écologique,FR,GOV
+Présidence de la République,FR,GOV
+Région Bretagne,FR,GOV
+Région Nouvelle-Aquitaine,FR,GOV
+Région Occitanie,FR,GOV
+Région Île-de-France,FR,GOV
+Service public,FR,GOV
+Sénat,FR,GOV
+Ville de Lyon,FR,GOV
+Ville de Marseille,FR,GOV
+Ville de Paris,FR,GOV
+AP-HM,FR,HEALTH
+AP-HP,FR,HEALTH
+Biogroup,FR,HEALTH
+BioMérieux,FR,HEALTH
+Cerballiance,FR,HEALTH
+CHU de Bordeaux,FR,HEALTH
+CHU de Lille,FR,HEALTH
+CHU de Montpellier,FR,HEALTH
+CHU de Nantes,FR,HEALTH
+CHU de Rennes,FR,HEALTH
+CHU de Strasbourg,FR,HEALTH
+CHU de Toulouse,FR,HEALTH
+Elsan,FR,HEALTH
+Eurofins,FR,HEALTH
+Groupe Clinipole,FR,HEALTH
+Gustave Roussy,FR,HEALTH
+Hospices Civils de Lyon,FR,HEALTH
+Institut Curie,FR,HEALTH
+Ipsen,FR,HEALTH
+Pierre Fabre,FR,HEALTH
+Ramsay Santé,FR,HEALTH
+Sanofi,FR,HEALTH
+Servier,FR,HEALTH
+Unicancer,FR,HEALTH
+Vivalto Santé,FR,HEALTH
+Antargaz,FR,OIL_GAS
+Butagaz,FR,OIL_GAS
+Elengy,FR,OIL_GAS
+Engie,FR,OIL_GAS
+Geosel,FR,OIL_GAS
+GRDF,FR,OIL_GAS
+GTT,FR,OIL_GAS
+Maurel & Prom,FR,OIL_GAS
+NaTran,FR,OIL_GAS
+Perenco,FR,OIL_GAS
+Primagaz,FR,OIL_GAS
+Rubis,FR,OIL_GAS
+SAGESS,FR,OIL_GAS
+Storengy,FR,OIL_GAS
+Technip Energies,FR,OIL_GAS
+Teréga,FR,OIL_GAS
+TotalEnergies,FR,OIL_GAS
+Trapil,FR,OIL_GAS
+Vallourec,FR,OIL_GAS
+Adista,FR,TELECOM
+Altitude Infra,FR,TELECOM
+Axione,FR,TELECOM
+Bouygues Telecom,FR,TELECOM
+Celeste,FR,TELECOM
+Coriolis Telecom,FR,TELECOM
+Covage,FR,TELECOM
+Eutelsat,FR,TELECOM
+Free,FR,TELECOM
+Iliad,FR,TELECOM
+K-Net,FR,TELECOM
+La Poste Mobile,FR,TELECOM
+Nordnet,FR,TELECOM
+Orange,FR,TELECOM
+OVHcloud,FR,TELECOM
+Sewan,FR,TELECOM
+SFR,FR,TELECOM
+TDF,FR,TELECOM
+Wifirst,FR,TELECOM
+Aldermore Bank,GB,BANKING
+Allica Bank,GB,BANKING
+Atom Bank,GB,BANKING
+Bank of London and the Middle East,GB,BANKING
+Bank of Scotland,GB,BANKING
+Barclays,GB,BANKING
+Cambridge & Counties Bank,GB,BANKING
+Close Brothers,GB,BANKING
+Crown Agents Bank,GB,BANKING
+DF Capital Bank,GB,BANKING
+Hampden Bank,GB,BANKING
+Hampshire Trust Bank,GB,BANKING
+Hodge Bank,GB,BANKING
+HSBC Innovation Bank,GB,BANKING
+HSBC UK,GB,BANKING
+Lloyds Bank,GB,BANKING
+Metro Bank,GB,BANKING
+Monzo Bank,GB,BANKING
+Nationwide Building Society,GB,BANKING
+NatWest,GB,BANKING
+OakNorth Bank,GB,BANKING
+Paragon Bank,GB,BANKING
+Royal Bank of Scotland,GB,BANKING
+Santander UK,GB,BANKING
+Secure Trust Bank,GB,BANKING
+Shawbrook Bank,GB,BANKING
+Standard Chartered,GB,BANKING
+Starling Bank,GB,BANKING
+TSB Bank,GB,BANKING
+Unity Trust Bank,GB,BANKING
+Weatherbys Bank,GB,BANKING
+Zopa Bank,GB,BANKING
+Bluefield Solar,GB,ENERGY
+Centrica,GB,ENERGY
+Drax,GB,ENERGY
+E.ON Next,GB,ENERGY
+Ecotricity,GB,ENERGY
+EDF Energy,GB,ENERGY
+Electricity North West,GB,ENERGY
+Good Energy,GB,ENERGY
+Great British Energy,GB,ENERGY
+Greencoat UK Wind,GB,ENERGY
+Lightsource bp,GB,ENERGY
+National Energy System Operator,GB,ENERGY
+National Grid,GB,ENERGY
+Northern Powergrid,GB,ENERGY
+Nuclear Decommissioning Authority,GB,ENERGY
+Octopus Energy,GB,ENERGY
+Ofgem,GB,ENERGY
+OVO Energy,GB,ENERGY
+RES,GB,ENERGY
+ScottishPower,GB,ENERGY
+Sizewell C,GB,ENERGY
+SONI,GB,ENERGY
+SP Energy Networks,GB,ENERGY
+SSE,GB,ENERGY
+SSEN,GB,ENERGY
+UK Power Networks,GB,ENERGY
+Checkout.com,GB,FINTECH
+Clearpay,GB,FINTECH
+ClearScore,GB,FINTECH
+Cleo,GB,FINTECH
+Creditspring,GB,FINTECH
+Curve,GB,FINTECH
+Form3,GB,FINTECH
+Freetrade,GB,FINTECH
+Funding Circle,GB,FINTECH
+GoCardless,GB,FINTECH
+iwoca,GB,FINTECH
+LendInvest,GB,FINTECH
+Moneybox,GB,FINTECH
+Nutmeg,GB,FINTECH
+Oakbrook Finance,GB,FINTECH
+PayPoint,GB,FINTECH
+Paysafe,GB,FINTECH
+PensionBee,GB,FINTECH
+Pockit,GB,FINTECH
+Soldo,GB,FINTECH
+Tide,GB,FINTECH
+Trading 212,GB,FINTECH
+TrueLayer,GB,FINTECH
+Wise,GB,FINTECH
+Worldpay,GB,FINTECH
+Yapily,GB,FINTECH
+Zego,GB,FINTECH
+Zilch,GB,FINTECH
+Belfast City Council,GB,GOV
+Birmingham City Council,GB,GOV
+Bristol City Council,GB,GOV
+Cardiff Council,GB,GOV
+City of Edinburgh Council,GB,GOV
+City of London Corporation,GB,GOV
+Electoral Commission,GB,GOV
+Equality and Human Rights Commission,GB,GOV
+Glasgow City Council,GB,GOV
+Greater London Authority,GB,GOV
+Information Commissioner's Office,GB,GOV
+Leeds City Council,GB,GOV
+Manchester City Council,GB,GOV
+National Audit Office,GB,GOV
+NI Direct,GB,GOV
+Northern Ireland Assembly,GB,GOV
+Northern Ireland Executive,GB,GOV
+Office for National Statistics,GB,GOV
+Scottish Government,GB,GOV
+Scottish Parliament,GB,GOV
+Senedd Cymru,GB,GOV
+UK Government,GB,GOV
+UK Parliament,GB,GOV
+UK Research and Innovation,GB,GOV
+UK Supreme Court,GB,GOV
+Welsh Government,GB,GOV
+Alliance Medical,GB,HEALTH
+AstraZeneca,GB,HEALTH
+Bupa,GB,HEALTH
+Cambridge University Hospitals,GB,HEALTH
+Circle Health Group,GB,HEALTH
+Cleveland Clinic London,GB,HEALTH
+Clinigen,GB,HEALTH
+Great Ormond Street Hospital,GB,HEALTH
+GSK,GB,HEALTH
+Guy's and St Thomas' NHS Foundation Trust,GB,HEALTH
+HCA Healthcare UK,GB,HEALTH
+Hikma Pharmaceuticals,GB,HEALTH
+Hospital of St John and St Elizabeth,GB,HEALTH
+Imperial College Healthcare,GB,HEALTH
+InHealth,GB,HEALTH
+King Edward VII's Hospital,GB,HEALTH
+King's College Hospital,GB,HEALTH
+Manchester University NHS Foundation Trust,GB,HEALTH
+Nuffield Health,GB,HEALTH
+Oxford University Hospitals,GB,HEALTH
+Ramsay Health Care UK,GB,HEALTH
+Royal Free London,GB,HEALTH
+Spire Healthcare,GB,HEALTH
+The London Clinic,GB,HEALTH
+University College London Hospitals,GB,HEALTH
+BP,GB,OIL_GAS
+Cadent Gas,GB,OIL_GAS
+Diversified Energy,GB,OIL_GAS
+EnQuest,GB,OIL_GAS
+Harbour Energy,GB,OIL_GAS
+Hunting,GB,OIL_GAS
+Ithaca Energy,GB,OIL_GAS
+Jersey Oil and Gas,GB,OIL_GAS
+Kistos,GB,OIL_GAS
+National Gas,GB,OIL_GAS
+Northern Gas Networks,GB,OIL_GAS
+Petrofac,GB,OIL_GAS
+Pharos Energy,GB,OIL_GAS
+Rockhopper Exploration,GB,OIL_GAS
+Serica Energy,GB,OIL_GAS
+SGN,GB,OIL_GAS
+Shell,GB,OIL_GAS
+Tullow Oil,GB,OIL_GAS
+Wales & West Utilities,GB,OIL_GAS
+Wood,GB,OIL_GAS
+Andrews & Arnold,GB,TELECOM
+Brsk,GB,TELECOM
+BT Group,GB,TELECOM
+CityFibre,GB,TELECOM
+Colt Technology Services,GB,TELECOM
+Community Fibre,GB,TELECOM
+Daisy Communications,GB,TELECOM
+Gamma Communications,GB,TELECOM
+Gigaclear,GB,TELECOM
+Hyperoptic,GB,TELECOM
+KCOM,GB,TELECOM
+Openreach,GB,TELECOM
+Sky,GB,TELECOM
+TalkTalk,GB,TELECOM
+Three UK,GB,TELECOM
+Truespeed,GB,TELECOM
+Virgin Media O2,GB,TELECOM
+Vodafone UK,GB,TELECOM
+WightFibre,GB,TELECOM
+Zen Internet,GB,TELECOM
+Airtel Payments Bank,IN,BANKING
+AU Small Finance Bank,IN,BANKING
+Axis Bank,IN,BANKING
+Bandhan Bank,IN,BANKING
+Bank of Baroda,IN,BANKING
+Bank of India,IN,BANKING
+Bank of Maharashtra,IN,BANKING
+Canara Bank,IN,BANKING
+Capital Small Finance Bank,IN,BANKING
+Central Bank of India,IN,BANKING
+City Union Bank,IN,BANKING
+CSB Bank,IN,BANKING
+DCB Bank,IN,BANKING
+Equitas Small Finance Bank,IN,BANKING
+ESAF Small Finance Bank,IN,BANKING
+Federal Bank,IN,BANKING
+Fino Payments Bank,IN,BANKING
+HDFC Bank,IN,BANKING
+ICICI Bank,IN,BANKING
+IDBI Bank,IN,BANKING
+IDFC FIRST Bank,IN,BANKING
+India Post Payments Bank,IN,BANKING
+Indian Bank,IN,BANKING
+Indian Overseas Bank,IN,BANKING
+IndusInd Bank,IN,BANKING
+Jammu & Kashmir Bank,IN,BANKING
+Jana Small Finance Bank,IN,BANKING
+Karnataka Bank,IN,BANKING
+Karur Vysya Bank,IN,BANKING
+Kotak Mahindra Bank,IN,BANKING
+Punjab & Sind Bank,IN,BANKING
+Punjab National Bank,IN,BANKING
+RBL Bank,IN,BANKING
+slice Small Finance Bank,IN,BANKING
+South Indian Bank,IN,BANKING
+State Bank of India,IN,BANKING
+Suryoday Small Finance Bank,IN,BANKING
+Tamilnad Mercantile Bank,IN,BANKING
+UCO Bank,IN,BANKING
+Ujjivan Small Finance Bank,IN,BANKING
+Union Bank of India,IN,BANKING
+Utkarsh Small Finance Bank,IN,BANKING
+Yes Bank,IN,BANKING
+ACME Solar,IN,ENERGY
+Adani Energy Solutions,IN,ENERGY
+Adani Green Energy,IN,ENERGY
+Adani Power,IN,ENERGY
+Avaada,IN,ENERGY
+BHEL,IN,ENERGY
+BSES Delhi,IN,ENERGY
+Central Electricity Authority,IN,ENERGY
+Central Electricity Regulatory Commission,IN,ENERGY
+CESC,IN,ENERGY
+Damodar Valley Corporation,IN,ENERGY
+Greenko,IN,ENERGY
+Grid Controller of India,IN,ENERGY
+Gujarat Urja Vikas Nigam,IN,ENERGY
+Indian Renewable Energy Development Agency,IN,ENERGY
+Inox Wind,IN,ENERGY
+JSW Energy,IN,ENERGY
+Karnataka Power Corporation,IN,ENERGY
+Kerala State Electricity Board,IN,ENERGY
+Maharashtra State Electricity Distribution Company,IN,ENERGY
+NHPC,IN,ENERGY
+NLC India,IN,ENERGY
+NTPC,IN,ENERGY
+Nuclear Power Corporation of India,IN,ENERGY
+O2 Power,IN,ENERGY
+Power Grid Corporation of India,IN,ENERGY
+Reliance Power,IN,ENERGY
+ReNew,IN,ENERGY
+SJVN,IN,ENERGY
+Suzlon,IN,ENERGY
+Tata Power,IN,ENERGY
+Tata Power Delhi Distribution,IN,ENERGY
+Torrent Power,IN,ENERGY
+Waaree Energies,IN,ENERGY
+West Bengal State Electricity Distribution Company,IN,ENERGY
+ACKO,IN,FINTECH
+Angel One,IN,FINTECH
+BharatPe,IN,FINTECH
+BillDesk,IN,FINTECH
+Cashfree Payments,IN,FINTECH
+CCAvenue,IN,FINTECH
+CoinDCX,IN,FINTECH
+CoinSwitch,IN,FINTECH
+CRED,IN,FINTECH
+Digit Insurance,IN,FINTECH
+Easebuzz,IN,FINTECH
+FinBox,IN,FINTECH
+FlexiLoans,IN,FINTECH
+Freecharge,IN,FINTECH
+Groww,IN,FINTECH
+Indifi,IN,FINTECH
+INDmoney,IN,FINTECH
+Innoviti,IN,FINTECH
+Juspay,IN,FINTECH
+KreditBee,IN,FINTECH
+Kuvera,IN,FINTECH
+Lendingkart,IN,FINTECH
+MobiKwik,IN,FINTECH
+Moneyview,IN,FINTECH
+Navi,IN,FINTECH
+NeoGrowth,IN,FINTECH
+Oxyzo,IN,FINTECH
+Paytm,IN,FINTECH
+PayU India,IN,FINTECH
+Perfios,IN,FINTECH
+PhonePe,IN,FINTECH
+Pine Labs,IN,FINTECH
+Policybazaar,IN,FINTECH
+Razorpay,IN,FINTECH
+Setu,IN,FINTECH
+smallcase,IN,FINTECH
+Upstox,IN,FINTECH
+Yubi,IN,FINTECH
+Zerodha,IN,FINTECH
+Zeta,IN,FINTECH
+Central Board of Indirect Taxes and Customs,IN,GOV
+Comptroller and Auditor General,IN,GOV
+Election Commission of India,IN,GOV
+Employees' Provident Fund Organisation,IN,GOV
+Goods and Services Tax Network,IN,GOV
+Government of Delhi,IN,GOV
+Government of Gujarat,IN,GOV
+Government of Karnataka,IN,GOV
+Government of Kerala,IN,GOV
+Government of Maharashtra,IN,GOV
+Government of Rajasthan,IN,GOV
+Government of Tamil Nadu,IN,GOV
+Government of Telangana,IN,GOV
+Government of Uttar Pradesh,IN,GOV
+Government of West Bengal,IN,GOV
+Income Tax Department,IN,GOV
+Ministry of Commerce and Industry,IN,GOV
+Ministry of Corporate Affairs,IN,GOV
+Ministry of Education,IN,GOV
+Ministry of Electronics and Information Technology,IN,GOV
+Ministry of External Affairs,IN,GOV
+Ministry of Finance,IN,GOV
+Ministry of Railways,IN,GOV
+Ministry of Road Transport and Highways,IN,GOV
+Ministry of Statistics and Programme Implementation,IN,GOV
+National Informatics Centre,IN,GOV
+National Portal of India,IN,GOV
+NITI Aayog,IN,GOV
+Parliament of India,IN,GOV
+President of India,IN,GOV
+Prime Minister's Office,IN,GOV
+Supreme Court of India,IN,GOV
+Unique Identification Authority of India,IN,GOV
+AIIMS New Delhi,IN,HEALTH
+Apollo Hospitals,IN,HEALTH
+Aster Hospitals India,IN,HEALTH
+Aurobindo Pharma,IN,HEALTH
+Biocon,IN,HEALTH
+CARE Hospitals,IN,HEALTH
+Christian Medical College Vellore,IN,HEALTH
+Cipla,IN,HEALTH
+Dr Lal PathLabs,IN,HEALTH
+Dr Reddy's Laboratories,IN,HEALTH
+Fortis Healthcare,IN,HEALTH
+Global Hospitals,IN,HEALTH
+HCG Cancer Centre,IN,HEALTH
+JIPMER,IN,HEALTH
+KIMS Hospitals,IN,HEALTH
+Kokilaben Dhirubhai Ambani Hospital,IN,HEALTH
+Lupin,IN,HEALTH
+Manipal Hospitals,IN,HEALTH
+Max Healthcare,IN,HEALTH
+Medanta,IN,HEALTH
+Metropolis Healthcare,IN,HEALTH
+Narayana Health,IN,HEALTH
+PGIMER Chandigarh,IN,HEALTH
+Rainbow Children's Hospitals,IN,HEALTH
+Ruby Hall Clinic,IN,HEALTH
+Serum Institute of India,IN,HEALTH
+Shalby Hospitals,IN,HEALTH
+Sir Ganga Ram Hospital,IN,HEALTH
+Sun Pharma,IN,HEALTH
+Tata Memorial Centre,IN,HEALTH
+Thyrocare,IN,HEALTH
+Torrent Pharmaceuticals,IN,HEALTH
+Vijaya Diagnostic Centre,IN,HEALTH
+Yashoda Hospitals,IN,HEALTH
+Zydus Lifesciences,IN,HEALTH
+Aban Offshore,IN,OIL_GAS
+Adani Total Gas,IN,OIL_GAS
+Asian Energy Services,IN,OIL_GAS
+Bharat Petroleum,IN,OIL_GAS
+Cairn Oil & Gas,IN,OIL_GAS
+Chennai Petroleum,IN,OIL_GAS
+Deep Industries,IN,OIL_GAS
+Engineers India,IN,OIL_GAS
+GAIL India,IN,OIL_GAS
+Great Eastern Shipping,IN,OIL_GAS
+Gujarat Gas,IN,OIL_GAS
+Gujarat State Petroleum Corporation,IN,OIL_GAS
+Gujarat State Petronet,IN,OIL_GAS
+Hindustan Oil Exploration Company,IN,OIL_GAS
+Hindustan Petroleum,IN,OIL_GAS
+Indian Oil Corporation,IN,OIL_GAS
+Indraprastha Gas,IN,OIL_GAS
+Jindal Drilling,IN,OIL_GAS
+Mahanagar Gas,IN,OIL_GAS
+Mangalore Refinery and Petrochemicals,IN,OIL_GAS
+Nayara Energy,IN,OIL_GAS
+Numaligarh Refinery,IN,OIL_GAS
+Oil and Natural Gas Corporation,IN,OIL_GAS
+Oil India,IN,OIL_GAS
+Petronet LNG,IN,OIL_GAS
+Reliance Industries,IN,OIL_GAS
+ACT Fibernet,IN,TELECOM
+Alliance Broadband,IN,TELECOM
+Asianet Broadband,IN,TELECOM
+Bharti Airtel,IN,TELECOM
+BSNL,IN,TELECOM
+City Broadband,IN,TELECOM
+DEN Networks,IN,TELECOM
+Excitel,IN,TELECOM
+GTPL Hathway,IN,TELECOM
+Hathway,IN,TELECOM
+HFCL,IN,TELECOM
+Hughes Communications India,IN,TELECOM
+Indus Towers,IN,TELECOM
+MTNL,IN,TELECOM
+Netplus Broadband,IN,TELECOM
+OneWeb India,IN,TELECOM
+RailTel,IN,TELECOM
+Reliance Jio,IN,TELECOM
+Sify Technologies,IN,TELECOM
+Spectra,IN,TELECOM
+Sterlite Technologies,IN,TELECOM
+Summit Digitel,IN,TELECOM
+Tata Communications,IN,TELECOM
+Tata Teleservices,IN,TELECOM
+Tejas Networks,IN,TELECOM
+Tikona,IN,TELECOM
+Vodafone Idea,IN,TELECOM
+YOU Broadband,IN,TELECOM
+Banca Agricola Popolare di Sicilia,IT,BANKING
+Banca CF+,IT,BANKING
+Banca del Fucino,IT,BANKING
+Banca del Piemonte,IT,BANKING
+Banca di Asti,IT,BANKING
+Banca Etica,IT,BANKING
+Banca Generali,IT,BANKING
+Banca Ifis,IT,BANKING
+Banca Mediolanum,IT,BANKING
+Banca Passadore,IT,BANKING
+Banca Popolare di Sondrio,IT,BANKING
+Banca Profilo,IT,BANKING
+Banca Sella,IT,BANKING
+Banca Sistema,IT,BANKING
+Banca Valsabbina,IT,BANKING
+Banco BPM,IT,BANKING
+BPER Banca,IT,BANKING
+Cassa Centrale Banca,IT,BANKING
+Credem,IT,BANKING
+FinecoBank,IT,BANKING
+Iccrea Banca,IT,BANKING
+Intesa Sanpaolo,IT,BANKING
+Mediobanca,IT,BANKING
+Monte dei Paschi di Siena,IT,BANKING
+UniCredit,IT,BANKING
+A2A,IT,ENERGY
+Acea,IT,ENERGY
+Alperia,IT,ENERGY
+ARERA,IT,ENERGY
+Axpo Italia,IT,ENERGY
+Dolomiti Energia,IT,ENERGY
+E-Distribuzione,IT,ENERGY
+E.ON Italia,IT,ENERGY
+EF Solare Italia,IT,ENERGY
+ENEA,IT,ENERGY
+Enel,IT,ENERGY
+Enel Green Power,IT,ENERGY
+ERG,IT,ENERGY
+GME,IT,ENERGY
+GSE,IT,ENERGY
+Hera,IT,ENERGY
+Iren,IT,ENERGY
+Renantis,IT,ENERGY
+Sogin,IT,ENERGY
+Sorgenia,IT,ENERGY
+Tages Capital,IT,ENERGY
+Terna,IT,ENERGY
+BorsadelCredito.it (Opyn),IT,FINTECH
+Conio,IT,FINTECH
+Euclidea,IT,FINTECH
+Fabrick,IT,FINTECH
+HYPE,IT,FINTECH
+Mamacrowd,IT,FINTECH
+Moneyfarm,IT,FINTECH
+Mooney,IT,FINTECH
+Nexi,IT,FINTECH
+October Italia,IT,FINTECH
+Prestiamoci,IT,FINTECH
+Prima Assicurazioni,IT,FINTECH
+Satispay,IT,FINTECH
+Scalapay,IT,FINTECH
+Tinaba,IT,FINTECH
+Walliance,IT,FINTECH
+Yolo Group,IT,FINTECH
+Young Platform,IT,FINTECH
+Agenzia delle Entrate,IT,GOV
+Agenzia per l'Italia Digitale,IT,GOV
+Autorità Garante della Concorrenza e del Mercato,IT,GOV
+Camera dei Deputati,IT,GOV
+Comune di Milano,IT,GOV
+Comune di Torino,IT,GOV
+Corte Costituzionale,IT,GOV
+Corte dei Conti,IT,GOV
+Garante per la protezione dei dati personali,IT,GOV
+Gazzetta Ufficiale,IT,GOV
+INPS,IT,GOV
+ISTAT,IT,GOV
+Ministero degli Affari Esteri,IT,GOV
+Ministero dell'Ambiente e della Sicurezza Energetica,IT,GOV
+Ministero dell'Economia e delle Finanze,IT,GOV
+Ministero dell'Istruzione e del Merito,IT,GOV
+Ministero della Giustizia,IT,GOV
+Ministero delle Imprese e del Made in Italy,IT,GOV
+Ministero delle Infrastrutture e dei Trasporti,IT,GOV
+Presidenza del Consiglio dei Ministri,IT,GOV
+Presidenza della Repubblica,IT,GOV
+Regione Emilia-Romagna,IT,GOV
+Regione Lazio,IT,GOV
+Regione Lombardia,IT,GOV
+Regione Toscana,IT,GOV
+Regione Veneto,IT,GOV
+Roma Capitale,IT,GOV
+Senato della Repubblica,IT,GOV
+Angelini Pharma,IT,HEALTH
+AOU Città della Salute e della Scienza,IT,HEALTH
+ASST Grande Ospedale Metropolitano Niguarda,IT,HEALTH
+Auxologico,IT,HEALTH
+Azienda Ospedaliero-Universitaria Careggi,IT,HEALTH
+Cerba HealthCare Italia,IT,HEALTH
+Chiesi,IT,HEALTH
+Fondazione Istituto Nazionale dei Tumori,IT,HEALTH
+Fondazione Policlinico Gemelli,IT,HEALTH
+Garofalo Health Care,IT,HEALTH
+Gruppo San Donato,IT,HEALTH
+GVM Care & Research,IT,HEALTH
+Humanitas,IT,HEALTH
+Istituto Europeo di Oncologia,IT,HEALTH
+KOS Group,IT,HEALTH
+Menarini,IT,HEALTH
+Ospedale Pediatrico Bambino Gesù,IT,HEALTH
+Ospedale San Raffaele,IT,HEALTH
+Policlinico di Milano,IT,HEALTH
+Recordati,IT,HEALTH
+Synlab Italia,IT,HEALTH
+Zambon,IT,HEALTH
+Adriatic LNG,IT,OIL_GAS
+API Group (IP),IT,OIL_GAS
+Beyfin,IT,OIL_GAS
+Bonatti,IT,OIL_GAS
+Edison,IT,OIL_GAS
+Eni,IT,OIL_GAS
+Italgas,IT,OIL_GAS
+Kuwait Petroleum Italia,IT,OIL_GAS
+Liquigas,IT,OIL_GAS
+OLT Offshore LNG Toscana,IT,OIL_GAS
+Renco,IT,OIL_GAS
+Rosetti Marino,IT,OIL_GAS
+Saipem,IT,OIL_GAS
+Saras,IT,OIL_GAS
+Snam,IT,OIL_GAS
+Società Gasdotti Italia,IT,OIL_GAS
+Tamoil Italia,IT,OIL_GAS
+Ultragas,IT,OIL_GAS
+Aruba,IT,TELECOM
+Dimensione,IT,TELECOM
+EOLO,IT,TELECOM
+Fastweb,IT,TELECOM
+FiberCop,IT,TELECOM
+Iliad Italia,IT,TELECOM
+Intred,IT,TELECOM
+LINKEM,IT,TELECOM
+Open Fiber,IT,TELECOM
+Planetel,IT,TELECOM
+PosteMobile,IT,TELECOM
+Retelit,IT,TELECOM
+Telespazio,IT,TELECOM
+TIM,IT,TELECOM
+Tiscali,IT,TELECOM
+Unidata,IT,TELECOM
+Vodafone Italia,IT,TELECOM
+Welcome Italia (Vianova),IT,TELECOM
+WINDTRE,IT,TELECOM
+Busan Bank,KR,BANKING
+Citibank Korea,KR,BANKING
+Export-Import Bank of Korea,KR,BANKING
+Hana Bank,KR,BANKING
+iM Bank,KR,BANKING
+Industrial Bank of Korea,KR,BANKING
+Jeju Bank,KR,BANKING
+Jeonbuk Bank,KR,BANKING
+K Bank,KR,BANKING
+KakaoBank,KR,BANKING
+KB Kookmin Bank,KR,BANKING
+Korea Development Bank,KR,BANKING
+Kwangju Bank,KR,BANKING
+Kyongnam Bank,KR,BANKING
+NH NongHyup Bank,KR,BANKING
+SC First Bank,KR,BANKING
+Sh Suhyup Bank,KR,BANKING
+Shinhan Bank,KR,BANKING
+Toss Bank,KR,BANKING
+Woori Bank,KR,BANKING
+Doosan Enerbility,KR,ENERGY
+Hanwha Qcells,KR,ENERGY
+Hyundai Electric,KR,ENERGY
+KEPCO Engineering & Construction,KR,ENERGY
+KEPCO KPS,KR,ENERGY
+Korea District Heating Corporation,KR,ENERGY
+Korea East-West Power,KR,ENERGY
+Korea Electric Power Corporation,KR,ENERGY
+Korea Energy Agency,KR,ENERGY
+Korea Hydro & Nuclear Power,KR,ENERGY
+Korea Institute of Energy Research,KR,ENERGY
+Korea Institute of Nuclear Safety,KR,ENERGY
+Korea Midland Power,KR,ENERGY
+Korea Power Exchange,KR,ENERGY
+Korea South-East Power,KR,ENERGY
+Korea Southern Power,KR,ENERGY
+Korea Western Power,KR,ENERGY
+LS Electric,KR,ENERGY
+OCI Holdings,KR,ENERGY
+S-Energy,KR,ENERGY
+SK ecoplant,KR,ENERGY
+8percent,KR,FINTECH
+BankSalad,KR,FINTECH
+Bithumb,KR,FINTECH
+Coinone,KR,FINTECH
+Danal,KR,FINTECH
+Dunamu (Upbit),KR,FINTECH
+Finda,KR,FINTECH
+Kakao Pay,KR,FINTECH
+KG Inicis,KR,FINTECH
+Korbit,KR,FINTECH
+Korea Information & Communications,KR,FINTECH
+Korea Payment Networks,KR,FINTECH
+KSNET,KR,FINTECH
+Naver Pay,KR,FINTECH
+NHN KCP,KR,FINTECH
+Payletter,KR,FINTECH
+PeopleFund,KR,FINTECH
+PortOne,KR,FINTECH
+Qraft Technologies,KR,FINTECH
+Viva Republica (Toss),KR,FINTECH
+Board of Audit and Inspection,KR,GOV
+Busan Metropolitan City,KR,GOV
+Constitutional Court,KR,GOV
+Daegu Metropolitan City,KR,GOV
+Daejeon Metropolitan City,KR,GOV
+Government24,KR,GOV
+Gyeonggi Provincial Government,KR,GOV
+Incheon Metropolitan City,KR,GOV
+Jeju Special Self-Governing Province,KR,GOV
+Korea Customs Service,KR,GOV
+Korea Fair Trade Commission,KR,GOV
+Ministry of Education,KR,GOV
+Ministry of Employment and Labor,KR,GOV
+Ministry of Foreign Affairs,KR,GOV
+Ministry of Interior and Safety,KR,GOV
+Ministry of Justice,KR,GOV
+Ministry of Land Infrastructure and Transport,KR,GOV
+Ministry of Science and ICT,KR,GOV
+Ministry of Trade Industry and Resources,KR,GOV
+National Assembly of Korea,KR,GOV
+National Election Commission,KR,GOV
+National Tax Service,KR,GOV
+Personal Information Protection Commission,KR,GOV
+Seoul Metropolitan Government,KR,GOV
+Supreme Court of Korea,KR,GOV
+Ajou University Hospital,KR,HEALTH
+Asan Medical Center,KR,HEALTH
+Celltrion,KR,HEALTH
+Chonnam National University Hospital,KR,HEALTH
+Daewoong Pharmaceutical,KR,HEALTH
+Gachon University Gil Medical Center,KR,HEALTH
+GC Biopharma,KR,HEALTH
+Hanmi Pharmaceutical,KR,HEALTH
+Hanyang University Medical Center,KR,HEALTH
+Inha University Hospital,KR,HEALTH
+Korea University Anam Hospital,KR,HEALTH
+Kyung Hee University Medical Center,KR,HEALTH
+National Cancer Center Korea,KR,HEALTH
+Pusan National University Hospital,KR,HEALTH
+Samsung Biologics,KR,HEALTH
+Samsung Medical Center,KR,HEALTH
+Seoul National University Bundang Hospital,KR,HEALTH
+Seoul National University Hospital,KR,HEALTH
+Severance Hospital,KR,HEALTH
+SK Biopharmaceuticals,KR,HEALTH
+The Catholic University of Korea Seoul St Mary's Hospital,KR,HEALTH
+Yuhan,KR,HEALTH
+Daesung Energy,KR,OIL_GAS
+E1 Corporation,KR,OIL_GAS
+GS Caltex,KR,OIL_GAS
+HD Hyundai Oilbank,KR,OIL_GAS
+Korea Gas Corporation,KR,OIL_GAS
+Korea National Oil Corporation,KR,OIL_GAS
+S-OIL,KR,OIL_GAS
+Samchully,KR,OIL_GAS
+Seoul City Gas,KR,OIL_GAS
+SK Energy,KR,OIL_GAS
+SK Gas,KR,OIL_GAS
+SK Innovation,KR,OIL_GAS
+Dreamline,KR,TELECOM
+Korea Cable Telecom,KR,TELECOM
+KT,KR,TELECOM
+KT M Mobile,KR,TELECOM
+KT SAT,KR,TELECOM
+KT Skylife,KR,TELECOM
+LG HelloVision,KR,TELECOM
+LG Uplus,KR,TELECOM
+Sejong Telecom,KR,TELECOM
+SK Broadband,KR,TELECOM
+SK Telecom,KR,TELECOM
+SK Telink,KR,TELECOM
+U+ U Mobile,KR,TELECOM
+Banamex,MX,BANKING
+BanBajío,MX,BANKING
+Banca Mifel,MX,BANKING
+Banco Actinver,MX,BANKING
+Banco Afirme,MX,BANKING
+Banco Azteca,MX,BANKING
+Banco BASE,MX,BANKING
+Banco Bineo,MX,BANKING
+Banco Covalto,MX,BANKING
+Banco del Bienestar,MX,BANKING
+Banco Inbursa,MX,BANKING
+Banco Inmobiliario Mexicano,MX,BANKING
+Banco Invex,MX,BANKING
+Banco Kapital,MX,BANKING
+Banco KEB Hana México,MX,BANKING
+Banco Monex,MX,BANKING
+Banco Multiva,MX,BANKING
+Banco Nacional de Comercio Exterior,MX,BANKING
+Banco Plata,MX,BANKING
+Banco Sabadell México,MX,BANKING
+Banco Ve por Más,MX,BANKING
+BanCoppel,MX,BANKING
+Banjercito,MX,BANKING
+Bank of America México,MX,BANKING
+Bank of China México,MX,BANKING
+Banobras,MX,BANKING
+Banorte,MX,BANKING
+Banregio,MX,BANKING
+Barclays México,MX,BANKING
+BBVA México,MX,BANKING
+BNP Paribas México,MX,BANKING
+CBM Banco (Citi México),MX,BANKING
+Compartamos Banco,MX,BANKING
+Consubanco,MX,BANKING
+Deutsche Bank México,MX,BANKING
+HSBC México,MX,BANKING
+ICBC México,MX,BANKING
+JPMorgan México,MX,BANKING
+Mizuho Bank México,MX,BANKING
+MUFG Bank México,MX,BANKING
+Nacional Financiera,MX,BANKING
+Openbank México,MX,BANKING
+Revolut Bank México,MX,BANKING
+Santander México,MX,BANKING
+Scotiabank México,MX,BANKING
+Sociedad Hipotecaria Federal,MX,BANKING
+Acciona Energía México,MX,ENERGY
+AES México,MX,ENERGY
+Ammper,MX,ENERGY
+Atlas Renewable Energy,MX,ENERGY
+Bright,MX,ENERGY
+CENACE,MX,ENERGY
+Cubico Sustainable Investments,MX,ENERGY
+EDF Renewables México,MX,ENERGY
+Enel Green Power,MX,ENERGY
+Energía Aljaval,MX,ENERGY
+Energía Real,MX,ENERGY
+ENGIE México,MX,ENERGY
+Enlight,MX,ENERGY
+Eosol,MX,ENERGY
+FRV,MX,ENERGY
+Invenergy,MX,ENERGY
+On.Energy,MX,ENERGY
+Quartux,MX,ENERGY
+Saavi Energía,MX,ENERGY
+Solarever,MX,ENERGY
+X-Elio,MX,ENERGY
+Zuma Energía,MX,ENERGY
+Adyen México,MX,FINTECH
+Albo,MX,FINTECH
+Aplazo,MX,FINTECH
+Baubap,MX,FINTECH
+Belvo,MX,FINTECH
+Bitso,MX,FINTECH
+Broxel,MX,FINTECH
+Clara México,MX,FINTECH
+Clip,MX,FINTECH
+Conekta,MX,FINTECH
+Creditas México,MX,FINTECH
+Creditea México,MX,FINTECH
+Dapp,MX,FINTECH
+Doopla,MX,FINTECH
+Drip Capital México,MX,FINTECH
+Finsus,MX,FINTECH
+Fintoc México,MX,FINTECH
+Fintual México,MX,FINTECH
+Fondeadora,MX,FINTECH
+GBM,MX,FINTECH
+Klar,MX,FINTECH
+Konfío,MX,FINTECH
+Kubo Financiero,MX,FINTECH
+Kueski,MX,FINTECH
+Kushki México,MX,FINTECH
+Mercado Pago México,MX,FINTECH
+Minu,MX,FINTECH
+Mundi,MX,FINTECH
+Nu México,MX,FINTECH
+Openpay,MX,FINTECH
+PayPal México,MX,FINTECH
+Prestadero,MX,FINTECH
+R2 México,MX,FINTECH
+Spin by OXXO,MX,FINTECH
+Stori,MX,FINTECH
+STP,MX,FINTECH
+Stripe México,MX,FINTECH
+Tala México,MX,FINTECH
+Ualá México,MX,FINTECH
+Xepelin México,MX,FINTECH
+Yotepresto,MX,FINTECH
+Auditoría Superior de la Federación,MX,GOV
+Comisión Nacional de los Derechos Humanos,MX,GOV
+Cámara de Diputados,MX,GOV
+Diario Oficial de la Federación,MX,GOV
+Gobierno de Baja California,MX,GOV
+Gobierno de Chiapas,MX,GOV
+Gobierno de Chihuahua,MX,GOV
+Gobierno de Ciudad de México,MX,GOV
+Gobierno de Coahuila,MX,GOV
+Gobierno de Guanajuato,MX,GOV
+Gobierno de Jalisco,MX,GOV
+Gobierno de Michoacán,MX,GOV
+Gobierno de Nuevo León,MX,GOV
+Gobierno de Oaxaca,MX,GOV
+Gobierno de Puebla,MX,GOV
+Gobierno de Querétaro,MX,GOV
+Gobierno de Quintana Roo,MX,GOV
+Gobierno de Sinaloa,MX,GOV
+Gobierno de Sonora,MX,GOV
+Gobierno de Tamaulipas,MX,GOV
+Gobierno de Veracruz,MX,GOV
+Gobierno de Yucatán,MX,GOV
+Gobierno del Estado de México,MX,GOV
+INEGI,MX,GOV
+Instituto Nacional Electoral,MX,GOV
+Municipio de Guadalajara,MX,GOV
+Municipio de Monterrey,MX,GOV
+Senado de la República,MX,GOV
+Servicio de Administración Tributaria,MX,GOV
+Suprema Corte de Justicia,MX,GOV
+Tribunal Electoral del Poder Judicial,MX,GOV
+AXA México,MX,HEALTH
+Centro Médico ABC,MX,HEALTH
+Genomma Lab,MX,HEALTH
+GNP Seguros,MX,HEALTH
+Grupo Christus Muguerza,MX,HEALTH
+Grupo Diagnóstico Médico PROA,MX,HEALTH
+Grupo Hospitalario MAC,MX,HEALTH
+Grupo Neolpharma,MX,HEALTH
+Hospital Aranda de la Parra,MX,HEALTH
+Hospital Civil de Guadalajara,MX,HEALTH
+Hospital Español,MX,HEALTH
+Hospital General de México,MX,HEALTH
+Hospital Infantil de México Federico Gómez,MX,HEALTH
+Hospital Juárez de México,MX,HEALTH
+Hospital Puerta de Hierro,MX,HEALTH
+Hospital Real San José,MX,HEALTH
+Hospital San Javier,MX,HEALTH
+Hospital San José de Querétaro,MX,HEALTH
+Hospitales Bité Médica,MX,HEALTH
+Hospitales H+,MX,HEALTH
+Hospitales San Ángel Inn,MX,HEALTH
+Hospitales Star Médica,MX,HEALTH
+Hospitales Ángeles,MX,HEALTH
+Instituto Mexicano del Seguro Social,MX,HEALTH
+Instituto Nacional de Cancerología México,MX,HEALTH
+Instituto Nacional de Cardiología Ignacio Chávez,MX,HEALTH
+Instituto Nacional de Nutrición Salvador Zubirán,MX,HEALTH
+ISSSTE,MX,HEALTH
+Laboratorio Médico Polanco,MX,HEALTH
+Laboratorio Ruiz,MX,HEALTH
+Laboratorios Chopo,MX,HEALTH
+Laboratorios Liomont,MX,HEALTH
+Laboratorios Olab,MX,HEALTH
+Laboratorios Pisa,MX,HEALTH
+Laboratorios Sanfer,MX,HEALTH
+Laboratorios Silanes,MX,HEALTH
+Médica Sur,MX,HEALTH
+Salud Digna,MX,HEALTH
+Seguros Monterrey New York Life,MX,HEALTH
+TecSalud,MX,HEALTH
+Baker Hughes México,MX,OIL_GAS
+BP México,MX,OIL_GAS
+CENAGAS,MX,OIL_GAS
+Chevron México,MX,OIL_GAS
+Cotemar,MX,OIL_GAS
+Diavaz,MX,OIL_GAS
+Engie México,MX,OIL_GAS
+Eni México,MX,OIL_GAS
+ExxonMobil México,MX,OIL_GAS
+Fieldwood Energy México,MX,OIL_GAS
+G500 Network,MX,OIL_GAS
+Gas LP Grupo Tomza,MX,OIL_GAS
+Gas Natural del Noroeste,MX,OIL_GAS
+Grupo Carso (Carso Energy),MX,OIL_GAS
+Grupo Hidrosina,MX,OIL_GAS
+Grupo México (Infraestructura),MX,OIL_GAS
+Grupo Orsan,MX,OIL_GAS
+Grupo R,MX,OIL_GAS
+Grupo SIMSA,MX,OIL_GAS
+Grupo Zeta Gas,MX,OIL_GAS
+Gulf México,MX,OIL_GAS
+Halliburton México,MX,OIL_GAS
+Harbour Energy México,MX,OIL_GAS
+Hokchi Energy,MX,OIL_GAS
+Jaguar Exploración y Producción,MX,OIL_GAS
+Naturgy México,MX,OIL_GAS
+OXXO GAS,MX,OIL_GAS
+Petróleos Mexicanos (Pemex),MX,OIL_GAS
+Repsol México,MX,OIL_GAS
+Sempra Infraestructura,MX,OIL_GAS
+Shell México,MX,OIL_GAS
+SLB México,MX,OIL_GAS
+TC Energía México,MX,OIL_GAS
+TenarisTamsa,MX,OIL_GAS
+TotalEnergies México,MX,OIL_GAS
+Vista Energy México,MX,OIL_GAS
+Weatherford México,MX,OIL_GAS
+AT&T México,MX,TELECOM
+Axtel,MX,TELECOM
+BAIT,MX,TELECOM
+CFE Telecomunicaciones e Internet para Todos,MX,TELECOM
+Cirion Technologies México,MX,TELECOM
+Diri,MX,TELECOM
+HughesNet México,MX,TELECOM
+Ientc,MX,TELECOM
+IFX Networks México,MX,TELECOM
+Izzi,MX,TELECOM
+Marcatel,MX,TELECOM
+MCM Telecom,MX,TELECOM
+Megacable,MX,TELECOM
+Mexfon,MX,TELECOM
+Movistar México,MX,TELECOM
+Netwey,MX,TELECOM
+Neutral Networks,MX,TELECOM
+Newww,MX,TELECOM
+Oxxo Cel,MX,TELECOM
+Pillofon,MX,TELECOM
+Sencinet México,MX,TELECOM
+Starlink México,MX,TELECOM
+Telcel,MX,TELECOM
+Telmex,MX,TELECOM
+Telxius México,MX,TELECOM
+Totalplay,MX,TELECOM
+Ufinet México,MX,TELECOM
+Virgin Mobile México,MX,TELECOM
+AEON Bank,MY,BANKING
+Affin Bank,MY,BANKING
+Agrobank,MY,BANKING
+Al Rajhi Bank Malaysia,MY,BANKING
+Alliance Bank,MY,BANKING
+AmBank,MY,BANKING
+Bank Islam Malaysia,MY,BANKING
+Bank Muamalat,MY,BANKING
+Bank of China Malaysia,MY,BANKING
+Bank Rakyat,MY,BANKING
+Bank Simpanan Nasional,MY,BANKING
+Boost Bank,MY,BANKING
+CIMB Bank,MY,BANKING
+GXBank,MY,BANKING
+Hong Leong Bank,MY,BANKING
+HSBC Malaysia,MY,BANKING
+Maybank,MY,BANKING
+MBSB Bank,MY,BANKING
+OCBC Malaysia,MY,BANKING
+Public Bank,MY,BANKING
+RHB Bank,MY,BANKING
+Standard Chartered Malaysia,MY,BANKING
+UOB Malaysia,MY,BANKING
+Cypark Resources,MY,ENERGY
+Ditrolic Energy,MY,ENERGY
+Edra Power Holdings,MY,ENERGY
+Energy Commission,MY,ENERGY
+Gagasan Solar,MY,ENERGY
+Gentari,MY,ENERGY
+Jentayu Sustainables,MY,ENERGY
+Malakoff,MY,ENERGY
+Pekat Group,MY,ENERGY
+Plus Xnergy,MY,ENERGY
+Sabah Electricity,MY,ENERGY
+Samaiden,MY,ENERGY
+Sarawak Energy,MY,ENERGY
+SEDA Malaysia,MY,ENERGY
+Solarvest,MY,ENERGY
+Tenaga Nasional,MY,ENERGY
+UEM Lestra,MY,ENERGY
+YTL Power International,MY,ENERGY
+Ata Plus,MY,FINTECH
+B2B FinPAL,MY,FINTECH
+BigPay,MY,FINTECH
+Billplz,MY,FINTECH
+Boost,MY,FINTECH
+CapBay,MY,FINTECH
+Curlec,MY,FINTECH
+eGHL,MY,FINTECH
+Funding Societies Malaysia,MY,FINTECH
+GHL Systems,MY,FINTECH
+iPay88,MY,FINTECH
+Luno Malaysia,MY,FINTECH
+Merchantrade,MY,FINTECH
+microLEAP,MY,FINTECH
+PayNet,MY,FINTECH
+pitchIN,MY,FINTECH
+PolicyStreet,MY,FINTECH
+Revenue Group,MY,FINTECH
+SenangPay,MY,FINTECH
+SINEGY,MY,FINTECH
+StashAway Malaysia,MY,FINTECH
+Tokenize Malaysia,MY,FINTECH
+Touch 'n Go eWallet,MY,FINTECH
+Wahed Malaysia,MY,FINTECH
+Companies Commission of Malaysia,MY,GOV
+Department of Personal Data Protection,MY,GOV
+Department of Statistics Malaysia,MY,GOV
+Election Commission,MY,GOV
+Government of Johor,MY,GOV
+Government of Penang,MY,GOV
+Government of Sabah,MY,GOV
+Government of Sarawak,MY,GOV
+Government of Selangor,MY,GOV
+Inland Revenue Board of Malaysia,MY,GOV
+Kuala Lumpur City Hall,MY,GOV
+Malaysia Government Portal,MY,GOV
+Ministry of Economy,MY,GOV
+Ministry of Education,MY,GOV
+Ministry of Finance,MY,GOV
+Ministry of Foreign Affairs,MY,GOV
+Ministry of Investment Trade and Industry,MY,GOV
+Ministry of Science Technology and Innovation,MY,GOV
+Ministry of Transport,MY,GOV
+National Audit Department,MY,GOV
+Office of the Chief Registrar Federal Court,MY,GOV
+Parliament of Malaysia,MY,GOV
+Prime Minister's Department,MY,GOV
+Prime Minister's Office,MY,GOV
+Public Service Department,MY,GOV
+Royal Malaysian Customs Department,MY,GOV
+Assunta Hospital,MY,HEALTH
+Aurelius Healthcare,MY,HEALTH
+BP Healthcare,MY,HEALTH
+Columbia Asia Malaysia,MY,HEALTH
+Duopharma Biotech,MY,HEALTH
+Gleneagles Malaysia,MY,HEALTH
+Hospital Canselor Tuanku Muhriz,MY,HEALTH
+Hospital Kuala Lumpur,MY,HEALTH
+Hovid,MY,HEALTH
+IHH Healthcare,MY,HEALTH
+Island Hospital,MY,HEALTH
+KPJ Healthcare,MY,HEALTH
+Mahkota Medical Centre,MY,HEALTH
+National Heart Institute,MY,HEALTH
+Pantai Hospitals,MY,HEALTH
+Pathlab Malaysia,MY,HEALTH
+Pharmaniaga,MY,HEALTH
+Prince Court Medical Centre,MY,HEALTH
+Subang Jaya Medical Centre,MY,HEALTH
+Sunway Healthcare Group,MY,HEALTH
+Thomson Hospital Kota Damansara,MY,HEALTH
+University Malaya Medical Centre,MY,HEALTH
+Bumi Armada,MY,OIL_GAS
+Carimin Petroleum,MY,OIL_GAS
+Dayang Enterprise,MY,OIL_GAS
+Deleum,MY,OIL_GAS
+Dialog Group,MY,OIL_GAS
+Gas Malaysia,MY,OIL_GAS
+Hengyuan Refining,MY,OIL_GAS
+Hibiscus Petroleum,MY,OIL_GAS
+MISC,MY,OIL_GAS
+Petron Malaysia,MY,OIL_GAS
+PETRONAS,MY,OIL_GAS
+PETRONAS Dagangan,MY,OIL_GAS
+PETRONAS Gas,MY,OIL_GAS
+PRefChem,MY,OIL_GAS
+Shell Malaysia,MY,OIL_GAS
+Tanjung Offshore,MY,OIL_GAS
+Uzma,MY,OIL_GAS
+Velesto Energy,MY,OIL_GAS
+Wah Seong (Wasco),MY,OIL_GAS
+Yinson,MY,OIL_GAS
+Allo Technology,MY,TELECOM
+CelcomDigi,MY,TELECOM
+Digital Nasional Berhad,MY,TELECOM
+edotco,MY,TELECOM
+Maxis,MY,TELECOM
+MEASAT,MY,TELECOM
+redONE,MY,TELECOM
+SACOFA,MY,TELECOM
+Telekom Malaysia,MY,TELECOM
+TIME dotCom,MY,TELECOM
+Tune Talk,MY,TELECOM
+U Mobile,MY,TELECOM
+ViewQwest Malaysia,MY,TELECOM
+XOX,MY,TELECOM
+YTL Communications (Yes),MY,TELECOM
+Alfin Banco,PE,BANKING
+BanBif,PE,BANKING
+Banco Agropecuario (Agrobanco),PE,BANKING
+Banco Bci Perú,PE,BANKING
+Banco de Crédito del Perú,PE,BANKING
+Banco de la Nación,PE,BANKING
+Banco Falabella Perú,PE,BANKING
+Banco GNB Perú,PE,BANKING
+Banco Pichincha Perú,PE,BANKING
+Banco Ripley Perú,PE,BANKING
+Banco Santander Perú,PE,BANKING
+Bancom,PE,BANKING
+Bank of China Perú,PE,BANKING
+BBVA Perú,PE,BANKING
+Citibank Perú,PE,BANKING
+Compartamos Banco,PE,BANKING
+ICBC Perú,PE,BANKING
+Interbank,PE,BANKING
+Mibanco,PE,BANKING
+Santander Consumer Perú,PE,BANKING
+Scotiabank Perú,PE,BANKING
+Adinelsa,PE,ENERGY
+Celepsa,PE,ENERGY
+COES,PE,ENERGY
+EGASA,PE,ENERGY
+EGEMSA,PE,ENERGY
+Electro Dunas,PE,ENERGY
+Electro Oriente,PE,ENERGY
+Electro Sur Este,PE,ENERGY
+Electrocentro,PE,ENERGY
+Electronoroeste,PE,ENERGY
+Electroperú,PE,ENERGY
+Electrosur,PE,ENERGY
+Engie Energía Perú,PE,ENERGY
+Fenix,PE,ENERGY
+Hidrandina,PE,ENERGY
+ISA CTM,PE,ENERGY
+Kallpa Generación,PE,ENERGY
+Luz del Sur,PE,ENERGY
+Orygen,PE,ENERGY
+Pluz Energía,PE,ENERGY
+Red de Energía del Perú,PE,ENERGY
+San Gabán,PE,ENERGY
+SEAL,PE,ENERGY
+Statkraft Perú,PE,ENERGY
+Bim,PE,FINTECH
+Buda.com Perú,PE,FINTECH
+Cambio Seguro,PE,FINTECH
+Culqi,PE,FINTECH
+Facturedo,PE,FINTECH
+Finsmart,PE,FINTECH
+Global66 Perú,PE,FINTECH
+Independencia,PE,FINTECH
+Izipay,PE,FINTECH
+Kambista,PE,FINTECH
+Kashio,PE,FINTECH
+Lemon Perú,PE,FINTECH
+Mercado Pago Perú,PE,FINTECH
+Niubiz,PE,FINTECH
+PagoEfectivo,PE,FINTECH
+PayU Perú,PE,FINTECH
+Plin,PE,FINTECH
+Prestamype,PE,FINTECH
+Prex Perú,PE,FINTECH
+Rextie,PE,FINTECH
+Solven,PE,FINTECH
+Solventa Perú,PE,FINTECH
+Tienda Pago Perú,PE,FINTECH
+TKambio,PE,FINTECH
+Tyba Perú,PE,FINTECH
+Yape,PE,FINTECH
+Autoridad Nacional del Agua,PE,GOV
+Congreso de la República,PE,GOV
+Contraloría General de la República,PE,GOV
+Defensoría del Pueblo,PE,GOV
+Instituto Nacional de Defensa de la Competencia,PE,GOV
+Instituto Nacional de Estadística e Informática,PE,GOV
+Jurado Nacional de Elecciones,PE,GOV
+Ministerio de Economía y Finanzas,PE,GOV
+Ministerio de Educación,PE,GOV
+Ministerio de Relaciones Exteriores,PE,GOV
+Ministerio de Transportes y Comunicaciones,PE,GOV
+Ministerio del Ambiente,PE,GOV
+Municipalidad Metropolitana de Lima,PE,GOV
+Oficina de Normalización Previsional,PE,GOV
+Oficina Nacional de Procesos Electorales,PE,GOV
+Poder Judicial,PE,GOV
+RENIEC,PE,GOV
+SUNAT,PE,GOV
+Superintendencia Nacional de Educación Superior Universitaria,PE,GOV
+Superintendencia Nacional de los Registros Públicos,PE,GOV
+Tribunal Constitucional,PE,GOV
+Auna Perú,PE,HEALTH
+Clínica Anglo Americana,PE,HEALTH
+Clínica Arequipa,PE,HEALTH
+Clínica Centenario Peruano Japonesa,PE,HEALTH
+Clínica Good Hope,PE,HEALTH
+Clínica Internacional,PE,HEALTH
+Clínica Javier Prado,PE,HEALTH
+Clínica Jesús del Norte,PE,HEALTH
+Clínica La Luz,PE,HEALTH
+Clínica Limatambo,PE,HEALTH
+Clínica Maison de Santé,PE,HEALTH
+Clínica Montesur,PE,HEALTH
+Clínica Ricardo Palma,PE,HEALTH
+Clínica San Felipe,PE,HEALTH
+Clínica San Gabriel,PE,HEALTH
+Clínica San Juan de Dios,PE,HEALTH
+Clínica San Pablo,PE,HEALTH
+Clínica Sanna,PE,HEALTH
+Clínica Stella Maris,PE,HEALTH
+EsSalud,PE,HEALTH
+Hospital Nacional Dos de Mayo,PE,HEALTH
+La Positiva Seguros,PE,HEALTH
+Laboratorios AC Farma,PE,HEALTH
+Laboratorios Roe,PE,HEALTH
+Mapfre Perú,PE,HEALTH
+Medifarma,PE,HEALTH
+Pacífico Seguros,PE,HEALTH
+Rímac Seguros,PE,HEALTH
+Seguro Integral de Salud,PE,HEALTH
+Suiza Lab,PE,HEALTH
+Aguaytía Energy,PE,OIL_GAS
+Baker Hughes Perú,PE,OIL_GAS
+CNPC Perú,PE,OIL_GAS
+Contugas,PE,OIL_GAS
+Cálidda,PE,OIL_GAS
+Halliburton Perú,PE,OIL_GAS
+Hunt Oil Perú,PE,OIL_GAS
+Limagas,PE,OIL_GAS
+Llamagas,PE,OIL_GAS
+Olympic Perú,PE,OIL_GAS
+Perupetro,PE,OIL_GAS
+Perú LNG,PE,OIL_GAS
+PetroAmérica,PE,OIL_GAS
+Petroperú,PE,OIL_GAS
+Petrotal,PE,OIL_GAS
+Pluspetrol Perú,PE,OIL_GAS
+Primax Perú,PE,OIL_GAS
+Quavii,PE,OIL_GAS
+Repsol Perú,PE,OIL_GAS
+Savia Perú,PE,OIL_GAS
+SLB Perú,PE,OIL_GAS
+Solgas,PE,OIL_GAS
+Transportadora de Gas del Perú,PE,OIL_GAS
+UNNA Energía,PE,OIL_GAS
+Weatherford Perú,PE,OIL_GAS
+Zeta Gas Perú,PE,OIL_GAS
+Azteca Comunicaciones Perú,PE,TELECOM
+Bitel,PE,TELECOM
+Cable Perú,PE,TELECOM
+Cirion Technologies Perú,PE,TELECOM
+Claro Perú,PE,TELECOM
+Convergia Perú,PE,TELECOM
+DIRECTV Perú,PE,TELECOM
+Entel Perú,PE,TELECOM
+Fiberlux,PE,TELECOM
+Fibramas,PE,TELECOM
+Gilat Perú,PE,TELECOM
+HughesNet Perú,PE,TELECOM
+IFX Networks Perú,PE,TELECOM
+Internexa Perú,PE,TELECOM
+MiFibra,PE,TELECOM
+Movistar Perú (Integratel),PE,TELECOM
+Nubyx,PE,TELECOM
+Optical Networks,PE,TELECOM
+PangeaCo,PE,TELECOM
+Sencinet Perú,PE,TELECOM
+Starlink Perú,PE,TELECOM
+Telxius Perú,PE,TELECOM
+Ufinet Perú,PE,TELECOM
+Win,PE,TELECOM
+WOW Perú,PE,TELECOM
+ABANCA Portugal,PT,BANKING
+ActivoBank,PT,BANKING
+Banco Atlântico Europa,PT,BANKING
+Banco BAI Europa,PT,BANKING
+Banco BiG,PT,BANKING
+Banco BPI,PT,BANKING
+Banco Carregosa,PT,BANKING
+Banco Credibom,PT,BANKING
+Banco CTT,PT,BANKING
+Banco Finantia,PT,BANKING
+Banco Invest,PT,BANKING
+Banco Montepio,PT,BANKING
+Banco Português de Fomento,PT,BANKING
+Banco Português de Gestão,PT,BANKING
+Banco Primus,PT,BANKING
+Banco Santander Totta,PT,BANKING
+Bankinter Portugal,PT,BANKING
+BBVA Portugal,PT,BANKING
+Bison Bank,PT,BANKING
+Caixa Geral de Depósitos,PT,BANKING
+Crédito Agrícola,PT,BANKING
+Haitong Bank,PT,BANKING
+Millennium BCP,PT,BANKING
+Novo Banco,PT,BANKING
+ADENE,PT,ENERGY
+Coopérnico,PT,ENERGY
+DGEG,PT,ENERGY
+E-REDES,PT,ENERGY
+EDA Açores,PT,ENERGY
+EDP,PT,ENERGY
+EDP Renováveis,PT,ENERGY
+EEM Madeira,PT,ENERGY
+Endesa Portugal,PT,ENERGY
+ERSE,PT,ENERGY
+Finerge,PT,ENERGY
+Generg,PT,ENERGY
+Goldenergy,PT,ENERGY
+Greenvolt,PT,ENERGY
+Iberdrola Portugal,PT,ENERGY
+Luzboa,PT,ENERGY
+SU Eletricidade,PT,ENERGY
+Voltalia,PT,ENERGY
+ComparaJá,PT,FINTECH
+Coverflex,PT,FINTECH
+Doutor Finanças,PT,FINTECH
+Easypay,PT,FINTECH
+EuPago,PT,FINTECH
+Goparity,PT,FINTECH
+Ifthenpay,PT,FINTECH
+LOQR,PT,FINTECH
+Paynest,PT,FINTECH
+Rauva,PT,FINTECH
+REDUNIQ,PT,FINTECH
+SIBS,PT,FINTECH
+UNICRE,PT,FINTECH
+Agência Portuguesa do Ambiente,PT,GOV
+Assembleia da República,PT,GOV
+Autoridade Tributária e Aduaneira,PT,GOV
+Comissão Nacional de Proteção de Dados,PT,GOV
+Câmara Municipal de Braga,PT,GOV
+Câmara Municipal de Lisboa,PT,GOV
+Câmara Municipal do Porto,PT,GOV
+Direção-Geral da Administração e do Emprego Público,PT,GOV
+Diário da República,PT,GOV
+Governo de Portugal,PT,GOV
+Governo Regional da Madeira,PT,GOV
+Governo Regional dos Açores,PT,GOV
+Instituto da Mobilidade e dos Transportes,PT,GOV
+Instituto dos Registos e do Notariado,PT,GOV
+Instituto Nacional de Estatística,PT,GOV
+Portal de Serviços Públicos,PT,GOV
+Presidência da República,PT,GOV
+Provedoria de Justiça,PT,GOV
+Segurança Social,PT,GOV
+Supremo Tribunal de Justiça,PT,GOV
+Tribunal Constitucional,PT,GOV
+Tribunal de Contas,PT,GOV
+Bial,PT,HEALTH
+Bluepharma,PT,HEALTH
+CUF,PT,HEALTH
+Germano de Sousa,PT,HEALTH
+Hospital da Cruz Vermelha,PT,HEALTH
+Hospital Particular de Almada,PT,HEALTH
+Hovione,PT,HEALTH
+HPA Saúde,PT,HEALTH
+IPO Coimbra,PT,HEALTH
+IPO Lisboa,PT,HEALTH
+IPO Porto,PT,HEALTH
+Joaquim Chaves Saúde,PT,HEALTH
+Lusíadas Saúde,PT,HEALTH
+Luz Saúde,PT,HEALTH
+Medinfar,PT,HEALTH
+SYNLAB Portugal,PT,HEALTH
+Tecnimede,PT,HEALTH
+Trofa Saúde,PT,HEALTH
+ULS São João,PT,HEALTH
+Unilabs Portugal,PT,HEALTH
+BP Portugal,PT,OIL_GAS
+Cepsa Portugal,PT,OIL_GAS
+Dourogás,PT,OIL_GAS
+Floene,PT,OIL_GAS
+Galp,PT,OIL_GAS
+Gascan,PT,OIL_GAS
+OZ Energia,PT,OIL_GAS
+PRIO,PT,OIL_GAS
+REN,PT,OIL_GAS
+Repsol Portugal,PT,OIL_GAS
+Rubis Energia Portugal,PT,OIL_GAS
+Sonorgás,PT,OIL_GAS
+Tagusgás,PT,OIL_GAS
+Ar Telecom,PT,TELECOM
+Claranet Portugal,PT,TELECOM
+DIGI Portugal,PT,TELECOM
+dstelecom,PT,TELECOM
+Fibroglobal,PT,TELECOM
+IP Telecom,PT,TELECOM
+MEO,PT,TELECOM
+NOS,PT,TELECOM
+NOWO,PT,TELECOM
+ONI,PT,TELECOM
+Proef,PT,TELECOM
+Vodafone Portugal,PT,TELECOM
+Ahlibank Qatar,QA,BANKING
+Arab Bank Qatar,QA,BANKING
+Commercial Bank of Qatar,QA,BANKING
+Doha Bank,QA,BANKING
+Dukhan Bank,QA,BANKING
+HSBC Qatar,QA,BANKING
+Lesha Bank,QA,BANKING
+Mashreq Qatar,QA,BANKING
+Masraf Al Rayan,QA,BANKING
+Qatar Development Bank,QA,BANKING
+Qatar International Islamic Bank,QA,BANKING
+Qatar Islamic Bank,QA,BANKING
+Qatar National Bank,QA,BANKING
+Standard Chartered Qatar,QA,BANKING
+Kahramaa,QA,ENERGY
+Marafeq Qatar,QA,ENERGY
+Nebras Energy (antes QEWC),QA,ENERGY
+Qatar Cool,QA,ENERGY
+Qatar Solar Technologies,QA,ENERGY
+Umm Al Houl Power,QA,ENERGY
+CWallet,QA,FINTECH
+Dibsy,QA,FINTECH
+Fatora,QA,FINTECH
+iPay Qatar,QA,FINTECH
+Karty,QA,FINTECH
+Ooredoo Money,QA,FINTECH
+PayLater,QA,FINTECH
+QPay,QA,FINTECH
+SADAD Payment Solutions,QA,FINTECH
+SkipCash,QA,FINTECH
+Civil Service and Government Development Bureau,QA,GOV
+General Authority of Customs,QA,GOV
+General Tax Authority,QA,GOV
+Government Communications Office,QA,GOV
+Ministry of Commerce and Industry,QA,GOV
+Ministry of Communications and Information Technology,QA,GOV
+Ministry of Education and Higher Education,QA,GOV
+Ministry of Finance,QA,GOV
+Ministry of Foreign Affairs,QA,GOV
+Ministry of Justice,QA,GOV
+Ministry of Labour,QA,GOV
+Ministry of Municipality,QA,GOV
+National Planning Council,QA,GOV
+Public Works Authority Ashghal,QA,GOV
+Qatar Civil Aviation Authority,QA,GOV
+Qatar Financial Centre,QA,GOV
+Qatar Government Portal,QA,GOV
+Shura Council,QA,GOV
+Supreme Judiciary Council,QA,GOV
+Al Ahli Hospital,QA,HEALTH
+Al Emadi Hospital,QA,HEALTH
+Aman Hospital,QA,HEALTH
+Aspetar,QA,HEALTH
+Aster Qatar,QA,HEALTH
+Doha Clinic Hospital,QA,HEALTH
+Hamad Medical Corporation,QA,HEALTH
+KIMSHEALTH Qatar,QA,HEALTH
+Naseem Healthcare,QA,HEALTH
+Primary Health Care Corporation,QA,HEALTH
+Sidra Medicine,QA,HEALTH
+The View Hospital,QA,HEALTH
+Turkish Hospital,QA,HEALTH
+West Bay Medicare,QA,HEALTH
+Dolphin Energy Qatar,QA,OIL_GAS
+Gulf Drilling International,QA,OIL_GAS
+Gulf International Services,QA,OIL_GAS
+Nakilat,QA,OIL_GAS
+North Oil Company,QA,OIL_GAS
+Qatar Chemical Company,QA,OIL_GAS
+Qatar Engineering & Construction Company,QA,OIL_GAS
+Qatar Fuel (WOQOD),QA,OIL_GAS
+Qatar Petrochemical Company,QA,OIL_GAS
+Qatar Shell,QA,OIL_GAS
+QatarEnergy,QA,OIL_GAS
+QatarEnergy LNG,QA,OIL_GAS
+Es'hailSat,QA,TELECOM
+Gulf Bridge International,QA,TELECOM
+MEEZA,QA,TELECOM
+Ooredoo Qatar,QA,TELECOM
+Qatar National Broadband Network,QA,TELECOM
+Vodafone Qatar,QA,TELECOM
+Absolut Bank,RU,BANKING
+Ak Bars Bank,RU,BANKING
+Alfa-Bank,RU,BANKING
+Bank DOM.RF,RU,BANKING
+Bank Saint Petersburg,RU,BANKING
+Bank Sinara,RU,BANKING
+Credit Bank of Moscow,RU,BANKING
+Expobank,RU,BANKING
+Gazprombank,RU,BANKING
+MTS Bank,RU,BANKING
+Novikombank,RU,BANKING
+OTP Bank Russia,RU,BANKING
+Promsvyazbank,RU,BANKING
+Raiffeisenbank Russia,RU,BANKING
+Rosselkhozbank,RU,BANKING
+Russian Standard Bank,RU,BANKING
+Sberbank,RU,BANKING
+Sovcombank,RU,BANKING
+T-Bank,RU,BANKING
+UBRR,RU,BANKING
+UniCredit Bank Russia,RU,BANKING
+Uralsib,RU,BANKING
+VTB Bank,RU,BANKING
+ATS,RU,ENERGY
+En+ Group,RU,ENERGY
+Hevel,RU,ENERGY
+Inter RAO,RU,ENERGY
+Mosenergo,RU,ENERGY
+Novawind,RU,ENERGY
+NP Market Council,RU,ENERGY
+OGK-2,RU,ENERGY
+Quadra,RU,ENERGY
+Rosatom,RU,ENERGY
+Rosenergoatom,RU,ENERGY
+Rosseti,RU,ENERGY
+Rosseti Centre,RU,ENERGY
+Rosseti Centre and Volga Region,RU,ENERGY
+Rosseti Lenenergo,RU,ENERGY
+Rosseti Ural,RU,ENERGY
+RusHydro,RU,ENERGY
+Siberian Generating Company,RU,ENERGY
+System Operator of the Unified Power System,RU,ENERGY
+T Plus,RU,ENERGY
+Tatenergo,RU,ENERGY
+TGK-1,RU,ENERGY
+Unipro,RU,ENERGY
+BCS,RU,FINTECH
+CloudPayments,RU,FINTECH
+Finam,RU,FINTECH
+JetLend,RU,FINTECH
+KoronaPay,RU,FINTECH
+Lime,RU,FINTECH
+Moneta,RU,FINTECH
+MoneyMan,RU,FINTECH
+PayMaster,RU,FINTECH
+Potok,RU,FINTECH
+Robokassa,RU,FINTECH
+Uniteller,RU,FINTECH
+Webbankir,RU,FINTECH
+WebMoney,RU,FINTECH
+YooKassa,RU,FINTECH
+YooMoney,RU,FINTECH
+Zaymer,RU,FINTECH
+Accounts Chamber,RU,GOV
+Constitutional Court,RU,GOV
+Federal Antimonopoly Service,RU,GOV
+Federal Tax Service,RU,GOV
+Federal Treasury,RU,GOV
+Federation Council,RU,GOV
+Gosuslugi,RU,GOV
+Government of Moscow,RU,GOV
+Government of Novosibirsk Oblast,RU,GOV
+Government of Russia,RU,GOV
+Government of Saint Petersburg,RU,GOV
+Government of Sverdlovsk Oblast,RU,GOV
+Government of Tatarstan,RU,GOV
+Ministry of Economic Development,RU,GOV
+Ministry of Finance,RU,GOV
+Ministry of Foreign Affairs,RU,GOV
+Ministry of Transport,RU,GOV
+Moscow Region Government,RU,GOV
+President of Russia,RU,GOV
+Rospatent,RU,GOV
+Rosstat,RU,GOV
+Social Fund of Russia,RU,GOV
+State Duma,RU,GOV
+Supreme Court,RU,GOV
+Almazov Centre,RU,HEALTH
+Bakulev Center,RU,HEALTH
+Biocad,RU,HEALTH
+CMD,RU,HEALTH
+EMC,RU,HEALTH
+Gemotest,RU,HEALTH
+Helix,RU,HEALTH
+Invitro,RU,HEALTH
+KDL,RU,HEALTH
+Medsi,RU,HEALTH
+MedSwiss,RU,HEALTH
+Mother and Child,RU,HEALTH
+Pharmstandard,RU,HEALTH
+Pirogov National Medical Surgical Center,RU,HEALTH
+R-Pharm,RU,HEALTH
+RZD Medicine,RU,HEALTH
+Scandinavia Clinic,RU,HEALTH
+Sechenov University,RU,HEALTH
+SM-Clinic,RU,HEALTH
+SOGAZ Medicine,RU,HEALTH
+Bashneft,RU,OIL_GAS
+Gazprom,RU,OIL_GAS
+Gazprom Neft,RU,OIL_GAS
+Integra Group,RU,OIL_GAS
+Irkutsk Oil Company,RU,OIL_GAS
+Lukoil,RU,OIL_GAS
+Neftegazholding,RU,OIL_GAS
+Novatek,RU,OIL_GAS
+Rosneft,RU,OIL_GAS
+RussNeft,RU,OIL_GAS
+Salym Petroleum Development,RU,OIL_GAS
+Sibur,RU,OIL_GAS
+Surgutneftegas,RU,OIL_GAS
+Tatneft,RU,OIL_GAS
+TNG Group,RU,OIL_GAS
+Transneft,RU,OIL_GAS
+Zarubezhneft,RU,OIL_GAS
+Akado,RU,TELECOM
+Beeline,RU,TELECOM
+ER-Telecom,RU,TELECOM
+Mango Office,RU,TELECOM
+MegaFon,RU,TELECOM
+MOTIV,RU,TELECOM
+MTS,RU,TELECOM
+Rostelecom,RU,TELECOM
+Rostelecom Data Centers,RU,TELECOM
+Russian Satellite Communications Company,RU,TELECOM
+Selectel,RU,TELECOM
+Sibseti,RU,TELECOM
+t2,RU,TELECOM
+Tattelecom,RU,TELECOM
+TransTeleCom,RU,TELECOM
+Ufanet,RU,TELECOM
+Yota,RU,TELECOM
+Avanza Bank,SE,BANKING
+Carnegie Investment Bank,SE,BANKING
+Handelsbanken,SE,BANKING
+ICA Banken,SE,BANKING
+Ikano Bank,SE,BANKING
+Klarna Bank,SE,BANKING
+Länsförsäkringar Bank,SE,BANKING
+Marginalen Bank,SE,BANKING
+Nordea Sverige,SE,BANKING
+Nordnet Bank,SE,BANKING
+Norion Bank,SE,BANKING
+Qred Bank,SE,BANKING
+Resurs Bank,SE,BANKING
+SBAB,SE,BANKING
+SEB,SE,BANKING
+Skandiabanken,SE,BANKING
+Sparbanken Sjuhärad,SE,BANKING
+Sparbanken Skåne,SE,BANKING
+Svea Bank,SE,BANKING
+Swedbank,SE,BANKING
+TF Bank,SE,BANKING
+Alight,SE,ENERGY
+Arise,SE,ENERGY
+Bixia,SE,ENERGY
+E.ON Sverige,SE,ENERGY
+Ellevio,SE,ENERGY
+Energimarknadsinspektionen,SE,ENERGY
+Energimyndigheten,SE,ENERGY
+Eolus,SE,ENERGY
+Fortum Sverige,SE,ENERGY
+Göteborg Energi,SE,ENERGY
+Jämtkraft,SE,ENERGY
+Jönköping Energi,SE,ENERGY
+Karlstads Energi,SE,ENERGY
+Kraftringen,SE,ENERGY
+Mälarenergi,SE,ENERGY
+OX2,SE,ENERGY
+Skellefteå Kraft,SE,ENERGY
+Svenska kraftnät,SE,ENERGY
+Tekniska verken,SE,ENERGY
+Umeå Energi,SE,ENERGY
+Vattenfall,SE,ENERGY
+Öresundskraft,SE,ENERGY
+Anyfin,SE,FINTECH
+Bambora,SE,FINTECH
+Billogram,SE,FINTECH
+Brite Payments,SE,FINTECH
+Froda,SE,FINTECH
+Hedvig,SE,FINTECH
+Juni,SE,FINTECH
+Krea,SE,FINTECH
+Lendo,SE,FINTECH
+Lysa,SE,FINTECH
+Payer,SE,FINTECH
+Pleo Sweden,SE,FINTECH
+Safello,SE,FINTECH
+SAVR,SE,FINTECH
+Swish,SE,FINTECH
+Tink,SE,FINTECH
+Trijo,SE,FINTECH
+Trustly,SE,FINTECH
+Zettle,SE,FINTECH
+City of Gothenburg,SE,GOV
+City of Malmö,SE,GOV
+City of Stockholm,SE,GOV
+Government Offices of Sweden,SE,GOV
+Linköping Municipality,SE,GOV
+Riksdag,SE,GOV
+Statistics Sweden,SE,GOV
+Swedish Authority for Privacy Protection,SE,GOV
+Swedish Companies Registration Office,SE,GOV
+Swedish Competition Authority,SE,GOV
+Swedish Courts,SE,GOV
+Swedish Environmental Protection Agency,SE,GOV
+Swedish Migration Agency,SE,GOV
+Swedish National Agency for Education,SE,GOV
+Swedish National Audit Office,SE,GOV
+Swedish Parliamentary Ombudsmen,SE,GOV
+Swedish Public Employment Service,SE,GOV
+Swedish Social Insurance Agency,SE,GOV
+Swedish Tax Agency,SE,GOV
+Swedish Transport Administration,SE,GOV
+Swedish Transport Agency,SE,GOV
+Uppsala Municipality,SE,GOV
+Akademiska sjukhuset,SE,HEALTH
+Aleris Sverige,SE,HEALTH
+BioArctic,SE,HEALTH
+Camurus,SE,HEALTH
+Capio Sverige,SE,HEALTH
+Danderyds sjukhus,SE,HEALTH
+Doktor.se,SE,HEALTH
+Elekta,SE,HEALTH
+Getinge,SE,HEALTH
+Karolinska Universitetssjukhuset,SE,HEALTH
+Kry,SE,HEALTH
+Medicover,SE,HEALTH
+Min Doktor,SE,HEALTH
+Praktikertjänst,SE,HEALTH
+Sahlgrenska Universitetssjukhuset,SE,HEALTH
+Skånes universitetssjukhus,SE,HEALTH
+Sobi,SE,HEALTH
+SYNLAB Sverige,SE,HEALTH
+Södersjukhuset,SE,HEALTH
+Unilabs Sverige,SE,HEALTH
+Circle K Sverige,SE,OIL_GAS
+FordonsGas Sverige,SE,OIL_GAS
+Gasum Sverige,SE,OIL_GAS
+Nordion Energi,SE,OIL_GAS
+OKQ8,SE,OIL_GAS
+Preem,SE,OIL_GAS
+St1 Sverige,SE,OIL_GAS
+Svensk Biogas,SE,OIL_GAS
+Swedegas,SE,OIL_GAS
+Tanka,SE,OIL_GAS
+Allente Sverige,SE,TELECOM
+Bahnhof,SE,TELECOM
+Bredband2,SE,TELECOM
+Comviq,SE,TELECOM
+Ericsson,SE,TELECOM
+Fello,SE,TELECOM
+GlobalConnect Sverige,SE,TELECOM
+Halebop,SE,TELECOM
+Hallon,SE,TELECOM
+Net4Mobility,SE,TELECOM
+Ownit,SE,TELECOM
+Stokab,SE,TELECOM
+Tele2,SE,TELECOM
+Telenor Sverige,SE,TELECOM
+Telia,SE,TELECOM
+Teracom,SE,TELECOM
+Tre Sverige,SE,TELECOM
+Vimla,SE,TELECOM
+Bank of America National Association,US,BANKING
+Board of Governors of the Federal Reserve System,US,BANKING
+Capital One National Association,US,BANKING
+Citibank National Association,US,BANKING
+Goldman Sachs Bank USA,US,BANKING
+JPMorgan Chase Bank National Association,US,BANKING
+Morgan Stanley Bank N.A.,US,BANKING
+PNC Bank National Association,US,BANKING
+State Street Bank and Trust Company,US,BANKING
+The Bank of New York Mellon,US,BANKING
+Truist Bank,US,BANKING
+U.S. Bank National Association,US,BANKING
+Wells Fargo Bank National Association,US,BANKING
+American Electric Power Company Inc.,US,ENERGY
+California Independent System Operator Corporation,US,ENERGY
+Dominion Energy Inc.,US,ENERGY
+Duke Energy Corporation,US,ENERGY
+Exelon Corporation,US,ENERGY
+Federal Energy Regulatory Commission,US,ENERGY
+ISO New England,US,ENERGY
+Midcontinent Independent System Operator,US,ENERGY
+New York Independent System Operator,US,ENERGY
+NextEra Energy Inc.,US,ENERGY
+PJM Interconnection,US,ENERGY
+Southern Company,US,ENERGY
+Southwest Power Pool,US,ENERGY
+Affirm Holdings Inc.,US,FINTECH
+American Express Company,US,FINTECH
+BitPay Inc.,US,FINTECH
+Block Inc.,US,FINTECH
+Circle Internet Financial LLC,US,FINTECH
+Coinbase Global Inc.,US,FINTECH
+Fiserv Inc.,US,FINTECH
+Gemini Trust Company LLC,US,FINTECH
+Mastercard Incorporated,US,FINTECH
+PayPal Inc.,US,FINTECH
+Robinhood Markets Inc.,US,FINTECH
+SoFi Technologies Inc.,US,FINTECH
+Visa Inc.,US,FINTECH
+Supreme Court of the United States,US,GOV
+U.S. Department of Agriculture,US,GOV
+U.S. Department of Commerce,US,GOV
+U.S. Department of Education,US,GOV
+U.S. Department of Energy,US,GOV
+U.S. Department of Health and Human Services,US,GOV
+United States Department of Defense,US,GOV
+United States Department of Homeland Security,US,GOV
+United States Department of the Treasury,US,GOV
+United States Department of Transportation,US,GOV
+United States Department of Veterans Affairs,US,GOV
+United States House of Representatives,US,GOV
+United States Senate,US,GOV
+Ascension,US,HEALTH
+Centers for Disease Control and Prevention,US,HEALTH
+Centers for Medicare & Medicaid Services,US,HEALTH
+CommonSpirit Health,US,HEALTH
+CVS Health Corporation,US,HEALTH
+HCA Healthcare Inc.,US,HEALTH
+Kaiser Permanente,US,HEALTH
+Mayo Clinic,US,HEALTH
+National Institutes of Health,US,HEALTH
+North Alabama Medical Center,US,HEALTH
+Southeast Health Medical Center,US,HEALTH
+The Cleveland Clinic Foundation,US,HEALTH
+UnitedHealth Group Incorporated,US,HEALTH
+Chevron Corporation,US,OIL_GAS
+ConocoPhillips,US,OIL_GAS
+Devon Energy Corporation,US,OIL_GAS
+Energy Transfer LP,US,OIL_GAS
+EOG Resources Inc.,US,OIL_GAS
+Exxon Mobil Corporation,US,OIL_GAS
+Kinder Morgan Inc.,US,OIL_GAS
+Marathon Petroleum Corporation,US,OIL_GAS
+Occidental Petroleum Corporation,US,OIL_GAS
+Phillips 66 Company,US,OIL_GAS
+Railroad Commission of Texas,US,OIL_GAS
+The Williams Companies Inc.,US,OIL_GAS
+Valero Energy Corporation,US,OIL_GAS
+Altice USA Inc.,US,TELECOM
+AT&T Inc.,US,TELECOM
+Charter Communications Inc.,US,TELECOM
+Comcast Corporation,US,TELECOM
+Cox Communications Inc.,US,TELECOM
+Federal Communications Commission,US,TELECOM
+Frontier Communications Parent Inc.,US,TELECOM
+Lumen Technologies Inc.,US,TELECOM
+T-Mobile US Inc.,US,TELECOM
+Telephone and Data Systems Inc.,US,TELECOM
+Verizon Communications Inc.,US,TELECOM
+Banco Bandes Uruguay,UY,BANKING
+Banco de la República Oriental del Uruguay,UY,BANKING
+Banco Hipotecario del Uruguay,UY,BANKING
+Banco Nación Argentina - Sucursal Uruguay,UY,BANKING
+Banque Heritage Uruguay,UY,BANKING
+BBVA Uruguay,UY,BANKING
+BTG Pactual Uruguay,UY,BANKING
+Citibank Uruguay,UY,BANKING
+Itaú Uruguay,UY,BANKING
+Santander Uruguay,UY,BANKING
+Scotiabank Uruguay,UY,BANKING
+ADME,UY,ENERGY
+Akuo Energy,UY,ENERGY
+Comisión Técnica Mixta de Salto Grande,UY,ENERGY
+ERGO Soluciones Energéticas,UY,ENERGY
+M2G,UY,ENERGY
+Nordex,UY,ENERGY
+Renovables S.A.,UY,ENERGY
+SEG Ingeniería,UY,ENERGY
+UTE,UY,ENERGY
+Ventus,UY,ENERGY
+Vestas,UY,ENERGY
+Abitab,UY,FINTECH
+ANDA,UY,FINTECH
+Bamboo Payment,UY,FINTECH
+Bankingly,UY,FINTECH
+Cobros Ya,UY,FINTECH
+Creditel,UY,FINTECH
+dLocal,UY,FINTECH
+FUCAC,UY,FINTECH
+Gletir,UY,FINTECH
+Handy,UY,FINTECH
+Inswitch,UY,FINTECH
+Inviu Uruguay,UY,FINTECH
+LocalPayment,UY,FINTECH
+Mercado Pago Uruguay,UY,FINTECH
+Midinero,UY,FINTECH
+OCA,UY,FINTECH
+Paganza,UY,FINTECH
+Pagos360 Uruguay,UY,FINTECH
+Paigo,UY,FINTECH
+Plexo,UY,FINTECH
+Prex Uruguay,UY,FINTECH
+Prometeo,UY,FINTECH
+Pronto!,UY,FINTECH
+Redpagos,UY,FINTECH
+Scanntech,UY,FINTECH
+Sistarbanc,UY,FINTECH
+Viumi,UY,FINTECH
+Administración Nacional de Educación Pública,UY,GOV
+Administración Nacional de Puertos,UY,GOV
+Banco de Previsión Social,UY,GOV
+Gobierno de Uruguay,UY,GOV
+Intendencia de Canelones,UY,GOV
+Intendencia de Colonia,UY,GOV
+Intendencia de Durazno,UY,GOV
+Intendencia de Florida,UY,GOV
+Intendencia de Maldonado,UY,GOV
+Intendencia de Montevideo,UY,GOV
+Intendencia de Paysandú,UY,GOV
+Intendencia de Rivera,UY,GOV
+Intendencia de Rocha,UY,GOV
+Intendencia de Río Negro,UY,GOV
+Intendencia de Salto,UY,GOV
+Intendencia de San José,UY,GOV
+Intendencia de Soriano,UY,GOV
+Intendencia de Tacuarembó,UY,GOV
+Parlamento del Uruguay,UY,GOV
+Poder Judicial,UY,GOV
+Tribunal de Cuentas,UY,GOV
+AMEDRIN,UY,HEALTH
+Asociación Española,UY,HEALTH
+ASSE,UY,HEALTH
+BlueCross & BlueShield de Uruguay,UY,HEALTH
+CAAMEPA,UY,HEALTH
+CAAMS,UY,HEALTH
+CAMCEL,UY,HEALTH
+CAMEC,UY,HEALTH
+CAMEDUR,UY,HEALTH
+CAMOC,UY,HEALTH
+CAMY,UY,HEALTH
+CASMU,UY,HEALTH
+Centro de Asistencia Médica de Salto (CAMS),UY,HEALTH
+COMECA,UY,HEALTH
+COMEF,UY,HEALTH
+COMEPA,UY,HEALTH
+COMERO,UY,HEALTH
+COMTA,UY,HEALTH
+COSEM,UY,HEALTH
+CRAME,UY,HEALTH
+CUDAM,UY,HEALTH
+Círculo Católico,UY,HEALTH
+GREMEDA,UY,HEALTH
+Hospital Británico Uruguay,UY,HEALTH
+Hospital de Clínicas,UY,HEALTH
+Hospital Evangélico,UY,HEALTH
+Laboratorio ATGen,UY,HEALTH
+Laboratorio Celsius,UY,HEALTH
+Laboratorios Roemmers Uruguay,UY,HEALTH
+MP Medicina Personalizada,UY,HEALTH
+MUCAM,UY,HEALTH
+Médica Uruguaya,UY,HEALTH
+SEMM,UY,HEALTH
+SUAT,UY,HEALTH
+SUMMUM,UY,HEALTH
+UCM,UY,HEALTH
+Universal Sociedad de Medicina Colectiva,UY,HEALTH
+Acodike,UY,OIL_GAS
+Alcoholes del Uruguay,UY,OIL_GAS
+ANCAP,UY,OIL_GAS
+Conecta,UY,OIL_GAS
+DISA Uruguay,UY,OIL_GAS
+DUCSA,UY,OIL_GAS
+Gasoducto Cruz del Sur,UY,OIL_GAS
+Latin American Petroleum (lubricantes Shell),UY,OIL_GAS
+Megal,UY,OIL_GAS
+MontevideoGas,UY,OIL_GAS
+Nexzur - AXION energy Uruguay,UY,OIL_GAS
+Riogas,UY,OIL_GAS
+Antel,UY,TELECOM
+Cableplus,UY,TELECOM
+Cirion Technologies Uruguay,UY,TELECOM
+Claro Uruguay,UY,TELECOM
+Dedicado,UY,TELECOM
+Del Faro TV Cable,UY,TELECOM
+DIRECTV Uruguay,UY,TELECOM
+IFX Networks Uruguay,UY,TELECOM
+Montecable,UY,TELECOM
+Movistar Uruguay,UY,TELECOM
+Netgate,UY,TELECOM
+Nuevo Siglo,UY,TELECOM
+Punta Cable,UY,TELECOM
+Starlink Uruguay,UY,TELECOM
+TCC,UY,TELECOM
+TDH Uruguay,UY,TELECOM
+Telecable Paysandú,UY,TELECOM
+TeleCable Uruguay,UY,TELECOM
+Ufinet Uruguay,UY,TELECOM

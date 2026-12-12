@@ -1,0 +1,16 @@
+{% extends 'base.html' %}{% block content %}
+<section class="hero"><div><div class="eyebrow">SCIENTIFIC RESEARCH / 12</div><h1>Temporal <span>cryptographic intelligence.</span></h1><p>Ventanas consecutivas · dominios emparejados · fuentes independientes · sin inferencia poblacional.</p></div></section>
+{% if error %}<div class="flash error">{{ error }}</div>{% else %}
+{% macro pct(m) %}{% if m.percent is none %}N/D{% else %}{{ '%.2f'|format(m.percent) }}%{% endif %} <small>({{ m.numerator }}/{{ m.denominator }})</small>{% endmacro %}
+{% macro pp(v) %}{% if v is none %}N/D{% else %}{{ '%+.2f'|format(v) }} pp{% endif %}{% endmacro %}
+<article class="panel"><div class="sectionhead"><h2>Ventanas comparables</h2><span>PRIVATE · PAIRED DESCRIPTIVE</span></div><p>{{ info.unique_domains }} dominios únicos · {{ info.enabled_institutions }} instituciones habilitadas · {{ info.window_days }} días por ventana.</p><p>Base [{{ info.baseline_start_utc }}, {{ info.recent_start_utc }})</p><p>Reciente [{{ info.recent_start_utc }}, {{ info.as_of_utc }}]</p><p class="mono">CSV SHA-256: {{ info.catalogue_sha256 }}</p></article>
+{% for source,title in [('native','Native TLS observations'),('imported_owner','Imported owner assertions'),('imported_operator','Imported operator assertions')] %}
+{% set s=info.sources[source] %}
+{% for dim,caption in [('exchange','Intercambio de claves'),('authentication','Autenticación')] %}
+{% set v=s.overall[dim] %}<article class="panel"><div class="sectionhead"><h2>{{ title }} / {{ caption }}</h2><span>ENDPOINT LEVEL</span></div>
+<div class="kpis"><article><small>COBERTURA EMPAREJADA</small><strong>{{ pct(v.paired_coverage) }}</strong></article><article><small>CLÁSICO → PQC</small><strong>{{ v.classical_to_pqc }}</strong></article><article><small>PQC → CLÁSICO</small><strong>{{ v.pqc_to_classical }}</strong></article><article><small>CAMBIO NETO</small><strong>{{ pp(v.net_change_percentage_points) }}</strong></article></div>
+<p>PQC en base: {{ pct(v.baseline_pqc_paired) }} · PQC reciente: {{ pct(v.recent_pqc_paired) }} · Variación normalizada / 30 días: {{ pp(v.net_change_pp_per_30_days) }} · Sin par concluyente: {{ v.unpaired_or_indeterminate }}.</p>
+<table><thead><tr><th>Base → Reciente</th>{% for state in v.matrix %}<th>{{ state }}</th>{% endfor %}</tr></thead><tbody>{% for state,row in v.matrix.items() %}<tr><td>{{ state }}</td>{% for n in row.values() %}<td>{{ n }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></article>{% endfor %}
+<p>Registros elegibles base: {{ s.baseline_quality.eligible_records_in_window }} · Reciente: {{ s.recent_quality.eligible_records_in_window }} · Conflictos base/reciente: {{ s.baseline_quality.conflicting_latest_domains }}/{{ s.recent_quality.conflicting_latest_domains }}.</p>
+{% endfor %}<p>Comparación descriptiva del último registro de cada ventana, no fecha real de migración. N/D: denominador cero. PQC significa híbrido en intercambio y ML-DSA en autenticación. Las observaciones importadas son declaraciones, no capturas nativas. Un cambio de perfil efectivo, infraestructura, ruta o disponibilidad puede cambiar lo negociado. Catálogo y confianza local actuales; timestamps sin sello independiente. No se combinan fuentes ni se estiman poblaciones.</p>
+{% endif %}{% endblock %}

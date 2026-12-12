@@ -1,0 +1,189 @@
+Q-MONITOR-314 · HOW TO REPRODUCE THE FIGURES OF THE DASHBOARD
+Dashboard: https://qmonitor.i-314.com          Versión en español: REPRODUCIR.txt
+================================================================================
+
+WHAT YOU WILL DO
+
+  1. Take the list of websites the observatory measures. It is in this repository.
+  2. Open one TLS 1.3 connection to each website, with the observatory's own collector.
+  3. Compute the indicators with the same code that builds the dashboard.
+  4. Compare your numbers with the published ones.
+
+  Time: 10 minutes to set up. Measuring all 3,900 websites takes about 6 hours, because
+  it goes one website at a time, 3 seconds apart. One country or one industry takes
+  minutes: start with that.
+
+  You need no account, no key and no permission from us.
+
+
+0. WHAT YOU NEED
+
+  - Linux. Tested on Debian 13.
+  - Python 3.11 or newer.
+  - OpenSSL 3.5 or newer. Older versions cannot offer the post-quantum group, and the
+    program refuses to run with them. To see yours:      openssl version
+  - The system certificate store, /etc/ssl/certs/ca-certificates.crt
+    (Debian and Ubuntu: package "ca-certificates").
+  - An ordinary Internet connection.
+
+
+1. GET THE CODE
+
+      git clone https://github.com/314-ia/q-monitor-314.git
+      cd q-monitor-314
+      python3 -m venv .venv
+      .venv/bin/pip install -r requirements.txt
+
+
+2. CHECK THAT EVERYTHING IS IN PLACE
+
+      .venv/bin/python reproduce/reproduce.py check
+
+  You should see four lines like these:
+
+      OpenSSL client : OpenSSL 3.5.x ...
+      CA store       : 223212 bytes
+      Target list    : .../reproduce/targets.csv · 3900 websites · 26 countries · 7 industries
+      Ready. Next: python3 reproduce/reproduce.py measure
+
+  If you see "Stopped: ..." instead, the message says what is missing.
+
+
+3. MEASURE
+
+  A part first (recommended). Pick one:
+
+      .venv/bin/python reproduce/reproduce.py measure --country AR
+      .venv/bin/python reproduce/reproduce.py measure --industry BANKING
+      .venv/bin/python reproduce/reproduce.py measure --limit 100
+
+  Everything:
+
+      .venv/bin/python reproduce/reproduce.py measure
+
+  Countries use ISO codes (AR, BR, DE, US...). Industries are FINTECH, BANKING, HEALTH,
+  OIL_GAS, GOV, ENERGY and TELECOM.
+
+  For each website the program does exactly this, and nothing else:
+      - resolves the name of the site;
+      - opens ONE TLS 1.3 session on port 443, offering the default groups of
+        OpenSSL 3.5, which include the hybrid post-quantum group X25519MLKEM768;
+      - checks the certificate against your certificate store;
+      - writes down which key exchange group and which signature the server chose;
+      - closes the connection and waits 3 seconds.
+  It sends no web request, does not log in anywhere and never tries a site twice.
+
+  One line appears per website: its position, its name and what was negotiated
+  (for example X25519MLKEM768 or X25519) or why there was no result.
+
+  You can stop with Ctrl+C and run the same command again later. It continues where it
+  stopped and skips the websites already measured.
+
+  The results stay on your machine, in reproduce/work/observations.jsonl.
+
+
+4. COMPUTE THE INDICATORS
+
+      .venv/bin/python reproduce/reproduce.py aggregate
+
+  It writes reproduce/work/qmonitor-tls-aggregates.json and .csv. They have the same
+  format as the two files the dashboard offers under "Open data".
+
+
+5. COMPARE WITH THE PUBLISHED FIGURES
+
+      .venv/bin/python reproduce/reproduce.py compare
+
+  It prints one row for the world and one for each region, industry and country:
+  the published percentage, yours and the difference, for three indicators.
+
+  The comparison uses the copy of the published files that came with this repository
+  (reproduce/published/, cut-off of 12 December 2026). To compare with what the
+  dashboard shows today, download the current file first:
+
+      curl -o reproduce/published/qmonitor-tls-aggregates.json https://qmonitor.i-314.com/qmonitor-tls-aggregates.json
+
+
+6. HOW TO READ THE DIFFERENCES
+
+  Expect close numbers, not identical ones. The reasons, from the largest to the smallest:
+
+  a) You measured only a part.
+     Compare only the rows you measured: a country, or an industry. One indicator needs
+     the whole list even then: the split between "non-shared address" and "shared
+     infrastructure". It counts how many websites of the list answer from the same
+     address block, so it is only comparable after measuring everything.
+
+  b) 29 websites are not in the target list.
+     26 institutions are left out because every measured site of their segment
+     (Brazil × Fintech and Canada × Fintech) has the same result: naming them would
+     publish the result of each one. 3 more are on the observatory's exclusion list.
+     We checked what this alone changes, by running this program on the observatory's
+     own records for the 3,900 listed websites: every country, every industry and every
+     region comes out exactly as published, except the ones those sites belong to.
+     There, with identical measurements:
+         World           PQC on any address  63.0%  (published 63.4%)
+         Fintech                             83.6%  (published 84.5%)
+         Latin America                       65.4%  (published 65.9%)
+         North America                       76.3%  (published 78.6%)
+         Brazil                              75.9%  (published 80.6%)
+         Canada                              68.5%  (published 74.6%)
+
+  c) The date.
+     Websites change. The published figures use the latest measurement of each site
+     within the last 30 days; yours are from today.
+
+  d) The place you measure from.
+     Some sites answer differently, or do not answer, depending on the country or the
+     network of the client. The observatory measures from a single point.
+
+  e) Failures of the moment.
+     A site that does not answer in 15 seconds, or whose name does not resolve at that
+     moment, counts as "no result", for you and for us. There are no retries.
+
+  One more file takes part in the split between non-shared and shared:
+  public-edition/edge_networks.json holds the address ranges that one edge-network
+  operator publishes, as consulted on 10 December 2026. An address inside them counts
+  as shared infrastructure even when no other website of the list answers from it.
+  Without that file the non-shared share comes out about 9 points higher.
+
+  If after measuring the whole list your world figures are far from the published
+  ones, we want to know: contact@i-314.com.
+
+
+7. WHAT THE THREE INDICATORS ARE
+
+  All percentages are over the websites with a conclusive measurement, not over
+  organizations.
+
+  PQC, any address           The server chose a key exchange group that includes ML-KEM
+                             (NIST FIPS 203), such as X25519MLKEM768.
+  PQC, non-shared address    The same, and the address that answered is not shared with
+                             other institutions of the list. It may be the institution's
+                             own deployment, or a provider the list does not reveal.
+  Classical only             The server chose X25519, P-256 or another classical group.
+
+  The difference between the first and the second is PQC on shared infrastructure:
+  usually a provider turned it on for all its clients at once.
+  The full definitions and formulas are in the Methodology section of the dashboard.
+
+
+8. PLEASE MEASURE RESPONSIBLY
+
+  - Keep the 3-second pause and the single pass. Do not run several copies at once.
+  - The target list is for reproducing these figures. It holds no result of any site,
+    and neither does anything in this repository.
+  - If you operate one of the websites and want it left out, or want a result
+    reviewed, write to contact@i-314.com from an address of the institution.
+
+
+9. WHERE EACH STEP LIVES IN THE CODE
+
+  The connection and what is read from it     qmonitor/public_tls_pilot.py
+                                              (command, decode_session, capture)
+  Classical, hybrid or indeterminate          qmonitor/native_observation.py (parse_summary)
+  Latest result of each site, 30-day window   qmonitor/public_pilot_science.py (_select)
+  Indicators, shared infrastructure,
+  what is withheld                            public-edition/generate.py (compute, aggregate)
+  The four commands of this guide             reproduce/reproduce.py
+  Tests of all of the above                   tests/  (run: .venv/bin/python -m unittest discover -s tests)

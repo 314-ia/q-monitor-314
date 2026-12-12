@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Q-MONITOR-314: Global Post-Quantum Cryptography Observatory"
+message: "To cite this software or its published figures, use this metadata. / Para citar este software o sus cifras publicadas, usar estos datos."
+type: software
+authors:
+  - name: "I-314 S.A. Research Division"
+repository-code: "https://github.com/314-ia/q-monitor-314"
+url: "https://qmonitor.i-314.com"
+abstract: >-
+  Measurement engine and reproduction kit of the Q-MONITOR-314 observatory. It opens one TLS 1.3 session to the
+  public website of each institution of a catalog, records which key exchange group and handshake signature the
+  server negotiates when a hybrid post-quantum group is offered, and publishes aggregates by country and industry.
+  Motor de medición y material de reproducción del observatorio Q-MONITOR-314. Abre una sesión TLS 1.3 al sitio
+  web público de cada institución de un catálogo, registra qué grupo de intercambio de claves y qué firma negocia
+  el servidor cuando se le ofrece un grupo híbrido post-cuántico, y publica agregados por país e industria.
+license: MIT
+date-released: "2026-12-12"
+keywords:
+  - "post-quantum cryptography"
+  - "criptografía post-cuántica"
+  - "ML-KEM"
+  - "TLS 1.3"
+  - "X25519MLKEM768"
+  - "internet measurement"
+  - "NIST FIPS 203"

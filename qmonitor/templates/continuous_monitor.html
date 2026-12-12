@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% block content %}
+<section class="hero"><div><div class="eyebrow">RESEARCH OPERATIONS / OFFLINE</div><h1>Continuous <span>monitoring.</span></h1><p>Ciclos privados, hasta 20 trabajos por hora. Sin nuevas conexiones de red, aprobaciones ni publicaciones automáticas.</p></div></section>
+{% if error %}<div class="flash error">{{ error }}</div>{% else %}
+<div class="kpis"><article><small>CICLOS COMPLETADOS</small><strong>{{ info.runs.get('COMPLETED',0) }}</strong></article><article><small>TRABAJOS EN COLA</small><strong>{{ info.queue.get('QUEUED',0) }}</strong></article><article><small>CICLOS INTERRUMPIDOS</small><strong>{{ info.runs.get('INTERRUPTED',0) }}</strong></article><article><small>TRABAJOS INTERRUMPIDOS</small><strong>{{ info.queue.get('INTERRUPTED',0) }}</strong></article></div>
+<article class="panel"><h2>Recent offline cycles</h2><table><thead><tr><th>ID</th><th>Inicio UTC</th><th>Estado</th><th>Procesados</th></tr></thead><tbody>{% for r in info.recent %}<tr><td>{{ r.id }}</td><td>{{ r.started_at }}</td><td>{{ r.state }}</td><td>{{ r.processed }}</td></tr>{% else %}<tr><td colspan="4">Sin ciclos registrados</td></tr>{% endfor %}</tbody></table><p>Un trabajo interrumpido requiere revisión manual; puede haber dejado evidencia pendiente. No se repite automáticamente.</p></article>
+<article class="panel"><h2>Separate native pilot</h2><p>Planes registrados: {{ info.native_periodic.plans }} · Intentos registrados: {{ info.native_periodic.attempts }}. Este módulo no ejecuta el piloto TLS ni verifica el estado de timers del sistema.</p></article>
+{% endif %}<article class="panel"><h2>Operator commands</h2><pre class="mono">.venv/bin/python -m qmonitor.continuous_monitor status
+bash scripts/continuous_tick.sh</pre><p>Consultar docs/CONTINUOUS_MONITOR.md. Activación del timer exclusivamente voluntaria.</p></article>
+{% endblock %}

@@ -1,0 +1,22 @@
+# v0.9.12 — Sustainable Acquisition Policy
+
+Native first-pass research only. No CT requests, new dependencies, publication, timer, retries or automatic renewal. The original five-domain quota remains active by default, including for direct pilot calls. A separate, explicitly reviewed frequency policy may set a global ceiling between 5 and 20 reserved domains per rolling 24 hours for its exact native campaign. The engineering ceiling is not a legal or provider limit. The recommended planning figure for 533 Fintech domains and a 30-day window is 18 per day, assuming no failures or exclusions; first-pass observations alone do not maintain coverage over time. Cross-country associations, failed attempts and previously reserved hosts remain excluded from automatic first-pass selection. Actual acquisition frequency must be independently justified and permissible before registration.
+
+Existing native policies remain unchanged. The new frequency policy is bound to an existing native policy hash, its exact scope and catalogue, and the original TLS profile. No expansion of scope. Only an explicit new reviewed proposal can register a frequency policy; review reference and basis must differ from the prior native review. A policy expires no later than its native policy. The proposal expires within 24 hours. It is not authorization. A new frequency is never activated automatically by installation, proposal or registration; pass the frequency policy hash explicitly to a native run. The original pilot checks the shared rolling reservation count under the same lock and validates the frequency policy before reserving and before every session. Prior reservations count; no resets or extra quotas. Batches remain at most five, sequential; three seconds between domains within a batch; no HTTP, alternate ports, fallback, retries or protocol probing. Private signed observations bind the frequency policy hash in the review record. Existing evidence verification remains compatible.
+
+## Offline status and proposal
+
+```
+.venv/bin/python -m qmonitor.sustainable_policy status --sector FINTECH
+.venv/bin/python -m qmonitor.sustainable_policy proposal --native-policy <existing native policy hash> --daily-cap 18 --out <new private JSON file>
+```
+
+Inspect the proposal and underlying native scope. Review the revised rate, method, applicable access conditions, exclusions, and stopping criteria. Record the actual findings and separate review reference; do not invent permission or reuse the previous five-domain review. Only after this review, `policy-register --proposal <file> --expect-proposal-sha256 <reported digest> --reviewer <actual reviewer> --reference <real separate review reference> --basis <actual findings> --confirm-reviewed-frequency`. The resulting `frequency_policy_sha256` is not an authorization by itself. `status --sector FINTECH --native-policy <native hash> --frequency-policy <frequency hash>` reports the selected cap and remaining reservations. If all conditions are met, a native batch may be executed with the existing `run-next` interface and explicit `--frequency-policy <frequency hash>` (the `--policy` argument remains the native policy hash). Without the extra argument the cap remains five. Do not run concurrent batches; stop when access conditions require it. A stopped native campaign, pilot STOP, changed catalogue, expired policy, malformed history or revoked policy must not be circumvented.
+
+Stop markers: `instance/public-tls-pilot/STOP`, `instance/native-campaign/STOP` and `instance/sustainable-policy/STOP` (the last blocks only use of the revised frequency). An in-flight session may complete. Revocation marker `instance/sustainable-policy/revoked/<frequency hash>` prevents further use. Do not delete reservations or stop markers to evade policy. No unattended execution, renewal or automatic retries added. Signed observations are endpoint evidence, not institutional deployment or population estimates.
+
+## v0.9.13
+El modo global FINTECH explícitamente revisado tiene un límite independiente de ingeniería de hasta 533, conserva el cupo compartido y no altera el límite de las políticas anteriores. Ver `docs/FINTECH_GLOBAL.md`.
+
+## v0.9.13.1
+El techo de ingeniería de FINTECH global se calcula del catálogo FINTECH habilitado en lugar de la constante 533. La frecuencia aprobada de una política existente permanece exactamente igual; cambios de catálogo invalidan las políticas por hash. No se elimina la frecuencia diaria revisada ni el límite experimental de las políticas no globales.

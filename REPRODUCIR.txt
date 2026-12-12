@@ -1,0 +1,194 @@
+Q-MONITOR-314 · CÓMO REPRODUCIR LAS CIFRAS DEL TABLERO
+Tablero: https://qmonitor.i-314.com          English version: REPRODUCE.txt
+================================================================================
+
+QUÉ VAS A HACER
+
+  1. Tomar la lista de sitios web que mide el observatorio. Está en este repositorio.
+  2. Abrir una conexión TLS 1.3 a cada sitio, con el mismo colector del observatorio.
+  3. Calcular los indicadores con el mismo código que arma el tablero.
+  4. Comparar tus números con los publicados.
+
+  Tiempo: 10 minutos de preparación. Medir los 3.900 sitios lleva unas 6 horas,
+  porque va de a un sitio por vez, con 3 segundos entre uno y otro. Un país o una
+  industria llevan minutos: conviene empezar por ahí.
+
+  No hace falta ninguna cuenta, ninguna clave ni permiso nuestro.
+
+
+0. QUÉ NECESITÁS
+
+  - Linux. Probado en Debian 13.
+  - Python 3.11 o posterior.
+  - OpenSSL 3.5 o posterior. Las versiones anteriores no pueden ofrecer el grupo
+    post-cuántico, y el programa se niega a correr con ellas. Para ver la tuya:
+        openssl version
+  - El almacén de certificados del sistema, /etc/ssl/certs/ca-certificates.crt
+    (en Debian y Ubuntu, el paquete «ca-certificates»).
+  - Una conexión a Internet común.
+
+
+1. BAJAR EL CÓDIGO
+
+      git clone https://github.com/314-ia/q-monitor-314.git
+      cd q-monitor-314
+      python3 -m venv .venv
+      .venv/bin/pip install -r requirements.txt
+
+
+2. COMPROBAR QUE ESTÁ TODO
+
+      .venv/bin/python reproduce/reproduce.py check
+
+  Tienen que aparecer cuatro líneas como estas (el programa escribe en inglés):
+
+      OpenSSL client : OpenSSL 3.5.x ...
+      CA store       : 223212 bytes
+      Target list    : .../reproduce/targets.csv · 3900 websites · 26 countries · 7 industries
+      Ready. Next: python3 reproduce/reproduce.py measure
+
+  Si en cambio aparece «Stopped: ...», el mensaje dice qué falta.
+
+
+3. MEDIR
+
+  Primero una parte (recomendado). Elegí una:
+
+      .venv/bin/python reproduce/reproduce.py measure --country AR
+      .venv/bin/python reproduce/reproduce.py measure --industry BANKING
+      .venv/bin/python reproduce/reproduce.py measure --limit 100
+
+  Todo:
+
+      .venv/bin/python reproduce/reproduce.py measure
+
+  Los países van con su código ISO (AR, BR, DE, US...). Las industrias son FINTECH,
+  BANKING, HEALTH, OIL_GAS, GOV, ENERGY y TELECOM.
+
+  Con cada sitio el programa hace exactamente esto, y nada más:
+      - resuelve el nombre del sitio;
+      - abre UNA sesión TLS 1.3 en el puerto 443, ofreciendo los grupos por defecto de
+        OpenSSL 3.5, que incluyen el grupo híbrido post-cuántico X25519MLKEM768;
+      - verifica el certificado contra tu almacén de certificados;
+      - anota qué grupo de intercambio de claves y qué firma eligió el servidor;
+      - cierra la conexión y espera 3 segundos.
+  No envía ninguna solicitud web, no inicia sesión en ningún lado y nunca prueba un
+  sitio dos veces.
+
+  Aparece una línea por sitio: su posición, su nombre y lo que se negoció (por ejemplo
+  X25519MLKEM768 o X25519) o por qué no hubo resultado.
+
+  Se puede cortar con Ctrl+C y volver a correr el mismo comando más tarde. Sigue donde
+  quedó y saltea los sitios ya medidos.
+
+  Los resultados quedan en tu máquina, en reproduce/work/observations.jsonl.
+
+
+4. CALCULAR LOS INDICADORES
+
+      .venv/bin/python reproduce/reproduce.py aggregate
+
+  Escribe reproduce/work/qmonitor-tls-aggregates.json y .csv. Tienen el mismo formato
+  que los dos archivos que el tablero ofrece en «Datos abiertos».
+
+
+5. COMPARAR CON LAS CIFRAS PUBLICADAS
+
+      .venv/bin/python reproduce/reproduce.py compare
+
+  Imprime una fila para el mundo y una por cada región, industria y país: el porcentaje
+  publicado, el tuyo y la diferencia, para tres indicadores.
+
+  La comparación usa la copia de los archivos publicados que vino con este repositorio
+  (reproduce/published/, corte del 12 de diciembre de 2026). Para comparar con lo que
+  el tablero muestra hoy, bajá primero el archivo actual:
+
+      curl -o reproduce/published/qmonitor-tls-aggregates.json https://qmonitor.i-314.com/qmonitor-tls-aggregates.json
+
+
+6. CÓMO LEER LAS DIFERENCIAS
+
+  Esperá números cercanos, no idénticos. Las razones, de la más grande a la más chica:
+
+  a) Mediste solo una parte.
+     Compará solo las filas que mediste: un país, o una industria. Un indicador
+     necesita la lista entera aun así: la separación entre «dirección no compartida» e
+     «infraestructura compartida». Cuenta cuántos sitios de la lista responden desde el
+     mismo bloque de direcciones, así que solo es comparable después de medir todo.
+
+  b) 29 sitios no están en la lista de objetivos.
+     26 instituciones quedan afuera porque todos los sitios medidos de su segmento
+     (Brasil × Fintech y Canadá × Fintech) tienen el mismo resultado: nombrarlas sería
+     publicar el resultado de cada una. Otros 3 están en la lista de exclusión del
+     observatorio.
+     Comprobamos qué cambia solo por esto, corriendo este programa sobre los registros
+     del propio observatorio para los 3.900 sitios de la lista: todos los países, todas
+     las industrias y todas las regiones dan exactamente lo publicado, salvo los que
+     incluyen a esos sitios. Ahí, con mediciones idénticas:
+         Mundo            PQC en cualquier dirección  63,0%  (publicado 63,4%)
+         Fintech                                      83,6%  (publicado 84,5%)
+         América Latina                               65,4%  (publicado 65,9%)
+         América del Norte                            76,3%  (publicado 78,6%)
+         Brasil                                       75,9%  (publicado 80,6%)
+         Canadá                                       68,5%  (publicado 74,6%)
+
+  c) La fecha.
+     Los sitios cambian. Las cifras publicadas usan la última medición de cada sitio
+     dentro de los últimos 30 días; las tuyas son de hoy.
+
+  d) El lugar desde donde medís.
+     Algunos sitios responden distinto, o no responden, según el país o la red del
+     cliente. El observatorio mide desde un solo punto.
+
+  e) Fallas del momento.
+     Un sitio que no responde en 15 segundos, o cuyo nombre no resuelve en ese momento,
+     cuenta como «sin resultado», para vos y para nosotros. No hay reintentos.
+
+  Un archivo más interviene en la separación entre no compartida y compartida:
+  public-edition/edge_networks.json contiene los rangos de direcciones que publica un
+  operador de red de borde, consultados el 10 de diciembre de 2026. Una dirección
+  dentro de ellos cuenta como infraestructura compartida aunque ningún otro sitio de
+  la lista responda desde ahí. Sin ese archivo, la proporción no compartida da unos
+  9 puntos más.
+
+  Si después de medir la lista entera tus cifras globales quedan lejos de las
+  publicadas, queremos saberlo: contact@i-314.com.
+
+
+7. QUÉ SON LOS TRES INDICADORES
+
+  Todos los porcentajes son sobre los sitios web con medición concluyente, no sobre
+  organizaciones.
+
+  PQC, cualquier dirección      El servidor eligió un grupo de intercambio de claves que
+                                incluye ML-KEM (NIST FIPS 203), como X25519MLKEM768.
+  PQC, dirección no compartida  Lo mismo, y la dirección que respondió no se comparte
+                                con otras instituciones de la lista. Puede ser un
+                                despliegue propio de la institución, o un proveedor que
+                                la lista no deja ver.
+  Solo clásico                  El servidor eligió X25519, P-256 u otro grupo clásico.
+
+  La diferencia entre el primero y el segundo es el PQC en infraestructura compartida:
+  por lo general lo activó un proveedor para todos sus clientes a la vez.
+  Las definiciones completas y las fórmulas están en la sección Metodología del tablero.
+
+
+8. POR FAVOR, MEDÍ CON RESPONSABILIDAD
+
+  - Mantené la pausa de 3 segundos y la pasada única. No corras varias copias a la vez.
+  - La lista de objetivos es para reproducir estas cifras. No contiene el resultado de
+    ningún sitio, y nada en este repositorio lo contiene.
+  - Si operás uno de los sitios y querés que quede afuera, o que se revise un resultado,
+    escribí a contact@i-314.com desde una dirección de la institución.
+
+
+9. DÓNDE ESTÁ CADA PASO EN EL CÓDIGO
+
+  La conexión y lo que se lee de ella           qmonitor/public_tls_pilot.py
+                                                (command, decode_session, capture)
+  Clásico, híbrido o indeterminado              qmonitor/native_observation.py (parse_summary)
+  Último resultado de cada sitio, ventana 30 d  qmonitor/public_pilot_science.py (_select)
+  Indicadores, infraestructura compartida,
+  qué se retiene                                public-edition/generate.py (compute, aggregate)
+  Los cuatro comandos de esta guía              reproduce/reproduce.py
+  Pruebas de todo lo anterior                   tests/  (correr: .venv/bin/python -m unittest discover -s tests)
