@@ -8,7 +8,7 @@
 [![TLS 1.3](https://img.shields.io/badge/TLS-1.3-0F62FE.svg)](https://www.rfc-editor.org/rfc/rfc8446)
 [![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-529a63.svg)](https://csrc.nist.gov/pubs/fips/203/final)
 [![pruebas](https://img.shields.io/badge/pruebas-570%20correctas-brightgreen.svg)](#correr-las-pruebas)
-[![reproducible](https://img.shields.io/badge/cifras-reproducibles-338ced.svg)](REPRODUCIR.txt)
+[![reproducible](https://img.shields.io/badge/cifras-reproducibles-5c8ec9.svg)](REPRODUCIR.txt)
 
 **[Tablero en vivo](https://qmonitor.i-314.com/?lang=es)** · **[Reproducir las cifras](REPRODUCIR.txt)** · **[Datos abiertos](reproduce/published/)** · **[Lista de objetivos](reproduce/targets.csv)**
 
