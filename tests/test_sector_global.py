@@ -27,18 +27,20 @@ class SectorGlobalTests(unittest.TestCase):
         f=sp.register(self.root,self.cat,prop,a.sha(a.canonical(prop)),'operator','rate-'+sector,'rate reviewed '+sector,True,self.t)['frequency_policy_sha256']
         return h,f,p,cap
     def test_sector_limits_and_associations(self):
-        h,f,policy,cap=self.register('BANKING'); self.assertEqual(cap,12)
-        self.assertEqual(sp.global_catalogue_ceiling(self.cat,'HEALTH'),18)
+        # One shared ceiling for every sector: the whole global catalogue (since 2026-12-12).
+        whole=sp.global_catalogue_ceiling(self.cat,'FINTECH')
+        h,f,policy,cap=self.register('BANKING'); self.assertEqual(cap,whole)
+        self.assertEqual(sp.global_catalogue_ceiling(self.cat,'HEALTH'),whole)
         self.assertEqual(len(policy['scope']['items']),6)
         self.assertEqual(next(i for i in policy['scope']['items'] if i['country']=='MULTI')['countries'],['AR','ES'])
-        with self.assertRaises(ValueError): sp.proposal(self.root,self.cat,h,13,self.t)
-        self.assertEqual(sp.authorize(self.root,self.cat,f,h,self.t),12)
+        with self.assertRaises(ValueError): sp.proposal(self.root,self.cat,h,whole+1,self.t)
+        self.assertEqual(sp.authorize(self.root,self.cat,f,h,self.t),whole)
     def test_shared_quota_and_stop(self):
         h,f,policy,cap=self.register('BANKING')
-        st=state(recent=['fintech0.example.com']*11)
+        st=state(recent=['fintech0.example.com']*(cap-1))
         plan,_=n.choose(self.cat,st,policy,5,self.t,cap)
         self.assertEqual(len(plan['items']),1)
-        self.assertEqual(sp.authorize(self.root,self.cat,f,h,self.t,plan),12)
+        self.assertEqual(sp.authorize(self.root,self.cat,f,h,self.t,plan),cap)
         a.write_atomic(a.private_dir(n.global_root(self.root,'FINTECH'))/'STOP',b'{}')
         with self.assertRaises(ValueError): sp.authorize(self.root,self.cat,f,h,self.t,plan)
         self.assertTrue(g.campaign_progress(self.root,self.cat,st,policy)['stopped'])
@@ -58,5 +60,5 @@ class SectorGlobalTests(unittest.TestCase):
                 self.assertEqual(result['state'],'REVIEWED_FIRST_PASS_COMPLETE'); self.assertEqual(result['sector'],sector)
                 self.assertEqual(result['final']['verified_certificate_domains'],6)
                 self.assertIn(sector.lower()+'-global',result['report'])
-                self.assertEqual(len(st['recent']),cap)
+                self.assertEqual(len(st['recent']),{'BANKING':12,'HEALTH':18}[sector]); self.assertLessEqual(len(st['recent']),cap)
         self.assertEqual(len(set(contacts)),12)

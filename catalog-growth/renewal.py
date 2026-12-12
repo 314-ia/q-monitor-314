@@ -12,10 +12,10 @@ TARGET_AGE días; nunca más de lo que deja el cupo, que las altas usan primero.
 que esta noche NO se renuevan; scripts/catalogue_increment.sh la pasa al alcance como exclusiones de esa campaña (no
 son exclusiones de política: la noche siguiente vuelven a ser candidatos).
 
-El cupo del motor: una campaña puede reservar hasta el tope de su industria (los sitios del catálogo de esa industria
-y de las anteriores en el orden de despliegue) menos todo lo reservado en las últimas 24 horas, de cualquier
-industria. La primera industria tiene el tope más bajo y arranca cuando lo de anoche todavía cuenta: por eso el total
-de una noche (altas y renovaciones) no pasa de ese tope menos ROOM, el lugar para la primera campaña de mañana.
+El cupo del motor: una campaña puede reservar hasta el tope de 24 horas menos todo lo reservado en las últimas 24 horas,
+de cualquier industria. Desde el 12 de diciembre de 2026 el tope es el catálogo global entero, igual para todas las
+industrias (antes era acumulado en el orden de despliegue y la primera industria limitaba la noche). El total de una
+noche no pasa de ese tope menos ROOM, el lugar para las altas de mañana, ni de NIGHT_MAX renovaciones.
 
     python catalog-growth/renewal.py plan --out DIR      elige; escribe DIR/<INDUSTRIA>.txt (los que esperan) y DIR/plan.json
     python catalog-growth/renewal.py plan                solo informa
@@ -34,6 +34,7 @@ ALERT_AGE = 25    # días: desde aquí un sitio que no entra esta noche está po
 HORIZON = 8       # horas: los sitios que cumplen MIN_AGE días mientras corren las campañas de esta noche también esperan
 MARGIN = 20       # reservas que se dejan sin usar en cada tope (controles del motor y lo que aquí no se modela)
 ROOM = 150        # lugar que se deja en el tope de la primera industria para su campaña de mañana
+NIGHT_MAX = 2000  # renovaciones como mucho por noche: unas 3,5 horas a unos 6 segundos por sitio
 
 
 def nights(age):
@@ -62,7 +63,7 @@ def select(ready, at, caps, first, recent):
     want = need([(at - last).total_seconds() / 86400 for last, _, _ in queue])
     used = {s: first.get(s, 0) for s in order}
     chosen = {s: [] for s in order}
-    night = caps[order[0]] - ROOM if order else 0
+    night = min(caps[order[0]] - ROOM, NIGHT_MAX) if order else 0
 
     def fits(sector):
         reserved = recent

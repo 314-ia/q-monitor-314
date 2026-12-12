@@ -14,11 +14,15 @@ RULE_V5='INDEPENDENT_ENDPOINT_V5'
 # Engineering ceiling, NOT an authorization or an asserted provider limit.
 MAX_DAILY = 20
 def global_catalogue_ceiling(cat, sector='FINTECH'):
-    # Shared rolling quota: cumulative catalogue ceiling in the reviewed rollout order.
+    # Shared rolling quota of sessions in 24 hours: the number of domains of the whole global catalogue, the same for
+    # every sector. Each domain is contacted at most once in 24 hours, so a higher figure would allow nothing more; the
+    # pace comes from the renewal plan and the pause between sessions, not from this ceiling.
+    # Until 2026-12-12 the ceiling was cumulative in the rollout order (FINTECH alone, then FINTECH+BANKING...): the first
+    # sector of every night could not use more sessions than it had domains, which left no room to renew measurements.
+    # Raised in place at the operator's request.
     # A ceiling is not approval; each sector still requires a separate reviewed policy.
     if sector not in native.GLOBAL_SECTORS: raise ValueError('Sector global no habilitado')
-    allowed=native.GLOBAL_SECTORS[:native.GLOBAL_SECTORS.index(sector)+1]
-    return len({r['domain'] for r in cat['enabled'] if r['sector'] in allowed})
+    return len({r['domain'] for r in cat['enabled'] if r['sector'] in native.GLOBAL_SECTORS})
 
 
 def load_native(instance, cat, digest, at):

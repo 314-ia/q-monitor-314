@@ -33,7 +33,8 @@ class FintechGlobalTests(unittest.TestCase):
         self.assertNotIn('h0.example.com',{i['hostname'] for i in s['items']});self.assertEqual(len(s['items']),23)
     def test_new_frequency_scoped_ceiling(self):
         h,_=self.native();f=self.frequency(h);self.assertEqual(sp.authorize(self.root,self.cat,f,h,self.t),25)
-        with self.assertRaises(ValueError):sp.proposal(self.root,self.cat,h,26,self.t)
+        # The ceiling is the whole global catalogue (since 2026-12-12), not the fintech domains alone.
+        with self.assertRaises(ValueError):sp.proposal(self.root,self.cat,h,sp.global_catalogue_ceiling(self.cat)+1,self.t)
     def test_multinational_plan_bound_and_requires_frequency(self):
         h,policy=self.native();f=self.frequency(h)
         st=state(reserved={i['hostname'] for i in policy['scope']['items'] if i['country']!='MULTI'})

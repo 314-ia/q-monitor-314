@@ -36,13 +36,14 @@ class AcquisitionDiagnosticsTests(unittest.TestCase):
 
     def test_dynamic_ceiling_not_fixed_533(self):
         cat={'enabled':[{'sector':'FINTECH','domain':f'h{i}.example.com'} for i in range(600)]+[{'sector':'FINTECH','domain':'h1.example.com'},{'sector':'BANKING','domain':'b.example.com'}]}
-        self.assertEqual(sp.global_catalogue_ceiling(cat),600)
+        # Since 2026-12-12 the ceiling is the whole global catalogue (600 fintech domains, one repeated, and one bank).
+        self.assertEqual(sp.global_catalogue_ceiling(cat),601)
         at=datetime.now(timezone.utc)
         native={'scope':{'global_first_pass':True,'sector':'FINTECH'},'scope_sha256':'a'*64,'expires_at':(at+timedelta(days=30)).isoformat()}
         cat['source_sha256']='b'*64
         with patch.object(sp,'load_native',return_value=native):
-            self.assertEqual(sp.proposal(Path('/unused'),cat,'c'*64,600,at)['max_domains_24h'],600)
-            with self.assertRaises(ValueError):sp.proposal(Path('/unused'),cat,'c'*64,601,at)
+            self.assertEqual(sp.proposal(Path('/unused'),cat,'c'*64,601,at)['max_domains_24h'],601)
+            with self.assertRaises(ValueError):sp.proposal(Path('/unused'),cat,'c'*64,602,at)
 
     def test_campaign_stop_display_and_legacy_diagnostics(self):
         cat=catalog();policy={'scope':{'sector':'FINTECH','items':[{'hostname':'h0.example.com'}]}}

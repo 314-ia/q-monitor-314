@@ -25,8 +25,9 @@ class FinalRolloutTests(unittest.TestCase):
     def test_all_sectors_and_preserved_ceilings(self):
         self.assertEqual(n.GLOBAL_SECTORS,p.GLOBAL_CAMPAIGN_SECTORS)
         self.assertEqual(n.GLOBAL_SECTORS[:7],('FINTECH','BANKING','HEALTH','OIL_GAS','GOV','ENERGY','TELECOM'))
-        for s,expected in zip(n.GLOBAL_SECTORS,(6,12,18,24,30,36,42,48),strict=True):
-            self.assertEqual(sp.global_catalogue_ceiling(self.cat,s),expected)
+        # Since 2026-12-12 every sector shares one ceiling: the whole global catalogue.
+        for s in n.GLOBAL_SECTORS:
+            self.assertEqual(sp.global_catalogue_ceiling(self.cat,s),len({d for d,rows in self.cat['groups'].items() if any(r['sector'] in n.GLOBAL_SECTORS and r['enabled']==1 for r in rows)}))
     def test_multinational_review_both_sectors(self):
         for sector in ('ENERGY','TELECOM'):
             scope=n.make_scope(self.cat,state(),sector,at=self.t,global_first_pass=True)
@@ -65,5 +66,5 @@ class FinalRolloutTests(unittest.TestCase):
                 self.assertEqual(r['state'],'REVIEWED_FIRST_PASS_COMPLETE');self.assertEqual(r['sector'],sector)
                 self.assertEqual(r['final']['states'].get('PENDING_APPROVED',0),0)
                 self.assertEqual(r['final']['verified_certificate_domains']+r['final']['not_analyzed_domains'],6)
-                self.assertEqual(len(st['recent']),cap)
+                self.assertEqual(len(st['recent']),{'ENERGY':36,'TELECOM':42}[sector]); self.assertLessEqual(len(st['recent']),cap)
         self.assertEqual(len(set(contacts)),12);self.assertEqual(len(contacts),12)

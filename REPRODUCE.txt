@@ -147,8 +147,12 @@ WHAT YOU WILL DO
      network of the client. The observatory measures from a single point.
 
   e) Failures of the moment.
-     A site that does not answer in 15 seconds, or whose name does not resolve at that
-     moment, counts as "no result", for you and for us. There are no retries.
+     A site that does not answer in 15 seconds counts as "no result", for you and for
+     us. There are no retries. When the name of a site does not resolve, the single
+     session goes to "www." followed by that name; if that does not resolve either, the
+     site counts as "no result". A site that rejects TLS 1.3 is a result: no
+     post-quantum standard can be negotiated without TLS 1.3, so it counts as without
+     PQC (level 0 of the adoption ladder).
 
   One more file takes part in the split between non-shared and shared:
   public-edition/edge_networks.json holds the address ranges that one edge-network

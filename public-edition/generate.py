@@ -305,7 +305,7 @@ def published_industries(cat,selected,minimum=SECTOR_MIN,added=ADDED_SECTORS):
     incoming=sorted(s for s,ds in sites.items() if sum(map(conclusive,ds))<minimum)
     return {**cat,'enabled':[a for a in cat['enabled'] if a['sector'] not in incoming]},incoming
 
-def aggregate(cat,selected,params,certs,cut,country_names,allowed, *, excluded=(), provenance=None, reasons=None, networks=None, edge_meta=None, sharing=None, incoming=(), incoming_sectors=()):
+def aggregate(cat,selected,params,certs,cut,country_names,allowed, *, excluded=(), provenance=None, reasons=None, refused=(), networks=None, edge_meta=None, sharing=None, incoming=(), incoming_sectors=()):
     # No raw string from a record is exported. Only code allowlists and integer counts.
     assoc=cat['enabled']; countries=sorted({a['country'] for a in assoc}); sectors=[s for s in SECTORS if any(a['sector']==s for a in assoc)]; regions=[r for r in REGIONS if any(a['region']==r for a in assoc)]
     if any(c not in country_names for c in countries) or any(a['sector'] not in SECTORS or a['region'] not in REGIONS for a in assoc): raise ValueError('Segmento fuera del catálogo permitido')
@@ -367,9 +367,11 @@ def aggregate(cat,selected,params,certs,cut,country_names,allowed, *, excluded=(
                 c,s=min(visible,key=lambda k:(matrix[k[0]][k[1]]['valid'],k))
                 matrix[c][s]=None;changed=True
     suppressed=sum(v is None for row in matrix.values() for v in row.values())
-    algs={k:distribution([params.get(d,(None,None,None))[i] for d in valid],allowed[k]) for i,k in enumerate(('group','signature','cipher'))}
+    # Algorithms come from the sessions that negotiated: a site that rejected TLS 1.3 negotiated none.
+    negotiated=valid-set(refused)
+    algs={k:distribution([params.get(d,(None,None,None))[i] for d in negotiated],allowed[k]) for i,k in enumerate(('group','signature','cipher'))}
     for i,k in enumerate(('certificate_key','certificate_signature')):
-        algs[k]=distribution([certs.get(d,(None,None))[i] for d in valid],allowed[k])
+        algs[k]=distribution([certs.get(d,(None,None))[i] for d in negotiated],allowed[k])
     excluded_count=len(all_hosts & set(excluded))
     recent=len(all_hosts & selected.keys())
     if all_hosts & set(excluded) & selected.keys(): raise ValueError('Exclusiones presentes en selección')
@@ -405,13 +407,16 @@ def aggregate(cat,selected,params,certs,cut,country_names,allowed, *, excluded=(
     # Adoption ladder. Every conclusive domain stands on exactly one level, so levels 1 to 4 add up to the base:
     # 1 classical key exchange and authentication; 2 hybrid on shared infrastructure; 3 hybrid on a non-shared
     # address; 4 ML-DSA authentication. Levels 1 to 4 of a segment come from its own cell. Level 0 (TLS 1.3
-    # rejected) lies outside the base, is global only and exists only while its class is visible among the reasons.
+    # rejected, no PQC possible) is inside the base since 2026-12-12 and split from level 1 for the global total only;
+    # in a segment those sites stay in level 1. Levels 0 to 4 add up to the base.
     ladder=None
     if overall:
         au={d for d in valid if selected[d][1]==AUTH}; hy={d for d in valid if selected[d][0]==HYBRID}-au
         on_shared=None if shared is None else len(hy&shared)
-        ladder={'base':len(valid),'auth':len(au),'hybrid_shared':on_shared,'hybrid_other':len(hy)-(on_shared or 0),'classic':len(valid)-len(au)-len(hy),'no_tls13':(science['indeterminate_reasons'] or {}).get('TLS13_REJECTED')}
-        if (ladder['base'],ladder['auth'],ladder['classic'],len(hy),on_shared)!=(overall['valid'],overall['auth'],overall['classic'],overall['hybrid']-overall['both'],overall['hybrid_shared']): raise ValueError('Escalera inconsistente con el total')
+        zero=len(valid&set(refused))
+        if zero and zero<MIN_GROUP: zero=0   # a level 0 below the group minimum stays inside level 1
+        ladder={'base':len(valid),'auth':len(au),'hybrid_shared':on_shared,'hybrid_other':len(hy)-(on_shared or 0),'classic':len(valid)-len(au)-len(hy)-zero,'no_tls13':zero or None}
+        if (ladder['base'],ladder['auth'],ladder['classic']+zero,len(hy),on_shared)!=(overall['valid'],overall['auth'],overall['classic'],overall['hybrid']-overall['both'],overall['hybrid_shared']): raise ValueError('Escalera inconsistente con el total')
     return {'science':science,'schema':SCHEMA,'edition':EDITION,'low_coverage_pct':LOW_COVERAGE_PCT,'edge':edge,'infra':infra,'shared_minimum':SHARED_MIN,'ladder':ladder,'cut_utc':cut.isoformat(),'window_days':30,'minimum':MIN,'country_minimum':COUNTRY_MIN,'incoming':{c:country_names[c] for c in incoming},'sector_minimum':SECTOR_MIN,'incoming_sectors':[s for s in SECTORS if s in incoming_sectors],'scope':{'institutions':len(assoc),'domains':len(all_hosts),'countries':len(countries),'sectors':len(sectors),'regions':len(regions)},'overall':overall,'countries':{c:country_names[c] for c in countries},'country_regions':{c:next(a['region'] for a in assoc if a['country']==c) for c in countries},'country':by_country,'sector':by_sector,'region':by_region,'matrix':matrix,'algorithms':algs}
 
 def compute(cat,rows,cut,*,excluded=(),rejected=0,networks_file=None):
@@ -442,6 +447,11 @@ def compute(cat,rows,cut,*,excluded=(),rejected=0,networks_file=None):
         if r and r['state']=='CLASSIFIED':
             i=r['inspection'];certs[d]=((i.get('subject_public_key') or {}).get('algorithm'),(i.get('issuer_signature_algorithm') or {}).get('algorithm'))
     allowed={'group':ai.GROUPS|set(ai.GROUP_ALIASES.values()),'signature':ai.CLASSICAL_SIG|set(ai.SIG_ALIASES.values()),'cipher':ai.CIPHERS,'certificate_key':set(ci.SUBJECT.values()),'certificate_signature':set(ci.SIGNATURE.values())}
+    # A server that rejects TLS 1.3 cannot negotiate ML-KEM or ML-DSA, which exist only in TLS 1.3: its site has no PQC
+    # in the public session, which is a conclusive result. Since 2026-12-12 those sites count in the base as classical
+    # (level 0 of the ladder, inside n); before, they stayed outside the base among the non-conclusive ones.
+    refused={d for d,(_,r) in newest.items() if r is not None and not (selected[d][0] in (CLASSIC,HYBRID) and selected[d][1] in (CLASSIC,AUTH)) and reason(r)=='TLS13_REJECTED'}
+    selected={**selected,**{d:(CLASSIC,CLASSIC) for d in refused}}
     unique_certificates=len({r['certificate_sha256'] for d,(_,r) in newest.items() if r and r['state']=='CLASSIFIED' and selected[d][0] in (CLASSIC,HYBRID) and selected[d][1] in (CLASSIC,AUTH) and r.get('certificate_sha256')})
     indeterminate=[r for d,(_,r) in newest.items() if selected[d][0] not in (CLASSIC,HYBRID) or selected[d][1] not in (CLASSIC,AUTH)]
     dns=sum(r is not None and r['state']=='DNS_INDETERMINATE' for r in indeterminate);tls=sum(r is not None and r['state']=='TLS_INDETERMINATE' for r in indeterminate)
@@ -451,8 +461,8 @@ def compute(cat,rows,cut,*,excluded=(),rejected=0,networks_file=None):
     # The observed address is used only for two tests, membership in published ranges and how many catalogue
     # domains were last observed in its block; it is not exported.
     sharing=block_sizes({d:r.get('selected_address') for d,(_,r) in newest.items() if r})
-    networks={d:network_of(r.get('selected_address'),edge_meta) for d,(_,r) in newest.items() if r and r['state']=='CLASSIFIED' and conclusive(d)} if edge_meta else None
-    result=aggregate(cat,selected,params,certs,cut,names,allowed,incoming=incoming,incoming_sectors=incoming_sectors,excluded=excluded,reasons=reasons,networks=networks,edge_meta=edge_meta,sharing=sharing,provenance={'verified_records':len(rows),'eligible_records':quality['eligible_records'],'rejected_records_or_batches':rejected,'conflicting_latest_domains':quality['conflicting_latest_domains'],'unique_certificates':unique_certificates,'dns_indeterminate':dns,'tls_indeterminate':tls,'other_indeterminate':len(indeterminate)-dns-tls})
+    networks={d:network_of(r.get('selected_address'),edge_meta) for d,(_,r) in newest.items() if r and (r['state']=='CLASSIFIED' or d in refused) and conclusive(d)} if edge_meta else None
+    result=aggregate(cat,selected,params,certs,cut,names,allowed,incoming=incoming,incoming_sectors=incoming_sectors,excluded=excluded,reasons=reasons,refused=refused,networks=networks,edge_meta=edge_meta,sharing=sharing,provenance={'verified_records':len(rows),'eligible_records':quality['eligible_records'],'rejected_records_or_batches':rejected,'conflicting_latest_domains':quality['conflicting_latest_domains'],'unique_certificates':unique_certificates,'dns_indeterminate':dns,'tls_indeterminate':tls,'other_indeterminate':len(indeterminate)-dns-tls})
     return result,cat
 def build(full=False):
     from qmonitor import campaign,attestation,public_tls_pilot

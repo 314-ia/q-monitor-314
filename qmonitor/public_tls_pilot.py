@@ -191,22 +191,36 @@ def failure_diagnostic(exc,stage,result):
             hints=sorted({v for k,v in TLS_HINTS.items() if k in content})
     return {'schema':1,'stage':stage,'code':code,'process_returncode':rc,'client_hints':hints}
 
+# A domain with no address of its own often publishes its website only under www. When the name of the domain does not
+# resolve, or resolves to no address at all, the collector looks up www.<domain> once and the session (still a single
+# one) goes there; the record keeps the domain as hostname and says where the session went (served_hostname).
+# Never for an address refused by the pilot's rules, and never from a name that already starts with www.
+# Added in place on 2026-12-12 at the operator's request; records without served_hostname verify exactly as before.
+WWW_WHEN = ('Resolución fallida','Sin direcciones públicas')
+def www_name(host):
+    name='www.'+host
+    return name if not host.startswith('www.') and core.valid_domain(name) else None
+
 def capture(host,exe,version,ca_bytes):
-    started=n.now(); attempts=0; address=None
+    started=n.now(); attempts=0; address=None; served=host
     body={'hostname':host,'port':443,'started_at':started,'client_openssl':version,'client_profile':PROFILE,
           'ca_bundle_sha256':a.sha(ca_bytes),'http_requests':0,'llm_calls':0,'publication_eligible':False,
           'origin_protection':'UNKNOWN','attribution':'UNDETERMINED'}
     raw=None; stage='DNS'; result=None
     try:
-        address=resolve(host)
+        try: address=resolve(host)
+        except ValueError as exc:
+            if str(exc) not in WWW_WHEN or www_name(host) is None: raise
+            served=body['served_hostname']=www_name(host)
+            address=resolve(served)
         stage='LOCAL_SETUP'
         with tempfile.TemporaryDirectory(prefix='qmonitor-public-tls-') as t:
             ca=Path(t)/'ca.pem'; a.write_atomic(ca,ca_bytes)
-            args=command(exe,host,address,ca)
+            args=command(exe,served,address,ca)
             stage='TLS_PROCESS'; attempts=1
             result=n.invoke(args,timeout=15)
             stage='TLS_DECODE'
-            raw,summary,params,inspection=decode_session(result.stdout,result.returncode,host)
+            raw,summary,params,inspection=decode_session(result.stdout,result.returncode,served)
         body.update(state='CLASSIFIED',certificate_sha256=a.sha(raw),summary=summary,
                     parameters=params,inspection=inspection,failure=None)
     except (ValueError,OSError,subprocess.TimeoutExpired,UnicodeError) as exc:
@@ -260,14 +274,16 @@ def verify_record(instance,env,plan,review,objects,now=None):
         not utc(plan['created_at'])<=utc(review['reviewed_at'])<=utc(body['started_at'])<=utc(body['finished_at'])<=now or
         utc(body['started_at'])>=utc(plan['expires_at']) or not a.HEX.fullmatch(body['ca_bundle_sha256'])):
         raise ValueError('Alcance, tiempo o perfil inválido')
+    served=body.get('served_hostname',body['hostname'])
+    if 'served_hostname' in body and served!=www_name(body['hostname']): raise ValueError('Nombre servido inválido')
     if body['session_attempts']==1: f.public_address(body['selected_address'])
     elif body['session_attempts']!=0 or body['selected_address'] is not None: raise ValueError('Intentos inválidos')
     if body['state']=='CLASSIFIED':
         digest=body['certificate_sha256']
         if not a.HEX.fullmatch(digest) or body['session_attempts']!=1 or body['failure'] is not None: raise ValueError('Captura inválida')
         der=a.private_read(objects/(digest+'.der'),ci.MAX_CERT)
-        if a.sha(der)!=digest or ci.verify(der,body['inspection'])['status']!='REPLAY_PASS' or body['inspection']['hostname']!=body['hostname'] or body['inspection']['source_ref_declared']!='https://'+body['hostname']+'/': raise ValueError('Certificado alterado')
-        parsed=n.parse_summary(body['summary'].encode(),0,body['hostname'])
+        if a.sha(der)!=digest or ci.verify(der,body['inspection'])['status']!='REPLAY_PASS' or body['inspection']['hostname']!=served or body['inspection']['source_ref_declared']!='https://'+served+'/': raise ValueError('Certificado alterado')
+        parsed=n.parse_summary(body['summary'].encode(),0,served)
         if parsed!=body['parameters'] or parsed['verified_handshake'] is not True: raise ValueError('Resumen alterado')
     elif body['state'] in ('TLS_INDETERMINATE','DNS_INDETERMINATE'):
         if any(body[k] is not None for k in ('certificate_sha256','summary','parameters','inspection')) or not body['failure'] or (body['state']=='DNS_INDETERMINATE')!=(body['session_attempts']==0): raise ValueError('Fallo inconsistente')

@@ -21,12 +21,14 @@ class TechSectorTests(unittest.TestCase):
         self.assertEqual(set(n.ORDER), set(n.GLOBAL_SECTORS)); self.assertEqual(set(gc.ORDER), set(n.GLOBAL_SECTORS))
         self.assertEqual(set(core.SECTORS), set(n.GLOBAL_SECTORS))
 
-    def test_earlier_ceilings_do_not_move_when_the_sector_gets_sites(self):
+    def test_every_sector_shares_one_ceiling_that_grows_with_the_catalogue(self):
+        # Since 2026-12-12 the 24-hour ceiling is the whole global catalogue, the same for every sector.
         before = campaign.catalogue(demo.csv_bytes(FIELDS, rows(SEVEN)))
         after = campaign.catalogue(demo.csv_bytes(FIELDS, rows(SEVEN) + rows(('TECH',), 5)))
         for s in SEVEN:
-            self.assertEqual(sp.global_catalogue_ceiling(after, s), sp.global_catalogue_ceiling(before, s))
-        self.assertEqual(sp.global_catalogue_ceiling(after, 'TECH'), 26)
+            self.assertEqual(sp.global_catalogue_ceiling(before, s), 21)
+        for s in SEVEN + ('TECH',):
+            self.assertEqual(sp.global_catalogue_ceiling(after, s), 26)
 
     def test_measurements_stay_bound_when_technology_rows_are_appended(self):
         raw = demo.csv_bytes(FIELDS, rows(SEVEN)); grown = demo.csv_bytes(FIELDS, rows(SEVEN) + rows(('TECH',), 5))

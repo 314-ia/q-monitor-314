@@ -151,8 +151,12 @@ QUÉ VAS A HACER
      cliente. El observatorio mide desde un solo punto.
 
   e) Fallas del momento.
-     Un sitio que no responde en 15 segundos, o cuyo nombre no resuelve en ese momento,
-     cuenta como «sin resultado», para vos y para nosotros. No hay reintentos.
+     Un sitio que no responde en 15 segundos cuenta como «sin resultado», para vos y
+     para nosotros. No hay reintentos. Cuando el nombre de un sitio no resuelve, la única
+     sesión va a «www.» seguido de ese nombre; si tampoco resuelve, el sitio cuenta como
+     «sin resultado». Un sitio que rechaza TLS 1.3 sí es un resultado: sin TLS 1.3 no
+     puede negociarse ningún estándar post-cuántico, por eso cuenta como sin PQC (nivel 0
+     de la escalera de adopción).
 
   Un archivo más interviene en la separación entre no compartida y compartida:
   public-edition/edge_networks.json contiene los rangos de direcciones que publica un
