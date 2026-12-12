@@ -9,7 +9,7 @@ picture are read from the aggregates file, never typed by hand. Standard library
 import json, pathlib, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-OWN, THIRD, NONE, INK, MUTED, ACCENT = '#0aac23', '#338ced', '#9aa3b0', '#f2f5f9', '#9fb0c6', '#8db5ef'
+OWN, THIRD, NONE, INK, MUTED, ACCENT = '#529a63', '#338ced', '#9aa3b0', '#f2f5f9', '#9fb0c6', '#8db5ef'
 LOOP = 24   # seconds
 
 TEXT = {

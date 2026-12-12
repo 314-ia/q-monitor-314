@@ -6,7 +6,7 @@
 [![python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![OpenSSL](https://img.shields.io/badge/OpenSSL-3.5%2B-721412.svg)](https://www.openssl.org/)
 [![TLS 1.3](https://img.shields.io/badge/TLS-1.3-0F62FE.svg)](https://www.rfc-editor.org/rfc/rfc8446)
-[![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-0aac23.svg)](https://csrc.nist.gov/pubs/fips/203/final)
+[![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-529a63.svg)](https://csrc.nist.gov/pubs/fips/203/final)
 [![pruebas](https://img.shields.io/badge/pruebas-570%20correctas-brightgreen.svg)](#correr-las-pruebas)
 [![reproducible](https://img.shields.io/badge/cifras-reproducibles-338ced.svg)](REPRODUCIR.txt)
 
