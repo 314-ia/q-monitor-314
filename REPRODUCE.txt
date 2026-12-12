@@ -4,14 +4,15 @@ Dashboard: https://qmonitor.i-314.com          Versión en español: REPRODUCIR.
 
 WHAT YOU WILL DO
 
-  1. Take the list of websites the observatory measures. It is in this repository.
+  1. Take the list of websites the observatory measures. It is in this repository,
+     and it is refreshed every time the dashboard is.
   2. Open one TLS 1.3 connection to each website, with the observatory's own collector.
   3. Compute the indicators with the same code that builds the dashboard.
   4. Compare your numbers with the published ones.
 
-  Time: 10 minutes to set up. Measuring all 3,900 websites takes about 6 hours, because
-  it goes one website at a time, 3 seconds apart. One country or one industry takes
-  minutes: start with that.
+  Time: 10 minutes to set up. Measuring takes about 6 seconds per website, because it
+  goes one website at a time, 3 seconds apart: minutes for one country or one industry
+  (start with that), several hours for the whole list.
 
   You need no account, no key and no permission from us.
 
@@ -34,16 +35,22 @@ WHAT YOU WILL DO
       python3 -m venv .venv
       .venv/bin/pip install -r requirements.txt
 
+  If you cloned it some days ago, bring it up to date before measuring:
+
+      git pull
+
 
 2. CHECK THAT EVERYTHING IS IN PLACE
 
       .venv/bin/python reproduce/reproduce.py check
 
-  You should see four lines like these:
+  You should see lines like these (the numbers grow: the catalog is extended every night):
 
       OpenSSL client : OpenSSL 3.5.x ...
       CA store       : 223212 bytes
       Target list    : .../reproduce/targets.csv · 3900 websites · 26 countries · 7 industries
+      Countries      : AE AR AT ...
+      Industries     : BANKING ENERGY FINTECH ...
       Ready. Next: python3 reproduce/reproduce.py measure
 
   If you see "Stopped: ..." instead, the message says what is missing.
@@ -61,8 +68,8 @@ WHAT YOU WILL DO
 
       .venv/bin/python reproduce/reproduce.py measure
 
-  Countries use ISO codes (AR, BR, DE, US...). Industries are FINTECH, BANKING, HEALTH,
-  OIL_GAS, GOV, ENERGY and TELECOM.
+  Countries use ISO codes (AR, BR, DE, US...) and industries are written as in the
+  list (BANKING, FINTECH, GOV...). Step 2 prints the ones the list has today.
 
   For each website the program does exactly this, and nothing else:
       - resolves the name of the site;
@@ -97,9 +104,9 @@ WHAT YOU WILL DO
   It prints one row for the world and one for each region, industry and country:
   the published percentage, yours and the difference, for three indicators.
 
-  The comparison uses the copy of the published files that came with this repository
-  (reproduce/published/, cut-off of 12 December 2026). To compare with what the
-  dashboard shows today, download the current file first:
+  The comparison uses the copy of the published files that is in this repository
+  (reproduce/published/). It is refreshed every time the dashboard is: "git pull"
+  brings the latest. You can also download the current file yourself:
 
       curl -o reproduce/published/qmonitor-tls-aggregates.json https://qmonitor.i-314.com/qmonitor-tls-aggregates.json
 
@@ -114,20 +121,22 @@ WHAT YOU WILL DO
      infrastructure". It counts how many websites of the list answer from the same
      address block, so it is only comparable after measuring everything.
 
-  b) 29 websites are not in the target list.
-     26 institutions are left out because every measured site of their segment
-     (Brazil × Fintech and Canada × Fintech) has the same result: naming them would
-     publish the result of each one. 3 more are on the observatory's exclusion list.
-     We checked what this alone changes, by running this program on the observatory's
-     own records for the 3,900 listed websites: every country, every industry and every
-     region comes out exactly as published, except the ones those sites belong to.
-     There, with identical measurements:
-         World           PQC on any address  63.0%  (published 63.4%)
-         Fintech                             83.6%  (published 84.5%)
-         Latin America                       65.4%  (published 65.9%)
-         North America                       76.3%  (published 78.6%)
-         Brazil                              75.9%  (published 80.6%)
-         Canada                              68.5%  (published 74.6%)
+  b) Some websites are not in the target list.
+     The published figures cover every website of the catalog. The target list has only
+     the institutions the dashboard names. Three groups are missing from it:
+       - institutions that are not named because every measured site of their segment
+         (one country and one industry) has the same result: naming them would publish
+         the result of each one;
+       - institutions added recently, which are named once enough of them have been
+         measured in their segment;
+       - the websites on the observatory's exclusion list.
+     The segments those websites belong to come out somewhat different for this reason
+     alone, and the world total with them. No other country, industry or region is
+     affected. Step 5 shows how many are missing: its "websites" column has the
+     published count and yours in every row.
+     We checked this on 12 December 2026, by running this program on the observatory's
+     own records for the listed websites: every country, industry and region without
+     missing websites came out exactly as published.
 
   c) The date.
      Websites change. The published figures use the latest measurement of each site
@@ -143,9 +152,10 @@ WHAT YOU WILL DO
 
   One more file takes part in the split between non-shared and shared:
   public-edition/edge_networks.json holds the address ranges that one edge-network
-  operator publishes, as consulted on 10 December 2026. An address inside them counts
-  as shared infrastructure even when no other website of the list answers from it.
-  Without that file the non-shared share comes out about 9 points higher.
+  operator publishes; the date they were consulted is inside the file. An address
+  inside them counts as shared infrastructure even when no other website of the list
+  answers from it. Without that file the non-shared share comes out several points
+  higher.
 
   If after measuring the whole list your world figures are far from the published
   ones, we want to know: contact@i-314.com.

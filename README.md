@@ -24,7 +24,7 @@ This repository holds the measurement engine of the observatory and everything n
   <img src="assets/how-the-measurement-works.svg" width="100%" alt="Animation of the measurement. One TLS 1.3 hello is sent to the public website of an institution, offering the hybrid post-quantum group X25519MLKEM768 next to a classical one. The group the server chooses is the measurement. A hybrid group with ML-KEM counts as post-quantum key exchange. The address that answered tells shared infrastructure from an address that is not shared. Only aggregates are published.">
 </p>
 
-The animation uses the published figures of the cut-off of 2026-12-12. The same path, step by step:
+The animation is redrawn from the published figures every time they change; the cut-off date is in its top right corner. The same path, step by step:
 
 ```mermaid
 sequenceDiagram
@@ -50,6 +50,7 @@ What sets the method apart: **it does not scan, it asks once**. A single handsha
 
 ## What the dashboard shows
 
+<!-- figures:begin · rewritten from reproduce/published/qmonitor-tls-aggregates.json every time the dashboard is updated -->
 Cut-off of 2026-12-12: 4,054 institutions, 3,929 websites, 26 countries, 7 industries. 2,614 websites have a conclusive measurement; the percentages are over those.
 
 | What the website negotiated | Websites | Share |
@@ -58,15 +59,16 @@ Cut-off of 2026-12-12: 4,054 institutions, 3,929 websites, 26 countries, 7 indus
 | 🔷 Post-quantum key exchange on **shared infrastructure**: usually enabled by a provider for all its clients | 994 | **38.0%** |
 | Classical key exchange only | 957 | **36.6%** |
 | Post-quantum authentication (ML-DSA signature in the handshake) | 0 | 0.0% |
+<!-- figures:end -->
 
-The dashboard updates every night; these are the numbers of one day. The current ones, by country and industry, are at [qmonitor.i-314.com](https://qmonitor.i-314.com) and in its open data files.
+The dashboard is updated every night, and this table with it. The figures by country and industry are at [qmonitor.i-314.com](https://qmonitor.i-314.com) and in its open data files.
 
 ## What can and cannot be claimed
 
 - **A website with PQC is not an organization that migrated.** The measurement sees the public front door. Internal systems, APIs, email, VPNs and stored data are not measured.
 - **The non-shared share is a ceiling, not a count.** "Non-shared address" includes providers the catalog cannot detect, so it overstates the institutions' own deployments.
 - **A website without PQC is not insecure for that reason.** Classical TLS 1.3 is the norm today. The question the hybrid group answers is about data recorded now and decrypted later.
-- **One group, one vantage point, one attempt.** The client offers X25519MLKEM768 only; a server that supports only another hybrid is missed. Sites that block the client's network, time out or fail certificate validation are "no result", not "no PQC". About a third of the catalog has no conclusive measurement.
+- **One group, one vantage point, one attempt.** The client offers X25519MLKEM768 only; a server that supports only another hybrid is missed. Sites that block the client's network, time out or fail certificate validation are "no result", not "no PQC". A substantial part of the catalog has no conclusive measurement: the dashboard shows the coverage of every segment.
 - **The catalog is a list, not a sample.** It is curated by country and industry and it grows every night. The figures describe the list; they do not estimate adoption across all organizations.
 - **Aggregates only.** Segments with fewer than five conclusive websites are withheld. Institutions whose segment has a uniform result are not even named.
 
@@ -93,10 +95,11 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
 - Needs Linux, Python 3.11+ and **OpenSSL 3.5 or newer**. No account, no key.
-- One country takes minutes. The whole list, 3,900 websites, takes about six hours: one website at a time, three seconds apart, never twice.
+- One country takes minutes. The whole list takes several hours, about six seconds per website: one at a time, three seconds apart, never twice.
+- The target list and the copy of the published figures in this repository are refreshed every time the dashboard is. Run `git pull` before you measure.
 - Expect close numbers, not identical ones: websites change, and the place you measure from matters. The guide explains each source of difference and how large it is.
 
-We ran the last two steps on the observatory's own records for the listed websites: every country, industry and region comes out exactly as published, except the segments of the 29 websites that are not in the target list.
+Checked on 12 December 2026: running the last two steps on the observatory's own records for the listed websites, every country, industry and region came out exactly as published, except those that include websites absent from the target list. The guide explains which websites are absent and why.
 
 ## Contents
 

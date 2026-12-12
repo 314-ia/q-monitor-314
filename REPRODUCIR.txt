@@ -4,14 +4,15 @@ Tablero: https://qmonitor.i-314.com          English version: REPRODUCE.txt
 
 QUÉ VAS A HACER
 
-  1. Tomar la lista de sitios web que mide el observatorio. Está en este repositorio.
+  1. Tomar la lista de sitios web que mide el observatorio. Está en este repositorio
+     y se actualiza cada vez que se actualiza el tablero.
   2. Abrir una conexión TLS 1.3 a cada sitio, con el mismo colector del observatorio.
   3. Calcular los indicadores con el mismo código que arma el tablero.
   4. Comparar tus números con los publicados.
 
-  Tiempo: 10 minutos de preparación. Medir los 3.900 sitios lleva unas 6 horas,
-  porque va de a un sitio por vez, con 3 segundos entre uno y otro. Un país o una
-  industria llevan minutos: conviene empezar por ahí.
+  Tiempo: 10 minutos de preparación. Medir lleva unos 6 segundos por sitio, porque va
+  de a un sitio por vez, con 3 segundos entre uno y otro: minutos para un país o una
+  industria (conviene empezar por ahí), varias horas para la lista entera.
 
   No hace falta ninguna cuenta, ninguna clave ni permiso nuestro.
 
@@ -35,16 +36,23 @@ QUÉ VAS A HACER
       python3 -m venv .venv
       .venv/bin/pip install -r requirements.txt
 
+  Si lo bajaste hace unos días, actualizalo antes de medir:
+
+      git pull
+
 
 2. COMPROBAR QUE ESTÁ TODO
 
       .venv/bin/python reproduce/reproduce.py check
 
-  Tienen que aparecer cuatro líneas como estas (el programa escribe en inglés):
+  Tienen que aparecer líneas como estas (el programa escribe en inglés; los números
+  crecen, porque el catálogo se amplía todas las noches):
 
       OpenSSL client : OpenSSL 3.5.x ...
       CA store       : 223212 bytes
       Target list    : .../reproduce/targets.csv · 3900 websites · 26 countries · 7 industries
+      Countries      : AE AR AT ...
+      Industries     : BANKING ENERGY FINTECH ...
       Ready. Next: python3 reproduce/reproduce.py measure
 
   Si en cambio aparece «Stopped: ...», el mensaje dice qué falta.
@@ -62,8 +70,9 @@ QUÉ VAS A HACER
 
       .venv/bin/python reproduce/reproduce.py measure
 
-  Los países van con su código ISO (AR, BR, DE, US...). Las industrias son FINTECH,
-  BANKING, HEALTH, OIL_GAS, GOV, ENERGY y TELECOM.
+  Los países van con su código ISO (AR, BR, DE, US...) y las industrias, como están
+  escritas en la lista (BANKING, FINTECH, GOV...). El paso 2 imprime los que la lista
+  tiene hoy.
 
   Con cada sitio el programa hace exactamente esto, y nada más:
       - resuelve el nombre del sitio;
@@ -99,9 +108,9 @@ QUÉ VAS A HACER
   Imprime una fila para el mundo y una por cada región, industria y país: el porcentaje
   publicado, el tuyo y la diferencia, para tres indicadores.
 
-  La comparación usa la copia de los archivos publicados que vino con este repositorio
-  (reproduce/published/, corte del 12 de diciembre de 2026). Para comparar con lo que
-  el tablero muestra hoy, bajá primero el archivo actual:
+  La comparación usa la copia de los archivos publicados que está en este repositorio
+  (reproduce/published/). Se actualiza cada vez que se actualiza el tablero: «git pull»
+  trae la última. También podés bajar vos el archivo actual:
 
       curl -o reproduce/published/qmonitor-tls-aggregates.json https://qmonitor.i-314.com/qmonitor-tls-aggregates.json
 
@@ -116,21 +125,22 @@ QUÉ VAS A HACER
      «infraestructura compartida». Cuenta cuántos sitios de la lista responden desde el
      mismo bloque de direcciones, así que solo es comparable después de medir todo.
 
-  b) 29 sitios no están en la lista de objetivos.
-     26 instituciones quedan afuera porque todos los sitios medidos de su segmento
-     (Brasil × Fintech y Canadá × Fintech) tienen el mismo resultado: nombrarlas sería
-     publicar el resultado de cada una. Otros 3 están en la lista de exclusión del
-     observatorio.
-     Comprobamos qué cambia solo por esto, corriendo este programa sobre los registros
-     del propio observatorio para los 3.900 sitios de la lista: todos los países, todas
-     las industrias y todas las regiones dan exactamente lo publicado, salvo los que
-     incluyen a esos sitios. Ahí, con mediciones idénticas:
-         Mundo            PQC en cualquier dirección  63,0%  (publicado 63,4%)
-         Fintech                                      83,6%  (publicado 84,5%)
-         América Latina                               65,4%  (publicado 65,9%)
-         América del Norte                            76,3%  (publicado 78,6%)
-         Brasil                                       75,9%  (publicado 80,6%)
-         Canadá                                       68,5%  (publicado 74,6%)
+  b) Algunos sitios no están en la lista de objetivos.
+     Las cifras publicadas abarcan todos los sitios del catálogo. La lista de objetivos
+     tiene solo las instituciones que el tablero nombra. Le faltan tres grupos:
+       - instituciones que no se nombran porque todos los sitios medidos de su segmento
+         (un país y una industria) tienen el mismo resultado: nombrarlas sería publicar
+         el resultado de cada una;
+       - instituciones agregadas hace poco, que se nombran cuando ya hay suficientes
+         medidas en su segmento;
+       - los sitios de la lista de exclusión del observatorio.
+     Los segmentos a los que pertenecen esos sitios dan algo distinto solo por esto, y
+     con ellos el total mundial. Ningún otro país, industria o región se ve afectado.
+     El paso 5 muestra cuántos faltan: su columna «websites» trae en cada fila la
+     cantidad publicada y la tuya.
+     Lo comprobamos el 12 de diciembre de 2026, corriendo este programa sobre los
+     registros del propio observatorio para los sitios de la lista: todos los países,
+     industrias y regiones sin sitios faltantes dieron exactamente lo publicado.
 
   c) La fecha.
      Los sitios cambian. Las cifras publicadas usan la última medición de cada sitio
@@ -146,10 +156,10 @@ QUÉ VAS A HACER
 
   Un archivo más interviene en la separación entre no compartida y compartida:
   public-edition/edge_networks.json contiene los rangos de direcciones que publica un
-  operador de red de borde, consultados el 10 de diciembre de 2026. Una dirección
-  dentro de ellos cuenta como infraestructura compartida aunque ningún otro sitio de
-  la lista responda desde ahí. Sin ese archivo, la proporción no compartida da unos
-  9 puntos más.
+  operador de red de borde; la fecha en que se consultaron está dentro del archivo.
+  Una dirección dentro de ellos cuenta como infraestructura compartida aunque ningún
+  otro sitio de la lista responda desde ahí. Sin ese archivo, la proporción no
+  compartida da varios puntos más.
 
   Si después de medir la lista entera tus cifras globales quedan lejos de las
   publicadas, queremos saberlo: contact@i-314.com.

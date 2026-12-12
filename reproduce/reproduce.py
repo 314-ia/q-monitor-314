@@ -50,6 +50,8 @@ def check(args):
     print('CA store       :', len(ca), 'bytes')
     print('Target list    :', args.targets, '·', len({r['domain'] for r in cat['enabled']}), 'websites ·',
           len({r['country'] for r in cat['enabled']}), 'countries ·', len({r['sector'] for r in cat['enabled']}), 'industries')
+    print('Countries      :', ' '.join(sorted({r['country'] for r in cat['enabled']})))
+    print('Industries     :', ' '.join(sorted({r['sector'] for r in cat['enabled']})))
     print('Ready. Next: python3 reproduce/reproduce.py measure')
     return 0
 
@@ -79,8 +81,11 @@ def measure(args):
 def aggregate(args):
     import generate as g
     cat = catalogue(args.targets)
-    rows = observations(args.observations)
-    if not rows: print('No observations yet: run «measure» first.'); return 2
+    # The target list is refreshed every night. An observation is evidence for its website whatever edition of the
+    # list was in the repository when it was taken, as long as the website is still listed.
+    listed = {r['domain'] for r in cat['enabled']}
+    rows = [{**r, 'catalogue_sha256': cat['source_sha256']} for r in observations(args.observations) if r['hostname'] in listed]
+    if not rows: print('No observations yet for the websites of the target list: run «measure» first.'); return 2
     cut = datetime.datetime.fromisoformat(args.cut) if args.cut else datetime.datetime.now(datetime.timezone.utc)
     result, _ = g.compute(cat, rows, cut, networks_file=args.networks if args.networks.exists() else pathlib.Path('/nonexistent'))
     if result['overall'] is None:

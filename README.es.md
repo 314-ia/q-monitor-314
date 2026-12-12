@@ -24,7 +24,7 @@ Este repositorio contiene el motor de medición del observatorio y todo lo neces
   <img src="assets/como-funciona-la-medicion.svg" width="100%" alt="Animación de la medición. Se envía un saludo TLS 1.3 al sitio web público de una institución, ofreciendo el grupo híbrido post-cuántico X25519MLKEM768 junto a uno clásico. El grupo que elige el servidor es la medición. Un grupo híbrido con ML-KEM cuenta como intercambio de claves post-cuántico. La dirección que respondió distingue infraestructura compartida de una dirección no compartida. Solo se publican agregados.">
 </p>
 
-La animación usa las cifras publicadas en el corte del 2026-12-12. El mismo recorrido, paso a paso:
+La animación se vuelve a dibujar con las cifras publicadas cada vez que cambian; la fecha de corte está arriba a la derecha. El mismo recorrido, paso a paso:
 
 ```mermaid
 sequenceDiagram
@@ -50,6 +50,7 @@ Lo que distingue al método: **no escanea, pregunta una vez**. Un solo saludo, e
 
 ## Qué muestra el tablero
 
+<!-- figures:begin · se reescribe desde reproduce/published/qmonitor-tls-aggregates.json cada vez que se actualiza el tablero -->
 Corte del 2026-12-12: 4.054 instituciones, 3.929 sitios web, 26 países, 7 industrias. 2.614 sitios tienen una medición concluyente; los porcentajes son sobre esos.
 
 | Qué negoció el sitio | Sitios | Proporción |
@@ -58,15 +59,16 @@ Corte del 2026-12-12: 4.054 instituciones, 3.929 sitios web, 26 países, 7 indus
 | 🔷 Intercambio de claves post-cuántico en **infraestructura compartida**: por lo general lo activó un proveedor para todos sus clientes | 994 | **38,0%** |
 | Solo intercambio de claves clásico | 957 | **36,6%** |
 | Autenticación post-cuántica (firma ML-DSA en el saludo) | 0 | 0,0% |
+<!-- figures:end -->
 
-El tablero se actualiza todas las noches; estos son los números de un día. Los actuales, por país e industria, están en [qmonitor.i-314.com](https://qmonitor.i-314.com/?lang=es) y en sus archivos de datos abiertos.
+El tablero se actualiza todas las noches, y esta tabla con él. Las cifras por país e industria están en [qmonitor.i-314.com](https://qmonitor.i-314.com/?lang=es) y en sus archivos de datos abiertos.
 
 ## Qué se puede afirmar y qué no
 
 - **Un sitio web con PQC no es una organización que migró.** La medición ve la puerta de entrada pública. Los sistemas internos, las API, el correo, las VPN y los datos guardados no se miden.
 - **La proporción no compartida es un techo, no un conteo.** «Dirección no compartida» incluye proveedores que el catálogo no puede detectar, así que sobrestima los despliegues propios de las instituciones.
 - **Un sitio sin PQC no es inseguro por eso.** TLS 1.3 clásico es hoy la norma. La pregunta que responde el grupo híbrido es por los datos que se graban ahora y se descifran más adelante.
-- **Un grupo, un punto de medición, un intento.** El cliente ofrece solo X25519MLKEM768; un servidor que admite únicamente otro híbrido no se detecta. Los sitios que bloquean la red del cliente, demoran o no pasan la validación del certificado son «sin resultado», no «sin PQC». Cerca de un tercio del catálogo no tiene medición concluyente.
+- **Un grupo, un punto de medición, un intento.** El cliente ofrece solo X25519MLKEM768; un servidor que admite únicamente otro híbrido no se detecta. Los sitios que bloquean la red del cliente, demoran o no pasan la validación del certificado son «sin resultado», no «sin PQC». Una parte importante del catálogo no tiene medición concluyente: el tablero muestra la cobertura de cada segmento.
 - **El catálogo es una lista, no una muestra.** Está curado por país e industria y crece todas las noches. Las cifras describen la lista; no estiman la adopción en todas las organizaciones.
 - **Solo agregados.** Los segmentos con menos de cinco sitios concluyentes se retienen. A las instituciones de un segmento con resultado uniforme ni siquiera se las nombra.
 
@@ -93,10 +95,11 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
 - Hace falta Linux, Python 3.11+ y **OpenSSL 3.5 o posterior**. Ninguna cuenta, ninguna clave.
-- Un país lleva minutos. La lista entera, 3.900 sitios, lleva unas seis horas: un sitio por vez, cada tres segundos, nunca dos veces.
+- Un país lleva minutos. La lista entera lleva varias horas, unos seis segundos por sitio: uno por vez, cada tres segundos, nunca dos veces.
+- La lista de objetivos y la copia de las cifras publicadas que están en este repositorio se actualizan cada vez que se actualiza el tablero. Corré `git pull` antes de medir.
 - Esperá números cercanos, no idénticos: los sitios cambian y el lugar desde donde se mide importa. La guía explica cada fuente de diferencia y cuánto pesa.
 
-Corrimos los dos últimos pasos sobre los registros del propio observatorio para los sitios de la lista: todos los países, industrias y regiones dan exactamente lo publicado, salvo los segmentos de los 29 sitios que no están en la lista de objetivos.
+Comprobado el 12 de diciembre de 2026: corriendo los dos últimos pasos sobre los registros del propio observatorio para los sitios de la lista, todos los países, industrias y regiones dieron exactamente lo publicado, salvo los que incluyen sitios que no están en la lista de objetivos. La guía explica qué sitios faltan y por qué.
 
 ## Contenido
 
