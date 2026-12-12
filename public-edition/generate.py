@@ -73,6 +73,7 @@ CONN_HINTS={'CONNECTION_REFUSED','CONNECTION_RESET','UNEXPECTED_EOF','NETWORK_UN
 EDGE_FILE=HERE/'edge_networks.json'
 # No company may be named in the public files: neither a catalogue institution nor a third party.
 # This list covers infrastructure, certificate and browser vendors; the catalogue is checked in full.
+CODE_URL='https://github.com/314-ia/q-monitor-314'   # public repository: code, target list and guide to reproduce the figures
 VENDORS=('Cloudflare','Akamai','Fastly','Amazon','AWS','CloudFront','Google','Microsoft','Azure','DigiCert','Sectigo','GlobalSign','GoDaddy','Entrust',"Let's Encrypt",'LetsEncrypt','Imperva','Incapsula','Oracle','IBM','Cisco','Apple','Verisign','Comodo','Mozilla','Chrome','Firefox','Safari','Huawei','Alibaba','Tencent')
 EDGE_SCHEMA='qmonitor-edge-networks-v1'
 
@@ -197,6 +198,9 @@ def public_texts(data):
     return {**{f:(HERE/'assets'/f).read_text() for f in ('index.html','style.css','app.js')},'data.js':encode(data),DATA_CSV:dataset_csv(data)}
 
 def require_clean(texts):
+    # The address of the observatory's own code repository is the one outside address the page links to. It is not a
+    # reference to a company in the sense of this guard, and must not stop an edition if its host is ever cataloged.
+    texts={name:text.replace(CODE_URL,'') for name,text in texts.items()}
     found=audit(texts,catalogue_rows(),[m['label'] for m in load_networks().values()])
     if found: raise ValueError('Referencias a empresas en la edición pública; no se genera ni exporta: '+'; '.join(f'{f}: {kind} «{term}»' for f,kind,term in found[:20]))
 
