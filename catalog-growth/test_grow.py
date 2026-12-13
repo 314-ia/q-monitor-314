@@ -525,3 +525,99 @@ class SeveralRequests(Case):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+LISTINGS = [{'id': 'US', 'name': 'NYSE or Nasdaq', 'countries': {'US': 'NORTH_AMERICA', 'CA': 'NORTH_AMERICA'}, 'sectors': ['BANKING', 'FINTECH', 'ENERGY'],
+             'order': 'Largest first.', 'evidence_hosts': ['sec.gov', 'nasdaq.com']},
+            {'id': 'B3', 'name': 'B3', 'countries': {'BR': 'LATAM'}, 'sectors': ['BANKING'], 'order': 'Largest first.', 'evidence_hosts': ['b3.com.br']}]
+
+
+def listed(name, country, sector, domain, market='US', url='https://www.sec.gov/cgi-bin/browse-edgar?company=x', **extra):
+    return proposal(name, country, sector, domain, listing=market, evidence_url=url, **extra)
+
+
+class Listings(Case):
+    """Empresas de bolsas (pedido del 12 de diciembre de 2026): celdas bolsa × país × industria y fuente del mercado."""
+    def setUp(self):
+        super().setUp()
+        self.set_plan(listings=LISTINGS, cells_per_night=5, register_cells=2, new_countries={'BR': 'LATAM'}, daily_max=50)
+
+    def test_the_night_starts_with_the_exchanges_in_turns_and_keeps_room_for_the_registers(self):
+        night = json.loads(self.run_cli('targets', '--json', '--date', '2030-01-01')[1])
+        cells = night['cells']
+        self.assertIn('listings', night['phase'])
+        # Celdas bolsa × industria, una ronda por bolsa en el orden del plan: ninguna se queda sin turno.
+        self.assertEqual([(c['listing'], c['sector']) for c in cells if c.get('listing')], [('US', 'BANKING'), ('B3', 'BANKING'), ('US', 'FINTECH')])
+        us = cells[0]
+        self.assertEqual((us['countries'], us['evidence_hosts'], us['order']), (['CA', 'US'], ['sec.gov', 'nasdaq.com'], 'Largest first.'))
+        # Las celdas de siempre ocupan el resto y no repiten un país e industria que esta noche recorre una bolsa.
+        rest = [(c['country'], c['sector']) for c in cells if not c.get('listing')]
+        self.assertEqual(len(rest), 2)
+        self.assertFalse({('BR', 'BANKING'), ('US', 'BANKING'), ('CA', 'BANKING'), ('US', 'FINTECH'), ('CA', 'FINTECH')} & set(rest))
+
+    def test_a_listed_company_needs_a_page_of_its_market_as_source(self):
+        self.intake([listed('Bank One', 'US', 'BANKING', 'bankone.example'),
+                     listed('Bank Two', 'US', 'BANKING', 'banktwo.example', url='https://news.example/banks'),
+                     listed('Gov Three', 'US', 'GOV', 'three.example.gov', subsector='AGENCY'),
+                     listed('Banco Quatro', 'BR', 'BANKING', 'quatro.example', market='B3', url='https://www.sec.gov/x'),
+                     listed('Banco Cinco', 'AR', 'BANKING', 'cinco.example'),
+                     listed('Bank Six', 'US', 'BANKING', 'banksix.example', market='LSE'),
+                     listed('Pay Seven', 'CA', 'FINTECH', 'payseven.example', url='https://www.nasdaq.com/market-activity/stocks/pay', subsector='PAYMENTS')])
+        self.assertEqual(self.reasons('rejected'), {'banktwo.example': 'EVIDENCE', 'three.example.gov': 'LISTING', 'quatro.example': 'EVIDENCE',
+                                                    'cinco.example': 'LISTING', 'banksix.example': 'LISTING'})
+        backlog = {r['domain']: r for r in self.rows('backlog')}
+        self.assertEqual(set(backlog), {'bankone.example', 'payseven.example'})
+        self.assertTrue(backlog['bankone.example']['evidence_note'].startswith('LISTING:US · '))
+        # Un país que el catálogo todavía no tiene toma su región de la bolsa.
+        self.assertEqual(backlog['payseven.example']['region'], 'NORTH_AMERICA')
+
+    def test_progress_and_rest_are_counted_per_exchange_cell(self):
+        asked = self.dir / 'pedido.json'
+        asked.write_text(self.run_cli('targets', '--json', '--date', '2030-01-01')[1])
+        for day in ('2030-01-01', '2030-01-02'):
+            self.intake([listed('Bank %s' % day, 'US', 'BANKING', 'b%s.example' % day[-1])], '--targets', str(asked), '--date', day)
+        stats = json.loads((self.state / 'cells.json').read_text())
+        self.assertEqual(stats[grow.listing_key('US', 'BANKING')]['empty_streak'], 0)
+        self.assertEqual(stats[grow.listing_key('B3', 'BANKING')]['empty_streak'], 2)
+        self.assertEqual(stats[grow.listing_key('US', 'FINTECH')]['empty_streak'], 2)
+        later = json.loads(self.run_cli('targets', '--json', '--date', '2030-01-03')[1])['cells']
+        # B3 no dio nada dos noches seguidas y descansa; en EE. UU. la industria con menos altas va primero.
+        self.assertEqual([(c['listing'], c['sector'], c['listed']) for c in later if c.get('listing')], [('US', 'ENERGY', 0), ('US', 'BANKING', 2)])
+
+    def test_prompt_names_the_exchange_its_order_and_its_sources(self):
+        asked = self.dir / 'pedido.json'
+        asked.write_text(self.run_cli('targets', '--json', '--date', '2030-01-01')[1])
+        code, text = self.run_cli('prompt', '--targets', str(asked))
+        self.assertIn('### LISTED US · BANKING — propose up to 12', text)
+        self.assertIn('with headquarters in one of: CA, US', text)
+        self.assertIn('evidence_url must be a page on one of: sec.gov, nasdaq.com', text)
+        self.assertIn('Set "listing": "US"', text)
+        self.assertIn('## Cells of listed companies', text)
+        self.assertNotIn('{{', text)
+
+    def test_plan_rejects_a_malformed_exchange(self):
+        for bad in ([{'id': 'US'}], [dict(LISTINGS[0], evidence_hosts=['not a host'])], [LISTINGS[0], LISTINGS[0]],
+                    [dict(LISTINGS[0], countries={'US': 'NORTH_AMERICA'}), dict(LISTINGS[1], countries={'US': 'LATAM'})]):
+            self.set_plan(listings=bad)
+            with self.assertRaises(SystemExit):
+                grow.load_plan(self.plan)
+        self.set_plan(listings=LISTINGS, register_cells=99)
+        with self.assertRaises(SystemExit):
+            grow.load_plan(self.plan)
+
+
+@unittest.skipUnless(ENGINE and (grow.ROOT / 'public-edition' / 'assets' / 'index.html').is_file(), 'requiere el motor y la página del tablero (estación)')
+class NameInPage(Case):
+    def test_a_name_that_would_stop_the_dashboard_waits_in_the_queue(self):
+        self.set_plan(daily_max=50)
+        # «Escalera de adopción» es un título de la página: una institución con ese nombre frenaría la publicación.
+        self.intake([proposal('Escalera de adopción', 'AR', 'BANKING', 'escalera.com.ar'), proposal('Banco Diecisiete', 'AR', 'BANKING', 'diecisiete.com.ar')])
+        self.run_cli('admit', '--no-dns', '--date', '2030-01-01')
+        output = self.dir / 'edicion' / 'next.csv'
+        output.parent.mkdir()
+        code, out = self.run_cli('build-edition', '--catalog', str(self.master), '--output', str(output))
+        self.assertEqual(code, 0)
+        self.assertIn('omitida escalera.com.ar: NAME_IN_PAGE', out)
+        self.assertIn(b'diecisiete.com.ar', output.read_bytes())
+        self.assertNotIn(b'escalera.com.ar', output.read_bytes())
+        self.assertEqual({r['domain'] for r in self.rows('queue')}, {'escalera.com.ar', 'diecisiete.com.ar'})

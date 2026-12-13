@@ -103,6 +103,26 @@ def valid_url(value):
         return False
 
 
+def host_in(url, hosts):
+    """¿La dirección es de alguno de esos sitios (o de un subdominio suyo)?"""
+    host = (urlsplit(url).hostname or '').lower().rstrip('.')
+    return any(host == h or host.endswith('.' + h) for h in hosts)
+
+
+# Una propuesta que viene de una bolsa lleva el mercado al comienzo de su nota: «LISTING:US · …». Así se sabe de qué
+# lista salió cada fila sin cambiar las columnas de los archivos de estado.
+LISTING_NOTE = re.compile(r'LISTING:([A-Z0-9_]{2,16}) · ')
+
+
+def listing_of(row):
+    match = LISTING_NOTE.match(row.get('evidence_note') or '')
+    return match.group(1) if match else ''
+
+
+def listing_key(market, sector):
+    return 'LISTING|%s|%s' % (market, sector)
+
+
 def name_key(name):
     """Clave para reconocer la misma institución escrita de otra forma: sin acentos, mayúsculas, signos ni forma societaria."""
     folded = ''.join(c for c in unicodedata.normalize('NFKD', name.casefold()) if not unicodedata.combining(c))
@@ -205,7 +225,7 @@ def normalize(proposal, index, plan, batch, day):
         return row, ('COUNTRY', 'código de país desconocido')
     if row['sector'] not in vocab['sectors']:
         return row, ('SECTOR', 'sector fuera de la lista del motor')
-    region = index['country_region'].get(row['country']) or plan['new_countries'].get(row['country'])
+    region = index['country_region'].get(row['country']) or plan['new_countries'].get(row['country']) or plan['listing_regions'].get(row['country'])
     if region not in vocab['regions']:
         return row, ('REGION', 'el país no tiene región en el catálogo ni en el plan')
     row['region'] = region
@@ -225,6 +245,19 @@ def normalize(proposal, index, plan, batch, day):
     row['institution_name'] = name
     if len(row['evidence_url']) > 500 or not valid_url(row['evidence_url']):
         return row, ('EVIDENCE', 'falta la dirección https de la fuente oficial')
+    market = clean_text(proposal.get('listing', ''), 20).upper() or listing_of(proposal)
+    if market:
+        # Una empresa de una bolsa: el mercado tiene que existir en el plan, cubrir ese país y esa industria, y la fuente
+        # tiene que ser una página oficial de ese mercado (bolsa, regulador o proveedor del índice), no cualquier sitio.
+        listing = plan['listings_by_id'].get(market)
+        if listing is None:
+            return row, ('LISTING', 'mercado desconocido: ' + market)
+        if row['country'] not in listing['countries'] or row['sector'] not in listing['sectors']:
+            return row, ('LISTING', 'el mercado %s no cubre %s · %s' % (market, row['country'], row['sector']))
+        if not host_in(row['evidence_url'], listing['evidence_hosts']):
+            return row, ('EVIDENCE', 'la fuente de una empresa de %s tiene que ser una página de %s' % (market, ', '.join(listing['evidence_hosts'])))
+        note = LISTING_NOTE.sub('', row['evidence_note'])
+        row['evidence_note'] = ('LISTING:%s · %s' % (market, note))[:300]
     return row, None
 
 
@@ -300,6 +333,30 @@ def load_plan(path):
         die('plan.json: new_sectors debe asociar industria → instituciones por país')
     if not isinstance(plan.get('new_countries'), dict) or any(not re.fullmatch('[A-Z]{2}', c) or not isinstance(r, str) for c, r in plan['new_countries'].items()):
         die('plan.json: new_countries debe asociar país → región')
+    # Opcional: bolsas cuyas empresas se suman al catálogo (pedido del usuario del 12 de diciembre de 2026). Cada una
+    # dice qué países cubre (país de la sede → región), qué industrias y qué sitios valen como fuente oficial.
+    plan.setdefault('listings', [])
+    if not isinstance(plan['listings'], list):
+        die('plan.json: listings debe ser una lista')
+    plan['listings_by_id'], plan['listing_regions'] = {}, {}
+    for listing in plan['listings']:
+        ok = isinstance(listing, dict) and isinstance(listing.get('id'), str) and re.fullmatch('[A-Z0-9_]{2,16}', listing['id']) \
+            and isinstance(listing.get('name'), str) and 0 < len(listing['name']) <= 120 and isinstance(listing.get('order'), str) and len(listing['order']) <= 400 \
+            and isinstance(listing.get('countries'), dict) and listing['countries'] \
+            and all(re.fullmatch('[A-Z]{2}', c) and isinstance(r, str) for c, r in listing['countries'].items()) \
+            and isinstance(listing.get('sectors'), list) and listing['sectors'] and all(isinstance(x, str) and re.fullmatch('[A-Z_]{2,20}', x) for x in listing['sectors']) \
+            and isinstance(listing.get('evidence_hosts'), list) and listing['evidence_hosts'] \
+            and all(isinstance(h, str) and DOMAIN.fullmatch(h) for h in listing['evidence_hosts'])
+        if not ok or listing['id'] in plan['listings_by_id']:
+            die('plan.json: cada bolsa necesita id único, name, order, countries (país → región), sectors y evidence_hosts')
+        plan['listings_by_id'][listing['id']] = listing
+        for country, region in listing['countries'].items():
+            if plan['listing_regions'].setdefault(country, region) != region:
+                die('plan.json: %s tiene dos regiones distintas en listings' % country)
+    # Celdas de la noche que se dejan para los registros oficiales (gobierno, hospitales, bancos centrales…) cuando hay bolsas.
+    plan.setdefault('register_cells', plan['cells_per_night'] if not plan['listings'] else max(1, plan['cells_per_night'] // 4))
+    if type(plan['register_cells']) is not int or not 0 <= plan['register_cells'] <= plan['cells_per_night']:
+        die('plan.json: register_cells fuera de rango')
     return plan
 
 
@@ -431,16 +488,24 @@ def targets(index, plan, rows, stats, day):
             return False
         return (datetime.date.fromisoformat(day) - datetime.date.fromisoformat(seen['last_asked'])).days < plan['rest_days']
 
-    pool = sorted((x for x in pool if not resting(x[0] + '|' + x[1])), key=lambda x: counts[x[0] + '|' + x[1]])
+    # Empresas de las bolsas del plan: celdas bolsa × país × industria, la que menos altas lleva primero; dentro de cada
+    # una, el agente va de la más grande a la más chica. Dejan register_cells lugares para las celdas de siempre.
+    listed_cells = listing_targets(index, plan, rows, counts, resting)
+    if listed_cells:
+        phase = 'listings' if phase == 'growth' else phase + '+listings'
+    room = plan['cells_per_night'] - len(listed_cells)
+    # Las celdas de siempre no repiten esta noche un país e industria que ya recorre una bolsa.
+    taken = {(country, c['sector']) for c in listed_cells for country in c['countries']}
+    pool = sorted((x for x in pool if not resting(x[0] + '|' + x[1]) and x not in taken), key=lambda x: counts[x[0] + '|' + x[1]])
     # Una celda por industria (la que menos tiene); si quedan lugares, las siguientes más chicas. Ninguna noche es de una sola industria.
     chosen, seen = [], set()
     for item in pool:
         if item[1] not in seen:
             chosen.append(item)
             seen.add(item[1])
-    chosen = chosen[:plan['cells_per_night']]
-    chosen += [item for item in pool if item not in chosen][:plan['cells_per_night'] - len(chosen)]
-    cells = []
+    chosen = chosen[:room]
+    chosen += [item for item in pool if item not in chosen][:room - len(chosen)]
+    cells = list(listed_cells)
     for country, sector in chosen:
         key = country + '|' + sector
         mine = [r for name in ('queue', 'backlog', 'held') for r in rows[name] if cell(r) == key]
@@ -452,6 +517,37 @@ def targets(index, plan, rows, stats, day):
     return {'date': day, 'phase': phase, 'cells': cells, 'note': ''}
 
 
+def listing_targets(index, plan, rows, counts, resting):
+    """Celdas bolsa × industria. El agente recorre la lista de la bolsa de la empresa más grande a la más chica y a cada
+    una le pone el país de su sede: así una bolsa de muchos países (STOXX Europe 600) no se parte en celdas vacías."""
+    if not plan['listings']:
+        return []
+    sectors = index['vocab']['sectors']
+    done = collections.Counter(listing_key(listing_of(r), r['sector']) for name in ('queue', 'backlog', 'held') for r in rows[name] if listing_of(r))
+    queues = []
+    for listing in plan['listings']:
+        mine = [s for s in listing['sectors'] if s in sectors and not resting(listing_key(listing['id'], s))]
+        # Dentro de cada bolsa, la industria con menos altas primero; a igualdad, la que menos tiene en el catálogo.
+        mine.sort(key=lambda s: (done[listing_key(listing['id'], s)], sum(counts[c + '|' + s] for c in listing['countries']), sectors.index(s)))
+        queues.append((listing, mine))
+    # Una ronda por bolsa, en el orden del plan, hasta llenar los lugares de la noche: ninguna bolsa se queda sin turno.
+    chosen, limit = [], plan['cells_per_night'] - plan['register_cells']
+    while len(chosen) < limit and any(mine for _, mine in queues):
+        for listing, mine in queues:
+            if mine and len(chosen) < limit:
+                chosen.append((listing, mine.pop(0)))
+    cells = []
+    for listing, sector in chosen:
+        countries = sorted(listing['countries'])
+        mine = [r for name in ('queue', 'backlog', 'held') for r in rows[name] if r['country'] in listing['countries'] and r['sector'] == sector]
+        cells.append({'country': listing['id'], 'countries': countries, 'sector': sector, 'have': sum(counts[c + '|' + sector] for c in countries),
+                      'ask': plan['ask_per_cell'], 'listing': listing['id'], 'market': listing['name'], 'order': listing['order'],
+                      'evidence_hosts': listing['evidence_hosts'], 'listed': done[listing_key(listing['id'], sector)],
+                      'known_domains': sorted({d for c in countries for d in index['cells'].get(c + '|' + sector, {}).get('domains', [])} | {r['domain'] for r in mine}),
+                      'known_names': sorted({r['institution_name'] for name in ('queue', 'backlog', 'held') for r in rows[name] if r['country'] in listing['countries']})})
+    return cells
+
+
 def cmd_targets(a):
     index, plan = load_index(a.state), load_plan(a.plan)
     rows = {name: read(a.state, name) for name in FILES}
@@ -461,7 +557,7 @@ def cmd_targets(a):
     else:
         print('Fase: %s%s' % (result['phase'], ' · ' + result['note'] if result['note'] else ''))
         for c in result['cells']:
-            print('  %s · %-8s tiene %3d · pedir %d' % (c['country'], c['sector'], c['have'], c['ask']))
+            print('  %s · %-8s tiene %3d · pedir %d%s' % (c['country'], c['sector'], c['have'], c['ask'], ' · bolsa (%d ya propuestas, %d países)' % (c['listed'], len(c['countries'])) if c.get('listing') else ''))
     return 0 if result['cells'] else 3
 
 
@@ -489,10 +585,15 @@ def cmd_prompt(a):
         return 3
     blocks = []
     for c in asked['cells']:
-        lines = ['### %s · %s — propose up to %d' % (c['country'], c['sector'], c['ask'])]
+        if c.get('listing'):
+            lines = ['### LISTED %s · %s — propose up to %d' % (c['listing'], c['sector'], c['ask']),
+                     'Companies listed on %s, of sector %s, with headquarters in one of: %s. %s Set "listing": "%s" and "country" to the country of the headquarters. evidence_url must be a page on one of: %s.'
+                     % (c['market'], c['sector'], ', '.join(c['countries']), c['order'], c['listing'], ', '.join(c['evidence_hosts']))]
+        else:
+            lines = ['### %s · %s — propose up to %d' % (c['country'], c['sector'], c['ask'])]
         lines.append('Already known domains (do not propose): ' + (', '.join(c['known_domains']) or 'none yet'))
         if c['known_names']:
-            lines.append('Institutions of this country already known, in any sector (do not propose them again, under any name or website): ' + '; '.join(c['known_names']))
+            lines.append('Institutions of %s already known, in any sector (do not propose them again, under any name or website): ' % ('these countries' if c.get('listing') else 'this country') + '; '.join(c['known_names']))
         blocks.append('\n'.join(lines))
     text = (HERE / 'discovery_prompt.md').read_text(encoding='utf-8')
     text = text.replace('{{TARGETS}}', '\n\n'.join(blocks)).replace('{{FINTECH_SUBSECTORS}}', ', '.join(index['subsectors'].get('FINTECH', [])))
@@ -532,12 +633,14 @@ def cmd_intake(a):
                 known.add(row, ORIGIN[target])
             if target == 'backlog':
                 valid_by_cell[cell(row)] += 1
+                if listing_of(row):
+                    valid_by_cell[listing_key(listing_of(row), row['sector'])] += 1
         for name in ('backlog', 'held', 'rejected'):
             write(a.state, name, rows[name])
         if a.targets:
             stats = read_json(a.state / 'cells.json', {})
             for c in read_json(Path(a.targets)).get('cells', []):
-                key = c['country'] + '|' + c['sector']
+                key = listing_key(c['listing'], c['sector']) if c.get('listing') else c['country'] + '|' + c['sector']
                 seen = stats.setdefault(key, {'asked': 0, 'empty_streak': 0})
                 seen.update(asked=seen['asked'] + 1, last_asked=day, empty_streak=0 if valid_by_cell[key] else seen['empty_streak'] + 1)
             write_file(a.state / 'cells.json', json.dumps(stats, indent=1, sort_keys=True) + '\n')
@@ -663,6 +766,27 @@ def cmd_review(a):
     return 0 if moved else 1
 
 
+def page_check(state):
+    """El tablero no se genera si el nombre, el dominio o el identificador de una institución del catálogo aparece como
+    término completo en lo que publica (public-edition/generate.py, audit). Una institución nueva con un nombre así
+    frenaría la publicación de la noche: no entra en la edición y queda en la cola con el motivo NAME_IN_PAGE, hasta
+    que se cambie la palabra de la página. Devuelve None si el tablero (generador y página) no está en esta máquina."""
+    edition = ROOT / 'public-edition'
+    if not (edition / 'generate.py').is_file() or not (edition / 'assets' / 'index.html').is_file():
+        return None
+    sys.path.insert(0, str(edition))
+    import generate
+    texts = {f: (edition / 'assets' / f).read_text(encoding='utf-8') for f in ('index.html', 'style.css', 'app.js')}
+    published = state / 'publicado.txt'
+    release = Path(published.read_text(encoding='utf-8').splitlines()[0]) if published.is_file() else None
+    if release and release.is_dir():
+        for f in ('data.js', 'qmonitor-tls-aggregates.csv', 'qmonitor-tls-aggregates.json'):
+            if (release / f).is_file():
+                texts[f] = (release / f).read_text(encoding='utf-8')
+    texts = {k: generate.CODE_LINK.sub('', v) for k, v in texts.items()}
+    return lambda row: generate.audit(texts, [row])
+
+
 def cmd_build(a):
     """Arma la edición siguiente del catálogo: el maestro, byte a byte, más las altas de la cola. No toca el maestro."""
     core, campaign = engine()
@@ -683,6 +807,7 @@ def cmd_build(a):
     for r in rows:
         in_master[r['domain'].lower().rstrip('.')].add(cell(r))
     added, skipped, merged, deferred, per_sector = [], [], 0, 0, collections.Counter()
+    in_page = page_check(a.state)
     for queued in read(a.state, 'queue'):
         if cell(queued) in in_master.get(queued['domain'], ()):
             merged += 1                                    # entró en una edición anterior
@@ -695,6 +820,10 @@ def cmd_build(a):
         problem = bad or (known.conflict(row) or (None, None, None))[1:]
         if problem[0]:
             skipped.append((queued['domain'], problem[0], problem[1]))
+            continue
+        hits = in_page({'institution_name': row['institution_name'], 'domain': row['domain']}) if in_page else []
+        if hits:
+            skipped.append((queued['domain'], 'NAME_IN_PAGE', 'su %s «%s» aparece en %s: cambiar esa palabra de la página para que entre' % (hits[0][1], hits[0][2], hits[0][0])))
             continue
         if (a.max and len(added) >= a.max) or (a.max_per_sector and per_sector[row['sector']] >= a.max_per_sector):
             deferred += 1                                  # no se pierde: sigue en la cola y entra en la edición siguiente

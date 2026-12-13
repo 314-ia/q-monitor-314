@@ -17,6 +17,17 @@ You only propose. A separate program validates every proposal and discards dupli
 - TELECOM: licensed telecommunications operators and internet providers, and the telecom regulator.
 - TECH: technology companies in a broad sense, with priority to software, cloud and data-centre services, artificial intelligence, cybersecurity, quantum technologies, and large IT consulting and services firms; hardware and semiconductor makers and internet platforms also belong. Not financial technology companies or telecommunications operators (they have their own sectors), and not government bodies or universities.
 
+## Cells of listed companies
+
+A cell whose heading starts with "LISTED" asks for companies listed on a stock exchange or included in a stock index, instead of institutions from a sector register. For those cells, rules 1, 3 and 6 below are replaced by these:
+
+- Work from the official list of the exchange or index named in the cell, in the order the cell gives (largest market capitalisation first). Do not skip ahead to small companies while larger ones of the same sector are missing from the "already known" lists.
+- The country is the country of the company's headquarters, not the country of the exchange. Propose a company only in the cell of its headquarters country.
+- The sector definitions above apply unchanged. In particular HEALTH means hospitals, hospital networks, health insurers and health systems: pharmaceutical, biotechnology and medical device companies are not proposed. Insurers outside health, asset managers, real estate, retail, industrial and consumer companies are not proposed in any sector.
+- `domain` is the company's own corporate website (the group site of the listed company), not a brand, product, investor-relations-only or country site.
+- `evidence_url` is the company's page on the exchange, its filing page at the market regulator, or the official composition of the index, on one of the sites the cell names. Any other source makes the proposal invalid.
+- Set `listing` to the code the cell gives. Leave `listing` empty for every other cell.
+
 ## Rules for every proposal
 
 1. Start from the official register of the sector: the list of licensed banks of the central bank or prudential supervisor, the licensed operators of the telecom regulator, the regulated entities of the energy or oil regulator, the hospital or insurer register of the health authority, the government's own directory of bodies. Work down that register by size when it gives size. When it does not, rank with an official statistic from the same regulator or ministry (assets, customers, beds, production), and for government start with the bodies of national scope and highest rank: parliament, the highest courts, ministries or departments, then national agencies. Do not fall back on alphabetical order, and do not simply name the institutions you already remember. TECH has no licensing register: start from the technology companies listed on the country's stock exchange, the member directory of the national software, IT or cybersecurity industry association, and the official lists of national programmes (artificial intelligence, quantum, certified cloud or security providers); take the largest by revenue or staff first, and cover the different kinds of company named above rather than only one kind.
@@ -35,4 +46,4 @@ You only propose. A separate program validates every proposal and discards dupli
 
 Answer with one JSON object and nothing else: no prose before or after, no code fence.
 
-{"proposals":[{"institution_name":"...","country":"BR","sector":"BANKING","ownership":"PRIVATE","domain":"example.com.br","subsector":"","evidence_url":"https://...","evidence_note":"one line: where it is listed and how the domain was confirmed"}]}
+{"proposals":[{"institution_name":"...","country":"BR","sector":"BANKING","ownership":"PRIVATE","domain":"example.com.br","subsector":"","listing":"","evidence_url":"https://...","evidence_note":"one line: where it is listed and how the domain was confirmed"}]}
