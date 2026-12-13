@@ -70,7 +70,7 @@ The dashboard is updated every night, and this table with it. The figures by cou
 - **A website without PQC is not insecure for that reason.** Classical TLS 1.3 is the norm today. The question the hybrid group answers is about data recorded now and decrypted later.
 - **One group, one vantage point, one attempt.** The client offers X25519MLKEM768 only; a server that supports only another hybrid is missed. Sites that block the client's network, time out or fail certificate validation are "no result", not "no PQC". A substantial part of the catalog has no conclusive measurement: the dashboard shows the coverage of every segment.
 - **The catalog is a list, not a sample.** It is curated by country and industry and it grows every night. The figures describe the list; they do not estimate adoption across all organizations.
-- **Aggregates only.** Segments with fewer than five conclusive websites are withheld. Institutions whose segment has a uniform result are not even named.
+- **Aggregates only.** Segments with fewer than five conclusive websites are withheld; a country joins the published figures once 25 of its websites have a conclusive measurement, and an industry added later once 100 do (`minimum`, `country_minimum` and `sector_minimum` in the published JSON). Institutions whose segment has a uniform result are not even named.
 
 ## Reproduce the figures
 
@@ -107,7 +107,7 @@ Checked on 12 December 2026: running the last two steps on the observatory's own
 |---|---|
 | [`reproduce/`](reproduce/) | `reproduce.py` (check, measure, aggregate, compare), the target list and a copy of the published aggregates |
 | [`qmonitor/`](qmonitor/) | The engine. The collector is [`public_tls_pilot.py`](qmonitor/public_tls_pilot.py); the classifier, [`native_observation.py`](qmonitor/native_observation.py); the selection of the latest result per site, [`public_pilot_science.py`](qmonitor/public_pilot_science.py) |
-| [`public-edition/`](public-edition/) | [`generate.py`](public-edition/generate.py): how the published indicators are computed (shared infrastructure, thresholds, what is withheld). `edge_networks.json`: the address ranges one edge-network operator publishes, used to recognize shared infrastructure |
+| [`public-edition/`](public-edition/) | [`generate.py`](public-edition/generate.py): how the published indicators are computed (shared infrastructure, thresholds, what is withheld). `edge_networks.json`: the address ranges one edge-network operator publishes, used to recognize shared infrastructure; their `retrieved` date, repeated in the published JSON, is when those ranges were downloaded, not when the websites were measured |
 | [`tests/`](tests/) | 570 tests of the engine, offline or against a loopback server |
 | [`docs/`](docs/) | Design notes of each module, in the order they were written |
 | [`catalog-growth/`](catalog-growth/) | How the catalog grows and how measurements are renewed inside a daily quota |

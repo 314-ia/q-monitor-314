@@ -8,7 +8,10 @@ dos días: sin reparto, miles de sitios entrarían la misma noche. Este programa
 
 Lee, sin escribir nada en el motor, qué sitios admite renovar hoy, cuántas altas hay por medir y cuánto queda del
 cupo de 24 horas. Elige los de sesión más antigua: tantos como hagan falta para que, a ritmo parejo, ninguno pase de
-TARGET_AGE días; nunca más de lo que deja el cupo, que las altas usan primero. Deja, por industria, la lista de los
+TARGET_AGE días; nunca más de lo que deja el cupo, que las altas usan primero. Antes que ellos, apenas el motor
+lo admite (MIN_AGE días), van los sitios cuya última sesión no fue concluyente, hasta PRIORITY_MAX por noche: un corte
+de red o un fallo pasajero los deja fuera de las cifras, y así vuelven a ellas en una semana y no en tres (pedido del
+13 de diciembre de 2026). Esos van aparte del ritmo parejo: no le quitan lugar a los de sesión más antigua. Deja, por industria, la lista de los
 que esta noche NO se renuevan; scripts/catalogue_increment.sh la pasa al alcance como exclusiones de esa campaña (no
 son exclusiones de política: la noche siguiente vuelven a ser candidatos).
 
@@ -34,6 +37,7 @@ ALERT_AGE = 25    # días: desde aquí un sitio que no entra esta noche está po
 HORIZON = 8       # horas: los sitios que cumplen MIN_AGE días mientras corren las campañas de esta noche también esperan
 MARGIN = 20       # reservas que se dejan sin usar en cada tope (controles del motor y lo que aquí no se modela)
 ROOM = 150        # lugar que se deja en el tope de la primera industria para su campaña de mañana
+PRIORITY_MAX = 200  # sitios cuya última sesión no fue concluyente que pasan primero, como mucho por noche
 NIGHT_MAX = 800   # renovaciones como mucho por noche: unas 4 horas a unos 18 segundos por sitio (medido el 13 de diciembre de 2026)
 
 
@@ -47,13 +51,14 @@ def need(ages):
     return max((math.ceil(k / nights(age)) for k, age in enumerate(ages, 1)), default=0)
 
 
-def select(ready, at, caps, first, recent):
+def select(ready, at, caps, first, recent, inconclusive=frozenset()):
     """Los sitios a renovar esta noche, por industria, y cuántos harían falta.
 
     ready   {industria: {sitio: fecha de su última sesión}}: los que el motor admite renovar ahora
     caps    {industria: tope de 24 h}, en el orden en que corren las campañas
     first   {industria: altas por medir esta noche}: usan el cupo antes que las renovaciones
     recent  reservas que siguen dentro de las últimas 24 horas
+    inconclusive  sitios cuya última sesión no fue concluyente: van primero, hasta PRIORITY_MAX, fuera del ritmo parejo
 
     Van primero los de sesión más antigua. Si uno no entra en el cupo de su industria se pasa al siguiente: las
     industrias que corren después tienen topes más altos.
@@ -72,20 +77,28 @@ def select(ready, at, caps, first, recent):
             if order.index(s) >= order.index(sector) and reserved + 1 > caps[s] - MARGIN: return False
         return True
 
+    early = 0
+    for last, host, sector in queue:
+        if early >= PRIORITY_MAX or sum(used.values()) >= night: break
+        if host in inconclusive and fits(sector): chosen[sector].append(host); used[sector] += 1; early += 1
+    first_pass = {h for hosts in chosen.values() for h in hosts}
     taken = 0
     for last, host, sector in queue:
         if taken >= want or sum(used.values()) >= night: break
+        if host in first_pass: continue
         if fits(sector): chosen[sector].append(host); used[sector] += 1; taken += 1
     return chosen, want
 
 
-def summary(ready, chosen, want, at):
+def summary(ready, chosen, want, at, inconclusive=frozenset()):
     last = {h: t for sites in ready.values() for h, t in sites.items()}
     keep = {h for hosts in chosen.values() for h in hosts}
     age = lambda h: (at - last[h]).total_seconds() / 86400
     late = sum(age(h) >= ALERT_AGE for h in last if h not in keep)
     text = 'Renovar esta noche: %d de %d sitios con %d días o más desde su última sesión' % (len(keep), len(last), MIN_AGE)
     if last: text += ' · la más antigua tiene %.1f días' % max(map(age, last))
+    early = len(keep & set(inconclusive))
+    if early: text += ' · %d de ellos por no haber sido concluyentes' % early
     if len(keep) < want: text += ' · el cupo de 24 h del motor no alcanza para los %d que harían falta' % want
     if late: text += ' · AVISO: %d sitios pasan de %d días y no entran esta noche' % (late, ALERT_AGE)
     return text
@@ -110,7 +123,14 @@ def engine(at):
         first[sector] = len(now['items']) - len(now['renewals'])
         held[sector] = set(scope(sector, later)['renewals'])
         caps[sector] = sp.global_catalogue_ceiling(cat, sector)
-    return ready, held, first, caps, len(state['recent'])
+    # The latest session of each site that could be renewed: the ones that were not conclusive go first.
+    candidates = {h for sites in ready.values() for h in sites}
+    latest = {}
+    for row in state['rows']:
+        h = row['hostname']
+        if h in candidates and (h not in latest or row['finished_at'] > latest[h]['finished_at']): latest[h] = row
+    inconclusive = {h for h, row in latest.items() if row['state'] != 'CLASSIFIED'}
+    return ready, held, first, caps, len(state['recent']), inconclusive
 
 
 def planned(directory, sector):
@@ -154,12 +174,12 @@ def main(argv=None):
         print('El alcance de %s trae %s renovaciones y el plan de esta noche admite %d.' % (args.sector, found, count)); return 1
     if args.at and args.out: p.error('--at simula otra fecha: no se combina con --out')
     at = datetime.datetime.fromisoformat(args.at) if args.at else datetime.datetime.now(datetime.timezone.utc)
-    try: ready, held, first, caps, recent = engine(at)
+    try: ready, held, first, caps, recent, inconclusive = engine(at)
     except Exception as e:  # any refusal of the engine: say it and let the caller go on without renewals
         print('No se pudo leer qué sitios admite renovar el motor: %s' % e); return 3
-    chosen, want = select(ready, at, caps, first, recent)
+    chosen, want = select(ready, at, caps, first, recent, inconclusive)
     waiting = {s: sorted((set(ready[s]) | held[s]) - set(chosen[s])) for s in caps}
-    print(summary(ready, chosen, want, at))
+    print(summary(ready, chosen, want, at, inconclusive))
     print('  altas por medir: %d · reservas en las últimas 24 h: %d · tope de la primera industria: %d' % (sum(first.values()), recent, next(iter(caps.values()), 0)))
     for sector in caps:
         print('  %-8s altas %d · renueva %d · esperan %d' % (sector, first[sector], len(chosen[sector]), len(waiting[sector])))

@@ -491,6 +491,21 @@ def build(full=False):
 
 def encode(obj): return json.dumps(obj,ensure_ascii=True,sort_keys=True,separators=(',',':'),allow_nan=False)
 
+def static_values(dest,data):
+    """The figures inside the methodology text, written into the published page itself: app.js writes the same values
+    again, but a reader that does not run scripts (a text tool, some search engines) would otherwise see gaps."""
+    engine=(ROOT/'VERSION').read_text().strip()
+    if not re.fullmatch(r'[0-9]+(\.[0-9]+){1,3}',engine): raise ValueError('VERSION del motor inesperada')
+    values={'engine':engine,'edition':data['edition'],'lowcov':'%d%%'%data['low_coverage_pct'],'min':str(data['minimum']),
+            'country-min':str(data['country_minimum']),'sector-min':str(data['sector_minimum']),'shared-min':str(data['shared_minimum']),
+            'window':str(data['window_days']),'sectors':str(data['scope']['sectors']),'countries':str(data['scope']['countries'])}
+    page=(dest/'index.html').read_text(encoding='utf-8')
+    for k,v in values.items():
+        tag='<span class="js-%s"></span>'%k
+        if tag not in page or not re.fullmatch(r'[0-9.%]+',v): raise ValueError('index.html: '+tag)
+        page=page.replace(tag,'<span class="js-%s">%s</span>'%(k,v))
+    (dest/'index.html').write_text(page,encoding='utf-8')
+
 def versioned(dest):
     page=(dest/'index.html').read_text(encoding='utf-8')
     for attr,f in (('href','style.css'),('src','app.js'),('src','data.js'),('src','map.js')):
@@ -511,7 +526,7 @@ def release(data, base, names=(), state=None):
         # Each piece is asked for with its own version in the address. The files keep their names between editions, and
         # the edge tells browsers to keep scripts and styles for hours: without the version a returning visitor could
         # mix the new page with the previous edition's data or code. Only index.html must be revalidated, and it is.
-        versioned(dest)
+        static_values(dest,data); versioned(dest)
         (dest/DATA_JSON).write_text(encode(data)+'\n');(dest/DATA_CSV).write_text(dataset_csv(data));(dest/LIST_FILE).write_text(listing_csv(names))
         if state is not None:
             # Kept beside the releases, never inside one: it is what the next edition compares its figures with.

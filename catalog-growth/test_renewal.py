@@ -25,6 +25,21 @@ class TestSelection(unittest.TestCase):
             at += datetime.timedelta(days=1)
         self.assertEqual(sizes, [200] * 14)
 
+    def test_inconclusive_sites_go_first_without_taking_the_place_of_the_oldest(self):
+        # 2,800 sites measured together, eight days ago; 30 of the newest had a failed session (a network cut).
+        ready = {'A': {'s%04d.example' % i: ago(8, i) for i in range(2800)}}
+        cut = {'s%04d.example' % i for i in range(2770, 2800)}
+        chosen, want = r.select(ready, AT, WIDE, {}, 0, cut)
+        self.assertEqual(want, 200)
+        self.assertEqual(count(chosen), 230)
+        self.assertTrue(cut <= set(chosen['A']))
+        self.assertEqual(sorted(set(chosen['A']) - cut)[:3], ['s0000.example', 's0001.example', 's0002.example'])
+        self.assertIn('30 de ellos por no haber sido concluyentes', r.summary(ready, chosen, want, AT, cut))
+        # Never more than PRIORITY_MAX of them in a night.
+        many = {'s%04d.example' % i for i in range(1000, 2000)}
+        chosen, _ = r.select(ready, AT, WIDE, {}, 0, many)
+        self.assertEqual(len(set(chosen['A']) & many), r.PRIORITY_MAX + len(set(chosen['A']) & many - set(sorted(many)[:r.PRIORITY_MAX])))
+
     def test_sites_past_the_target_age_all_go_tonight(self):
         ready = {'A': {**{'old%d.example' % i: ago(23) for i in range(40)}, **{'new%d.example' % i: ago(8) for i in range(100)}}}
         chosen, want = r.select(ready, AT, WIDE, {}, 0)

@@ -70,7 +70,7 @@ El tablero se actualiza todas las noches, y esta tabla con él. Las cifras por p
 - **Un sitio sin PQC no es inseguro por eso.** TLS 1.3 clásico es hoy la norma. La pregunta que responde el grupo híbrido es por los datos que se graban ahora y se descifran más adelante.
 - **Un grupo, un punto de medición, un intento.** El cliente ofrece solo X25519MLKEM768; un servidor que admite únicamente otro híbrido no se detecta. Los sitios que bloquean la red del cliente, demoran o no pasan la validación del certificado son «sin resultado», no «sin PQC». Una parte importante del catálogo no tiene medición concluyente: el tablero muestra la cobertura de cada segmento.
 - **El catálogo es una lista, no una muestra.** Está curado por país e industria y crece todas las noches. Las cifras describen la lista; no estiman la adopción en todas las organizaciones.
-- **Solo agregados.** Los segmentos con menos de cinco sitios concluyentes se retienen. A las instituciones de un segmento con resultado uniforme ni siquiera se las nombra.
+- **Solo agregados.** Los segmentos con menos de cinco sitios concluyentes se retienen; un país entra en las cifras publicadas cuando 25 de sus sitios tienen medición concluyente, y una industria que se suma después cuando la tienen 100 (`minimum`, `country_minimum` y `sector_minimum` en el JSON publicado). A las instituciones de un segmento con resultado uniforme ni siquiera se las nombra.
 
 ## Reproducir las cifras
 
@@ -107,7 +107,7 @@ Comprobado el 12 de diciembre de 2026: corriendo los dos últimos pasos sobre lo
 |---|---|
 | [`reproduce/`](reproduce/) | `reproduce.py` (check, measure, aggregate, compare), la lista de objetivos y una copia de los agregados publicados |
 | [`qmonitor/`](qmonitor/) | El motor. El colector es [`public_tls_pilot.py`](qmonitor/public_tls_pilot.py); el clasificador, [`native_observation.py`](qmonitor/native_observation.py); la selección del último resultado de cada sitio, [`public_pilot_science.py`](qmonitor/public_pilot_science.py) |
-| [`public-edition/`](public-edition/) | [`generate.py`](public-edition/generate.py): cómo se calculan los indicadores publicados (infraestructura compartida, umbrales, qué se retiene). `edge_networks.json`: los rangos de direcciones que publica un operador de red de borde, usados para reconocer infraestructura compartida |
+| [`public-edition/`](public-edition/) | [`generate.py`](public-edition/generate.py): cómo se calculan los indicadores publicados (infraestructura compartida, umbrales, qué se retiene). `edge_networks.json`: los rangos de direcciones que publica un operador de red de borde, usados para reconocer infraestructura compartida; su fecha `retrieved`, repetida en el JSON publicado, es cuándo se descargaron esos rangos, no cuándo se midieron los sitios |
 | [`tests/`](tests/) | 570 pruebas del motor, sin red o contra un servidor local |
 | [`docs/`](docs/) | Notas de diseño de cada módulo, en el orden en que se escribieron |
 | [`catalog-growth/`](catalog-growth/) | Cómo crece el catálogo y cómo se renuevan las mediciones dentro de un cupo diario |
