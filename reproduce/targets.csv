@@ -4163,3 +4163,218 @@ BR-GOVERNMENT-014,Força Aérea Brasileira,BR,GOV,PUBLIC,www.fab.mil.br,https://
 CA-FINTECH-015,Borrowell Inc.,CA,FINTECH,PRIVATE,borrowell.com,https://borrowell.com/,true,LENDING,NORTH_AMERICA
 BR-GOVERNMENT-015,Ministério Público Federal,BR,GOV,PUBLIC,www.mpf.mp.br,https://www.mpf.mp.br/,true,,LATAM
 BR-GOVERNMENT-016,Conselho Nacional do Ministério Público,BR,GOV,PUBLIC,cnmp.mp.br,https://cnmp.mp.br/,true,,LATAM
+PY-OILGAS-001,Petróleos Paraguayos (Petropar),PY,OIL_GAS,PUBLIC,petropar.gov.py,https://petropar.gov.py/,true,,LATAM
+PY-GOVERNMENT-001,Cámara de Senadores,PY,GOV,PUBLIC,senado.gov.py,https://senado.gov.py/,true,,LATAM
+PY-TELECOM-001,Telefónica Celular del Paraguay S.A.E. (Tigo),PY,TELECOM,PRIVATE,tigo.com.py,https://tigo.com.py/,true,,LATAM
+NL-FINTECH-001,Adyen N.V.,NL,FINTECH,PRIVATE,adyen.com,https://adyen.com/,true,PAYMENTS,Europa
+NL-HEALTH-001,RIVM,NL,HEALTH,PUBLIC,rivm.nl,https://rivm.nl/,true,,Europa
+NL-ENERGY-001,TenneT TSO B.V.,NL,ENERGY,PUBLIC,tennet.eu,https://tennet.eu/,true,,Europa
+PY-BANK-001,Banco Central del Paraguay,PY,BANKING,PUBLIC,www.bcp.gov.py,https://www.bcp.gov.py/,true,,LATAM
+PY-HEALTH-001,Ministerio de Salud Pública y Bienestar Social,PY,HEALTH,PUBLIC,www.mspbs.gov.py,https://www.mspbs.gov.py/,true,,LATAM
+NL-GOVERNMENT-001,Tweede Kamer der Staten-Generaal,NL,GOV,PUBLIC,tweedekamer.nl,https://tweedekamer.nl/,true,,Europa
+NL-TECH-001,ASML Holding N.V.,NL,TECH,PRIVATE,asml.com,https://asml.com/,true,HARDWARE,Europa
+CH-BANK-001,Schweizerische Nationalbank,CH,BANKING,PUBLIC,snb.ch,https://snb.ch/,true,,Europa
+CH-FINTECH-001,Yapeal AG,CH,FINTECH,PRIVATE,yapeal.ch,https://yapeal.ch/,true,WALLET,Europa
+CH-ENERGY-001,Swissgrid AG,CH,ENERGY,MIXED,swissgrid.ch,https://swissgrid.ch/,true,,Europa
+CH-OILGAS-001,Shell (Switzerland) AG,CH,OIL_GAS,PRIVATE,shell.ch,https://shell.ch/,true,,Europa
+CH-GOVERNMENT-001,Bundesversammlung,CH,GOV,PUBLIC,parlament.ch,https://parlament.ch/,true,,Europa
+CH-TECH-001,Temenos AG,CH,TECH,PRIVATE,temenos.com,https://temenos.com/,true,SOFTWARE,Europa
+BE-OILGAS-001,TotalEnergies Raffinerie Anvers,BE,OIL_GAS,PRIVATE,corporate.totalenergies.be,https://corporate.totalenergies.be/,true,,Europa
+BE-TELECOM-001,Proximus,BE,TELECOM,MIXED,proximus.be,https://proximus.be/,true,,Europa
+BE-GOVERNMENT-001,Chambre des représentants de Belgique,BE,GOV,PUBLIC,dekamer.be,https://dekamer.be/,true,,Europa
+BE-TECH-001,Melexis,BE,TECH,PRIVATE,melexis.com,https://melexis.com/,true,HARDWARE,Europa
+BE-BANK-001,Nationale Bank van België Banque Nationale de Belgique,BE,BANKING,PUBLIC,nbb.be,https://nbb.be/,true,,Europa
+BE-HEALTH-001,Rijksinstituut voor Ziekte- en Invaliditeitsverzekering,BE,HEALTH,PUBLIC,riziv.fgov.be,https://riziv.fgov.be/,true,,Europa
+BE-ENERGY-001,Elia Transmission Belgium,BE,ENERGY,MIXED,elia.be,https://elia.be/,true,,Europa
+NO-BANK-001,DNB Bank ASA,NO,BANKING,MIXED,dnb.no,https://dnb.no/,true,,Europa
+NO-ENERGY-001,Statnett SF,NO,ENERGY,PUBLIC,statnett.no,https://statnett.no/,true,,Europa
+NO-OILGAS-001,Equinor ASA,NO,OIL_GAS,MIXED,equinor.com,https://equinor.com/,true,,Europa
+NO-GOVERNMENT-001,Stortinget,NO,GOV,PUBLIC,stortinget.no,https://stortinget.no/,true,,Europa
+NO-TELECOM-001,Telenor Norge AS,NO,TELECOM,MIXED,telenor.no,https://telenor.no/,true,,Europa
+IE-BANK-001,Allied Irish Banks plc,IE,BANKING,PRIVATE,aib.ie,https://aib.ie/,true,,Europa
+IE-FINTECH-001,Stripe Technology Europe Limited,IE,FINTECH,PRIVATE,stripe.com,https://stripe.com/,true,PAYMENTS,Europa
+IE-HEALTH-001,Feidhmeannacht na Seirbhise Slainte,IE,HEALTH,PUBLIC,hse.ie,https://hse.ie/,true,,Europa
+IE-ENERGY-001,Electricity Supply Board,IE,ENERGY,PUBLIC,esb.ie,https://esb.ie/,true,,Europa
+IE-OILGAS-001,National Oil Reserves Agency,IE,OIL_GAS,PUBLIC,nora.ie,https://nora.ie/,true,,Europa
+IE-GOVERNMENT-001,Houses of the Oireachtas,IE,GOV,PUBLIC,oireachtas.ie,https://oireachtas.ie/,true,,Europa
+IE-TELECOM-001,Commission for Communications Regulation,IE,TELECOM,PUBLIC,comreg.ie,https://comreg.ie/,true,,Europa
+IE-TECH-001,FINEOS Corporation,IE,TECH,PRIVATE,fineos.com,https://fineos.com/,true,SOFTWARE,Europa
+PL-OILGAS-001,ORLEN,PL,OIL_GAS,MIXED,orlen.pl,https://orlen.pl/,true,,Europa
+PL-GOVERNMENT-001,Kancelaria Sejmu,PL,GOV,PUBLIC,sejm.gov.pl,https://sejm.gov.pl/,true,,Europa
+PL-FINTECH-001,PayU S.A.,PL,FINTECH,PRIVATE,payu.pl,https://payu.pl/,true,PAYMENTS,Europa
+PL-HEALTH-001,Narodowy Fundusz Zdrowia,PL,HEALTH,PUBLIC,nfz.gov.pl,https://nfz.gov.pl/,true,,Europa
+PL-ENERGY-001,Polskie Sieci Elektroenergetyczne S.A.,PL,ENERGY,PUBLIC,pse.pl,https://pse.pl/,true,,Europa
+LU-HEALTH-001,Hôpitaux Robert Schuman,LU,HEALTH,PRIVATE,hopitauxschuman.lu,https://hopitauxschuman.lu/,true,,Europa
+LU-ENERGY-001,Creos Luxembourg,LU,ENERGY,MIXED,creos-net.lu,https://creos-net.lu/,true,,Europa
+PY-OILGAS-002,Barcos y Rodados S.A.,PY,OIL_GAS,PRIVATE,shell.com.py,https://shell.com.py/,true,,LATAM
+PY-GOVERNMENT-002,Cámara de Diputados,PY,GOV,PUBLIC,diputados.gov.py,https://diputados.gov.py/,true,,LATAM
+PY-TELECOM-002,Núcleo S.A. (Personal),PY,TELECOM,PRIVATE,personal.com.py,https://personal.com.py/,true,,LATAM
+NL-FINTECH-002,Mollie B.V.,NL,FINTECH,PRIVATE,mollie.com,https://mollie.com/,true,PAYMENTS,Europa
+NL-HEALTH-002,Zorginstituut Nederland,NL,HEALTH,PUBLIC,zorginstituutnederland.nl,https://zorginstituutnederland.nl/,true,,Europa
+NL-ENERGY-002,N.V. Nederlandse Gasunie,NL,ENERGY,PUBLIC,gasunie.nl,https://gasunie.nl/,true,,Europa
+PY-BANK-002,Banco Continental S.A.E.C.A.,PY,BANKING,PRIVATE,bancontinental.com.py,https://bancontinental.com.py/,true,,LATAM
+PY-HEALTH-002,Instituto de Previsión Social,PY,HEALTH,PUBLIC,ips.gov.py,https://ips.gov.py/,true,,LATAM
+NL-GOVERNMENT-002,Eerste Kamer der Staten-Generaal,NL,GOV,PUBLIC,eerstekamer.nl,https://eerstekamer.nl/,true,,Europa
+NL-TECH-002,ASM International N.V.,NL,TECH,PRIVATE,asm.com,https://asm.com/,true,HARDWARE,Europa
+CH-BANK-002,UBS Group AG,CH,BANKING,PRIVATE,ubs.com,https://ubs.com/,true,,Europa
+CH-FINTECH-002,Bivial AG,CH,FINTECH,PRIVATE,bivial.ch,https://bivial.ch/,true,PAYMENTS,Europa
+CH-ENERGY-002,Eidgenössische Elektrizitätskommission,CH,ENERGY,PUBLIC,elcom.admin.ch,https://elcom.admin.ch/,true,,Europa
+CH-OILGAS-002,Tamoil SA,CH,OIL_GAS,PRIVATE,tamoil.ch,https://tamoil.ch/,true,,Europa
+CH-GOVERNMENT-002,Bundesgericht,CH,GOV,PUBLIC,bger.ch,https://bger.ch/,true,,Europa
+CH-TECH-002,Logitech International S.A.,CH,TECH,PRIVATE,logitech.com,https://logitech.com/,true,HARDWARE,Europa
+BE-OILGAS-002,ExxonMobil Petroleum & Chemical,BE,OIL_GAS,PRIVATE,exxonmobil.be,https://exxonmobil.be/,true,,Europa
+BE-TELECOM-002,Telenet,BE,TELECOM,PRIVATE,telenet.be,https://telenet.be/,true,,Europa
+BE-GOVERNMENT-002,Sénat de Belgique,BE,GOV,PUBLIC,senate.be,https://senate.be/,true,,Europa
+BE-TECH-002,Barco,BE,TECH,PRIVATE,barco.com,https://barco.com/,true,HARDWARE,Europa
+BE-BANK-002,BNP Paribas Fortis,BE,BANKING,PRIVATE,bnpparibasfortis.be,https://bnpparibasfortis.be/,true,,Europa
+BE-HEALTH-002,Universitaire Ziekenhuizen Leuven,BE,HEALTH,PUBLIC,uzleuven.be,https://uzleuven.be/,true,,Europa
+BE-ENERGY-002,Fluvius System Operator,BE,ENERGY,PUBLIC,fluvius.be,https://fluvius.be/,true,,Europa
+NO-BANK-002,Sparebanken Norge,NO,BANKING,PRIVATE,sparebankennorge.no,https://sparebankennorge.no/,true,,Europa
+NO-ENERGY-002,Statkraft AS,NO,ENERGY,PUBLIC,statkraft.com,https://statkraft.com/,true,,Europa
+NO-OILGAS-002,Aker BP ASA,NO,OIL_GAS,PRIVATE,akerbp.com,https://akerbp.com/,true,,Europa
+NO-GOVERNMENT-002,Forsvaret,NO,GOV,PUBLIC,forsvaret.no,https://forsvaret.no/,true,,Europa
+NO-TELECOM-002,Telia Norge AS,NO,TELECOM,PRIVATE,telia.no,https://telia.no/,true,,Europa
+IE-BANK-002,Bank of Ireland Group plc,IE,BANKING,PRIVATE,bankofireland.com,https://bankofireland.com/,true,,Europa
+IE-FINTECH-002,InterPay Limited trading as TransferMate,IE,FINTECH,PRIVATE,transfermate.com,https://transfermate.com/,true,PAYMENTS,Europa
+IE-HEALTH-002,Vhi Insurance DAC,IE,HEALTH,PUBLIC,vhi.ie,https://vhi.ie/,true,,Europa
+IE-ENERGY-002,EirGrid plc,IE,ENERGY,PUBLIC,eirgrid.ie,https://eirgrid.ie/,true,,Europa
+IE-OILGAS-002,Nephin Energy Limited,IE,OIL_GAS,PRIVATE,nephinenergy.com,https://nephinenergy.com/,true,,Europa
+IE-GOVERNMENT-002,Courts Service,IE,GOV,PUBLIC,courts.ie,https://courts.ie/,true,,Europa
+IE-TELECOM-002,eir,IE,TELECOM,PRIVATE,eir.ie,https://eir.ie/,true,,Europa
+IE-TECH-002,Version 1,IE,TECH,PRIVATE,version1.com,https://version1.com/,true,IT_SERVICES,Europa
+PL-OILGAS-002,Operator Gazociągów Przesyłowych GAZ-SYSTEM S.A.,PL,OIL_GAS,PUBLIC,gaz-system.pl,https://gaz-system.pl/,true,,Europa
+PL-GOVERNMENT-002,Kancelaria Senatu,PL,GOV,PUBLIC,senat.gov.pl,https://senat.gov.pl/,true,,Europa
+PL-FINTECH-002,PayPro S.A.,PL,FINTECH,PRIVATE,przelewy24.pl,https://przelewy24.pl/,true,PAYMENTS,Europa
+PL-HEALTH-002,Grupa LUX MED,PL,HEALTH,PRIVATE,luxmed.pl,https://luxmed.pl/,true,,Europa
+PL-ENERGY-002,Polska Grupa Energetyczna S.A.,PL,ENERGY,PUBLIC,gkpge.pl,https://gkpge.pl/,true,,Europa
+LU-HEALTH-002,Centre Hospitalier de Luxembourg,LU,HEALTH,PUBLIC,chl.lu,https://chl.lu/,true,,Europa
+LU-ENERGY-002,Enovos Luxembourg,LU,ENERGY,MIXED,enovos.lu,https://enovos.lu/,true,,Europa
+PY-OILGAS-003,Copetrol S.A.,PY,OIL_GAS,PRIVATE,copetrol.com.py,https://copetrol.com.py/,true,,LATAM
+PY-GOVERNMENT-003,Corte Suprema de Justicia,PY,GOV,PUBLIC,pj.gov.py,https://pj.gov.py/,true,,LATAM
+PY-TELECOM-003,AMX Paraguay S.A. (Claro),PY,TELECOM,PRIVATE,claro.com.py,https://claro.com.py/,true,,LATAM
+NL-FINTECH-003,Buckaroo B.V.,NL,FINTECH,PRIVATE,buckaroo.eu,https://buckaroo.eu/,true,PAYMENTS,Europa
+NL-HEALTH-003,Erasmus Universitair Medisch Centrum Rotterdam,NL,HEALTH,PUBLIC,erasmusmc.nl,https://erasmusmc.nl/,true,,Europa
+NL-ENERGY-003,Liander N.V.,NL,ENERGY,PUBLIC,liander.nl,https://liander.nl/,true,,Europa
+PY-BANK-003,Sudameris Bank S.A.E.C.A.,PY,BANKING,PRIVATE,www.sudameris.com.py,https://www.sudameris.com.py/,true,,LATAM
+PY-HEALTH-003,Hospital Nacional de Itauguá,PY,HEALTH,PUBLIC,hospitalnacional.gov.py,https://hospitalnacional.gov.py/,true,,LATAM
+NL-GOVERNMENT-003,Hoge Raad der Nederlanden,NL,GOV,PUBLIC,hogeraad.nl,https://hogeraad.nl/,true,,Europa
+NL-TECH-003,BE Semiconductor Industries N.V.,NL,TECH,PRIVATE,besi.com,https://besi.com/,true,HARDWARE,Europa
+CH-BANK-003,Zürcher Kantonalbank,CH,BANKING,PUBLIC,zkb.ch,https://zkb.ch/,true,,Europa
+CH-FINTECH-003,Relio AG,CH,FINTECH,PRIVATE,relio.ch,https://relio.ch/,true,WALLET,Europa
+CH-ENERGY-003,Axpo Holding AG,CH,ENERGY,PUBLIC,axpo.com,https://axpo.com/,true,,Europa
+CH-OILGAS-003,Migrol AG,CH,OIL_GAS,PRIVATE,migrol.ch,https://migrol.ch/,true,,Europa
+CH-GOVERNMENT-003,Eidgenössisches Departement für auswärtige Angelegenheiten,CH,GOV,PUBLIC,eda.admin.ch,https://eda.admin.ch/,true,,Europa
+CH-TECH-003,SoftwareONE Holding AG,CH,TECH,PRIVATE,softwareone.com,https://softwareone.com/,true,IT_SERVICES,Europa
+BE-OILGAS-003,Kuwait Petroleum Belgium,BE,OIL_GAS,PUBLIC,q8.be,https://q8.be/,true,,Europa
+BE-TELECOM-003,Orange Belgium,BE,TELECOM,PRIVATE,orange.be,https://orange.be/,true,,Europa
+BE-GOVERNMENT-003,Cour constitutionnelle,BE,GOV,PUBLIC,const-court.be,https://const-court.be/,true,,Europa
+BE-TECH-003,EVS Broadcast Equipment,BE,TECH,PRIVATE,evs.com,https://evs.com/,true,HARDWARE,Europa
+BE-BANK-003,KBC Bank,BE,BANKING,PRIVATE,kbc.be,https://kbc.be/,true,,Europa
+BE-HEALTH-003,Universitair Ziekenhuis Gent,BE,HEALTH,PUBLIC,uzgent.be,https://uzgent.be/,true,,Europa
+BE-ENERGY-003,ORES Assets,BE,ENERGY,PUBLIC,ores.be,https://ores.be/,true,,Europa
+NO-BANK-003,SpareBank 1 Sør-Norge ASA,NO,BANKING,PRIVATE,sb1sornorge.no,https://sb1sornorge.no/,true,,Europa
+NO-ENERGY-003,Elvia AS,NO,ENERGY,PUBLIC,elvia.no,https://elvia.no/,true,,Europa
+NO-OILGAS-003,Vår Energi ASA,NO,OIL_GAS,PRIVATE,varenergi.no,https://varenergi.no/,true,,Europa
+NO-GOVERNMENT-003,Skatteetaten,NO,GOV,PUBLIC,skatteetaten.no,https://skatteetaten.no/,true,,Europa
+NO-TELECOM-003,Lyse Tele AS,NO,TELECOM,PUBLIC,ice.no,https://ice.no/,true,,Europa
+IE-BANK-003,EBS d.a.c.,IE,BANKING,PRIVATE,ebs.ie,https://ebs.ie/,true,,Europa
+IE-FINTECH-003,CurrencyFair Limited,IE,FINTECH,PRIVATE,currencyfair.com,https://currencyfair.com/,true,PAYMENTS,Europa
+IE-HEALTH-003,Irish Life Health dac,IE,HEALTH,PRIVATE,irishlifehealth.ie,https://irishlifehealth.ie/,true,,Europa
+IE-ENERGY-003,An Coimisiun um Rialail Fontais,IE,ENERGY,PUBLIC,cru.ie,https://cru.ie/,true,,Europa
+IE-OILGAS-003,Barryroe Offshore Energy plc,IE,OIL_GAS,PRIVATE,barryroeoffshoreenergy.com,https://barryroeoffshoreenergy.com/,true,,Europa
+IE-GOVERNMENT-003,An Garda Siochana,IE,GOV,PUBLIC,garda.ie,https://garda.ie/,true,,Europa
+IE-TELECOM-003,Three Ireland,IE,TELECOM,PRIVATE,three.ie,https://three.ie/,true,,Europa
+IE-TECH-003,AMCS Group,IE,TECH,PRIVATE,amcsgroup.com,https://amcsgroup.com/,true,SOFTWARE,Europa
+PL-OILGAS-003,PERN S.A.,PL,OIL_GAS,PUBLIC,pern.pl,https://pern.pl/,true,,Europa
+PL-GOVERNMENT-003,Sąd Najwyższy,PL,GOV,PUBLIC,sn.pl,https://sn.pl/,true,,Europa
+PL-FINTECH-003,Autopay S.A.,PL,FINTECH,PRIVATE,autopay.pl,https://autopay.pl/,true,PAYMENTS,Europa
+PL-HEALTH-003,Medicover Polska,PL,HEALTH,PRIVATE,medicover.pl,https://medicover.pl/,true,,Europa
+PL-ENERGY-003,Tauron Polska Energia S.A.,PL,ENERGY,PUBLIC,tauron.pl,https://tauron.pl/,true,,Europa
+LU-HEALTH-003,Centre Hospitalier Emile Mayrisch,LU,HEALTH,PUBLIC,chem.lu,https://chem.lu/,true,,Europa
+LU-ENERGY-003,Institut Luxembourgeois de Régulation,LU,ENERGY,PUBLIC,ilr.lu,https://ilr.lu/,true,,Europa
+PY-OILGAS-004,Petrobras Paraguay Distribución Limited,PY,OIL_GAS,PRIVATE,petrobrasdistribucion.com.py,https://petrobrasdistribucion.com.py/,true,,LATAM
+PY-GOVERNMENT-004,Presidencia de la República del Paraguay,PY,GOV,PUBLIC,presidencia.gov.py,https://presidencia.gov.py/,true,,LATAM
+PY-TELECOM-004,Compañía Paraguaya de Comunicaciones S.A. (Copaco),PY,TELECOM,PUBLIC,copaco.com.py,https://copaco.com.py/,true,,LATAM
+NL-FINTECH-004,MultiSafepay B.V.,NL,FINTECH,PRIVATE,multisafepay.com,https://multisafepay.com/,true,PAYMENTS,Europa
+NL-HEALTH-004,Stichting Amsterdam UMC,NL,HEALTH,PUBLIC,amsterdamumc.org,https://amsterdamumc.org/,true,,Europa
+NL-ENERGY-004,Enexis Netbeheer B.V.,NL,ENERGY,PUBLIC,enexis.nl,https://enexis.nl/,true,,Europa
+PY-BANK-004,Banco Itaú Paraguay S.A.,PY,BANKING,PRIVATE,itau.com.py,https://itau.com.py/,true,,LATAM
+PY-HEALTH-004,Asismed,PY,HEALTH,PRIVATE,www.asismed.com.py,https://www.asismed.com.py/,true,,LATAM
+NL-GOVERNMENT-004,Raad van State,NL,GOV,PUBLIC,raadvanstate.nl,https://raadvanstate.nl/,true,,Europa
+NL-TECH-004,Wolters Kluwer N.V.,NL,TECH,PRIVATE,wolterskluwer.com,https://wolterskluwer.com/,true,SOFTWARE,Europa
+CH-BANK-004,Raiffeisen Schweiz Genossenschaft,CH,BANKING,PRIVATE,raiffeisen.ch,https://raiffeisen.ch/,true,,Europa
+CH-FINTECH-004,Sygnum Bank AG,CH,FINTECH,PRIVATE,sygnum.com,https://sygnum.com/,true,CRYPTO_EXCHANGE,Europa
+CH-ENERGY-004,Alpiq Holding AG,CH,ENERGY,MIXED,alpiq.com,https://alpiq.com/,true,,Europa
+CH-OILGAS-004,Agrola AG,CH,OIL_GAS,PRIVATE,agrola.ch,https://agrola.ch/,true,,Europa
+CH-GOVERNMENT-004,Eidgenössisches Departement des Innern,CH,GOV,PUBLIC,edi.admin.ch,https://edi.admin.ch/,true,,Europa
+CH-TECH-004,Infomaniak Group SA,CH,TECH,PRIVATE,infomaniak.com,https://infomaniak.com/,true,CLOUD,Europa
+BE-OILGAS-004,Fluxys Belgium,BE,OIL_GAS,MIXED,fluxys.com,https://fluxys.com/,true,,Europa
+BE-TELECOM-004,Digi Communications Belgium,BE,TELECOM,PRIVATE,digi-belgium.be,https://digi-belgium.be/,true,,Europa
+BE-GOVERNMENT-004,Conseil d'État,BE,GOV,PUBLIC,raadvst-consetat.be,https://raadvst-consetat.be/,true,,Europa
+BE-TECH-004,Materialise,BE,TECH,PRIVATE,materialise.com,https://materialise.com/,true,SOFTWARE,Europa
+BE-BANK-004,Belfius Banque Belfius Bank,BE,BANKING,PUBLIC,belfius.be,https://belfius.be/,true,,Europa
+BE-HEALTH-004,Cliniques universitaires Saint-Luc,BE,HEALTH,PRIVATE,saintluc.be,https://saintluc.be/,true,,Europa
+BE-ENERGY-004,RESA,BE,ENERGY,PUBLIC,resa.be,https://resa.be/,true,,Europa
+NO-BANK-004,SpareBank 1 SMN,NO,BANKING,PRIVATE,smn.no,https://smn.no/,true,,Europa
+NO-ENERGY-004,Å Energi AS,NO,ENERGY,PUBLIC,aenergi.no,https://aenergi.no/,true,,Europa
+NO-OILGAS-004,Petoro AS,NO,OIL_GAS,PUBLIC,petoro.no,https://petoro.no/,true,,Europa
+NO-GOVERNMENT-004,Arbeids- og velferdsetaten,NO,GOV,PUBLIC,nav.no,https://nav.no/,true,,Europa
+NO-TELECOM-004,GlobalConnect AS,NO,TELECOM,PRIVATE,globalconnect.no,https://globalconnect.no/,true,,Europa
+IE-BANK-004,Permanent TSB plc,IE,BANKING,MIXED,ptsb.ie,https://ptsb.ie/,true,,Europa
+IE-FINTECH-004,Fire Financial Services Limited,IE,FINTECH,PRIVATE,fire.com,https://fire.com/,true,OPEN_FINANCE,Europa
+IE-HEALTH-004,AXA Insurance dac trading as Laya Healthcare,IE,HEALTH,PRIVATE,layahealthcare.ie,https://layahealthcare.ie/,true,,Europa
+IE-ENERGY-004,Gas Networks Ireland,IE,ENERGY,PUBLIC,gasnetworks.ie,https://gasnetworks.ie/,true,,Europa
+IE-OILGAS-004,Maxol Group,IE,OIL_GAS,PRIVATE,maxol.ie,https://maxol.ie/,true,,Europa
+IE-GOVERNMENT-004,Office of the Revenue Commissioners,IE,GOV,PUBLIC,revenue.ie,https://revenue.ie/,true,,Europa
+IE-TELECOM-004,Vodafone Ireland,IE,TELECOM,PRIVATE,vodafone.ie,https://vodafone.ie/,true,,Europa
+IE-TECH-004,Keywords Studios plc,IE,TECH,PRIVATE,keywordsstudios.com,https://keywordsstudios.com/,true,IT_SERVICES,Europa
+PL-OILGAS-004,Polska Spółka Gazownictwa sp. z o.o.,PL,OIL_GAS,PUBLIC,psgaz.pl,https://psgaz.pl/,true,,Europa
+PL-GOVERNMENT-004,Trybunał Konstytucyjny,PL,GOV,PUBLIC,trybunal.gov.pl,https://trybunal.gov.pl/,true,,Europa
+PL-FINTECH-004,Krajowy Integrator Płatności S.A.,PL,FINTECH,PRIVATE,tpay.com,https://tpay.com/,true,PAYMENTS,Europa
+PL-HEALTH-004,Centrum Medyczne Enel-Med S.A.,PL,HEALTH,PRIVATE,enel.pl,https://enel.pl/,true,,Europa
+PL-ENERGY-004,Enea S.A.,PL,ENERGY,PUBLIC,enea.pl,https://enea.pl/,true,,Europa
+LU-HEALTH-004,Centre Hospitalier du Nord,LU,HEALTH,PUBLIC,chdn.lu,https://chdn.lu/,true,,Europa
+LU-ENERGY-004,LuxEnergie,LU,ENERGY,MIXED,luxenergie.lu,https://luxenergie.lu/,true,,Europa
+PY-OILGAS-005,Puma Energy Paraguay S.A.,PY,OIL_GAS,PRIVATE,puma-energy.com.py,https://puma-energy.com.py/,true,,LATAM
+PY-GOVERNMENT-005,Ministerio del Interior,PY,GOV,PUBLIC,mdi.gov.py,https://mdi.gov.py/,true,,LATAM
+PY-TELECOM-005,Comisión Nacional de Telecomunicaciones (CONATEL),PY,TELECOM,PUBLIC,conatel.gov.py,https://conatel.gov.py/,true,,LATAM
+NL-FINTECH-005,Bitvavo B.V.,NL,FINTECH,PRIVATE,bitvavo.com,https://bitvavo.com/,true,CRYPTO_EXCHANGE,Europa
+NL-HEALTH-005,Universitair Medisch Centrum Utrecht,NL,HEALTH,PUBLIC,umcutrecht.nl,https://umcutrecht.nl/,true,,Europa
+NL-ENERGY-005,Stedin Netbeheer B.V.,NL,ENERGY,PUBLIC,stedin.net,https://stedin.net/,true,,Europa
+PY-BANK-005,Banco Nacional de Fomento,PY,BANKING,PUBLIC,bnf.gov.py,https://bnf.gov.py/,true,,LATAM
+PY-HEALTH-005,Pro-Med S.A.,PY,HEALTH,PRIVATE,promed.com.py,https://promed.com.py/,true,,LATAM
+NL-GOVERNMENT-005,Autoriteit Financiële Markten,NL,GOV,PUBLIC,afm.nl,https://afm.nl/,true,,Europa
+NL-TECH-005,TomTom N.V.,NL,TECH,PRIVATE,tomtom.com,https://tomtom.com/,true,SOFTWARE,Europa
+CH-BANK-005,PostFinance AG,CH,BANKING,PUBLIC,postfinance.ch,https://postfinance.ch/,true,,Europa
+CH-FINTECH-005,Swissquote Bank SA,CH,FINTECH,PRIVATE,swissquote.com,https://swissquote.com/,true,WEALTHTECH,Europa
+CH-ENERGY-005,BKW AG,CH,ENERGY,MIXED,bkw.ch,https://bkw.ch/,true,,Europa
+CH-OILGAS-005,SOCAR Energy Switzerland GmbH,CH,OIL_GAS,PUBLIC,socarenergy.ch,https://socarenergy.ch/,true,,Europa
+CH-GOVERNMENT-005,Eidgenössisches Justiz- und Polizeidepartement,CH,GOV,PUBLIC,ejpd.admin.ch,https://ejpd.admin.ch/,true,,Europa
+CH-TECH-005,Kudelski SA,CH,TECH,PRIVATE,nagra.com,https://nagra.com/,true,CYBERSECURITY,Europa
+BE-OILGAS-005,ASEVA,BE,OIL_GAS,PUBLIC,aseva.be,https://aseva.be/,true,,Europa
+BE-TELECOM-005,Citymesh,BE,TELECOM,PRIVATE,citymesh.com,https://citymesh.com/,true,,Europa
+BE-GOVERNMENT-005,Cour de cassation,BE,GOV,PUBLIC,cass.be,https://cass.be/,true,,Europa
+BE-TECH-005,Agfa-Gevaert,BE,TECH,PRIVATE,agfa.com,https://agfa.com/,true,HARDWARE,Europa
+BE-BANK-005,ING België ING Belgique,BE,BANKING,PRIVATE,ing.be,https://ing.be/,true,,Europa
+BE-HEALTH-005,CHU de Liège,BE,HEALTH,PUBLIC,chuliege.be,https://chuliege.be/,true,,Europa
+BE-ENERGY-005,Sibelga,BE,ENERGY,PUBLIC,sibelga.be,https://sibelga.be/,true,,Europa
+NO-BANK-005,SpareBank 1 Østlandet,NO,BANKING,PRIVATE,sb1ostlandet.no,https://sb1ostlandet.no/,true,,Europa
+NO-ENERGY-005,Lyse AS,NO,ENERGY,PUBLIC,lysekonsern.no,https://lysekonsern.no/,true,,Europa
+NO-OILGAS-005,Gassco AS,NO,OIL_GAS,PUBLIC,gassco.eu,https://gassco.eu/,true,,Europa
+NO-GOVERNMENT-005,Politidirektoratet,NO,GOV,PUBLIC,politiet.no,https://politiet.no/,true,,Europa
+NO-TELECOM-005,NextGenTel AS,NO,TELECOM,PRIVATE,nextgentel.no,https://nextgentel.no/,true,,Europa
+IE-BANK-005,Banc Ceannais na hEireann,IE,BANKING,PUBLIC,centralbank.ie,https://centralbank.ie/,true,,Europa
+IE-FINTECH-005,Conexim Advisors Limited,IE,FINTECH,PRIVATE,conexim.ie,https://conexim.ie/,true,WEALTHTECH,Europa
+IE-HEALTH-005,Mater Misericordiae University Hospital,IE,HEALTH,PUBLIC,mater.ie,https://mater.ie/,true,,Europa
+IE-ENERGY-005,Bord na Mona,IE,ENERGY,PUBLIC,bordnamona.ie,https://bordnamona.ie/,true,,Europa
+IE-OILGAS-005,Certa Ireland,IE,OIL_GAS,PRIVATE,certaireland.ie,https://certaireland.ie/,true,,Europa
+IE-GOVERNMENT-005,National Treasury Management Agency,IE,GOV,PUBLIC,ntma.ie,https://ntma.ie/,true,,Europa
+IE-TELECOM-005,Virgin Media Ireland,IE,TELECOM,PRIVATE,virginmedia.ie,https://virginmedia.ie/,true,,Europa
+IE-TECH-005,Datalex plc,IE,TECH,PRIVATE,datalex.com,https://datalex.com/,true,SOFTWARE,Europa
+PL-OILGAS-005,Naftoport Sp. z o.o.,PL,OIL_GAS,MIXED,naftoport.pl,https://naftoport.pl/,true,,Europa
+PL-GOVERNMENT-005,Naczelny Sąd Administracyjny,PL,GOV,PUBLIC,nsa.gov.pl,https://nsa.gov.pl/,true,,Europa
+PL-FINTECH-005,Krajowa Izba Rozliczeniowa S.A.,PL,FINTECH,MIXED,kir.pl,https://kir.pl/,true,PAYMENTS,Europa
+PL-HEALTH-005,Scanmed S.A.,PL,HEALTH,PRIVATE,scanmed.pl,https://scanmed.pl/,true,,Europa
+PL-ENERGY-005,Energa S.A.,PL,ENERGY,PUBLIC,energa.pl,https://energa.pl/,true,,Europa
+LU-HEALTH-005,Caisse Nationale de Santé,LU,HEALTH,PUBLIC,cns.public.lu,https://cns.public.lu/,true,,Europa
+LU-ENERGY-005,Société Électrique de l'Our,LU,ENERGY,MIXED,seo.lu,https://seo.lu/,true,,Europa

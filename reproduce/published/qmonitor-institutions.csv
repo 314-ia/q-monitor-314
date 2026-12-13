@@ -507,6 +507,41 @@ Mass Response,AT,TELECOM
 next layer,AT,TELECOM
 spusu,AT,TELECOM
 yesss!,AT,TELECOM
+Belfius Banque Belfius Bank,BE,BANKING
+BNP Paribas Fortis,BE,BANKING
+ING België ING Belgique,BE,BANKING
+KBC Bank,BE,BANKING
+Nationale Bank van België Banque Nationale de Belgique,BE,BANKING
+Elia Transmission Belgium,BE,ENERGY
+Fluvius System Operator,BE,ENERGY
+ORES Assets,BE,ENERGY
+RESA,BE,ENERGY
+Sibelga,BE,ENERGY
+Chambre des représentants de Belgique,BE,GOV
+Conseil d'État,BE,GOV
+Cour constitutionnelle,BE,GOV
+Cour de cassation,BE,GOV
+Sénat de Belgique,BE,GOV
+CHU de Liège,BE,HEALTH
+Cliniques universitaires Saint-Luc,BE,HEALTH
+Rijksinstituut voor Ziekte- en Invaliditeitsverzekering,BE,HEALTH
+Universitair Ziekenhuis Gent,BE,HEALTH
+Universitaire Ziekenhuizen Leuven,BE,HEALTH
+ASEVA,BE,OIL_GAS
+ExxonMobil Petroleum & Chemical,BE,OIL_GAS
+Fluxys Belgium,BE,OIL_GAS
+Kuwait Petroleum Belgium,BE,OIL_GAS
+TotalEnergies Raffinerie Anvers,BE,OIL_GAS
+Agfa-Gevaert,BE,TECH
+Barco,BE,TECH
+EVS Broadcast Equipment,BE,TECH
+Materialise,BE,TECH
+Melexis,BE,TECH
+Citymesh,BE,TELECOM
+Digi Communications Belgium,BE,TELECOM
+Orange Belgium,BE,TELECOM
+Proximus,BE,TELECOM
+Telenet,BE,TELECOM
 Banco Andbank (Brasil) S.A.,BR,BANKING
 Banco BTG Pactual S.A.,BR,BANKING
 Banco Central do Brasil,BR,BANKING
@@ -692,6 +727,36 @@ TekSavvy Solutions Inc.,CA,TELECOM
 Telesat Canada,CA,TELECOM
 Telus Communications Inc.,CA,TELECOM
 Videotron Ltd.,CA,TELECOM
+PostFinance AG,CH,BANKING
+Raiffeisen Schweiz Genossenschaft,CH,BANKING
+Schweizerische Nationalbank,CH,BANKING
+UBS Group AG,CH,BANKING
+Zürcher Kantonalbank,CH,BANKING
+Alpiq Holding AG,CH,ENERGY
+Axpo Holding AG,CH,ENERGY
+BKW AG,CH,ENERGY
+Eidgenössische Elektrizitätskommission,CH,ENERGY
+Swissgrid AG,CH,ENERGY
+Bivial AG,CH,FINTECH
+Relio AG,CH,FINTECH
+Swissquote Bank SA,CH,FINTECH
+Sygnum Bank AG,CH,FINTECH
+Yapeal AG,CH,FINTECH
+Bundesgericht,CH,GOV
+Bundesversammlung,CH,GOV
+Eidgenössisches Departement des Innern,CH,GOV
+Eidgenössisches Departement für auswärtige Angelegenheiten,CH,GOV
+Eidgenössisches Justiz- und Polizeidepartement,CH,GOV
+Agrola AG,CH,OIL_GAS
+Migrol AG,CH,OIL_GAS
+Shell (Switzerland) AG,CH,OIL_GAS
+SOCAR Energy Switzerland GmbH,CH,OIL_GAS
+Tamoil SA,CH,OIL_GAS
+Infomaniak Group SA,CH,TECH
+Kudelski SA,CH,TECH
+Logitech International S.A.,CH,TECH
+SoftwareONE Holding AG,CH,TECH
+Temenos AG,CH,TECH
 Banco Bci,CL,BANKING
 Banco BICE,CL,BANKING
 Banco BTG Pactual Chile,CL,BANKING
@@ -2326,6 +2391,46 @@ Virgin Media O2,GB,TELECOM
 Vodafone UK,GB,TELECOM
 WightFibre,GB,TELECOM
 Zen Internet,GB,TELECOM
+Allied Irish Banks plc,IE,BANKING
+Banc Ceannais na hEireann,IE,BANKING
+Bank of Ireland Group plc,IE,BANKING
+EBS d.a.c.,IE,BANKING
+Permanent TSB plc,IE,BANKING
+An Coimisiun um Rialail Fontais,IE,ENERGY
+Bord na Mona,IE,ENERGY
+EirGrid plc,IE,ENERGY
+Electricity Supply Board,IE,ENERGY
+Gas Networks Ireland,IE,ENERGY
+Conexim Advisors Limited,IE,FINTECH
+CurrencyFair Limited,IE,FINTECH
+Fire Financial Services Limited,IE,FINTECH
+InterPay Limited trading as TransferMate,IE,FINTECH
+Stripe Technology Europe Limited,IE,FINTECH
+An Garda Siochana,IE,GOV
+Courts Service,IE,GOV
+Houses of the Oireachtas,IE,GOV
+National Treasury Management Agency,IE,GOV
+Office of the Revenue Commissioners,IE,GOV
+AXA Insurance dac trading as Laya Healthcare,IE,HEALTH
+Feidhmeannacht na Seirbhise Slainte,IE,HEALTH
+Irish Life Health dac,IE,HEALTH
+Mater Misericordiae University Hospital,IE,HEALTH
+Vhi Insurance DAC,IE,HEALTH
+Barryroe Offshore Energy plc,IE,OIL_GAS
+Certa Ireland,IE,OIL_GAS
+Maxol Group,IE,OIL_GAS
+National Oil Reserves Agency,IE,OIL_GAS
+Nephin Energy Limited,IE,OIL_GAS
+AMCS Group,IE,TECH
+Datalex plc,IE,TECH
+FINEOS Corporation,IE,TECH
+Keywords Studios plc,IE,TECH
+Version 1,IE,TECH
+Commission for Communications Regulation,IE,TELECOM
+eir,IE,TELECOM
+Three Ireland,IE,TELECOM
+Virgin Media Ireland,IE,TELECOM
+Vodafone Ireland,IE,TELECOM
 Airtel Payments Bank,IN,BANKING
 AU Small Finance Bank,IN,BANKING
 Axis Bank,IN,BANKING
@@ -2877,6 +2982,16 @@ SK Broadband,KR,TELECOM
 SK Telecom,KR,TELECOM
 SK Telink,KR,TELECOM
 U+ U Mobile,KR,TELECOM
+Creos Luxembourg,LU,ENERGY
+Enovos Luxembourg,LU,ENERGY
+Institut Luxembourgeois de Régulation,LU,ENERGY
+LuxEnergie,LU,ENERGY
+Société Électrique de l'Our,LU,ENERGY
+Caisse Nationale de Santé,LU,HEALTH
+Centre Hospitalier de Luxembourg,LU,HEALTH
+Centre Hospitalier du Nord,LU,HEALTH
+Centre Hospitalier Emile Mayrisch,LU,HEALTH
+Hôpitaux Robert Schuman,LU,HEALTH
 Banamex,MX,BANKING
 BanBajío,MX,BANKING
 Banca Mifel,MX,BANKING
@@ -3277,6 +3392,56 @@ U Mobile,MY,TELECOM
 ViewQwest Malaysia,MY,TELECOM
 XOX,MY,TELECOM
 YTL Communications (Yes),MY,TELECOM
+Enexis Netbeheer B.V.,NL,ENERGY
+Liander N.V.,NL,ENERGY
+N.V. Nederlandse Gasunie,NL,ENERGY
+Stedin Netbeheer B.V.,NL,ENERGY
+TenneT TSO B.V.,NL,ENERGY
+Adyen N.V.,NL,FINTECH
+Bitvavo B.V.,NL,FINTECH
+Buckaroo B.V.,NL,FINTECH
+Mollie B.V.,NL,FINTECH
+MultiSafepay B.V.,NL,FINTECH
+Autoriteit Financiële Markten,NL,GOV
+Eerste Kamer der Staten-Generaal,NL,GOV
+Hoge Raad der Nederlanden,NL,GOV
+Raad van State,NL,GOV
+Tweede Kamer der Staten-Generaal,NL,GOV
+Erasmus Universitair Medisch Centrum Rotterdam,NL,HEALTH
+RIVM,NL,HEALTH
+Stichting Amsterdam UMC,NL,HEALTH
+Universitair Medisch Centrum Utrecht,NL,HEALTH
+Zorginstituut Nederland,NL,HEALTH
+ASM International N.V.,NL,TECH
+ASML Holding N.V.,NL,TECH
+BE Semiconductor Industries N.V.,NL,TECH
+TomTom N.V.,NL,TECH
+Wolters Kluwer N.V.,NL,TECH
+DNB Bank ASA,NO,BANKING
+SpareBank 1 SMN,NO,BANKING
+SpareBank 1 Sør-Norge ASA,NO,BANKING
+SpareBank 1 Østlandet,NO,BANKING
+Sparebanken Norge,NO,BANKING
+Elvia AS,NO,ENERGY
+Lyse AS,NO,ENERGY
+Statkraft AS,NO,ENERGY
+Statnett SF,NO,ENERGY
+Å Energi AS,NO,ENERGY
+Arbeids- og velferdsetaten,NO,GOV
+Forsvaret,NO,GOV
+Politidirektoratet,NO,GOV
+Skatteetaten,NO,GOV
+Stortinget,NO,GOV
+Aker BP ASA,NO,OIL_GAS
+Equinor ASA,NO,OIL_GAS
+Gassco AS,NO,OIL_GAS
+Petoro AS,NO,OIL_GAS
+Vår Energi ASA,NO,OIL_GAS
+GlobalConnect AS,NO,TELECOM
+Lyse Tele AS,NO,TELECOM
+NextGenTel AS,NO,TELECOM
+Telenor Norge AS,NO,TELECOM
+Telia Norge AS,NO,TELECOM
 Alfin Banco,PE,BANKING
 BanBif,PE,BANKING
 Banco Agropecuario (Agrobanco),PE,BANKING
@@ -3450,6 +3615,31 @@ Telxius Perú,PE,TELECOM
 Ufinet Perú,PE,TELECOM
 Win,PE,TELECOM
 WOW Perú,PE,TELECOM
+Enea S.A.,PL,ENERGY
+Energa S.A.,PL,ENERGY
+Polska Grupa Energetyczna S.A.,PL,ENERGY
+Polskie Sieci Elektroenergetyczne S.A.,PL,ENERGY
+Tauron Polska Energia S.A.,PL,ENERGY
+Autopay S.A.,PL,FINTECH
+Krajowa Izba Rozliczeniowa S.A.,PL,FINTECH
+Krajowy Integrator Płatności S.A.,PL,FINTECH
+PayPro S.A.,PL,FINTECH
+PayU S.A.,PL,FINTECH
+Kancelaria Sejmu,PL,GOV
+Kancelaria Senatu,PL,GOV
+Naczelny Sąd Administracyjny,PL,GOV
+Sąd Najwyższy,PL,GOV
+Trybunał Konstytucyjny,PL,GOV
+Centrum Medyczne Enel-Med S.A.,PL,HEALTH
+Grupa LUX MED,PL,HEALTH
+Medicover Polska,PL,HEALTH
+Narodowy Fundusz Zdrowia,PL,HEALTH
+Scanmed S.A.,PL,HEALTH
+Naftoport Sp. z o.o.,PL,OIL_GAS
+Operator Gazociągów Przesyłowych GAZ-SYSTEM S.A.,PL,OIL_GAS
+ORLEN,PL,OIL_GAS
+PERN S.A.,PL,OIL_GAS
+Polska Spółka Gazownictwa sp. z o.o.,PL,OIL_GAS
 ABANCA Portugal,PT,BANKING
 ActivoBank,PT,BANKING
 Banco Atlântico Europa,PT,BANKING
@@ -3572,6 +3762,31 @@ NOWO,PT,TELECOM
 ONI,PT,TELECOM
 Proef,PT,TELECOM
 Vodafone Portugal,PT,TELECOM
+Banco Central del Paraguay,PY,BANKING
+Banco Continental S.A.E.C.A.,PY,BANKING
+Banco Itaú Paraguay S.A.,PY,BANKING
+Banco Nacional de Fomento,PY,BANKING
+Sudameris Bank S.A.E.C.A.,PY,BANKING
+Corte Suprema de Justicia,PY,GOV
+Cámara de Diputados,PY,GOV
+Cámara de Senadores,PY,GOV
+Ministerio del Interior,PY,GOV
+Presidencia de la República del Paraguay,PY,GOV
+Asismed,PY,HEALTH
+Hospital Nacional de Itauguá,PY,HEALTH
+Instituto de Previsión Social,PY,HEALTH
+Ministerio de Salud Pública y Bienestar Social,PY,HEALTH
+Pro-Med S.A.,PY,HEALTH
+Barcos y Rodados S.A.,PY,OIL_GAS
+Copetrol S.A.,PY,OIL_GAS
+Petrobras Paraguay Distribución Limited,PY,OIL_GAS
+Petróleos Paraguayos (Petropar),PY,OIL_GAS
+Puma Energy Paraguay S.A.,PY,OIL_GAS
+AMX Paraguay S.A. (Claro),PY,TELECOM
+Comisión Nacional de Telecomunicaciones (CONATEL),PY,TELECOM
+Compañía Paraguaya de Comunicaciones S.A. (Copaco),PY,TELECOM
+Núcleo S.A. (Personal),PY,TELECOM
+Telefónica Celular del Paraguay S.A.E. (Tigo),PY,TELECOM
 Ahlibank Qatar,QA,BANKING
 Arab Bank Qatar,QA,BANKING
 Commercial Bank of Qatar,QA,BANKING
