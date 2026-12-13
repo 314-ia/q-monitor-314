@@ -17,7 +17,8 @@ assert SECTOR_MIN>=MIN
 FIRST_COUNTRIES=frozenset('AE AR AT CL CN CO DE DK ES FI FR GB IN IT KR MX MY PE PT QA RU SE UY'.split())
 COUNTRY_ES={'BR':'Brasil','CA':'Canadá','US':'Estados Unidos',
             # Countries of the stock-exchange listings (2026-12-12): STOXX Europe 600, Nikkei 225, Hong Kong.
-            'BE':'Bélgica','CH':'Suiza','HK':'Hong Kong','IE':'Irlanda','JP':'Japón','LU':'Luxemburgo','NL':'Países Bajos','NO':'Noruega','PL':'Polonia'}
+            'BE':'Bélgica','CH':'Suiza','HK':'Hong Kong','IE':'Irlanda','JP':'Japón','LU':'Luxemburgo','NL':'Países Bajos','NO':'Noruega','PL':'Polonia',
+            'PY':'Paraguay'}   # added 2026-12-13 at the operator's request
 def spanish_names(names,codes):
     unnamed=sorted(c for c in codes if c not in FIRST_COUNTRIES and c not in COUNTRY_ES)
     if unnamed: raise ValueError('Falta el nombre en español de '+', '.join(unnamed)+': agregarlo a COUNTRY_ES en generate.py. No se genera publicación.')
