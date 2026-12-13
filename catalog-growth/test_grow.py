@@ -517,7 +517,7 @@ class SeveralRequests(Case):
         self.assertEqual(self.run_cli('parts', '--targets', str(empty), '--prefix', str(self.dir / 'vacio')), (3, ''))
 
     def test_plan_rejects_settings_out_of_range(self):
-        for bad in ({'cells_per_call': 0}, {'new_sectors': {'TECH': 0}}, {'new_sectors': ['TECH']}, {'daily_max': 201}, {'auto_association': 'si'}):
+        for bad in ({'cells_per_call': 0}, {'new_sectors': {'TECH': 0}}, {'new_sectors': ['TECH']}, {'daily_max': 401}, {'listing_cells': 0}, {'auto_association': 'si'}):
             self.set_plan(**bad)
             with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
                 self.run_cli('status')
@@ -621,3 +621,36 @@ class NameInPage(Case):
         self.assertIn(b'diecisiete.com.ar', output.read_bytes())
         self.assertNotIn(b'escalera.com.ar', output.read_bytes())
         self.assertEqual({r['domain'] for r in self.rows('queue')}, {'escalera.com.ar', 'diecisiete.com.ar'})
+
+
+class TwoAgents(Case):
+    """Dos agentes en paralelo (13 de diciembre de 2026): el de los registros oficiales y el de bolsas."""
+    def setUp(self):
+        super().setUp()
+        self.set_plan(listings=LISTINGS, cells_per_night=5, register_cells=2, listing_cells=3, new_countries={'BR': 'LATAM'}, daily_max=400)
+
+    def night(self, lane):
+        return json.loads(self.run_cli('targets', '--json', '--lane', lane, '--date', '2030-01-01')[1])
+
+    def test_each_agent_gets_only_its_own_cells(self):
+        registers, listings = self.night('registers'), self.night('listings')
+        self.assertTrue(registers['cells'] and not any(c.get('listing') for c in registers['cells']))
+        self.assertEqual(len(registers['cells']), 5)
+        self.assertEqual(listings['phase'], 'listings')
+        self.assertEqual([(c['listing'], c['sector']) for c in listings['cells']], [('US', 'BANKING'), ('B3', 'BANKING'), ('US', 'FINTECH')])
+        # Sin indicación, una sola noche con las dos clases de celdas, como antes.
+        mixed = self.night('all')['cells']
+        self.assertEqual(len([c for c in mixed if c.get('listing')]), 3)
+
+    def test_without_exchanges_the_listing_agent_has_nothing_to_do(self):
+        self.set_plan(cells_per_night=5)
+        code, out = self.run_cli('targets', '--json', '--lane', 'listings', '--date', '2030-01-01')
+        self.assertEqual(code, 3)
+        self.assertEqual(json.loads(out)['cells'], [])
+
+    def test_the_daily_intake_can_reach_four_hundred_and_no_more(self):
+        self.set_plan(listings=LISTINGS, daily_max=400)
+        grow.load_plan(self.plan)
+        self.set_plan(listings=LISTINGS, daily_max=401)
+        with self.assertRaises(SystemExit):
+            grow.load_plan(self.plan)

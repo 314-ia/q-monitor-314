@@ -317,7 +317,7 @@ def load_index(state):
 def load_plan(path):
     plan = read_json(Path(path))
     numbers = ('daily_min', 'daily_max', 'cells_per_night', 'ask_per_cell', 'cell_target', 'rest_days')
-    if any(type(plan.get(k)) is not int or plan[k] < 1 for k in numbers) or plan['daily_min'] > plan['daily_max'] or plan['daily_max'] > 200:
+    if any(type(plan.get(k)) is not int or plan[k] < 1 for k in numbers) or plan['daily_min'] > plan['daily_max'] or plan['daily_max'] > 400:
         die('plan.json: valores fuera de rango')
     # Opcionales: cuántas celdas lleva cada consulta al agente, y las industrias que se están sumando al catálogo
     # (industria → instituciones por país que se buscan antes de tratarla como a las demás).
@@ -357,6 +357,10 @@ def load_plan(path):
     plan.setdefault('register_cells', plan['cells_per_night'] if not plan['listings'] else max(1, plan['cells_per_night'] // 4))
     if type(plan['register_cells']) is not int or not 0 <= plan['register_cells'] <= plan['cells_per_night']:
         die('plan.json: register_cells fuera de rango')
+    # Celdas del agente de bolsas cuando corre aparte del de registros (nightly.sh, dos carriles en paralelo).
+    plan.setdefault('listing_cells', plan['cells_per_night'])
+    if type(plan['listing_cells']) is not int or not 1 <= plan['listing_cells'] <= 60:
+        die('plan.json: listing_cells fuera de rango')
     return plan
 
 
@@ -465,10 +469,18 @@ def cmd_index(a):
         index['catalog_rows'], len({d for c in index['cells'].values() for d in c['domains']}), len(index['cells']), index['catalog_sha256'][:12]))
 
 
-def targets(index, plan, rows, stats, day):
+def targets(index, plan, rows, stats, day, lane='all'):
     """Las celdas a investigar esta noche, con todas las industrias representadas: primero las de los países nuevos
     y las de las industrias nuevas (en todos los países) hasta su objetivo; después, la celda más chica de cada
-    industria en todo el catálogo."""
+    industria en todo el catálogo.
+
+    lane: «all», una sola noche con bolsas y registros (register_cells para los registros); «registers», solo las celdas
+    de siempre (el agente de los registros oficiales); «listings», solo las celdas de bolsa (el agente de bolsas,
+    listing_cells celdas). Los dos últimos corren en paralelo desde el 13 de diciembre de 2026."""
+    if lane == 'registers':
+        plan = dict(plan, listings=[], register_cells=plan['cells_per_night'])
+    elif lane == 'listings':
+        plan = dict(plan, cells_per_night=plan['listing_cells'], register_cells=0)
     counts = cell_counts(index, not_yet_merged(index, rows['queue']), rows['backlog'])
     if len(rows['backlog']) >= 2 * plan['daily_max']:
         return {'date': day, 'phase': 'backlog', 'cells': [], 'note': 'hay pendientes para más de dos días: no se piden propuestas nuevas'}
@@ -491,6 +503,8 @@ def targets(index, plan, rows, stats, day):
     # Empresas de las bolsas del plan: celdas bolsa × país × industria, la que menos altas lleva primero; dentro de cada
     # una, el agente va de la más grande a la más chica. Dejan register_cells lugares para las celdas de siempre.
     listed_cells = listing_targets(index, plan, rows, counts, resting)
+    if lane == 'listings':
+        return {'date': day, 'phase': 'listings', 'cells': listed_cells, 'note': '' if listed_cells else 'ninguna bolsa en el plan o todas sus celdas descansan'}
     if listed_cells:
         phase = 'listings' if phase == 'growth' else phase + '+listings'
     room = plan['cells_per_night'] - len(listed_cells)
@@ -551,7 +565,7 @@ def listing_targets(index, plan, rows, counts, resting):
 def cmd_targets(a):
     index, plan = load_index(a.state), load_plan(a.plan)
     rows = {name: read(a.state, name) for name in FILES}
-    result = targets(index, plan, rows, read_json(a.state / 'cells.json', {}), a.date or today_utc())
+    result = targets(index, plan, rows, read_json(a.state / 'cells.json', {}), a.date or today_utc(), a.lane)
     if a.json:
         print(json.dumps(result, ensure_ascii=False, indent=1))
     else:
@@ -894,6 +908,7 @@ def main(argv=None):
     p.set_defaults(run=cmd_index)
     p = sub.add_parser('targets', help='celdas a investigar esta noche')
     p.add_argument('--json', action='store_true')
+    p.add_argument('--lane', choices=('all', 'registers', 'listings'), default='all', help='all: bolsas y registros juntos; registers / listings: cada agente por separado')
     p.add_argument('--date')
     p.set_defaults(run=cmd_targets)
     p = sub.add_parser('parts', help='reparte las celdas de la noche en varios pedidos al agente')

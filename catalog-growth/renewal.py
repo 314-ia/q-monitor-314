@@ -34,7 +34,7 @@ ALERT_AGE = 25    # días: desde aquí un sitio que no entra esta noche está po
 HORIZON = 8       # horas: los sitios que cumplen MIN_AGE días mientras corren las campañas de esta noche también esperan
 MARGIN = 20       # reservas que se dejan sin usar en cada tope (controles del motor y lo que aquí no se modela)
 ROOM = 150        # lugar que se deja en el tope de la primera industria para su campaña de mañana
-NIGHT_MAX = 2000  # renovaciones como mucho por noche: unas 3,5 horas a unos 6 segundos por sitio
+NIGHT_MAX = 800   # renovaciones como mucho por noche: unas 4 horas a unos 18 segundos por sitio (medido el 13 de diciembre de 2026)
 
 
 def nights(age):
