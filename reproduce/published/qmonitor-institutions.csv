@@ -534,8 +534,13 @@ Light Serviços de Eletricidade S.A.,BR,ENERGY
 Âmbar Energia Amazonas S.A.,BR,ENERGY
 Agência Nacional do Petróleo Gás Natural e Biocombustíveis,BR,GOV
 Conselho Nacional de Justiça,BR,GOV
+Conselho Nacional do Ministério Público,BR,GOV
 Câmara dos Deputados,BR,GOV
+Exército Brasileiro,BR,GOV
+Força Aérea Brasileira,BR,GOV
 Instituto Brasileiro de Geografia e Estatística,BR,GOV
+Marinha do Brasil,BR,GOV
+Ministério Público Federal,BR,GOV
 Senado Federal,BR,GOV
 Superior Tribunal de Justiça,BR,GOV
 Superior Tribunal Militar,BR,GOV
@@ -569,6 +574,16 @@ Repsol Sinopec Brasil S.A.,BR,OIL_GAS
 Shell Brasil Petróleo Ltda.,BR,OIL_GAS
 TotalEnergies EP Brasil Ltda.,BR,OIL_GAS
 Vibra Energia S.A.,BR,OIL_GAS
+Bemobi Mobile Tech S.A.,BR,TECH
+CI&T Software S.A.,BR,TECH
+Empresa de Tecnologia e Informações da Previdência Social - Dataprev,BR,TECH
+Intelbras S.A.,BR,TECH
+Locaweb Serviços de Internet S.A.,BR,TECH
+Positivo Tecnologia S.A.,BR,TECH
+Semantix Tecnologia em Sistema de Informação S.A.,BR,TECH
+Serviço Federal de Processamento de Dados - Serpro,BR,TECH
+Sinqia S.A.,BR,TECH
+TOTVS S.A.,BR,TECH
 Algar Telecom S/A,BR,TELECOM
 Brisanet Serviços de Telecomunicações S.A.,BR,TELECOM
 Claro S.A.,BR,TELECOM
@@ -603,6 +618,21 @@ New Brunswick Power Corporation,CA,ENERGY
 Nova Scotia Power Inc.,CA,ENERGY
 Ontario Power Generation Inc.,CA,ENERGY
 SaskPower,CA,ENERGY
+Borrowell Inc.,CA,FINTECH
+Brim Financial Inc.,CA,FINTECH
+Coinsquare Capital Markets Ltd.,CA,FINTECH
+Helcim Inc.,CA,FINTECH
+KOHO Financial Inc.,CA,FINTECH
+Mogo Inc.,CA,FINTECH
+Ndax Canada Inc.,CA,FINTECH
+Netcoins Inc.,CA,FINTECH
+Newton Crypto Ltd.,CA,FINTECH
+Questrade Inc.,CA,FINTECH
+Shakepay Inc.,CA,FINTECH
+Trolley Inc.,CA,FINTECH
+Wealthsimple Inc.,CA,FINTECH
+ZayZoon Inc.,CA,FINTECH
+Zūm Rails Inc.,CA,FINTECH
 Agriculture and Agri-Food Canada,CA,GOV
 Atlantic Pilotage Authority,CA,GOV
 Atomic Energy of Canada Limited,CA,GOV
@@ -640,6 +670,16 @@ Tourmaline Oil Corp.,CA,OIL_GAS
 Trans Mountain Pipeline ULC,CA,OIL_GAS
 Trans-Northern Pipelines Inc.,CA,OIL_GAS
 TransCanada PipeLines Limited,CA,OIL_GAS
+BlackBerry Limited,CA,TECH
+Celestica Inc.,CA,TECH
+CGI Inc.,CA,TECH
+Constellation Software Inc.,CA,TECH
+Coveo Solutions Inc.,CA,TECH
+Kinaxis Inc.,CA,TECH
+Lightspeed Commerce Inc.,CA,TECH
+Open Text Corporation,CA,TECH
+Shopify Inc.,CA,TECH
+The Descartes Systems Group Inc.,CA,TECH
 Bell Canada,CA,TELECOM
 Bragg Communications Incorporated,CA,TELECOM
 Brooke Telecom Co-operative Ltd.,CA,TELECOM
@@ -797,6 +837,11 @@ Oxiquim,CL,OIL_GAS
 Sonacol,CL,OIL_GAS
 TotalEnergies Chile,CL,OIL_GAS
 Uligas,CL,OIL_GAS
+Bsale,CL,TECH
+Iconstruye,CL,TECH
+Lemontech,CL,TECH
+Nubox,CL,TECH
+Sonda S.A.,CL,TECH
 Cirion Technologies Chile,CL,TELECOM
 Claro Chile,CL,TELECOM
 DIRECTV Chile,CL,TELECOM
@@ -1182,6 +1227,11 @@ Terpel,CO,OIL_GAS
 Transportadora de Gas Internacional (TGI),CO,OIL_GAS
 Vanti,CO,OIL_GAS
 Weatherford Colombia,CO,OIL_GAS
+Heinsohn Business Technology,CO,TECH
+IG Services S.A.S. (Intergrupo),CO,TECH
+Olimpia IT S.A.S.,CO,TECH
+Rappi S.A.S.,CO,TECH
+Siigo S.A.S.,CO,TECH
 Azteca Comunicaciones Colombia,CO,TELECOM
 Cirion Technologies Colombia,CO,TELECOM
 Claro Colombia,CO,TELECOM
@@ -1364,6 +1414,16 @@ Thyssengas,DE,OIL_GAS
 Uniper,DE,OIL_GAS
 Vermilion Energy Germany,DE,OIL_GAS
 VNG,DE,OIL_GAS
+AIXTRON SE,DE,TECH
+ATOSS Software SE,DE,TECH
+Bechtle AG,DE,TECH
+CANCOM SE,DE,TECH
+Infineon Technologies AG,DE,TECH
+Nemetschek SE,DE,TECH
+PVA TePla AG,DE,TECH
+SAP SE,DE,TECH
+secunet Security Networks AG,DE,TECH
+TeamViewer SE,DE,TECH
 1&1,DE,TELECOM
 Colt Deutschland,DE,TELECOM
 Deutsche Glasfaser,DE,TELECOM
@@ -1495,6 +1555,11 @@ OK,DK,OIL_GAS
 Q8 Danmark,DK,OIL_GAS
 TotalEnergies Denmark,DK,OIL_GAS
 Uno-X Danmark,DK,OIL_GAS
+Asetek A/S,DK,TECH
+Columbus A/S,DK,TECH
+Netcompany Group A/S,DK,TECH
+NNIT A/S,DK,TECH
+Trifork Group,DK,TECH
 3 Danmark,DK,TELECOM
 BornFiber,DK,TELECOM
 CBB Mobil,DK,TELECOM
@@ -1743,6 +1808,12 @@ Reganosa,ES,OIL_GAS
 Repsol,ES,OIL_GAS
 Shell España,ES,OIL_GAS
 Tamoil España,ES,OIL_GAS
+Amadeus IT Group S.A.,ES,TECH
+Gigas Hosting S.A.,ES,TECH
+GMV Innovating Solutions S.L.,ES,TECH
+Indra Sistemas S.A.,ES,TECH
+Izertis S.A.,ES,TECH
+Wallbox N.V.,ES,TECH
 Adamo,ES,TELECOM
 Aire Networks,ES,TELECOM
 Avatel Telecom,ES,TELECOM
@@ -1876,6 +1947,15 @@ Neste,FI,OIL_GAS
 St1 Finland,FI,OIL_GAS
 Suomen Kaasuenergia,FI,OIL_GAS
 Teboil,FI,OIL_GAS
+Digia Oyj,FI,TECH
+Innofactor Oyj,FI,TECH
+IQM Quantum Computers Oyj,FI,TECH
+Nokia Oyj,FI,TECH
+Qt Group Oyj,FI,TECH
+Siili Solutions Oyj,FI,TECH
+Tecnotree Oyj,FI,TECH
+Vincit Oyj,FI,TECH
+WithSecure Oyj,FI,TECH
 Cinia,FI,TELECOM
 Digita,FI,TELECOM
 DNA,FI,TELECOM
@@ -2034,6 +2114,14 @@ Teréga,FR,OIL_GAS
 TotalEnergies,FR,OIL_GAS
 Trapil,FR,OIL_GAS
 Vallourec,FR,OIL_GAS
+Alten,FR,TECH
+Atos Group,FR,TECH
+Capgemini,FR,TECH
+Dassault Systèmes,FR,TECH
+Esker,FR,TECH
+Mistral AI,FR,TECH
+Soitec,FR,TECH
+Sopra Steria Group,FR,TECH
 Adista,FR,TELECOM
 Altitude Infra,FR,TELECOM
 Axione,FR,TELECOM
@@ -2210,6 +2298,14 @@ Shell,GB,OIL_GAS
 Tullow Oil,GB,OIL_GAS
 Wales & West Utilities,GB,OIL_GAS
 Wood,GB,OIL_GAS
+Arm Holdings plc,GB,TECH
+Bytes Technology Group plc,GB,TECH
+Computacenter plc,GB,TECH
+Kainos Group plc,GB,TECH
+NCC Group plc,GB,TECH
+Rightmove plc,GB,TECH
+Softcat plc,GB,TECH
+The Sage Group plc,GB,TECH
 Andrews & Arnold,GB,TELECOM
 Brsk,GB,TELECOM
 BT Group,GB,TELECOM
@@ -2442,6 +2538,15 @@ Oil and Natural Gas Corporation,IN,OIL_GAS
 Oil India,IN,OIL_GAS
 Petronet LNG,IN,OIL_GAS
 Reliance Industries,IN,OIL_GAS
+Coforge Limited,IN,TECH
+Dixon Technologies (India) Limited,IN,TECH
+HCL Technologies Limited,IN,TECH
+Infosys Limited,IN,TECH
+LTIMindtree Limited,IN,TECH
+Persistent Systems Limited,IN,TECH
+Tata Consultancy Services Limited,IN,TECH
+Tech Mahindra Limited,IN,TECH
+Wipro Limited,IN,TECH
 ACT Fibernet,IN,TELECOM
 Alliance Broadband,IN,TELECOM
 Asianet Broadband,IN,TELECOM
@@ -2603,6 +2708,13 @@ Snam,IT,OIL_GAS
 Società Gasdotti Italia,IT,OIL_GAS
 Tamoil Italia,IT,OIL_GAS
 Ultragas,IT,OIL_GAS
+Datalogic S.p.A.,IT,TECH
+Engineering Ingegneria Informatica S.p.A.,IT,TECH
+Esprinet S.p.A.,IT,TECH
+Exprivia S.p.A.,IT,TECH
+Reply S.p.A.,IT,TECH
+Sesa S.p.A.,IT,TECH
+TXT e-solutions S.p.A.,IT,TECH
 Aruba,IT,TELECOM
 Dimensione,IT,TELECOM
 EOLO,IT,TELECOM
@@ -2742,6 +2854,16 @@ Seoul City Gas,KR,OIL_GAS
 SK Energy,KR,OIL_GAS
 SK Gas,KR,OIL_GAS
 SK Innovation,KR,OIL_GAS
+AhnLab,KR,TECH
+Douzone Bizon,KR,TECH
+Hancom,KR,TECH
+Kakao Corp,KR,TECH
+LG CNS,KR,TECH
+NAVER Corporation,KR,TECH
+NCSOFT Corporation,KR,TECH
+Samsung Electronics,KR,TECH
+Samsung SDS,KR,TECH
+SK hynix,KR,TECH
 Dreamline,KR,TELECOM
 Korea Cable Telecom,KR,TELECOM
 KT,KR,TELECOM
@@ -3133,6 +3255,13 @@ Uzma,MY,OIL_GAS
 Velesto Energy,MY,OIL_GAS
 Wah Seong (Wasco),MY,OIL_GAS
 Yinson,MY,OIL_GAS
+IFCA MSC Berhad,MY,TECH
+Inari Amertron Berhad,MY,TECH
+Infomina Berhad,MY,TECH
+LGMS Berhad,MY,TECH
+Malaysian Pacific Industries Berhad,MY,TECH
+ViTrox Corporation Berhad,MY,TECH
+Zetrix AI Berhad,MY,TECH
 Allo Technology,MY,TELECOM
 CelcomDigi,MY,TELECOM
 Digital Nasional Berhad,MY,TELECOM
@@ -3875,6 +4004,16 @@ Phillips 66 Company,US,OIL_GAS
 Railroad Commission of Texas,US,OIL_GAS
 The Williams Companies Inc.,US,OIL_GAS
 Valero Energy Corporation,US,OIL_GAS
+Alphabet Inc.,US,TECH
+Amazon.com Inc.,US,TECH
+Apple Inc.,US,TECH
+CrowdStrike Holdings Inc.,US,TECH
+International Business Machines Corporation,US,TECH
+IonQ Inc.,US,TECH
+Microsoft Corporation,US,TECH
+NVIDIA Corporation,US,TECH
+Oracle Corporation,US,TECH
+Palantir Technologies Inc.,US,TECH
 Altice USA Inc.,US,TELECOM
 AT&T Inc.,US,TELECOM
 Charter Communications Inc.,US,TELECOM

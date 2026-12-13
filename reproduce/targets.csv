@@ -3799,6 +3799,7 @@ US-ENERGY-001,ISO New England,US,ENERGY,PRIVATE,iso-ne.com,https://iso-ne.com/,t
 US-OILGAS-001,Marathon Petroleum Corporation,US,OIL_GAS,PRIVATE,marathonpetroleum.com,https://marathonpetroleum.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-001,U.S. Department of Agriculture,US,GOV,PUBLIC,usda.gov,https://usda.gov/,true,,NORTH_AMERICA
 US-TELECOM-001,Federal Communications Commission,US,TELECOM,PUBLIC,fcc.gov,https://fcc.gov/,true,,NORTH_AMERICA
+CA-FINTECH-001,Coinsquare Capital Markets Ltd.,CA,FINTECH,PRIVATE,bitbuy.ca,https://bitbuy.ca/,true,CRYPTO_EXCHANGE,NORTH_AMERICA
 CA-HEALTH-001,Hamilton Health Sciences Corporation,CA,HEALTH,PUBLIC,hamiltonhealthsciences.ca,https://hamiltonhealthsciences.ca/,true,,NORTH_AMERICA
 CA-ENERGY-001,Canada Energy Regulator,CA,ENERGY,PUBLIC,cer-rec.gc.ca,https://cer-rec.gc.ca/,true,,NORTH_AMERICA
 CA-OILGAS-001,Pembina Pipeline Corporation,CA,OIL_GAS,PRIVATE,pembina.com,https://pembina.com/,true,,NORTH_AMERICA
@@ -3818,6 +3819,7 @@ US-ENERGY-002,PJM Interconnection,US,ENERGY,PRIVATE,pjm.com,https://pjm.com/,tru
 US-OILGAS-002,Valero Energy Corporation,US,OIL_GAS,PRIVATE,valero.com,https://valero.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-002,U.S. Department of Commerce,US,GOV,PUBLIC,commerce.gov,https://commerce.gov/,true,,NORTH_AMERICA
 US-TELECOM-002,AT&T Inc.,US,TELECOM,PRIVATE,att.com,https://att.com/,true,,NORTH_AMERICA
+CA-FINTECH-002,Ndax Canada Inc.,CA,FINTECH,PRIVATE,ndax.io,https://ndax.io/,true,CRYPTO_EXCHANGE,NORTH_AMERICA
 CA-HEALTH-002,St. Joseph's Healthcare Hamilton,CA,HEALTH,PUBLIC,stjoes.ca,https://stjoes.ca/,true,,NORTH_AMERICA
 CA-ENERGY-002,British Columbia Hydro and Power Authority,CA,ENERGY,PUBLIC,bchydro.com,https://bchydro.com/,true,,NORTH_AMERICA
 CA-OILGAS-002,Enbridge Pipelines Inc.,CA,OIL_GAS,PRIVATE,enbridge.com,https://enbridge.com/,true,,NORTH_AMERICA
@@ -3837,6 +3839,7 @@ US-ENERGY-003,Midcontinent Independent System Operator,US,ENERGY,PRIVATE,misoene
 US-OILGAS-003,Exxon Mobil Corporation,US,OIL_GAS,PRIVATE,corporate.exxonmobil.com,https://corporate.exxonmobil.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-003,U.S. Department of Education,US,GOV,PUBLIC,ed.gov,https://ed.gov/,true,,NORTH_AMERICA
 US-TELECOM-003,T-Mobile US Inc.,US,TELECOM,PRIVATE,t-mobile.com,https://t-mobile.com/,true,,NORTH_AMERICA
+CA-FINTECH-003,Netcoins Inc.,CA,FINTECH,PRIVATE,netcoins.com,https://netcoins.com/,true,CRYPTO_EXCHANGE,NORTH_AMERICA
 CA-HEALTH-003,Kingston Health Sciences Centre,CA,HEALTH,PUBLIC,kingstonhsc.ca,https://kingstonhsc.ca/,true,,NORTH_AMERICA
 CA-ENERGY-003,Canadian Niagara Power Inc.,CA,ENERGY,PRIVATE,cnpower.com,https://cnpower.com/,true,,NORTH_AMERICA
 CA-OILGAS-003,TransCanada PipeLines Limited,CA,OIL_GAS,PRIVATE,tcenergy.com,https://tcenergy.com/,true,,NORTH_AMERICA
@@ -3856,6 +3859,7 @@ US-ENERGY-004,Southwest Power Pool,US,ENERGY,PRIVATE,spp.org,https://spp.org/,tr
 US-OILGAS-004,Phillips 66 Company,US,OIL_GAS,PRIVATE,phillips66.com,https://phillips66.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-004,U.S. Department of Energy,US,GOV,PUBLIC,energy.gov,https://energy.gov/,true,,NORTH_AMERICA
 US-TELECOM-004,Verizon Communications Inc.,US,TELECOM,PRIVATE,verizon.com,https://verizon.com/,true,,NORTH_AMERICA
+CA-FINTECH-004,Newton Crypto Ltd.,CA,FINTECH,PRIVATE,newton.co,https://newton.co/,true,CRYPTO_EXCHANGE,NORTH_AMERICA
 CA-HEALTH-004,London Health Sciences Centre,CA,HEALTH,PUBLIC,lhsc.on.ca,https://lhsc.on.ca/,true,,NORTH_AMERICA
 CA-ENERGY-004,FortisAlberta Inc.,CA,ENERGY,PRIVATE,fortisalberta.com,https://fortisalberta.com/,true,,NORTH_AMERICA
 CA-OILGAS-004,Maritimes & Northeast Pipeline Management Ltd.,CA,OIL_GAS,PRIVATE,mnpp.com,https://mnpp.com/,true,,NORTH_AMERICA
@@ -3871,6 +3875,7 @@ US-BANK-005,Goldman Sachs Bank USA,US,BANKING,PRIVATE,marcus.com,https://marcus.
 CA-BANK-005,Bridgewater Bank,CA,BANKING,PRIVATE,bridgewaterbank.ca,https://bridgewaterbank.ca/,true,,NORTH_AMERICA
 US-HEALTH-005,North Alabama Medical Center,US,HEALTH,PRIVATE,namccares.com,https://namccares.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-005,U.S. Department of Health and Human Services,US,GOV,PUBLIC,hhs.gov,https://hhs.gov/,true,,NORTH_AMERICA
+CA-FINTECH-005,Shakepay Inc.,CA,FINTECH,PRIVATE,shakepay.com,https://shakepay.com/,true,CRYPTO_EXCHANGE,NORTH_AMERICA
 CA-HEALTH-005,St. Joseph's Health Care London,CA,HEALTH,PUBLIC,sjhc.london.on.ca,https://sjhc.london.on.ca/,true,,NORTH_AMERICA
 CA-ENERGY-005,FortisBC Inc.,CA,ENERGY,PRIVATE,fortisbc.com,https://fortisbc.com/,true,,NORTH_AMERICA
 CA-OILGAS-005,Trans Mountain Pipeline ULC,CA,OIL_GAS,PUBLIC,transmountain.com,https://transmountain.com/,true,,NORTH_AMERICA
@@ -3899,6 +3904,7 @@ US-HEALTH-006,HCA Healthcare Inc.,US,HEALTH,PRIVATE,hcahealthcare.com,https://hc
 US-ENERGY-006,NextEra Energy Inc.,US,ENERGY,PRIVATE,nexteraenergy.com,https://nexteraenergy.com/,true,,NORTH_AMERICA
 US-OILGAS-006,ConocoPhillips,US,OIL_GAS,PRIVATE,conocophillips.com,https://conocophillips.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-006,Supreme Court of the United States,US,GOV,PUBLIC,supremecourt.gov,https://supremecourt.gov/,true,,NORTH_AMERICA
+CA-FINTECH-006,Wealthsimple Inc.,CA,FINTECH,PRIVATE,wealthsimple.com,https://wealthsimple.com/,true,WEALTHTECH,NORTH_AMERICA
 CA-HEALTH-006,Alberta Health Services,CA,HEALTH,PUBLIC,albertahealthservices.ca,https://albertahealthservices.ca/,true,,NORTH_AMERICA
 CA-ENERGY-006,Hydro-Québec,CA,ENERGY,PUBLIC,hydroquebec.com,https://hydroquebec.com/,true,,NORTH_AMERICA
 CA-OILGAS-006,Canadian Natural Resources Limited,CA,OIL_GAS,PRIVATE,cnrl.com,https://cnrl.com/,true,,NORTH_AMERICA
@@ -3918,6 +3924,7 @@ US-HEALTH-007,CommonSpirit Health,US,HEALTH,PRIVATE,commonspirit.org,https://com
 US-ENERGY-007,Duke Energy Corporation,US,ENERGY,PRIVATE,duke-energy.com,https://duke-energy.com/,true,,NORTH_AMERICA
 US-OILGAS-007,Occidental Petroleum Corporation,US,OIL_GAS,PRIVATE,oxy.com,https://oxy.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-007,United States Senate,US,GOV,PUBLIC,senate.gov,https://senate.gov/,true,,NORTH_AMERICA
+CA-FINTECH-007,KOHO Financial Inc.,CA,FINTECH,PRIVATE,koho.ca,https://koho.ca/,true,WALLET,NORTH_AMERICA
 CA-HEALTH-007,University Health Network,CA,HEALTH,PUBLIC,uhn.ca,https://uhn.ca/,true,,NORTH_AMERICA
 CA-ENERGY-007,Ontario Power Generation Inc.,CA,ENERGY,PUBLIC,opg.com,https://opg.com/,true,,NORTH_AMERICA
 CA-OILGAS-007,Suncor Energy Inc.,CA,OIL_GAS,PRIVATE,suncor.com,https://suncor.com/,true,,NORTH_AMERICA
@@ -3937,6 +3944,7 @@ US-HEALTH-008,Ascension,US,HEALTH,PRIVATE,ascension.org,https://ascension.org/,t
 US-ENERGY-008,Southern Company,US,ENERGY,PRIVATE,southerncompany.com,https://southerncompany.com/,true,,NORTH_AMERICA
 US-OILGAS-008,EOG Resources Inc.,US,OIL_GAS,PRIVATE,eogresources.com,https://eogresources.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-008,United States House of Representatives,US,GOV,PUBLIC,house.gov,https://house.gov/,true,,NORTH_AMERICA
+CA-FINTECH-008,Helcim Inc.,CA,FINTECH,PRIVATE,helcim.com,https://helcim.com/,true,PAYMENTS,NORTH_AMERICA
 CA-HEALTH-008,The Ottawa Hospital,CA,HEALTH,PUBLIC,ottawahospital.on.ca,https://ottawahospital.on.ca/,true,,NORTH_AMERICA
 CA-ENERGY-008,Hydro One Inc.,CA,ENERGY,MIXED,hydroone.com,https://hydroone.com/,true,,NORTH_AMERICA
 CA-OILGAS-008,Cenovus Energy Inc.,CA,OIL_GAS,PRIVATE,cenovus.com,https://cenovus.com/,true,,NORTH_AMERICA
@@ -3956,6 +3964,7 @@ US-HEALTH-009,Kaiser Permanente,US,HEALTH,PRIVATE,kaiserpermanente.org,https://k
 US-ENERGY-009,American Electric Power Company Inc.,US,ENERGY,PRIVATE,aep.com,https://aep.com/,true,,NORTH_AMERICA
 US-OILGAS-009,Devon Energy Corporation,US,OIL_GAS,PRIVATE,devonenergy.com,https://devonenergy.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-009,United States Department of Defense,US,GOV,PUBLIC,war.gov,https://war.gov/,true,,NORTH_AMERICA
+CA-FINTECH-009,ZayZoon Inc.,CA,FINTECH,PRIVATE,zayzoon.com,https://zayzoon.com/,true,PAYMENTS,NORTH_AMERICA
 CA-HEALTH-009,Sunnybrook Health Sciences Centre,CA,HEALTH,PUBLIC,sunnybrook.ca,https://sunnybrook.ca/,true,,NORTH_AMERICA
 CA-ENERGY-009,Manitoba Hydro,CA,ENERGY,PUBLIC,hydro.mb.ca,https://hydro.mb.ca/,true,,NORTH_AMERICA
 CA-OILGAS-009,Imperial Oil Limited,CA,OIL_GAS,PRIVATE,imperialoil.ca,https://imperialoil.ca/,true,,NORTH_AMERICA
@@ -3975,6 +3984,7 @@ US-HEALTH-010,Mayo Clinic,US,HEALTH,PRIVATE,mayoclinic.org,https://mayoclinic.or
 US-ENERGY-010,Dominion Energy Inc.,US,ENERGY,PRIVATE,dominionenergy.com,https://dominionenergy.com/,true,,NORTH_AMERICA
 US-OILGAS-010,Kinder Morgan Inc.,US,OIL_GAS,PRIVATE,kindermorgan.com,https://kindermorgan.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-010,United States Department of the Treasury,US,GOV,PUBLIC,home.treasury.gov,https://home.treasury.gov/,true,,NORTH_AMERICA
+CA-FINTECH-010,Zūm Rails Inc.,CA,FINTECH,PRIVATE,zumrails.com,https://zumrails.com/,true,OPEN_FINANCE,NORTH_AMERICA
 CA-HEALTH-010,The Hospital for Sick Children,CA,HEALTH,PUBLIC,sickkids.ca,https://sickkids.ca/,true,,NORTH_AMERICA
 CA-ENERGY-010,SaskPower,CA,ENERGY,PUBLIC,saskpower.com,https://saskpower.com/,true,,NORTH_AMERICA
 CA-OILGAS-010,Tourmaline Oil Corp.,CA,OIL_GAS,PRIVATE,tourmalineoil.com,https://tourmalineoil.com/,true,,NORTH_AMERICA
@@ -3993,6 +4003,7 @@ US-HEALTH-011,The Cleveland Clinic Foundation,US,HEALTH,PRIVATE,clevelandclinic.
 US-ENERGY-011,Exelon Corporation,US,ENERGY,PRIVATE,exeloncorp.com,https://exeloncorp.com/,true,,NORTH_AMERICA
 US-OILGAS-011,The Williams Companies Inc.,US,OIL_GAS,PRIVATE,williams.com,https://williams.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-011,United States Department of Veterans Affairs,US,GOV,PUBLIC,va.gov,https://va.gov/,true,,NORTH_AMERICA
+CA-FINTECH-011,Brim Financial Inc.,CA,FINTECH,PRIVATE,brimfinancial.com,https://brimfinancial.com/,true,PAYMENTS,NORTH_AMERICA
 CA-HEALTH-011,Vancouver Coastal Health,CA,HEALTH,PUBLIC,vch.ca,https://vch.ca/,true,,NORTH_AMERICA
 CA-ENERGY-011,Nova Scotia Power Inc.,CA,ENERGY,PRIVATE,nspower.ca,https://nspower.ca/,true,,NORTH_AMERICA
 CA-OILGAS-011,South Bow Corporation,CA,OIL_GAS,PRIVATE,southbow.com,https://southbow.com/,true,,NORTH_AMERICA
@@ -4009,6 +4020,7 @@ US-HEALTH-012,UnitedHealth Group Incorporated,US,HEALTH,PRIVATE,unitedhealthgrou
 US-ENERGY-012,Federal Energy Regulatory Commission,US,ENERGY,PUBLIC,ferc.gov,https://ferc.gov/,true,,NORTH_AMERICA
 US-OILGAS-012,Energy Transfer LP,US,OIL_GAS,PRIVATE,energytransfer.com,https://energytransfer.com/,true,,NORTH_AMERICA
 US-GOVERNMENT-012,United States Department of Homeland Security,US,GOV,PUBLIC,dhs.gov,https://dhs.gov/,true,,NORTH_AMERICA
+CA-FINTECH-012,Trolley Inc.,CA,FINTECH,PRIVATE,trolley.com,https://trolley.com/,true,PAYMENTS,NORTH_AMERICA
 CA-HEALTH-012,Nova Scotia Health,CA,HEALTH,PUBLIC,nshealth.ca,https://nshealth.ca/,true,,NORTH_AMERICA
 CA-ENERGY-012,New Brunswick Power Corporation,CA,ENERGY,PUBLIC,nbpower.com,https://nbpower.com/,true,,NORTH_AMERICA
 CA-OILGAS-012,Trans-Northern Pipelines Inc.,CA,OIL_GAS,PRIVATE,tnpi.ca,https://tnpi.ca/,true,,NORTH_AMERICA
@@ -4023,4 +4035,131 @@ US-ENERGY-013,California Independent System Operator Corporation,US,ENERGY,PRIVA
 US-OILGAS-013,Railroad Commission of Texas,US,OIL_GAS,PUBLIC,rrc.texas.gov,https://rrc.texas.gov/,true,,NORTH_AMERICA
 US-GOVERNMENT-013,United States Department of Transportation,US,GOV,PUBLIC,transportation.gov,https://transportation.gov/,true,,NORTH_AMERICA
 US-BANK-013,Morgan Stanley Bank N.A.,US,BANKING,PRIVATE,morganstanley.com,https://morganstanley.com/,true,,NORTH_AMERICA
+CA-FINTECH-013,Mogo Inc.,CA,FINTECH,PRIVATE,mogo.ca,https://mogo.ca/,true,LENDING,NORTH_AMERICA
 CA-HEALTH-013,Trillium Health Partners,CA,HEALTH,PUBLIC,trilliumhealthpartners.ca,https://trilliumhealthpartners.ca/,true,,NORTH_AMERICA
+BR-TECH-001,TOTVS S.A.,BR,TECH,PRIVATE,totvs.com,https://totvs.com/,true,SOFTWARE,LATAM
+CA-TECH-001,Shopify Inc.,CA,TECH,PRIVATE,shopify.com,https://shopify.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-001,Apple Inc.,US,TECH,PRIVATE,apple.com,https://apple.com/,true,HARDWARE,NORTH_AMERICA
+CL-TECH-001,Sonda S.A.,CL,TECH,PRIVATE,sonda.com,https://sonda.com/,true,IT_SERVICES,LATAM
+CO-TECH-001,Siigo S.A.S.,CO,TECH,PRIVATE,siigo.com,https://siigo.com/,true,SOFTWARE,LATAM
+DE-TECH-001,SAP SE,DE,TECH,PRIVATE,sap.com,https://sap.com/,true,SOFTWARE,Europa
+DK-TECH-001,Netcompany Group A/S,DK,TECH,PRIVATE,netcompany.com,https://netcompany.com/,true,IT_SERVICES,Europa
+ES-TECH-001,Amadeus IT Group S.A.,ES,TECH,PRIVATE,amadeus.com,https://amadeus.com/,true,SOFTWARE,Europa
+FI-TECH-001,Nokia Oyj,FI,TECH,PRIVATE,nokia.com,https://nokia.com/,true,HARDWARE,Europa
+FR-TECH-001,Dassault Systèmes,FR,TECH,PRIVATE,3ds.com,https://3ds.com/,true,SOFTWARE,Europa
+GB-TECH-001,The Sage Group plc,GB,TECH,PRIVATE,sage.com,https://sage.com/,true,SOFTWARE,Europa
+IN-TECH-001,Tata Consultancy Services Limited,IN,TECH,PRIVATE,tcs.com,https://tcs.com/,true,IT_SERVICES,Asia
+IT-TECH-001,Reply S.p.A.,IT,TECH,PRIVATE,reply.com,https://reply.com/,true,IT_SERVICES,Europa
+KR-TECH-001,Samsung Electronics,KR,TECH,PRIVATE,samsung.com,https://samsung.com/,true,HARDWARE,Asia
+MY-TECH-001,Inari Amertron Berhad,MY,TECH,PRIVATE,inari-amertron.com,https://inari-amertron.com/,true,HARDWARE,Asia
+BR-TECH-002,Locaweb Serviços de Internet S.A.,BR,TECH,PRIVATE,locaweb.com.br,https://locaweb.com.br/,true,CLOUD,LATAM
+CA-TECH-002,Constellation Software Inc.,CA,TECH,PRIVATE,csisoftware.com,https://csisoftware.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-002,Microsoft Corporation,US,TECH,PRIVATE,microsoft.com,https://microsoft.com/,true,SOFTWARE,NORTH_AMERICA
+CL-TECH-002,Nubox,CL,TECH,PRIVATE,nubox.com,https://nubox.com/,true,SOFTWARE,LATAM
+CO-TECH-002,Heinsohn Business Technology,CO,TECH,PRIVATE,heinsohn.co,https://heinsohn.co/,true,IT_SERVICES,LATAM
+DE-TECH-002,Infineon Technologies AG,DE,TECH,PRIVATE,infineon.com,https://infineon.com/,true,HARDWARE,Europa
+DK-TECH-002,NNIT A/S,DK,TECH,PRIVATE,nnit.com,https://nnit.com/,true,IT_SERVICES,Europa
+ES-TECH-002,Indra Sistemas S.A.,ES,TECH,MIXED,indracompany.com,https://indracompany.com/,true,IT_SERVICES,Europa
+FI-TECH-002,Qt Group Oyj,FI,TECH,PRIVATE,qt.io,https://qt.io/,true,SOFTWARE,Europa
+FR-TECH-002,Capgemini,FR,TECH,PRIVATE,capgemini.com,https://capgemini.com/,true,IT_SERVICES,Europa
+GB-TECH-002,Arm Holdings plc,GB,TECH,PRIVATE,arm.com,https://arm.com/,true,HARDWARE,Europa
+IN-TECH-002,Infosys Limited,IN,TECH,PRIVATE,infosys.com,https://infosys.com/,true,IT_SERVICES,Asia
+IT-TECH-002,Sesa S.p.A.,IT,TECH,PRIVATE,sesa.it,https://sesa.it/,true,IT_SERVICES,Europa
+KR-TECH-002,SK hynix,KR,TECH,PRIVATE,skhynix.com,https://skhynix.com/,true,HARDWARE,Asia
+MY-TECH-002,ViTrox Corporation Berhad,MY,TECH,PRIVATE,vitrox.com,https://vitrox.com/,true,HARDWARE,Asia
+BR-TECH-003,Positivo Tecnologia S.A.,BR,TECH,PRIVATE,positivotecnologia.com.br,https://positivotecnologia.com.br/,true,HARDWARE,LATAM
+CA-TECH-003,CGI Inc.,CA,TECH,PRIVATE,cgi.com,https://cgi.com/,true,IT_SERVICES,NORTH_AMERICA
+US-TECH-003,Alphabet Inc.,US,TECH,PRIVATE,abc.xyz,https://abc.xyz/,true,PLATFORM,NORTH_AMERICA
+CL-TECH-003,Bsale,CL,TECH,PRIVATE,bsale.cl,https://bsale.cl/,true,SOFTWARE,LATAM
+CO-TECH-003,Rappi S.A.S.,CO,TECH,PRIVATE,rappi.com.co,https://rappi.com.co/,true,PLATFORM,LATAM
+DE-TECH-003,Nemetschek SE,DE,TECH,PRIVATE,nemetschek.com,https://nemetschek.com/,true,SOFTWARE,Europa
+DK-TECH-003,Columbus A/S,DK,TECH,PRIVATE,columbusglobal.com,https://columbusglobal.com/,true,IT_SERVICES,Europa
+ES-TECH-003,GMV Innovating Solutions S.L.,ES,TECH,PRIVATE,gmv.com,https://gmv.com/,true,IT_SERVICES,Europa
+FI-TECH-003,Tecnotree Oyj,FI,TECH,PRIVATE,tecnotree.com,https://tecnotree.com/,true,SOFTWARE,Europa
+FR-TECH-003,Atos Group,FR,TECH,PRIVATE,atos.ai,https://atos.ai/,true,IT_SERVICES,Europa
+GB-TECH-003,Bytes Technology Group plc,GB,TECH,PRIVATE,bytes.co.uk,https://bytes.co.uk/,true,IT_SERVICES,Europa
+IN-TECH-003,HCL Technologies Limited,IN,TECH,PRIVATE,hcltech.com,https://hcltech.com/,true,IT_SERVICES,Asia
+IT-TECH-003,Esprinet S.p.A.,IT,TECH,PRIVATE,esprinet.com,https://esprinet.com/,true,IT_SERVICES,Europa
+KR-TECH-003,NAVER Corporation,KR,TECH,PRIVATE,navercorp.com,https://navercorp.com/,true,PLATFORM,Asia
+MY-TECH-003,Malaysian Pacific Industries Berhad,MY,TECH,PRIVATE,mpind.my,https://mpind.my/,true,HARDWARE,Asia
+BR-TECH-004,Intelbras S.A.,BR,TECH,PRIVATE,intelbras.com,https://intelbras.com/,true,HARDWARE,LATAM
+CA-TECH-004,Open Text Corporation,CA,TECH,PRIVATE,opentext.com,https://opentext.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-004,Amazon.com Inc.,US,TECH,PRIVATE,amazon.com,https://amazon.com/,true,PLATFORM,NORTH_AMERICA
+CL-TECH-004,Lemontech,CL,TECH,PRIVATE,lemontech.com,https://lemontech.com/,true,SOFTWARE,LATAM
+CO-TECH-004,Olimpia IT S.A.S.,CO,TECH,PRIVATE,olimpiait.com,https://olimpiait.com/,true,SOFTWARE,LATAM
+DE-TECH-004,Bechtle AG,DE,TECH,PRIVATE,bechtle.com,https://bechtle.com/,true,IT_SERVICES,Europa
+DK-TECH-004,Asetek A/S,DK,TECH,PRIVATE,asetek.com,https://asetek.com/,true,HARDWARE,Europa
+ES-TECH-004,Gigas Hosting S.A.,ES,TECH,PRIVATE,gigas.com,https://gigas.com/,true,CLOUD,Europa
+FI-TECH-004,WithSecure Oyj,FI,TECH,PRIVATE,withsecure.com,https://withsecure.com/,true,CYBERSECURITY,Europa
+FR-TECH-004,Sopra Steria Group,FR,TECH,PRIVATE,soprasteria.com,https://soprasteria.com/,true,IT_SERVICES,Europa
+GB-TECH-004,Kainos Group plc,GB,TECH,PRIVATE,kainos.com,https://kainos.com/,true,IT_SERVICES,Europa
+IN-TECH-004,Wipro Limited,IN,TECH,PRIVATE,wipro.com,https://wipro.com/,true,IT_SERVICES,Asia
+IT-TECH-004,Datalogic S.p.A.,IT,TECH,PRIVATE,datalogic.com,https://datalogic.com/,true,HARDWARE,Europa
+KR-TECH-004,Kakao Corp,KR,TECH,PRIVATE,kakaocorp.com,https://kakaocorp.com/,true,PLATFORM,Asia
+MY-TECH-004,Zetrix AI Berhad,MY,TECH,PRIVATE,myeg.com.my,https://myeg.com.my/,true,PLATFORM,Asia
+BR-TECH-005,CI&T Software S.A.,BR,TECH,PRIVATE,ciandt.com,https://ciandt.com/,true,IT_SERVICES,LATAM
+CA-TECH-005,Celestica Inc.,CA,TECH,PRIVATE,celestica.com,https://celestica.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-005,NVIDIA Corporation,US,TECH,PRIVATE,nvidia.com,https://nvidia.com/,true,HARDWARE,NORTH_AMERICA
+CL-TECH-005,Iconstruye,CL,TECH,PRIVATE,iconstruye.com,https://iconstruye.com/,true,PLATFORM,LATAM
+CO-TECH-005,IG Services S.A.S. (Intergrupo),CO,TECH,PRIVATE,intergrupo.com,https://intergrupo.com/,true,IT_SERVICES,LATAM
+DE-TECH-005,TeamViewer SE,DE,TECH,PRIVATE,teamviewer.com,https://teamviewer.com/,true,SOFTWARE,Europa
+DK-TECH-005,Trifork Group,DK,TECH,PRIVATE,trifork.com,https://trifork.com/,true,IT_SERVICES,Europa
+ES-TECH-005,Izertis S.A.,ES,TECH,PRIVATE,izertis.com,https://izertis.com/,true,IT_SERVICES,Europa
+FI-TECH-005,Siili Solutions Oyj,FI,TECH,PRIVATE,siili.com,https://siili.com/,true,IT_SERVICES,Europa
+FR-TECH-005,Alten,FR,TECH,PRIVATE,alten.com,https://alten.com/,true,IT_SERVICES,Europa
+GB-TECH-005,NCC Group plc,GB,TECH,PRIVATE,nccgroup.com,https://nccgroup.com/,true,CYBERSECURITY,Europa
+IN-TECH-005,Tech Mahindra Limited,IN,TECH,PRIVATE,techmahindra.com,https://techmahindra.com/,true,IT_SERVICES,Asia
+IT-TECH-005,TXT e-solutions S.p.A.,IT,TECH,PRIVATE,txtgroup.com,https://txtgroup.com/,true,SOFTWARE,Europa
+KR-TECH-005,Samsung SDS,KR,TECH,PRIVATE,samsungsds.com,https://samsungsds.com/,true,IT_SERVICES,Asia
+MY-TECH-005,IFCA MSC Berhad,MY,TECH,PRIVATE,ifca.asia,https://ifca.asia/,true,SOFTWARE,Asia
+BR-TECH-006,Sinqia S.A.,BR,TECH,PRIVATE,sinqia.com.br,https://sinqia.com.br/,true,SOFTWARE,LATAM
+CA-TECH-006,The Descartes Systems Group Inc.,CA,TECH,PRIVATE,descartes.com,https://descartes.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-006,International Business Machines Corporation,US,TECH,PRIVATE,ibm.com,https://ibm.com/,true,IT_SERVICES,NORTH_AMERICA
+DE-TECH-006,AIXTRON SE,DE,TECH,PRIVATE,aixtron.com,https://aixtron.com/,true,HARDWARE,Europa
+ES-TECH-006,Wallbox N.V.,ES,TECH,PRIVATE,wallbox.com,https://wallbox.com/,true,HARDWARE,Europa
+FI-TECH-006,Vincit Oyj,FI,TECH,PRIVATE,vincit.com,https://vincit.com/,true,IT_SERVICES,Europa
+FR-TECH-006,Soitec,FR,TECH,PRIVATE,soitec.com,https://soitec.com/,true,HARDWARE,Europa
+GB-TECH-006,Softcat plc,GB,TECH,PRIVATE,softcat.com,https://softcat.com/,true,IT_SERVICES,Europa
+IN-TECH-006,LTIMindtree Limited,IN,TECH,PRIVATE,ltimindtree.com,https://ltimindtree.com/,true,IT_SERVICES,Asia
+IT-TECH-006,Exprivia S.p.A.,IT,TECH,PRIVATE,exprivia.it,https://exprivia.it/,true,SOFTWARE,Europa
+KR-TECH-006,LG CNS,KR,TECH,PRIVATE,lgcns.com,https://lgcns.com/,true,IT_SERVICES,Asia
+MY-TECH-006,LGMS Berhad,MY,TECH,PRIVATE,lgms.global,https://lgms.global/,true,CYBERSECURITY,Asia
+BR-TECH-007,Bemobi Mobile Tech S.A.,BR,TECH,PRIVATE,bemobi.com,https://bemobi.com/,true,SOFTWARE,LATAM
+CA-TECH-007,Kinaxis Inc.,CA,TECH,PRIVATE,kinaxis.com,https://kinaxis.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-007,Oracle Corporation,US,TECH,PRIVATE,oracle.com,https://oracle.com/,true,SOFTWARE,NORTH_AMERICA
+DE-TECH-007,ATOSS Software SE,DE,TECH,PRIVATE,atoss.com,https://atoss.com/,true,SOFTWARE,Europa
+FI-TECH-007,Digia Oyj,FI,TECH,PRIVATE,digia.com,https://digia.com/,true,SOFTWARE,Europa
+FR-TECH-007,Esker,FR,TECH,PRIVATE,esker.com,https://esker.com/,true,SOFTWARE,Europa
+GB-TECH-007,Computacenter plc,GB,TECH,PRIVATE,computacenter.com,https://computacenter.com/,true,IT_SERVICES,Europa
+IN-TECH-007,Persistent Systems Limited,IN,TECH,PRIVATE,persistent.com,https://persistent.com/,true,IT_SERVICES,Asia
+IT-TECH-007,Engineering Ingegneria Informatica S.p.A.,IT,TECH,PRIVATE,eng.it,https://eng.it/,true,IT_SERVICES,Europa
+KR-TECH-007,AhnLab,KR,TECH,PRIVATE,ahnlab.com,https://ahnlab.com/,true,CYBERSECURITY,Asia
+MY-TECH-007,Infomina Berhad,MY,TECH,PRIVATE,infomina.co,https://infomina.co/,true,IT_SERVICES,Asia
+BR-TECH-008,Serviço Federal de Processamento de Dados - Serpro,BR,TECH,PUBLIC,serpro.gov.br,https://serpro.gov.br/,true,IT_SERVICES,LATAM
+CA-TECH-008,Lightspeed Commerce Inc.,CA,TECH,PRIVATE,lightspeedhq.com,https://lightspeedhq.com/,true,PLATFORM,NORTH_AMERICA
+US-TECH-008,CrowdStrike Holdings Inc.,US,TECH,PRIVATE,crowdstrike.com,https://crowdstrike.com/,true,CYBERSECURITY,NORTH_AMERICA
+DE-TECH-008,PVA TePla AG,DE,TECH,PRIVATE,pvatepla.com,https://pvatepla.com/,true,HARDWARE,Europa
+FI-TECH-008,Innofactor Oyj,FI,TECH,PRIVATE,innofactor.com,https://innofactor.com/,true,IT_SERVICES,Europa
+FR-TECH-008,Mistral AI,FR,TECH,PRIVATE,mistral.ai,https://mistral.ai/,true,AI,Europa
+GB-TECH-008,Rightmove plc,GB,TECH,PRIVATE,rightmove.co.uk,https://rightmove.co.uk/,true,PLATFORM,Europa
+IN-TECH-008,Coforge Limited,IN,TECH,PRIVATE,coforge.com,https://coforge.com/,true,IT_SERVICES,Asia
+KR-TECH-008,NCSOFT Corporation,KR,TECH,PRIVATE,ncsoft.com,https://ncsoft.com/,true,SOFTWARE,Asia
+BR-TECH-009,Empresa de Tecnologia e Informações da Previdência Social - Dataprev,BR,TECH,PUBLIC,dataprev.gov.br,https://dataprev.gov.br/,true,IT_SERVICES,LATAM
+CA-TECH-009,BlackBerry Limited,CA,TECH,PRIVATE,blackberry.com,https://blackberry.com/,true,CYBERSECURITY,NORTH_AMERICA
+US-TECH-009,Palantir Technologies Inc.,US,TECH,PRIVATE,palantir.com,https://palantir.com/,true,AI,NORTH_AMERICA
+DE-TECH-009,secunet Security Networks AG,DE,TECH,PRIVATE,secunet.com,https://secunet.com/,true,CYBERSECURITY,Europa
+FI-TECH-009,IQM Quantum Computers Oyj,FI,TECH,PRIVATE,iqm.tech,https://iqm.tech/,true,QUANTUM,Europa
+IN-TECH-009,Dixon Technologies (India) Limited,IN,TECH,PRIVATE,dixoninfo.com,https://dixoninfo.com/,true,HARDWARE,Asia
+KR-TECH-009,Hancom,KR,TECH,PRIVATE,hancom.com,https://hancom.com/,true,SOFTWARE,Asia
+BR-TECH-010,Semantix Tecnologia em Sistema de Informação S.A.,BR,TECH,PRIVATE,semantix.ai,https://semantix.ai/,true,AI,LATAM
+CA-TECH-010,Coveo Solutions Inc.,CA,TECH,PRIVATE,coveo.com,https://coveo.com/,true,AI,NORTH_AMERICA
+US-TECH-010,IonQ Inc.,US,TECH,PRIVATE,ionq.com,https://ionq.com/,true,QUANTUM,NORTH_AMERICA
+DE-TECH-010,CANCOM SE,DE,TECH,PRIVATE,cancom.de,https://cancom.de/,true,IT_SERVICES,Europa
+KR-TECH-010,Douzone Bizon,KR,TECH,PRIVATE,douzone.com,https://douzone.com/,true,SOFTWARE,Asia
+BR-GOVERNMENT-012,Exército Brasileiro,BR,GOV,PUBLIC,eb.mil.br,https://eb.mil.br/,true,,LATAM
+BR-GOVERNMENT-013,Marinha do Brasil,BR,GOV,PUBLIC,marinha.mil.br,https://marinha.mil.br/,true,,LATAM
+CA-FINTECH-014,Questrade Inc.,CA,FINTECH,PRIVATE,questrade.com,https://questrade.com/,true,WEALTHTECH,NORTH_AMERICA
+BR-GOVERNMENT-014,Força Aérea Brasileira,BR,GOV,PUBLIC,www.fab.mil.br,https://www.fab.mil.br/,true,,LATAM
+CA-FINTECH-015,Borrowell Inc.,CA,FINTECH,PRIVATE,borrowell.com,https://borrowell.com/,true,LENDING,NORTH_AMERICA
+BR-GOVERNMENT-015,Ministério Público Federal,BR,GOV,PUBLIC,www.mpf.mp.br,https://www.mpf.mp.br/,true,,LATAM
+BR-GOVERNMENT-016,Conselho Nacional do Ministério Público,BR,GOV,PUBLIC,cnmp.mp.br,https://cnmp.mp.br/,true,,LATAM
