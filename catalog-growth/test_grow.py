@@ -517,7 +517,7 @@ class SeveralRequests(Case):
         self.assertEqual(self.run_cli('parts', '--targets', str(empty), '--prefix', str(self.dir / 'vacio')), (3, ''))
 
     def test_plan_rejects_settings_out_of_range(self):
-        for bad in ({'cells_per_call': 0}, {'new_sectors': {'TECH': 0}}, {'new_sectors': ['TECH']}, {'daily_max': 401}, {'listing_cells': 0}, {'auto_association': 'si'}):
+        for bad in ({'cells_per_call': 0}, {'new_sectors': {'TECH': 0}}, {'new_sectors': ['TECH']}, {'daily_max': 1001}, {'listing_cells': 0}, {'auto_association': 'si'}):
             self.set_plan(**bad)
             with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
                 self.run_cli('status')
@@ -648,9 +648,9 @@ class TwoAgents(Case):
         self.assertEqual(code, 3)
         self.assertEqual(json.loads(out)['cells'], [])
 
-    def test_the_daily_intake_can_reach_four_hundred_and_no_more(self):
-        self.set_plan(listings=LISTINGS, daily_max=400)
+    def test_the_daily_intake_can_reach_a_thousand_and_no_more(self):
+        self.set_plan(listings=LISTINGS, daily_max=1000)
         grow.load_plan(self.plan)
-        self.set_plan(listings=LISTINGS, daily_max=401)
+        self.set_plan(listings=LISTINGS, daily_max=1001)
         with self.assertRaises(SystemExit):
             grow.load_plan(self.plan)

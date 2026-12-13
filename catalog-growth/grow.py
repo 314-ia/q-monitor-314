@@ -317,7 +317,7 @@ def load_index(state):
 def load_plan(path):
     plan = read_json(Path(path))
     numbers = ('daily_min', 'daily_max', 'cells_per_night', 'ask_per_cell', 'cell_target', 'rest_days')
-    if any(type(plan.get(k)) is not int or plan[k] < 1 for k in numbers) or plan['daily_min'] > plan['daily_max'] or plan['daily_max'] > 400:
+    if any(type(plan.get(k)) is not int or plan[k] < 1 for k in numbers) or plan['daily_min'] > plan['daily_max'] or plan['daily_max'] > 1000:
         die('plan.json: valores fuera de rango')
     # Opcionales: cuántas celdas lleva cada consulta al agente, y las industrias que se están sumando al catálogo
     # (industria → instituciones por país que se buscan antes de tratarla como a las demás).

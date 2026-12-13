@@ -491,6 +491,14 @@ def build(full=False):
 
 def encode(obj): return json.dumps(obj,ensure_ascii=True,sort_keys=True,separators=(',',':'),allow_nan=False)
 
+def versioned(dest):
+    page=(dest/'index.html').read_text(encoding='utf-8')
+    for attr,f in (('href','style.css'),('src','app.js'),('src','data.js'),('src','map.js')):
+        tag='%s="%s"'%(attr,f)
+        if page.count(tag)!=1: raise ValueError('index.html: se esperaba una sola referencia a '+f)
+        page=page.replace(tag,'%s="%s?v=%s"'%(attr,f,hashlib.sha256((dest/f).read_bytes()).hexdigest()[:12]))
+    (dest/'index.html').write_text(page,encoding='utf-8')
+
 def release(data, base, names=(), state=None):
     base.mkdir(mode=0o700,parents=True,exist_ok=True)
     dest=pathlib.Path(tempfile.mkdtemp(prefix='release-',dir=base))
@@ -500,6 +508,10 @@ def release(data, base, names=(), state=None):
         # The map is geographic reference data only, no source metadata copied.
         (dest/'map.js').write_text('window.QM_MAP='+encode([{'code':p['code'],'d':p['d']} for p in world])+';\n')
         (dest/'data.js').write_text('window.QM_DATA='+encode(data)+';\n')
+        # Each piece is asked for with its own version in the address. The files keep their names between editions, and
+        # the edge tells browsers to keep scripts and styles for hours: without the version a returning visitor could
+        # mix the new page with the previous edition's data or code. Only index.html must be revalidated, and it is.
+        versioned(dest)
         (dest/DATA_JSON).write_text(encode(data)+'\n');(dest/DATA_CSV).write_text(dataset_csv(data));(dest/LIST_FILE).write_text(listing_csv(names))
         if state is not None:
             # Kept beside the releases, never inside one: it is what the next edition compares its figures with.
