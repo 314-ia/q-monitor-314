@@ -654,3 +654,30 @@ class TwoAgents(Case):
         self.set_plan(listings=LISTINGS, daily_max=1001)
         with self.assertRaises(SystemExit):
             grow.load_plan(self.plan)
+
+
+class PriorityCountries(Case):
+    """Países urgentes del plan (13 de diciembre de 2026): se admiten primero y se buscan aunque la cola esté llena."""
+    def test_their_sites_are_admitted_first(self):
+        self.set_plan(daily_max=2, priority_countries=['US'])
+        self.intake([proposal('Banco Norte', 'BR', 'BANKING', 'banconorte.com.br'), proposal('Banco Sul', 'BR', 'GOV', 'bancosul.com.br'),
+                     proposal('First Bank', 'US', 'BANKING', 'firstbank.example.com')])
+        self.run_cli('admit', '--no-dns', '--date', '2030-01-01')
+        self.assertIn('firstbank.example.com', {r['domain'] for r in self.rows('queue')})
+
+    def test_with_a_full_queue_only_they_are_searched(self):
+        self.set_plan(daily_min=1, daily_max=1, cells_per_night=20, cell_target=1)
+        self.intake([proposal('Banco %d' % i, 'BR', 'BANKING', 'banco%d.com.br' % i) for i in range(3)])
+        code, out = self.run_cli('targets', '--json', '--date', '2030-01-01')
+        self.assertEqual((code, json.loads(out)['phase']), (3, 'backlog'))
+        self.set_plan(daily_min=1, daily_max=1, cells_per_night=20, cell_target=1, priority_countries=['US'])
+        night = json.loads(self.run_cli('targets', '--json', '--date', '2030-01-01')[1])
+        self.assertEqual(night['phase'], 'priority')
+        self.assertEqual({c['country'] for c in night['cells']}, {'US'})
+        self.assertEqual(len(night['cells']), len(VOCAB['sectors']))
+
+    def test_the_list_is_checked(self):
+        for bad in (['usa'], 'US', ['US'] * 11):
+            self.set_plan(priority_countries=bad)
+            with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+                self.run_cli('status')

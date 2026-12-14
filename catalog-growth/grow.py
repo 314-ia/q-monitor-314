@@ -359,6 +359,12 @@ def load_plan(path):
         die('plan.json: register_cells fuera de rango')
     # Celdas del agente de bolsas cuando corre aparte del de registros (nightly.sh, dos carriles en paralelo).
     plan.setdefault('listing_cells', plan['cells_per_night'])
+    # Países urgentes (13 de diciembre de 2026): sus altas se admiten primero, sus celdas van primero y los agentes los
+    # buscan aunque la cola tenga pendientes para varios días.
+    plan.setdefault('priority_countries', [])
+    if not isinstance(plan['priority_countries'], list) or len(plan['priority_countries']) > 10 \
+            or any(not isinstance(c, str) or not re.fullmatch('[A-Z]{2}', c) for c in plan['priority_countries']):
+        die('plan.json: priority_countries debe ser una lista de hasta 10 códigos de país')
     if type(plan['listing_cells']) is not int or not 1 <= plan['listing_cells'] <= 60:
         die('plan.json: listing_cells fuera de rango')
     return plan
@@ -482,11 +488,16 @@ def targets(index, plan, rows, stats, day, lane='all'):
     elif lane == 'listings':
         plan = dict(plan, cells_per_night=plan['listing_cells'], register_cells=0)
     counts = cell_counts(index, not_yet_merged(index, rows['queue']), rows['backlog'])
-    if len(rows['backlog']) >= 2 * plan['daily_max']:
+    urgent = set(plan['priority_countries'])
+    full = len(rows['backlog']) >= 2 * plan['daily_max']
+    if full and not urgent:
         return {'date': day, 'phase': 'backlog', 'cells': [], 'note': 'hay pendientes para más de dos días: no se piden propuestas nuevas'}
+    if full:
+        # Con la cola llena se busca solo en los países urgentes: sus bolsas, y sus celdas de los registros oficiales.
+        plan = dict(plan, listings=[l for l in plan['listings'] if urgent & set(l['countries'])], new_countries={c: '' for c in plan['priority_countries']}, new_sectors={})
     sectors, fresh = index['vocab']['sectors'], list(plan['new_countries'])
     everywhere = sorted(set(index['country_region']) | set(fresh))
-    pool = [(c, s) for c in fresh for s in sectors if counts[c + '|' + s] < plan['cell_target']]
+    pool = [(c, s) for c in fresh for s in sectors if counts[c + '|' + s] < plan['cell_target'] or (full and c in urgent)]
     # Una industria que se está sumando se busca en todos los países, no solo en los nuevos.
     pool += [(c, s) for s, goal in sorted(plan.get('new_sectors', {}).items()) if s in sectors
              for c in everywhere if (c, s) not in pool and counts[c + '|' + s] < goal]
@@ -507,14 +518,18 @@ def targets(index, plan, rows, stats, day, lane='all'):
         return {'date': day, 'phase': 'listings', 'cells': listed_cells, 'note': '' if listed_cells else 'ninguna bolsa en el plan o todas sus celdas descansan'}
     if listed_cells:
         phase = 'listings' if phase == 'growth' else phase + '+listings'
+    if full:
+        phase = 'priority'
     room = plan['cells_per_night'] - len(listed_cells)
     # Las celdas de siempre no repiten esta noche un país e industria que ya recorre una bolsa.
     taken = {(country, c['sector']) for c in listed_cells for country in c['countries']}
-    pool = sorted((x for x in pool if not resting(x[0] + '|' + x[1]) and x not in taken), key=lambda x: counts[x[0] + '|' + x[1]])
+    pool = sorted((x for x in pool if not resting(x[0] + '|' + x[1]) and x not in taken), key=lambda x: (x[0] not in urgent, counts[x[0] + '|' + x[1]]))
     # Una celda por industria (la que menos tiene); si quedan lugares, las siguientes más chicas. Ninguna noche es de una sola industria.
-    chosen, seen = [], set()
+    # Antes, todas las celdas de los países urgentes.
+    chosen = [item for item in pool if item[0] in urgent][:room]
+    seen = {s for _, s in chosen} if not chosen else set(sectors)
     for item in pool:
-        if item[1] not in seen:
+        if item[1] not in seen and item not in chosen:
             chosen.append(item)
             seen.add(item[1])
     chosen = chosen[:room]
@@ -539,7 +554,8 @@ def listing_targets(index, plan, rows, counts, resting):
     sectors = index['vocab']['sectors']
     done = collections.Counter(listing_key(listing_of(r), r['sector']) for name in ('queue', 'backlog', 'held') for r in rows[name] if listing_of(r))
     queues = []
-    for listing in plan['listings']:
+    urgent = set(plan.get('priority_countries', []))
+    for listing in sorted(plan['listings'], key=lambda l: not urgent & set(l['countries'])):
         mine = [s for s in listing['sectors'] if s in sectors and not resting(listing_key(listing['id'], s))]
         # Dentro de cada bolsa, la industria con menos altas primero; a igualdad, la que menos tiene en el catálogo.
         mine.sort(key=lambda s: (done[listing_key(listing['id'], s)], sum(counts[c + '|' + s] for c in listing['countries']), sectors.index(s)))
@@ -679,7 +695,8 @@ def cmd_admit(a):
         network = None      # se comprueba recién ante el primer dominio que no resuelve
         while pending and len(admitted) < room:
             # La celda con menos instituciones primero; dentro de la celda, por orden de llegada.
-            position = min(range(len(pending)), key=lambda i: (counts[cell(pending[i])], i))
+            # Los países urgentes del plan, antes que todo.
+            position = min(range(len(pending)), key=lambda i: (pending[i]['country'] not in plan['priority_countries'], counts[cell(pending[i])], i))
             row = pending[position]
             reachable = a.no_dns or resolves(row['domain'])
             with_www = not reachable and resolves('www.' + row['domain'])
