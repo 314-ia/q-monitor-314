@@ -60,34 +60,78 @@ if [[ -n "${REVIEWER//[[:space:]]/}" ]]; then
   UNIFIED=1
 fi
 
+# A run that makes no progress for STALL minutes (no new batch and no new run summary) is stopped: Python first writes
+# where it was (faulthandler, on SIGABRT) into the log, then the run ends with code 124. A run that fails without a
+# pause marker is tried once more, from a fresh scope of what is still unmeasured: a passing crash or hang (seen twice on
+# 2026-12-14, in BANKING) then costs minutes instead of the night. A pause (STOP marker) is never retried here.
+STALL="${QMONITOR_STALL_MIN:-20}"
+export PYTHONFAULTHANDLER=1
+progress() {   # newest mtime among the engine's batches and this sector's run summaries
+  local newest=0 f m
+  for f in "$ROOT"/instance/public-tls-pilot/batches/* "$ROOT"/instance/${1,,}-global/runs/*/summary.json; do
+    [[ -e "$f" ]] || continue; m=$(stat -c %Y "$f"); (( m > newest )) && newest=$m
+  done
+  echo "$newest"
+}
+run_watched() {   # run_watched SECTOR WORK → the run's exit code, or 124 if it was stopped for making no progress
+  local start pid py last
+  start=$(date +%s)
+  bash scripts/sector_global.sh "$1" run "$2" & pid=$!
+  while kill -0 "$pid" 2>/dev/null; do
+    sleep 30
+    last=$(progress "$1"); (( last > start )) || last=$start
+    if (( $(date +%s) - last > STALL * 60 )); then
+      echo "Sin avance en $STALL minutos: se registra dónde quedó el motor y se detiene la corrida."
+      py=$(pgrep -P "$pid" -f 'qmonitor\.fintech_global run' | head -1)
+      if [[ -n "$py" ]]; then kill -ABRT "$py"; sleep 10; kill -KILL "$py" 2>/dev/null; fi
+      wait "$pid" 2>/dev/null
+      return 124
+    fi
+  done
+  wait "$pid"
+}
+paused() { compgen -G "$ROOT/instance/public-tls-pilot/STOP" > /dev/null || compgen -G "$ROOT/instance/*-global/STOP" > /dev/null; }
+
 DONE=(); SKIPPED=(); FAILED=()
 for SECTOR in $SECTORS; do
-  WORK="$ROOT/instance/${SECTOR,,}-global/review-$LABEL"
   echo; echo "=== $SECTOR ==="
   if measured "$SECTOR"; then echo "Ya medido bajo esta etiqueta: no se vuelve a preguntar."; DONE+=("$SECTOR"); continue; fi
-  if [[ ! -e "$WORK/scope.json" ]]; then
-    if [[ -n "$PLAN" ]]; then
-      unset QMONITOR_RENEWAL_AFTER_DAYS QMONITOR_SCOPE_EXCLUSIONS_FILE
-      DAYS=''; HOLD=''
-      IFS=$'\t' read -r DAYS HOLD < <("$PY" -B "$ROOT/catalog-growth/renewal.py" sector "$PLAN" "$SECTOR") || true
-      if [[ "$DAYS" =~ ^[0-9]{1,2}$ && -f "$HOLD" ]]; then export QMONITOR_RENEWAL_AFTER_DAYS="$DAYS" QMONITOR_SCOPE_EXCLUSIONS_FILE="$HOLD"; fi
+  for TRY in 1 2; do
+    WORK="$ROOT/instance/${SECTOR,,}-global/review-$LABEL"; [[ $TRY == 1 ]] || WORK="$WORK-reintento"
+    OUTCOME=''
+    if [[ ! -e "$WORK/scope.json" ]]; then
+      if [[ -n "$PLAN" ]]; then
+        unset QMONITOR_RENEWAL_AFTER_DAYS QMONITOR_SCOPE_EXCLUSIONS_FILE
+        DAYS=''; HOLD=''
+        IFS=$'\t' read -r DAYS HOLD < <("$PY" -B "$ROOT/catalog-growth/renewal.py" sector "$PLAN" "$SECTOR") || true
+        if [[ "$DAYS" =~ ^[0-9]{1,2}$ && -f "$HOLD" ]]; then export QMONITOR_RENEWAL_AFTER_DAYS="$DAYS" QMONITOR_SCOPE_EXCLUSIONS_FILE="$HOLD"; fi
+      fi
+      bash scripts/sector_global.sh "$SECTOR" prepare "$WORK" || { FAILED+=("$SECTOR: prepare"); break; }
     fi
-    bash scripts/sector_global.sh "$SECTOR" prepare "$WORK" || { FAILED+=("$SECTOR: prepare"); continue; }
-  fi
-  if [[ -n "$PLAN" ]]; then
-    "$PY" -B "$ROOT/catalog-growth/renewal.py" check "$PLAN" "$SECTOR" "$WORK/scope-result.json" || { FAILED+=("$SECTOR: el alcance trae renovaciones fuera del plan de esta noche; no se registró ni se midió"); continue; }
-  fi
-  ITEMS="$("$PY" -c 'import json,sys; print(json.load(open(sys.argv[1]))["items"])' "$WORK/scope-result.json")" || { FAILED+=("$SECTOR: alcance ilegible"); continue; }
-  if [[ "$ITEMS" == 0 ]]; then echo "Nada por medir en $SECTOR."; SKIPPED+=("$SECTOR"); continue; fi
-  echo "Alcance de $SECTOR: $ITEMS sitios. Archivo para revisar: $WORK/scope.json"
-  "$PY" -c 'import json,sys; s=json.load(open(sys.argv[1])); r=s.get("renewals",{}); [print("  %-8s %-44s %s%s" % (i["country"], i["hostname"], ",".join(i["institution_ids"]), "   (renovación; última sesión %s)" % r[i["hostname"]][:10] if i["hostname"] in r else "")) for i in s["items"]]' "$WORK/scope.json"
-  if [[ -n "$UNIFIED" ]]; then
-    export QMONITOR_DECLARED_REVIEWER="$REVIEWER" QMONITOR_DECLARED_SCOPE_BASIS="$SBASIS" QMONITOR_DECLARED_FREQUENCY_BASIS="$FBASIS"
-    export QMONITOR_DECLARED_SCOPE_REFERENCE="$REF-$SECTOR-ALCANCE" QMONITOR_DECLARED_FREQUENCY_REFERENCE="$REF-$SECTOR-FRECUENCIA"
-  fi
-  bash scripts/sector_global.sh "$SECTOR" review "$WORK" || { FAILED+=("$SECTOR: review"); continue; }
-  bash scripts/sector_global.sh "$SECTOR" run "$WORK"; RC=$?
-  if [[ $RC == 0 ]]; then DONE+=("$SECTOR"); else FAILED+=("$SECTOR: run terminó con código $RC (ver el estado impreso arriba)"); fi
+    if [[ -n "$PLAN" ]]; then
+      "$PY" -B "$ROOT/catalog-growth/renewal.py" check "$PLAN" "$SECTOR" "$WORK/scope-result.json" || { FAILED+=("$SECTOR: el alcance trae renovaciones fuera del plan de esta noche; no se registró ni se midió"); break; }
+    fi
+    ITEMS="$("$PY" -c 'import json,sys; print(json.load(open(sys.argv[1]))["items"])' "$WORK/scope-result.json")" || { FAILED+=("$SECTOR: alcance ilegible"); break; }
+    if [[ "$ITEMS" == 0 ]]; then
+      if [[ $TRY == 1 ]]; then echo "Nada por medir en $SECTOR."; SKIPPED+=("$SECTOR"); else echo "El reintento no encontró nada por medir: $SECTOR quedó completo."; DONE+=("$SECTOR"); fi
+      break
+    fi
+    echo "Alcance de $SECTOR: $ITEMS sitios. Archivo para revisar: $WORK/scope.json"
+    "$PY" -c 'import json,sys; s=json.load(open(sys.argv[1])); r=s.get("renewals",{}); [print("  %-8s %-44s %s%s" % (i["country"], i["hostname"], ",".join(i["institution_ids"]), "   (renovación; última sesión %s)" % r[i["hostname"]][:10] if i["hostname"] in r else "")) for i in s["items"]]' "$WORK/scope.json"
+    if [[ -n "$UNIFIED" ]]; then
+      export QMONITOR_DECLARED_REVIEWER="$REVIEWER" QMONITOR_DECLARED_SCOPE_BASIS="$SBASIS" QMONITOR_DECLARED_FREQUENCY_BASIS="$FBASIS"
+      export QMONITOR_DECLARED_SCOPE_REFERENCE="$REF-$SECTOR-ALCANCE" QMONITOR_DECLARED_FREQUENCY_REFERENCE="$REF-$SECTOR-FRECUENCIA"
+    fi
+    bash scripts/sector_global.sh "$SECTOR" review "$WORK" || { FAILED+=("$SECTOR: review"); break; }
+    run_watched "$SECTOR" "$WORK"; RC=$?
+    if [[ $RC == 0 ]]; then DONE+=("$SECTOR"); break; fi
+    if [[ $TRY == 1 ]] && ! paused; then
+      echo "La corrida de $SECTOR terminó con código $RC sin marca de pausa: se reintenta una vez con lo que quedó sin medir."
+      echo "Reintento de $SECTOR tras código $RC."   # línea que lee el ciclo para su resumen
+      continue
+    fi
+    FAILED+=("$SECTOR: run terminó con código $RC (ver el estado impreso arriba)"); break
+  done
 done
 echo; echo "Completos: ${DONE[*]:-ninguno}"; echo "Sin nada por medir: ${SKIPPED[*]:-ninguno}"
 if (( ${#FAILED[@]} )); then printf 'Para revisar: %s\n' "${FAILED[@]}"; exit 2; fi
