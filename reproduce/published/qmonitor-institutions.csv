@@ -1091,6 +1091,12 @@ Rongsheng Petrochemical,CN,OIL_GAS
 Sinochem,CN,OIL_GAS
 Sinopec,CN,OIL_GAS
 Towngas Smart Energy,CN,OIL_GAS
+Alibaba Group Holding Limited,CN,TECH
+Kingdee International Software Group Company Limited,CN,TECH
+Kingsoft Cloud Holdings Limited,CN,TECH
+Tencent Holdings Limited,CN,TECH
+小米集团,CN,TECH
+网易公司,CN,TECH
 AsiaInfo,CN,TELECOM
 China Broadnet,CN,TELECOM
 China Mobile,CN,TELECOM
@@ -1323,6 +1329,48 @@ Tigo Colombia,CO,TELECOM
 Ufinet Colombia,CO,TELECOM
 Virgin Mobile Colombia,CO,TELECOM
 WOM Colombia,CO,TELECOM
+Komerční banka,CZ,BANKING
+Raiffeisenbank,CZ,BANKING
+UniCredit Bank Czech Republic and Slovakia,CZ,BANKING
+Československá obchodní banka,CZ,BANKING
+Česká národní banka,CZ,BANKING
+Česká spořitelna,CZ,BANKING
+COINMATE,CZ,FINTECH
+Finbricks,CZ,FINTECH
+Fondee,CZ,FINTECH
+MP Developers,CZ,FINTECH
+Twisto payments,CZ,FINTECH
+WOOD Retail Investments,CZ,FINTECH
+Ministerstvo financí,CZ,GOV
+Nejvyšší soud,CZ,GOV
+Nejvyšší správní soud,CZ,GOV
+Poslanecká sněmovna Parlamentu České republiky,CZ,GOV
+Senát Parlamentu České republiky,CZ,GOV
+Ústavní soud,CZ,GOV
+Oborová zdravotní pojišťovna zaměstnanců bank pojišťoven a stavebnictví,CZ,HEALTH
+Revírní bratrská pokladna zdravotní pojišťovna,CZ,HEALTH
+Vojenská zdravotní pojišťovna České republiky,CZ,HEALTH
+Všeobecná zdravotní pojišťovna České republiky,CZ,HEALTH
+Zdravotní pojišťovna ministerstva vnitra České republiky,CZ,HEALTH
+Česká průmyslová zdravotní pojišťovna,CZ,HEALTH
+GasNet s.r.o.,CZ,OIL_GAS
+MERO ČR a.s.,CZ,OIL_GAS
+MND a.s.,CZ,OIL_GAS
+NET4GAS s.r.o.,CZ,OIL_GAS
+ORLEN Unipetrol a.s.,CZ,OIL_GAS
+ČEPRO a.s.,CZ,OIL_GAS
+Aricoma Digital s.r.o.,CZ,TECH
+Kiwi.com a.s.,CZ,TECH
+Safetica a.s.,CZ,TECH
+Seznam.cz a.s.,CZ,TECH
+Unicorn Systems a.s.,CZ,TECH
+Y Soft Corporation a.s.,CZ,TECH
+CETIN a.s.,CZ,TELECOM
+O2 Czech Republic a.s.,CZ,TELECOM
+PODA a.s.,CZ,TELECOM
+Quantcom a.s.,CZ,TELECOM
+T-Mobile Czech Republic a.s.,CZ,TELECOM
+Vodafone Czech Republic a.s.,CZ,TELECOM
 Aareal Bank,DE,BANKING
 BayernLB,DE,BANKING
 Berenberg,DE,BANKING
@@ -2391,6 +2439,147 @@ Virgin Media O2,GB,TELECOM
 Vodafone UK,GB,TELECOM
 WightFibre,GB,TELECOM
 Zen Internet,GB,TELECOM
+Alpha Bank,GR,BANKING
+CrediaBank,GR,BANKING
+Εθνική Τράπεζα της Ελλάδος,GR,BANKING
+Τράπεζα Eurobank,GR,BANKING
+Τράπεζα Πειραιώς,GR,BANKING
+Τράπεζα της Ελλάδος,GR,BANKING
+Ανεξάρτητος Διαχειριστής Μεταφοράς Ηλεκτρικής Ενέργειας,GR,ENERGY
+Δημόσια Επιχείρηση Ηλεκτρισμού,GR,ENERGY
+Διαχειριστής ΑΠΕ και Εγγυήσεων Προέλευσης,GR,ENERGY
+Διαχειριστής Ελληνικού Δικτύου Διανομής Ηλεκτρικής Ενέργειας,GR,ENERGY
+Ελληνικό Χρηματιστήριο Ενέργειας,GR,ENERGY
+Ρυθμιστική Αρχή Αποβλήτων Ενέργειας και Υδάτων,GR,ENERGY
+EveryPay Α.Ε.,GR,FINTECH
+Intel Express Α.Ε.,GR,FINTECH
+Otro Pay Μονοπρόσωπη Α.Ε.,GR,FINTECH
+Tora Wallet Μονοπρόσωπη Α.Ε.,GR,FINTECH
+Viva Payment Services,GR,FINTECH
+Άρειος Πάγος,GR,GOV
+Βουλή των Ελλήνων,GR,GOV
+Ελεγκτικό Συνέδριο,GR,GOV
+Συμβούλιο της Επικρατείας,GR,GOV
+Υπουργείο Εθνικής Οικονομίας και Οικονομικών,GR,GOV
+Υπουργείο Ψηφιακής Διακυβέρνησης,GR,GOV
+Γενικό Νοσοκομείο Αθηνών Ευαγγελισμός,GR,HEALTH
+Γενικό Νοσοκομείο Αθηνών Λαϊκό,GR,HEALTH
+Γενικό Νοσοκομείο Νοσημάτων Θώρακος Αθηνών Η Σωτηρία,GR,HEALTH
+Εθνικός Οργανισμός Δημόσιας Υγείας,GR,HEALTH
+Εθνικός Οργανισμός Παροχής Υπηρεσιών Υγείας,GR,HEALTH
+Πανεπιστημιακό Γενικό Νοσοκομείο Αττικόν,GR,HEALTH
+HELLENiQ Energy Holdings,GR,OIL_GAS
+Motor Oil Hellas Διυλιστήρια Κορίνθου,GR,OIL_GAS
+Αιγαίον Οϊλ,GR,OIL_GAS
+ΔΕΠΑ Εμπορίας,GR,OIL_GAS
+ΔΕΣΦΑ,GR,OIL_GAS
+Εταιρεία Διανομής Αερίου Αττικής,GR,OIL_GAS
+Entersoft,GR,TECH
+Epsilon Net,GR,TECH
+Performance Technologies,GR,TECH
+Profile Systems and Software,GR,TECH
+Real Consulting Παροχή Επιχειρησιακών Λύσεων Πληροφορικής,GR,TECH
+Space Hellas,GR,TECH
+Bank of China (Hong Kong) Limited,HK,BANKING
+Hang Seng Bank Limited,HK,BANKING
+Industrial and Commercial Bank of China (Asia) Limited,HK,BANKING
+Standard Chartered Bank (Hong Kong) Limited,HK,BANKING
+The Bank of East Asia Limited,HK,BANKING
+The Hongkong and Shanghai Banking Corporation Limited,HK,BANKING
+Airwallex (Hong Kong) Limited,HK,FINTECH
+Alipay Financial Services (HK) Limited,HK,FINTECH
+Magnum Research Limited,HK,FINTECH
+Octopus Cards Limited,HK,FINTECH
+TNG (Asia) Limited,HK,FINTECH
+Commerce and Economic Development Bureau,HK,GOV
+Innovation Technology and Industry Bureau,HK,GOV
+Judiciary,HK,GOV
+Legislative Council of the Hong Kong Special Administrative Region,HK,GOV
+Security Bureau,HK,GOV
+Department of Health,HK,HEALTH
+Hong Kong Baptist Hospital,HK,HEALTH
+Hong Kong Sanatorium & Hospital,HK,HEALTH
+Hospital Authority,HK,HEALTH
+Union Hospital,HK,HEALTH
+GOGOX Holdings Limited,HK,TECH
+SenseTime Group Limited,HK,TECH
+SUNeVision Holdings Limited,HK,TECH
+VTech Holdings Limited,HK,TECH
+联想集团有限公司,HK,TECH
+China Mobile Hong Kong Company Limited,HK,TELECOM
+HKBN Telecommunications Fixed Network Limited,HK,TELECOM
+HKT Limited,HK,TELECOM
+Hutchison Telephone Company Limited,HK,TELECOM
+SmarTone Mobile Communications Limited,HK,TELECOM
+Erste Bank Hungary Zrt,HU,BANKING
+Kereskedelmi és Hitelbank Zrt,HU,BANKING
+MBH Bank Nyrt,HU,BANKING
+OTP Bank Nyrt,HU,BANKING
+Raiffeisen Bank Zrt,HU,BANKING
+UniCredit Bank Hungary Zrt,HU,BANKING
+E.ON Hungária Zrt,HU,ENERGY
+FGSZ Földgázszállító Zrt,HU,ENERGY
+Magyar Energetikai és Közmű-szabályozási Hivatal,HU,ENERGY
+MAVIR Magyar Villamosenergia-ipari Átviteli Rendszerirányító Zrt,HU,ENERGY
+MVM Next Energiakereskedelmi Zrt,HU,ENERGY
+MVM Zrt,HU,ENERGY
+Alkotmánybíróság,HU,GOV
+Gazdasági Versenyhivatal,HU,GOV
+Központi Statisztikai Hivatal,HU,GOV
+Nemzeti Adatvédelmi és Információszabadság Hatóság,HU,GOV
+Nemzeti Adó- és Vámhivatal,HU,GOV
+Országgyűlés,HU,GOV
+Borsod-Abaúj-Zemplén Vármegyei Központi Kórház és Egyetemi Oktatókórház,HU,HEALTH
+Jahn Ferenc Dél-pesti Kórház,HU,HEALTH
+Nemzeti Egészségbiztosítási Alapkezelő,HU,HEALTH
+Országos Kórházi Főigazgatóság,HU,HEALTH
+Péterfy Sándor Utcai Kórház-Rendelőintézet és Baleseti Központ,HU,HEALTH
+Uzsoki utcai Kórház,HU,HEALTH
+Magyar Telekom Távközlési Nyrt,HU,TELECOM
+Nemzeti Média- és Hírközlési Hatóság,HU,TELECOM
+One Magyarország Zrt,HU,TELECOM
+TARR Építő Szolgáltató és Kereskedelmi Kft,HU,TELECOM
+Yettel Magyarország Zrt,HU,TELECOM
+Bank Indonesia,ID,BANKING
+PT Bank Central Asia Tbk,ID,BANKING
+PT Bank Mandiri (Persero) Tbk,ID,BANKING
+PT Bank Negara Indonesia (Persero) Tbk,ID,BANKING
+PT Bank Rakyat Indonesia (Persero) Tbk,ID,BANKING
+Kementerian Energi dan Sumber Daya Mineral,ID,ENERGY
+PT Geo Dipa Energi (Persero),ID,ENERGY
+PT PLN (Persero),ID,ENERGY
+PT PLN Indonesia Power,ID,ENERGY
+PT PLN Nusantara Power,ID,ENERGY
+PT Akulaku Finance Indonesia,ID,FINTECH
+PT Dompet Anak Bangsa,ID,FINTECH
+PT Espay Debit Indonesia Koe,ID,FINTECH
+PT FinAccel Digital Indonesia,ID,FINTECH
+PT Visionet Internasional,ID,FINTECH
+Dewan Perwakilan Daerah Republik Indonesia,ID,GOV
+Dewan Perwakilan Rakyat Republik Indonesia,ID,GOV
+Mahkamah Agung Republik Indonesia,ID,GOV
+Mahkamah Konstitusi Republik Indonesia,ID,GOV
+Majelis Permusyawaratan Rakyat Republik Indonesia,ID,GOV
+Badan Penyelenggara Jaminan Sosial Kesehatan,ID,HEALTH
+Kementerian Kesehatan Republik Indonesia,ID,HEALTH
+PT Mitra Keluarga Karyasehat Tbk,ID,HEALTH
+PT Siloam International Hospitals Tbk,ID,HEALTH
+RSUP Nasional Dr Cipto Mangunkusumo,ID,HEALTH
+Badan Pengatur Hilir Minyak dan Gas Bumi,ID,OIL_GAS
+PT Medco Energi Internasional Tbk,ID,OIL_GAS
+PT Pertamina Patra Niaga,ID,OIL_GAS
+PT Perusahaan Gas Negara Tbk,ID,OIL_GAS
+Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi,ID,OIL_GAS
+PT Bukalapak.com Tbk,ID,TECH
+PT DCI Indonesia Tbk,ID,TECH
+PT GoTo Gojek Tokopedia Tbk,ID,TECH
+PT Metrodata Electronics Tbk,ID,TECH
+PT Zyrexindo Mandiri Buana Tbk,ID,TECH
+PT Indosat Tbk,ID,TELECOM
+PT Link Net Tbk,ID,TELECOM
+PT Telekomunikasi Selular,ID,TELECOM
+PT Telkom Indonesia (Persero) Tbk,ID,TELECOM
+PT XLSmart Telecom Sejahtera Tbk,ID,TELECOM
 Allied Irish Banks plc,IE,BANKING
 Banc Ceannais na hEireann,IE,BANKING
 Bank of Ireland Group plc,IE,BANKING
@@ -2431,6 +2620,46 @@ eir,IE,TELECOM
 Three Ireland,IE,TELECOM
 Virgin Media Ireland,IE,TELECOM
 Vodafone Ireland,IE,TELECOM
+Bank Hapoalim B.M.,IL,BANKING
+Bank Leumi le-Israel B.M.,IL,BANKING
+First International Bank of Israel Ltd.,IL,BANKING
+Israel Discount Bank Ltd.,IL,BANKING
+Mizrahi Tefahot Bank Ltd.,IL,BANKING
+Doral Group Renewable Energy Resources Ltd.,IL,ENERGY
+Enlight Renewable Energy Ltd.,IL,ENERGY
+O.P.C. Energy Ltd.,IL,ENERGY
+Shikun & Binui Energy Ltd.,IL,ENERGY
+חברת החשמל לישראל בעמ,IL,ENERGY
+Isracard Ltd.,IL,FINTECH
+Nayax Ltd.,IL,FINTECH
+Rapyd Payments Israel Ltd,IL,FINTECH
+כאל בעמ,IL,FINTECH
+מקס איט פיננס בעמ,IL,FINTECH
+בית המשפט העליון,IL,GOV
+הכנסת,IL,GOV
+משרד האוצר,IL,GOV
+משרד החוץ,IL,GOV
+משרד המשפטים,IL,GOV
+Amal Holdings A.D. Ltd.,IL,HEALTH
+מכבי שירותי בריאות,IL,HEALTH
+קופת חולים מאוחדת,IL,HEALTH
+שירותי בריאות כללית,IL,HEALTH
+שירותי בריאות לאומית,IL,HEALTH
+Delek Group Ltd.,IL,OIL_GAS
+Navitas Petroleum Limited Partnership,IL,OIL_GAS
+NewMed Energy - Limited Partnership,IL,OIL_GAS
+Oil Refineries Ltd.,IL,OIL_GAS
+Paz Oil Company Ltd.,IL,OIL_GAS
+וויקס.קום,IL,TECH
+מאנדיי.קום,IL,TECH
+נייס,IL,TECH
+סייבר-ארק סופטוור,IL,TECH
+צ'ק פוינט סופטוור טכנולוגיות,IL,TECH
+Bezeq The Israeli Telecommunication Corp. Ltd.,IL,TELECOM
+Cellcom Israel Ltd.,IL,TELECOM
+Partner Communications Company Ltd.,IL,TELECOM
+הוט מערכות תקשורת,IL,TELECOM
+פלאפון תקשורת,IL,TELECOM
 Airtel Payments Bank,IN,BANKING
 AU Small Finance Bank,IN,BANKING
 Axis Bank,IN,BANKING
@@ -2839,6 +3068,158 @@ Unidata,IT,TELECOM
 Vodafone Italia,IT,TELECOM
 Welcome Italia (Vianova),IT,TELECOM
 WINDTRE,IT,TELECOM
+Aozora Bank Ltd.,JP,BANKING
+Concordia Financial Group Ltd.,JP,BANKING
+Fukuoka Financial Group Inc.,JP,BANKING
+Mizuho Financial Group Inc.,JP,BANKING
+Resona Holdings Inc.,JP,BANKING
+Shizuoka Financial Group Inc.,JP,BANKING
+Sumitomo Mitsui Financial Group Inc.,JP,BANKING
+Sumitomo Mitsui Trust Holdings Inc.,JP,BANKING
+The Chiba Bank Ltd.,JP,BANKING
+めぶきフィナンシャルグループ株式会社,JP,BANKING
+三井住友信託銀行株式会社,JP,BANKING
+信金中央金庫,JP,BANKING
+日本銀行,JP,BANKING
+株式会社SBI新生銀行,JP,BANKING
+株式会社ひろぎんホールディングス,JP,BANKING
+株式会社ほくほくフィナンシャルグループ,JP,BANKING
+株式会社みずほ銀行,JP,BANKING
+株式会社ゆうちょ銀行,JP,BANKING
+株式会社りそな銀行,JP,BANKING
+株式会社セブン銀行,JP,BANKING
+株式会社ドコモSMTBネット銀行,JP,BANKING
+株式会社七十七銀行,JP,BANKING
+株式会社三井住友銀行,JP,BANKING
+株式会社京都銀行,JP,BANKING
+株式会社西日本フィナンシャルホールディングス,JP,BANKING
+楽天銀行株式会社,JP,BANKING
+農林中央金庫,JP,BANKING
+一般社団法人日本卸電力取引所,JP,ENERGY
+中国電力株式会社,JP,ENERGY
+中部電力株式会社,JP,ENERGY
+九州電力株式会社,JP,ENERGY
+北海道電力株式会社,JP,ENERGY
+四国電力株式会社,JP,ENERGY
+日本原子力発電株式会社,JP,ENERGY
+東京電力ホールディングス株式会社,JP,ENERGY
+東北電力株式会社,JP,ENERGY
+株式会社JERA,JP,ENERGY
+沖縄電力株式会社,JP,ENERGY
+関西電力株式会社,JP,ENERGY
+電力広域的運営推進機関,JP,ENERGY
+電源開発株式会社,JP,ENERGY
+Credit Saison Co. Ltd.,JP,FINTECH
+GMOコイン株式会社,JP,FINTECH
+GMOペイメントゲートウェイ株式会社,JP,FINTECH
+PayPay株式会社,JP,FINTECH
+ウェルスナビ株式会社,JP,FINTECH
+コインチェック株式会社,JP,FINTECH
+マネーツリー株式会社,JP,FINTECH
+ライフネット生命保険株式会社,JP,FINTECH
+株式会社bitFlyer,JP,FINTECH
+株式会社Kyash,JP,FINTECH
+株式会社Paidy,JP,FINTECH
+株式会社マネーフォワード,JP,FINTECH
+株式会社メルペイ,JP,FINTECH
+楽天カード株式会社,JP,FINTECH
+楽天ペイメント株式会社,JP,FINTECH
+デジタル庁,JP,GOV
+個人情報保護委員会,JP,GOV
+公正取引委員会,JP,GOV
+内閣府,JP,GOV
+厚生労働省,JP,GOV
+参議院,JP,GOV
+国土交通省,JP,GOV
+外務省,JP,GOV
+復興庁,JP,GOV
+文部科学省,JP,GOV
+最高裁判所,JP,GOV
+法務省,JP,GOV
+環境省,JP,GOV
+経済産業省,JP,GOV
+総務省,JP,GOV
+衆議院,JP,GOV
+警察庁,JP,GOV
+財務省,JP,GOV
+農林水産省,JP,GOV
+金融庁,JP,GOV
+防衛省,JP,GOV
+健康保険組合連合会,JP,HEALTH
+全国健康保険協会,JP,HEALTH
+医療法人徳洲会,JP,HEALTH
+医療法人社団明芳会IMSグループ,JP,HEALTH
+国家公務員共済組合連合会,JP,HEALTH
+国民健康保険中央会,JP,HEALTH
+国立健康危機管理研究機構,JP,HEALTH
+国立研究開発法人国立がん研究センター,JP,HEALTH
+国立研究開発法人国立循環器病研究センター,JP,HEALTH
+国立研究開発法人国立成育医療研究センター,JP,HEALTH
+国立研究開発法人国立精神・神経医療研究センター,JP,HEALTH
+国立研究開発法人国立長寿医療研究センター,JP,HEALTH
+日本赤十字社,JP,HEALTH
+独立行政法人労働者健康安全機構,JP,HEALTH
+独立行政法人医薬品医療機器総合機構,JP,HEALTH
+独立行政法人国立病院機構,JP,HEALTH
+独立行政法人地域医療機能推進機構,JP,HEALTH
+社会福祉法人恩賜財団済生会,JP,HEALTH
+INPEX株式会社,JP,OIL_GAS
+アストモスエネルギー株式会社,JP,OIL_GAS
+コスモエネルギーホールディングス株式会社,JP,OIL_GAS
+出光興産株式会社,JP,OIL_GAS
+大阪瓦斯株式会社,JP,OIL_GAS
+広島ガス株式会社,JP,OIL_GAS
+日本瓦斯株式会社,JP,OIL_GAS
+東京瓦斯株式会社,JP,OIL_GAS
+東邦瓦斯株式会社,JP,OIL_GAS
+株式会社INPEX,JP,OIL_GAS
+石油資源開発株式会社,JP,OIL_GAS
+西部ガス株式会社,JP,OIL_GAS
+ＥＮＥＯＳホールディングス株式会社,JP,OIL_GAS
+Alps Alpine Co. Ltd.,JP,TECH
+GMOインターネットグループ株式会社,JP,TECH
+LY Corporation,JP,TECH
+Murata Manufacturing Co. Ltd.,JP,TECH
+Rakuten Group Inc.,JP,TECH
+Recruit Holdings Co. Ltd.,JP,TECH
+Taiyo Yuden Co. Ltd.,JP,TECH
+TDK Corporation,JP,TECH
+さくらインターネット株式会社,JP,TECH
+キオクシアホールディングス株式会社,JP,TECH
+サイボウズ株式会社,JP,TECH
+ソシオネクスト株式会社,JP,TECH
+ソニーグループ株式会社,JP,TECH
+トレンドマイクロ株式会社,JP,TECH
+フリー株式会社,JP,TECH
+ルネサスエレクトロニクス株式会社,JP,TECH
+レーザーテック株式会社,JP,TECH
+富士通株式会社,JP,TECH
+日本電気株式会社,JP,TECH
+東京エレクトロン株式会社,JP,TECH
+株式会社NTTデータグループ,JP,TECH
+株式会社Preferred Networks,JP,TECH
+株式会社アドバンテスト,JP,TECH
+株式会社オービック,JP,TECH
+株式会社キーエンス,JP,TECH
+株式会社サイバーエージェント,JP,TECH
+株式会社日立製作所,JP,TECH
+株式会社野村総合研究所,JP,TECH
+株式会社ＳＣＲＥＥＮホールディングス,JP,TECH
+NTTドコモ,JP,TELECOM
+エヌ・ティ・ティ・コミュニケーションズ株式会社,JP,TELECOM
+エネルギア・コミュニケーションズ株式会社,JP,TELECOM
+ソフトバンク株式会社,JP,TELECOM
+中部テレコミュニケーション株式会社,JP,TELECOM
+日本電信電話株式会社,JP,TELECOM
+東日本電信電話株式会社,JP,TELECOM
+株式会社QTnet,JP,TELECOM
+株式会社STNet,JP,TELECOM
+株式会社インターネットイニシアティブ,JP,TELECOM
+株式会社ジュピターテレコム,JP,TELECOM
+楽天モバイル株式会社,JP,TELECOM
+沖縄セルラー電話株式会社,JP,TELECOM
+西日本電信電話株式会社,JP,TELECOM
+ＫＤＤＩ株式会社,JP,TELECOM
 Busan Bank,KR,BANKING
 Citibank Korea,KR,BANKING
 Export-Import Bank of Korea,KR,BANKING
@@ -2992,6 +3373,18 @@ Centre Hospitalier de Luxembourg,LU,HEALTH
 Centre Hospitalier du Nord,LU,HEALTH
 Centre Hospitalier Emile Mayrisch,LU,HEALTH
 Hôpitaux Robert Schuman,LU,HEALTH
+Antargaz Luxembourg S.A.,LU,OIL_GAS
+Circle K Luxembourg S.A.,LU,OIL_GAS
+Esso Luxembourg S.à r.l.,LU,OIL_GAS
+Kuwait Petroleum (Luxembourg) S.A.,LU,OIL_GAS
+Shell Luxembourgeoise S.à r.l.,LU,OIL_GAS
+TotalEnergies Marketing Luxembourg S.A.,LU,OIL_GAS
+Cegecom S.A.,LU,TELECOM
+Eltrona Interdiffusion S.A.,LU,TELECOM
+Orange Communications Luxembourg S.A.,LU,TELECOM
+POST Luxembourg,LU,TELECOM
+Proximus Luxembourg S.A.,LU,TELECOM
+Visual Online S.A.,LU,TELECOM
 Banamex,MX,BANKING
 BanBajío,MX,BANKING
 Banca Mifel,MX,BANKING
@@ -3392,6 +3785,12 @@ U Mobile,MY,TELECOM
 ViewQwest Malaysia,MY,TELECOM
 XOX,MY,TELECOM
 YTL Communications (Yes),MY,TELECOM
+ABN AMRO Bank N.V.,NL,BANKING
+Coöperatieve Rabobank U.A.,NL,BANKING
+De Nederlandsche Bank N.V.,NL,BANKING
+de Volksbank N.V.,NL,BANKING
+ING Bank N.V.,NL,BANKING
+NIBC Bank N.V.,NL,BANKING
 Enexis Netbeheer B.V.,NL,ENERGY
 Liander N.V.,NL,ENERGY
 N.V. Nederlandse Gasunie,NL,ENERGY
@@ -3427,6 +3826,11 @@ Lyse AS,NO,ENERGY
 Statkraft AS,NO,ENERGY
 Statnett SF,NO,ENERGY
 Å Energi AS,NO,ENERGY
+Firi AS,NO,FINTECH
+FundingPartner AS,NO,FINTECH
+Kron AS,NO,FINTECH
+Neonomics AS,NO,FINTECH
+Vipps MobilePay AS,NO,FINTECH
 Arbeids- og velferdsetaten,NO,GOV
 Forsvaret,NO,GOV
 Politidirektoratet,NO,GOV
@@ -3437,6 +3841,12 @@ Equinor ASA,NO,OIL_GAS
 Gassco AS,NO,OIL_GAS
 Petoro AS,NO,OIL_GAS
 Vår Energi ASA,NO,OIL_GAS
+Atea ASA,NO,TECH
+Cognite AS,NO,TECH
+Kahoot! ASA,NO,TECH
+Nordic Semiconductor ASA,NO,TECH
+Opera Limited,NO,TECH
+Visma AS,NO,TECH
 GlobalConnect AS,NO,TELECOM
 Lyse Tele AS,NO,TELECOM
 NextGenTel AS,NO,TELECOM
@@ -3615,6 +4025,36 @@ Telxius Perú,PE,TELECOM
 Ufinet Perú,PE,TELECOM
 Win,PE,TELECOM
 WOW Perú,PE,TELECOM
+Bangko Sentral ng Pilipinas,PH,BANKING
+Bank of the Philippine Islands,PH,BANKING
+BDO Unibank Inc.,PH,BANKING
+Land Bank of the Philippines,PH,BANKING
+Metropolitan Bank and Trust Company,PH,BANKING
+Aboitiz Power Corporation,PH,ENERGY
+Energy Regulatory Commission,PH,ENERGY
+Manila Electric Company,PH,ENERGY
+National Grid Corporation of the Philippines,PH,ENERGY
+San Miguel Global Power Holdings Corp.,PH,ENERGY
+East Avenue Medical Center,PH,HEALTH
+Philippine General Hospital,PH,HEALTH
+Philippine Health Insurance Corporation,PH,HEALTH
+Philippine Heart Center,PH,HEALTH
+Southern Philippines Medical Center,PH,HEALTH
+Chevron Philippines Inc,PH,OIL_GAS
+Petron Corporation,PH,OIL_GAS
+Philippine National Oil Company,PH,OIL_GAS
+Phoenix Petroleum Philippines Inc,PH,OIL_GAS
+Shell Pilipinas Corporation,PH,OIL_GAS
+DFNN Inc,PH,TECH
+Integrated Micro-Electronics Inc,PH,TECH
+Stratpoint Technologies Inc,PH,TECH
+White Cloak Technologies Inc,PH,TECH
+Xurpas Inc,PH,TECH
+Converge ICT Solutions Inc,PH,TELECOM
+DITO Telecommunity Corporation,PH,TELECOM
+Eastern Telecommunications Philippines Inc,PH,TELECOM
+Globe Telecom Inc,PH,TELECOM
+PLDT Inc,PH,TELECOM
 Enea S.A.,PL,ENERGY
 Energa S.A.,PL,ENERGY
 Polska Grupa Energetyczna S.A.,PL,ENERGY
@@ -3640,6 +4080,12 @@ Operator Gazociągów Przesyłowych GAZ-SYSTEM S.A.,PL,OIL_GAS
 ORLEN,PL,OIL_GAS
 PERN S.A.,PL,OIL_GAS
 Polska Spółka Gazownictwa sp. z o.o.,PL,OIL_GAS
+Netia S.A.,PL,TELECOM
+Orange Polska S.A.,PL,TELECOM
+P4 Sp. z o.o.,PL,TELECOM
+Polkomtel Sp. z o.o.,PL,TELECOM
+T-Mobile Polska S.A.,PL,TELECOM
+Urząd Komunikacji Elektronicznej,PL,TELECOM
 ABANCA Portugal,PT,BANKING
 ActivoBank,PT,BANKING
 Banco Atlântico Europa,PT,BANKING
@@ -3782,6 +4228,11 @@ Copetrol S.A.,PY,OIL_GAS
 Petrobras Paraguay Distribución Limited,PY,OIL_GAS
 Petróleos Paraguayos (Petropar),PY,OIL_GAS
 Puma Energy Paraguay S.A.,PY,OIL_GAS
+Data Systems S.A.E.C.A.,PY,TECH
+Grupo Inventiva S.A.C.I.,PY,TECH
+Information Technology Consulting Support S.A. (iTCS),PY,TECH
+ITTI S.A.E.C.A.,PY,TECH
+Tecnología en Electrónica e Informática S.A. (TEISA),PY,TECH
 AMX Paraguay S.A. (Claro),PY,TELECOM
 Comisión Nacional de Telecomunicaciones (CONATEL),PY,TELECOM
 Compañía Paraguaya de Comunicaciones S.A. (Copaco),PY,TELECOM
@@ -3868,6 +4319,47 @@ MEEZA,QA,TELECOM
 Ooredoo Qatar,QA,TELECOM
 Qatar National Broadband Network,QA,TELECOM
 Vodafone Qatar,QA,TELECOM
+Banca Comercială Română S.A.,RO,BANKING
+Banca Națională a României,RO,BANKING
+Banca Transilvania S.A.,RO,BANKING
+BRD Groupe Societe Generale S.A.,RO,BANKING
+CEC Bank S.A.,RO,BANKING
+Raiffeisen Bank S.A.,RO,BANKING
+Autoritatea Națională de Reglementare în Domeniul Energiei,RO,ENERGY
+Compania Națională de Transport al Energiei Electrice Transelectrica S.A.,RO,ENERGY
+Electrica S.A.,RO,ENERGY
+Societatea Complexul Energetic Oltenia S.A.,RO,ENERGY
+Societatea de Producere a Energiei Electrice în Hidrocentrale Hidroelectrica S.A.,RO,ENERGY
+Societatea Națională Nuclearelectrica S.A.,RO,ENERGY
+Camera Deputaților,RO,GOV
+Curtea Constituțională a României,RO,GOV
+Ministerul Afacerilor Interne,RO,GOV
+Ministerul Finanțelor,RO,GOV
+Senatul României,RO,GOV
+Înalta Curte de Casație și Justiție,RO,GOV
+Agenția Națională a Medicamentului și a Dispozitivelor Medicale,RO,HEALTH
+Casa Națională de Asigurări de Sănătate,RO,HEALTH
+Institutul Clinic Fundeni,RO,HEALTH
+Institutul Național de Sănătate Publică,RO,HEALTH
+Institutul Oncologic Prof Dr Alexandru Trestioreanu București,RO,HEALTH
+Spitalul Universitar de Urgență București,RO,HEALTH
+Conpet,RO,OIL_GAS
+Oil Terminal,RO,OIL_GAS
+OMV Petrom,RO,OIL_GAS
+Romgaz,RO,OIL_GAS
+Rompetrol Rafinare,RO,OIL_GAS
+Transgaz,RO,OIL_GAS
+Bitdefender,RO,TECH
+Bittnet Systems,RO,TECH
+DRUID AI,RO,TECH
+SIVECO România,RO,TECH
+Softbinator Technologies,RO,TECH
+TotalSoft,RO,TECH
+ANCOM,RO,TELECOM
+Digi România (RCS & RDS),RO,TELECOM
+Orange România,RO,TELECOM
+Societatea Națională de Radiocomunicații,RO,TELECOM
+Vodafone România,RO,TELECOM
 Absolut Bank,RU,BANKING
 Ak Bars Bank,RU,BANKING
 Alfa-Bank,RU,BANKING
@@ -3992,6 +4484,11 @@ Tatneft,RU,OIL_GAS
 TNG Group,RU,OIL_GAS
 Transneft,RU,OIL_GAS
 Zarubezhneft,RU,OIL_GAS
+Группа Позитив,RU,TECH
+МКПАО ВК,RU,TECH
+МКПАО Озон Холдингз,RU,TECH
+МКПАО Яндекс,RU,TECH
+ПАО Хэдхантер,RU,TECH
 Akado,RU,TELECOM
 Beeline,RU,TELECOM
 ER-Telecom,RU,TELECOM
@@ -4141,6 +4638,206 @@ Telia,SE,TELECOM
 Teracom,SE,TELECOM
 Tre Sverige,SE,TELECOM
 Vimla,SE,TELECOM
+DBS Bank Ltd,SG,BANKING
+GXS Bank Pte Ltd,SG,BANKING
+Monetary Authority of Singapore,SG,BANKING
+Oversea-Chinese Banking Corporation Limited,SG,BANKING
+United Overseas Bank Limited,SG,BANKING
+Energy Market Authority,SG,ENERGY
+PacificLight Energy Pte Ltd,SG,ENERGY
+Senoko Energy Pte Ltd,SG,ENERGY
+SP Group,SG,ENERGY
+Tuas Power Ltd,SG,ENERGY
+GPay Network (S) Pte Ltd,SG,FINTECH
+Nium Pte Ltd,SG,FINTECH
+SBI Coinhako Technology Pte Ltd,SG,FINTECH
+StraitsX Payment Services Pte Ltd,SG,FINTECH
+Thunes Asia Private Limited,SG,FINTECH
+Judiciary of Singapore,SG,GOV
+Ministry of Defence,SG,GOV
+Ministry of Finance,SG,GOV
+Parliament of Singapore,SG,GOV
+Prime Minister's Office,SG,GOV
+Aster Chemicals and Energy Pte Ltd,SG,OIL_GAS
+City Energy Pte Ltd,SG,OIL_GAS
+Pavilion Energy Pte Ltd,SG,OIL_GAS
+Singapore LNG Corporation Pte Ltd,SG,OIL_GAS
+Singapore Refining Company Private Limited,SG,OIL_GAS
+AEM Holdings Ltd,SG,TECH
+Ensign InfoSecurity Pte Ltd,SG,TECH
+NCS Pte Ltd,SG,TECH
+Sea Limited,SG,TECH
+Venture Corporation Limited,SG,TECH
+Infocomm Media Development Authority,SG,TELECOM
+M1 Limited,SG,TELECOM
+Simba Telecom Pte Ltd,SG,TELECOM
+Singapore Telecommunications Limited,SG,TELECOM
+StarHub Ltd,SG,TELECOM
+ธนาคาร ซีไอเอ็มบี ไทย จำกัด (มหาชน),TH,BANKING
+ธนาคารกรุงศรีอยุธยา,TH,BANKING
+ธนาคารกรุงเทพ,TH,BANKING
+ธนาคารกรุงไทย,TH,BANKING
+ธนาคารกสิกรไทย,TH,BANKING
+ธนาคารทหารไทยธนชาต,TH,BANKING
+ธนาคารทิสโก้ จำกัด (มหาชน),TH,BANKING
+ธนาคารพัฒนาวิสาหกิจขนาดกลางและขนาดย่อมแห่งประเทศไทย,TH,BANKING
+ธนาคารยูโอบี จำกัด (มหาชน),TH,BANKING
+ธนาคารออมสิน,TH,BANKING
+ธนาคารอาคารสงเคราะห์,TH,BANKING
+ธนาคารอิสลามแห่งประเทศไทย,TH,BANKING
+ธนาคารเกียรตินาคินภัทร จำกัด (มหาชน),TH,BANKING
+ธนาคารเพื่อการส่งออกและนำเข้าแห่งประเทศไทย,TH,BANKING
+ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร,TH,BANKING
+ธนาคารแลนด์ แอนด์ เฮ้าส์ จำกัด (มหาชน),TH,BANKING
+ธนาคารแห่งประเทศไทย,TH,BANKING
+ธนาคารไทยพาณิชย์,TH,BANKING
+ธนาคารไทยเครดิต จำกัด (มหาชน),TH,BANKING
+ธนาคารไอซีบีซี (ไทย) จำกัด (มหาชน),TH,BANKING
+บริษัท ทุนธนชาต จำกัด (มหาชน),TH,BANKING
+บริษัท แอล เอช ไฟแนนซ์เชียล กรุ๊ป จำกัด (มหาชน),TH,BANKING
+กัลฟ์ ดีเวลลอปเมนท์,TH,ENERGY
+การไฟฟ้านครหลวง,TH,ENERGY
+การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย,TH,ENERGY
+การไฟฟ้าส่วนภูมิภาค,TH,ENERGY
+คณะกรรมการกำกับกิจการพลังงาน,TH,ENERGY
+บริษัท กันกุลเอ็นจิเนียริ่ง จำกัด (มหาชน),TH,ENERGY
+บริษัท ซีเค พาวเวอร์ จำกัด (มหาชน),TH,ENERGY
+บริษัท ซุปเปอร์ เอนเนอร์ยี คอร์เปอเรชั่น จำกัด (มหาชน),TH,ENERGY
+บริษัท ดับบลิวเอชเอ ยูทิลิตี้ส์ แอนด์ พาวเวอร์ จำกัด (มหาชน),TH,ENERGY
+บริษัท ทีพีไอ โพลีน เพาเวอร์ จำกัด (มหาชน),TH,ENERGY
+บริษัท บีซีพีจี จำกัด (มหาชน),TH,ENERGY
+บริษัท บีแอลซีพี เพาเวอร์ จำกัด,TH,ENERGY
+บริษัท พลังงานบริสุทธิ์ จำกัด (มหาชน),TH,ENERGY
+บี.กริม เพาเวอร์,TH,ENERGY
+บ้านปู เพาเวอร์,TH,ENERGY
+ผลิตไฟฟ้า,TH,ENERGY
+ราช กรุ๊ป,TH,ENERGY
+โกลบอล เพาเวอร์ ซินเนอร์ยี่,TH,ENERGY
+กัลฟ์ ไบแนนซ์,TH,FINTECH
+ซันเดย์ อินส์,TH,FINTECH
+บริษัท ติดล้อ โฮลดิ้งส์ จำกัด (มหาชน),TH,FINTECH
+บริษัท บัตรกรุงไทย จำกัด (มหาชน),TH,FINTECH
+บริษัท ศรีสวัสดิ์ คอร์ปอเรชั่น จำกัด (มหาชน),TH,FINTECH
+บริษัท อิออน ธนสินทรัพย์ (ไทยแลนด์) จำกัด (มหาชน),TH,FINTECH
+บริษัท เมืองไทย แคปปิตอล จำกัด (มหาชน),TH,FINTECH
+บิทคับ ออนไลน์,TH,FINTECH
+บิทาซ่า,TH,FINTECH
+ฟินโนมีนา,TH,FINTECH
+วาน เอ็กซ์เชนจ์,TH,FINTECH
+ออร์บิกซ์ เทรด,TH,FINTECH
+เพียร์พาวเวอร์ แพลตฟอร์ม,TH,FINTECH
+แอสเซนด์ มันนี่,TH,FINTECH
+โอมิเซะ,TH,FINTECH
+กระทรวงกลาโหม,TH,GOV
+กระทรวงการคลัง,TH,GOV
+กระทรวงการต่างประเทศ,TH,GOV
+กระทรวงการท่องเที่ยวและกีฬา,TH,GOV
+กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์,TH,GOV
+กระทรวงคมนาคม,TH,GOV
+กระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม,TH,GOV
+กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม,TH,GOV
+กระทรวงพลังงาน,TH,GOV
+กระทรวงพาณิชย์,TH,GOV
+กระทรวงมหาดไทย,TH,GOV
+กระทรวงยุติธรรม,TH,GOV
+กระทรวงศึกษาธิการ,TH,GOV
+กระทรวงอุตสาหกรรม,TH,GOV
+กระทรวงเกษตรและสหกรณ์,TH,GOV
+กระทรวงแรงงาน,TH,GOV
+รัฐสภา,TH,GOV
+ศาลยุติธรรม,TH,GOV
+ศาลรัฐธรรมนูญ,TH,GOV
+สำนักนายกรัฐมนตรี,TH,GOV
+กระทรวงสาธารณสุข,TH,HEALTH
+ธนบุรี เฮลท์แคร์ กรุ๊ป,TH,HEALTH
+บางกอก ดุสิต เวชการ,TH,HEALTH
+บางกอก เชน ฮอสปิทอล,TH,HEALTH
+สำนักงานหลักประกันสุขภาพแห่งชาติ,TH,HEALTH
+โรงพยาบาลจุฬารัตน์,TH,HEALTH
+โรงพยาบาลบำรุงราษฎร์,TH,HEALTH
+โรงพยาบาลพระรามเก้า,TH,HEALTH
+โรงพยาบาลรามคำแหง,TH,HEALTH
+โรงพยาบาลเวชธานี,TH,HEALTH
+PTT Exploration and Production,TH,OIL_GAS
+PTT Public Company Limited,TH,OIL_GAS
+บริษัท บริการเชื้อเพลิงการบินกรุงเทพ จำกัด (มหาชน),TH,OIL_GAS
+บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน),TH,OIL_GAS
+บางจาก คอร์ปอเรชั่น,TH,OIL_GAS
+บางจาก ศรีราชา,TH,OIL_GAS
+พีทีที โกลบอล เคมิคอล,TH,OIL_GAS
+พีทีที โอแอนด์อาร์,TH,OIL_GAS
+สตาร์ ปิโตรเลียม รีไฟน์นิ่ง,TH,OIL_GAS
+สยามแก๊ส แอนด์ ปิโตรเคมีคัลส์,TH,OIL_GAS
+ไทยออยล์,TH,OIL_GAS
+ไออาร์พีซี,TH,OIL_GAS
+บริษัท จีเอเบิล จำกัด (มหาชน),TH,TECH
+บริษัท ซินเน็ค (ประเทศไทย) จำกัด (มหาชน),TH,TECH
+บริษัท ฟอร์ท คอร์ปอเรชั่น จำกัด (มหาชน),TH,TECH
+บริษัท สามารถคอร์ปอเรชั่น จำกัด (มหาชน),TH,TECH
+บริษัท อินเตอร์ลิ้งค์ คอมมิวนิเคชั่น จำกัด (มหาชน),TH,TECH
+บริษัท เบริล 8 พลัส จำกัด (มหาชน),TH,TECH
+บริษัท เมโทรซิสเต็มส์คอร์ปอเรชั่น จำกัด (มหาชน),TH,TECH
+บริษัท เอสไอเอส ดิสทริบิวชั่น (ประเทศไทย) จำกัด (มหาชน),TH,TECH
+บริษัท แคล-คอมพ์ อีเล็คโทรนิคส์ (ประเทศไทย) จำกัด (มหาชน),TH,TECH
+สกาย ไอซีที,TH,TECH
+อินเทอร์เน็ตประเทศไทย,TH,TECH
+ฮานา ไมโครอิเล็คโทรนิคส,TH,TECH
+เคซีอี อีเลคโทรนิคส์,TH,TECH
+เดลต้า อีเลคโทรนิคส์ (ประเทศไทย),TH,TECH
+เอสวีไอ,TH,TECH
+แจสมิน เทคโนโลยี โซลูชั่น,TH,TECH
+แอดวานซ์ อินฟอร์เมชั่น เทคโนโลยี,TH,TECH
+จัสมิน อินเตอร์เนชั่นแนล,TH,TELECOM
+ซิมโฟนี่ คอมมูนิเคชั่น,TH,TELECOM
+ทรู คอร์ปอเรชั่น,TH,TELECOM
+ยูไนเต็ด อินฟอร์เมชั่น ไฮเวย์,TH,TELECOM
+สามารถเทลคอม,TH,TELECOM
+สำนักงานคณะกรรมการกิจการกระจายเสียง กิจการโทรทัศน์ และกิจการโทรคมนาคมแห่งชาติ,TH,TELECOM
+แอดวานซ์ อินโฟร์ เซอร์วิส,TH,TELECOM
+โทรคมนาคมแห่งชาติ,TH,TELECOM
+ไทยคม,TH,TELECOM
+Türkiye Cumhuriyet Merkez Bankası,TR,BANKING
+Türkiye Cumhuriyeti Ziraat Bankası A.Ş.,TR,BANKING
+Türkiye Garanti Bankası A.Ş.,TR,BANKING
+Türkiye Halk Bankası A.Ş.,TR,BANKING
+Türkiye İş Bankası A.Ş.,TR,BANKING
+Türkiye Vakıflar Bankası T.A.O.,TR,BANKING
+Başkent Elektrik Dağıtım A.Ş.,TR,ENERGY
+Boğaziçi Elektrik Dağıtım A.Ş.,TR,ENERGY
+Cengiz Enerji A.Ş.,TR,ENERGY
+Enerji Piyasaları İşletme A.Ş.,TR,ENERGY
+Enerji Piyasası Düzenleme Kurumu,TR,ENERGY
+Enerjisa Üretim A.Ş.,TR,ENERGY
+İyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.,TR,FINTECH
+Moka United Ödeme Hizmetleri ve Elektronik Para Kuruluşu A.Ş.,TR,FINTECH
+Papara Elektronik Para ve Ödeme Hizmetleri A.Ş.,TR,FINTECH
+Param Finansal Teknolojileri A.Ş.,TR,FINTECH
+PayTR Ödeme ve Elektronik Para Kuruluşu A.Ş.,TR,FINTECH
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş.,TR,FINTECH
+Acıbadem Sağlık Grubu,TR,HEALTH
+Anadolu Sağlık Merkezi,TR,HEALTH
+Memorial Sağlık Grubu,TR,HEALTH
+MLP Sağlık Hizmetleri A.Ş. (Medical Park),TR,HEALTH
+Sosyal Güvenlik Kurumu,TR,HEALTH
+T.C. Sağlık Bakanlığı,TR,HEALTH
+Boru Hatları ile Petrol Taşıma A.Ş.,TR,OIL_GAS
+Opet Petrolcülük A.Ş.,TR,OIL_GAS
+Petrol Ofisi A.Ş.,TR,OIL_GAS
+SOCAR Turkey Petrol Ticaret A.Ş.,TR,OIL_GAS
+Türkiye Petrol Rafinerileri A.Ş.,TR,OIL_GAS
+Türkiye Petrolleri Anonim Ortaklığı,TR,OIL_GAS
+Aselsan Elektronik Sanayi ve Ticaret A.Ş.,TR,TECH
+D-Market Elektronik Hizmetler ve Ticaret A.Ş.,TR,TECH
+Havelsan Hava Elektronik Sanayi ve Ticaret A.Ş.,TR,TECH
+Logo Yazılım Sanayi ve Ticaret A.Ş.,TR,TECH
+Netaş Telekomünikasyon A.Ş.,TR,TECH
+STM Savunma Teknolojileri Mühendislik ve Danışmanlık A.Ş.,TR,TECH
+Bilgi Teknolojileri ve İletişim Kurumu,TR,TELECOM
+Turkcell İletişim Hizmetleri A.Ş.,TR,TELECOM
+Turknet İletişim Hizmetleri A.Ş.,TR,TELECOM
+Türk Telekomünikasyon A.Ş.,TR,TELECOM
+Türksat Uydu Haberleşme Kablo TV ve İşletme A.Ş.,TR,TELECOM
+Vodafone Telekomünikasyon A.Ş.,TR,TELECOM
 Bank of America National Association,US,BANKING
 Board of Governors of the Federal Reserve System,US,BANKING
 Capital One National Association,US,BANKING
