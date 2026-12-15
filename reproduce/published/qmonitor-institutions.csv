@@ -132,6 +132,12 @@ Petrofac UAE,AE,OIL_GAS
 Ras Al Khaimah Gas,AE,OIL_GAS
 Sharjah National Oil Corporation,AE,OIL_GAS
 Tristar Group,AE,OIL_GAS
+Alef Education Holding plc,AE,TECH
+Alpha Data PJSC,AE,TECH
+Anghami Inc.,AE,TECH
+G42,AE,TECH
+Phoenix Group Plc,AE,TECH
+Presight AI Holding PLC,AE,TECH
 du,AE,TELECOM
 e& enterprise,AE,TELECOM
 e& UAE,AE,TELECOM
@@ -493,6 +499,11 @@ Salzburg AG,AT,OIL_GAS
 TAG GmbH,AT,OIL_GAS
 TIGAS,AT,OIL_GAS
 Wien Energie,AT,OIL_GAS
+ams-OSRAM AG,AT,TECH
+AT&S Austria Technologie & Systemtechnik Aktiengesellschaft,AT,TECH
+Fabasoft AG,AT,TECH
+Frequentis AG,AT,TECH
+Kontron AG,AT,TECH
 A1 Telekom Austria,AT,TELECOM
 bob,AT,TELECOM
 Citycom,AT,TELECOM
@@ -507,26 +518,52 @@ Mass Response,AT,TELECOM
 next layer,AT,TELECOM
 spusu,AT,TELECOM
 yesss!,AT,TELECOM
+Argenta Spaarbank,BE,BANKING
 Belfius Banque Belfius Bank,BE,BANKING
+Beobank,BE,BANKING
 BNP Paribas Fortis,BE,BANKING
+Crelan,BE,BANKING
+Delen Private Bank,BE,BANKING
+Euroclear Bank,BE,BANKING
 ING België ING Belgique,BE,BANKING
 KBC Bank,BE,BANKING
+KBC Groep NV,BE,BANKING
 Nationale Bank van België Banque Nationale de Belgique,BE,BANKING
 Elia Transmission Belgium,BE,ENERGY
 Fluvius System Operator,BE,ENERGY
 ORES Assets,BE,ENERGY
 RESA,BE,ENERGY
 Sibelga,BE,ENERGY
+Bancontact Company,BE,FINTECH
+Easyvest,BE,FINTECH
+Edebex,BE,FINTECH
+iBanFirst,BE,FINTECH
+Isabel NV,BE,FINTECH
+Look&Fin,BE,FINTECH
+Mozzeno,BE,FINTECH
+Paynovate,BE,FINTECH
+Qover,BE,FINTECH
+Spreds,BE,FINTECH
 Chambre des représentants de Belgique,BE,GOV
 Conseil d'État,BE,GOV
 Cour constitutionnelle,BE,GOV
 Cour de cassation,BE,GOV
+Service public fédéral Affaires étrangères Commerce extérieur et Coopération au Développement,BE,GOV
+Service public fédéral Chancellerie du Premier Ministre,BE,GOV
+Service public fédéral Finances,BE,GOV
+Service public fédéral Intérieur,BE,GOV
+Service public fédéral Justice,BE,GOV
 Sénat de Belgique,BE,GOV
+Christelijke Mutualiteit,BE,HEALTH
 CHU de Liège,BE,HEALTH
 Cliniques universitaires Saint-Luc,BE,HEALTH
+Jessa Ziekenhuis,BE,HEALTH
+Partenamut,BE,HEALTH
 Rijksinstituut voor Ziekte- en Invaliditeitsverzekering,BE,HEALTH
+Solidaris,BE,HEALTH
 Universitair Ziekenhuis Gent,BE,HEALTH
 Universitaire Ziekenhuizen Leuven,BE,HEALTH
+Ziekenhuisnetwerk Antwerpen,BE,HEALTH
 ASEVA,BE,OIL_GAS
 ExxonMobil Petroleum & Chemical,BE,OIL_GAS
 Fluxys Belgium,BE,OIL_GAS
@@ -727,6 +764,11 @@ TekSavvy Solutions Inc.,CA,TELECOM
 Telesat Canada,CA,TELECOM
 Telus Communications Inc.,CA,TELECOM
 Videotron Ltd.,CA,TELECOM
+Banque Cantonale Vaudoise,CH,BANKING
+Basler Kantonalbank,CH,BANKING
+Berner Kantonalbank AG,CH,BANKING
+Julius Bär Gruppe AG,CH,BANKING
+Migros Bank AG,CH,BANKING
 PostFinance AG,CH,BANKING
 Raiffeisen Schweiz Genossenschaft,CH,BANKING
 Schweizerische Nationalbank,CH,BANKING
@@ -736,27 +778,42 @@ Alpiq Holding AG,CH,ENERGY
 Axpo Holding AG,CH,ENERGY
 BKW AG,CH,ENERGY
 Eidgenössische Elektrizitätskommission,CH,ENERGY
+Elektrizitätswerk der Stadt Zürich,CH,ENERGY
+Elektrizitätswerke des Kantons Zürich,CH,ENERGY
+Groupe E SA,CH,ENERGY
+Industrielle Werke Basel,CH,ENERGY
+Repower AG,CH,ENERGY
 Swissgrid AG,CH,ENERGY
 Bivial AG,CH,FINTECH
 Relio AG,CH,FINTECH
 Swissquote Bank SA,CH,FINTECH
 Sygnum Bank AG,CH,FINTECH
 Yapeal AG,CH,FINTECH
-Bundesgericht,CH,GOV
-Bundesversammlung,CH,GOV
-Eidgenössisches Departement des Innern,CH,GOV
-Eidgenössisches Departement für auswärtige Angelegenheiten,CH,GOV
-Eidgenössisches Justiz- und Polizeidepartement,CH,GOV
+Bundesamt für Gesundheit,CH,HEALTH
+Centre Hospitalier Universitaire Vaudois,CH,HEALTH
+CSS Kranken-Versicherung AG,CH,HEALTH
+Helsana Versicherungen AG,CH,HEALTH
+Hirslanden AG,CH,HEALTH
+Hôpitaux Universitaires de Genève,CH,HEALTH
+Insel Gruppe AG,CH,HEALTH
+Sanitas Krankenversicherung AG,CH,HEALTH
+SWICA Krankenversicherung AG,CH,HEALTH
+Universitätsspital Zürich,CH,HEALTH
 Agrola AG,CH,OIL_GAS
 Migrol AG,CH,OIL_GAS
 Shell (Switzerland) AG,CH,OIL_GAS
 SOCAR Energy Switzerland GmbH,CH,OIL_GAS
 Tamoil SA,CH,OIL_GAS
+Ergon Informatik AG,CH,TECH
+INFICON Holding AG,CH,TECH
 Infomaniak Group SA,CH,TECH
 Kudelski SA,CH,TECH
 Logitech International S.A.,CH,TECH
 SoftwareONE Holding AG,CH,TECH
+STMicroelectronics N.V.,CH,TECH
 Temenos AG,CH,TECH
+u-blox Holding AG,CH,TECH
+VAT Group AG,CH,TECH
 Banco Bci,CL,BANKING
 Banco BICE,CL,BANKING
 Banco BTG Pactual Chile,CL,BANKING
@@ -2439,9 +2496,19 @@ Virgin Media O2,GB,TELECOM
 Vodafone UK,GB,TELECOM
 WightFibre,GB,TELECOM
 Zen Internet,GB,TELECOM
+Aegean Baltic Bank,GR,BANKING
 Alpha Bank,GR,BANKING
 CrediaBank,GR,BANKING
+Optima Bank,GR,BANKING
+Snappi Τράπεζα Ανώνυμη Εταιρεία,GR,BANKING
+Vivabank Μονοπρόσωπη Τραπεζική Ανώνυμη Εταιρεία,GR,BANKING
 Εθνική Τράπεζα της Ελλάδος,GR,BANKING
+Ελληνική Αναπτυξιακή Τράπεζα,GR,BANKING
+Συνεταιριστική Τράπεζα Ηπείρου,GR,BANKING
+Συνεταιριστική Τράπεζα Θεσσαλίας,GR,BANKING
+Συνεταιριστική Τράπεζα Καρδίτσας,GR,BANKING
+Συνεταιριστική Τράπεζα Χανίων,GR,BANKING
+Ταμείο Παρακαταθηκών και Δανείων,GR,BANKING
 Τράπεζα Eurobank,GR,BANKING
 Τράπεζα Πειραιώς,GR,BANKING
 Τράπεζα της Ελλάδος,GR,BANKING
@@ -2451,35 +2518,341 @@ CrediaBank,GR,BANKING
 Διαχειριστής Ελληνικού Δικτύου Διανομής Ηλεκτρικής Ενέργειας,GR,ENERGY
 Ελληνικό Χρηματιστήριο Ενέργειας,GR,ENERGY
 Ρυθμιστική Αρχή Αποβλήτων Ενέργειας και Υδάτων,GR,ENERGY
+Agreed Payments Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
+Bcash Ανώνυμη Εταιρεία,GR,FINTECH
+Capital Wallet Greece Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,FINTECH
+Cardlink Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
+Direct Pay Ανώνυμη Εταιρεία Ίδρυμα Πληρωμών,GR,FINTECH
 EveryPay Α.Ε.,GR,FINTECH
 Intel Express Α.Ε.,GR,FINTECH
+Nexi Ελλάς Ίδρυμα Πληρωμών Α.Ε.,GR,FINTECH
 Otro Pay Μονοπρόσωπη Α.Ε.,GR,FINTECH
+Telekom Payments Υπηρεσίες Ηλεκτρονικού Χρήματος Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,FINTECH
 Tora Wallet Μονοπρόσωπη Α.Ε.,GR,FINTECH
 Viva Payment Services,GR,FINTECH
+Worldbridge Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
+Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
+Τρίλια Νετ Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
+1η Υγειονομική Περιφέρεια Αττικής,GR,GOV
+2η Υγειονομική Περιφέρεια Πειραιώς και Αιγαίου,GR,GOV
+3η Υγειονομική Περιφέρεια Μακεδονίας,GR,GOV
+4η Υγειονομική Περιφέρεια Μακεδονίας και Θράκης,GR,GOV
+5η Υγειονομική Περιφέρεια Θεσσαλίας και Στερεάς Ελλάδας,GR,GOV
+6η Υγειονομική Περιφέρεια Πελοποννήσου Ηπείρου και Δυτικής Ελλάδας,GR,GOV
+7η Υγειονομική Περιφέρεια Κρήτης,GR,GOV
 Άρειος Πάγος,GR,GOV
+Ίδρυμα Κρατικών Υποτροφιών,GR,GOV
+Ίδρυμα Τεχνολογίας και Έρευνας,GR,GOV
+Ακαδημία Αθηνών,GR,GOV
+Αναπτυξιακή Κρήτης,GR,GOV
+Ανεξάρτητη Αρχή Δημοσίων Εσόδων,GR,GOV
+Ανώτατο Συμβούλιο Επιλογής Προσωπικού,GR,GOV
+Αποκεντρωμένη Διοίκηση Αιγαίου,GR,GOV
+Αποκεντρωμένη Διοίκηση Αττικής,GR,GOV
+Αποκεντρωμένη Διοίκηση Ηπείρου Δυτικής Μακεδονίας,GR,GOV
+Αποκεντρωμένη Διοίκηση Θεσσαλίας Στερεάς Ελλάδας,GR,GOV
+Αποκεντρωμένη Διοίκηση Κρήτης,GR,GOV
+Αποκεντρωμένη Διοίκηση Μακεδονίας Θράκης,GR,GOV
+Αποκεντρωμένη Διοίκηση Πελοποννήσου Δυτικής Ελλάδας και Ιονίου,GR,GOV
+Αρχή Διασφάλισης του Απορρήτου των Επικοινωνιών,GR,GOV
+Αρχή Εξέτασης Προδικαστικών Προσφυγών,GR,GOV
+Αρχή Καταπολέμησης της Νομιμοποίησης Εσόδων από Εγκληματικές Δραστηριότητες,GR,GOV
+Αρχή Πολιτικής Αεροπορίας,GR,GOV
+Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα,GR,GOV
+Αρχαιολογικό Μουσείο Θεσσαλονίκης,GR,GOV
+Αττικό Μετρό,GR,GOV
 Βουλή των Ελλήνων,GR,GOV
+Βυζαντινό και Χριστιανικό Μουσείο,GR,GOV
+Γενικά Αρχεία του Κράτους,GR,GOV
+Γενική Γραμματεία Έρευνας και Καινοτομίας,GR,GOV
+Γενική Γραμματεία Αντεγκληματικής Πολιτικής,GR,GOV
+Γενική Γραμματεία Πληροφοριακών Συστημάτων Δημόσιας Διοίκησης,GR,GOV
+Δήμος Άργους Μυκηνών,GR,GOV
+Δήμος Αγίας Παρασκευής,GR,GOV
+Δήμος Αγίου Δημητρίου,GR,GOV
+Δήμος Αγίων Αναργύρων Καματερού,GR,GOV
+Δήμος Αγρινίου,GR,GOV
+Δήμος Αθηναίων,GR,GOV
+Δήμος Αιγάλεω,GR,GOV
+Δήμος Αιγιαλείας,GR,GOV
+Δήμος Αλίμου,GR,GOV
+Δήμος Αλεξάνδρειας,GR,GOV
+Δήμος Αλεξανδρούπολης,GR,GOV
+Δήμος Αμαρουσίου,GR,GOV
+Δήμος Αμπελοκήπων Μενεμένης,GR,GOV
+Δήμος Ανατολικής Σάμου,GR,GOV
+Δήμος Ανδραβίδας Κυλλήνης,GR,GOV
+Δήμος Αργοστολίου,GR,GOV
+Δήμος Αρταίων,GR,GOV
+Δήμος Αχαρνών,GR,GOV
+Δήμος Βάρης Βούλας Βουλιαγμένης,GR,GOV
+Δήμος Βέροιας,GR,GOV
+Δήμος Βόλου,GR,GOV
+Δήμος Βύρωνα,GR,GOV
+Δήμος Γαλατσίου,GR,GOV
+Δήμος Γλυφάδας,GR,GOV
+Δήμος Γρεβενών,GR,GOV
+Δήμος Δέλτα,GR,GOV
+Δήμος Δίου Ολύμπου,GR,GOV
+Δήμος Δελφών,GR,GOV
+Δήμος Διονύσου,GR,GOV
+Δήμος Δράμας,GR,GOV
+Δήμος Ελληνικού Αργυρούπολης,GR,GOV
+Δήμος Εορδαίας,GR,GOV
+Δήμος Ζακύνθου,GR,GOV
+Δήμος Ζωγράφου,GR,GOV
+Δήμος Ηλιούπολης,GR,GOV
+Δήμος Ηρακλείου,GR,GOV
+Δήμος Ηρακλείου Αττικής,GR,GOV
+Δήμος Θέρμης,GR,GOV
+Δήμος Θερμαϊκού,GR,GOV
+Δήμος Θεσσαλονίκης,GR,GOV
+Δήμος Ιλίου,GR,GOV
+Δήμος Ιωαννιτών,GR,GOV
+Δήμος Καβάλας,GR,GOV
+Δήμος Καλαμάτας,GR,GOV
+Δήμος Καλαμαριάς,GR,GOV
+Δήμος Καλλιθέας,GR,GOV
+Δήμος Καλυμνίων,GR,GOV
+Δήμος Καρδίτσας,GR,GOV
+Δήμος Κατερίνης,GR,GOV
+Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων,GR,GOV
+Δήμος Κερατσινίου Δραπετσώνας,GR,GOV
+Δήμος Κηφισιάς,GR,GOV
+Δήμος Κιλκίς,GR,GOV
+Δήμος Κοζάνης,GR,GOV
+Δήμος Κομοτηνής,GR,GOV
+Δήμος Κορδελιού Ευόσμου,GR,GOV
+Δήμος Κορινθίων,GR,GOV
+Δήμος Κορυδαλλού,GR,GOV
+Δήμος Κω,GR,GOV
+Δήμος Λαγκαδά,GR,GOV
+Δήμος Λαμιέων,GR,GOV
+Δήμος Λαρισαίων,GR,GOV
+Δήμος Λευκάδας,GR,GOV
+Δήμος Λουτρακίου Περαχώρας Αγίων Θεοδώρων,GR,GOV
+Δήμος Μαρκοπούλου Μεσογαίας,GR,GOV
+Δήμος Μεγαρέων,GR,GOV
+Δήμος Μονεμβασίας,GR,GOV
+Δήμος Μοσχάτου Ταύρου,GR,GOV
+Δήμος Μυτιλήνης,GR,GOV
+Δήμος Νάξου και Μικρών Κυκλάδων,GR,GOV
+Δήμος Νέας Ιωνίας Αττικής,GR,GOV
+Δήμος Νέας Προποντίδας,GR,GOV
+Δήμος Νέας Σμύρνης,GR,GOV
+Δήμος Νέας Φιλαδέλφειας Νέας Χαλκηδόνας,GR,GOV
+Δήμος Νέστου,GR,GOV
+Δήμος Νίκαιας Αγίου Ιωάννη Ρέντη,GR,GOV
+Δήμος Νεάπολης Συκεών,GR,GOV
+Δήμος Ξάνθης,GR,GOV
+Δήμος Πέλλας,GR,GOV
+Δήμος Παλαιού Φαλήρου,GR,GOV
+Δήμος Παλλήνης,GR,GOV
+Δήμος Παπάγου Χολαργού,GR,GOV
+Δήμος Πατρέων,GR,GOV
+Δήμος Παύλου Μελά,GR,GOV
+Δήμος Πειραιώς,GR,GOV
+Δήμος Πεντέλης,GR,GOV
+Δήμος Περιστερίου,GR,GOV
+Δήμος Πετρούπολης,GR,GOV
+Δήμος Πηνειού,GR,GOV
+Δήμος Πολυγύρου,GR,GOV
+Δήμος Πυλαίας Χορτιάτη,GR,GOV
+Δήμος Πύργου,GR,GOV
+Δήμος Ραφήνας Πικερμίου,GR,GOV
+Δήμος Ρεθύμνης,GR,GOV
+Δήμος Ρόδου,GR,GOV
+Δήμος Σαλαμίνας,GR,GOV
+Δήμος Σερρών,GR,GOV
+Δήμος Σητείας,GR,GOV
+Δήμος Σικυωνίων,GR,GOV
+Δήμος Σπάτων Αρτέμιδος,GR,GOV
+Δήμος Σύρου Ερμούπολης,GR,GOV
+Δήμος Τρίπολης,GR,GOV
+Δήμος Τρικκαίων,GR,GOV
+Δήμος Τριφυλίας,GR,GOV
+Δήμος Τυρνάβου,GR,GOV
+Δήμος Φαιστού,GR,GOV
+Δήμος Φυλής,GR,GOV
+Δήμος Χίου,GR,GOV
+Δήμος Χαλανδρίου,GR,GOV
+Δήμος Χαλκιδέων,GR,GOV
+Δήμος Χανίων,GR,GOV
+Δήμος Χαϊδαρίου,GR,GOV
+Δήμος Ωραιοκάστρου,GR,GOV
+Δημόσια Υπηρεσία Απασχόλησης,GR,GOV
+Διεπιστημονικός Οργανισμός Αναγνώρισης Τίτλων Ακαδημαϊκών και Πληροφόρησης,GR,GOV
+Εθνική Αρχή Ανώτατης Εκπαίδευσης,GR,GOV
+Εθνική Αρχή Διαφάνειας,GR,GOV
+Εθνική Αρχή Κυβερνοασφάλειας,GR,GOV
+Εθνική Βιβλιοθήκη της Ελλάδος,GR,GOV
+Εθνική Λυρική Σκηνή,GR,GOV
+Εθνική Πινακοθήκη Μουσείο Αλεξάνδρου Σούτζου,GR,GOV
+Εθνική Σχολή Δικαστικών Λειτουργών,GR,GOV
+Εθνική Υπηρεσία Πληροφοριών,GR,GOV
+Εθνικό Ίδρυμα Ερευνών,GR,GOV
+Εθνικό Αρχαιολογικό Μουσείο,GR,GOV
+Εθνικό Αστεροσκοπείο Αθηνών,GR,GOV
+Εθνικό Δίκτυο Υποδομών Τεχνολογίας και Έρευνας,GR,GOV
+Εθνικό Θέατρο,GR,GOV
+Εθνικό Ιστορικό Μουσείο,GR,GOV
+Εθνικό Κέντρο Άμεσης Βοήθειας,GR,GOV
+Εθνικό Κέντρο Έρευνας και Τεχνολογικής Ανάπτυξης,GR,GOV
+Εθνικό Κέντρο Έρευνας Φυσικών Επιστημών Δημόκριτος,GR,GOV
+Εθνικό Κέντρο Δημόσιας Διοίκησης και Αυτοδιοίκησης,GR,GOV
+Εθνικό Κέντρο Κοινωνικών Ερευνών,GR,GOV
+Εθνικό Κέντρο Τεκμηρίωσης και Ηλεκτρονικού Περιεχομένου,GR,GOV
+Εθνικό Μουσείο Σύγχρονης Τέχνης,GR,GOV
+Εθνικό Συμβούλιο Ραδιοτηλεόρασης,GR,GOV
+Εθνικό Τυπογραφείο,GR,GOV
+Εθνικός Οργανισμός Μεταμοσχεύσεων,GR,GOV
+Εθνικός Οργανισμός Πιστοποίησης Προσόντων και Επαγγελματικού Προσανατολισμού,GR,GOV
+Εθνικός Οργανισμός Φαρμάκων,GR,GOV
 Ελεγκτικό Συνέδριο,GR,GOV
+Ελληνική Αστυνομία,GR,GOV
+Ελληνική Στατιστική Αρχή,GR,GOV
+Ελληνικό Ίδρυμα Έρευνας και Καινοτομίας,GR,GOV
+Ελληνικό Ινστιτούτο Παστέρ,GR,GOV
+Ελληνικό Κέντρο Θαλασσίων Ερευνών,GR,GOV
+Ελληνικό Κέντρο Κινηματογράφου Οπτικοακουστικών Μέσων και Δημιουργίας,GR,GOV
+Ελληνικό Κτηματολόγιο,GR,GOV
+Ελληνικός Γεωργικός Οργανισμός Δήμητρα,GR,GOV
+Ελληνικός Οργανισμός Τουρισμού,GR,GOV
+Ελληνικός Οργανισμός Τυποποίησης,GR,GOV
+Ενιαία Ανεξάρτητη Αρχή Δημοσίων Συμβάσεων,GR,GOV
+Επιτροπή Ανταγωνισμού,GR,GOV
+Επιτροπή Εποπτείας και Ελέγχου Παιγνίων,GR,GOV
+Επιτροπή Λογιστικής Τυποποίησης και Ελέγχων,GR,GOV
+Εταιρεία Ακινήτων Δημοσίου,GR,GOV
+Εταιρεία Υδρεύσεως και Αποχετεύσεως Πρωτευούσης,GR,GOV
+Εταιρεία Ύδρευσης και Αποχέτευσης Θεσσαλονίκης,GR,GOV
+Ηλεκτρονικός Εθνικός Φορέας Κοινωνικής Ασφάλισης,GR,GOV
+Ινστιτούτο Εκπαιδευτικής Πολιτικής,GR,GOV
+Κέντρο Ανανεώσιμων Πηγών και Εξοικονόμησης Ενέργειας,GR,GOV
+Κέντρο Θεραπείας Εξαρτημένων Ατόμων,GR,GOV
+Κρατική Ορχήστρα Αθηνών,GR,GOV
+Κρατική Ορχήστρα Θεσσαλονίκης,GR,GOV
+Λιμενικό Σώμα Ελληνική Ακτοφυλακή,GR,GOV
+Μουσείο Ακρόπολης,GR,GOV
+Νομικό Συμβούλιο του Κράτους,GR,GOV
+Οργανισμός Αστικών Συγκοινωνιών Αθηνών,GR,GOV
+Οργανισμός Αστικών Συγκοινωνιών Θεσσαλονίκης,GR,GOV
+Οργανισμός Βιομηχανικής Ιδιοκτησίας,GR,GOV
+Οργανισμός Ελληνικών Γεωργικών Ασφαλίσεων,GR,GOV
+Οργανισμός Λιμένος Θεσσαλονίκης,GR,GOV
+Οργανισμός Λιμένος Πειραιώς,GR,GOV
+Οργανισμός Μεγάρου Μουσικής Αθηνών,GR,GOV
+Οργανισμός Πληρωμών και Ελέγχου Κοινοτικών Ενισχύσεων Προσανατολισμού και Εγγυήσεων,GR,GOV
+Οργανισμός Προνοιακών Επιδομάτων και Κοινωνικής Αλληλεγγύης,GR,GOV
+Οργανισμός Σιδηροδρόμων Ελλάδος,GR,GOV
+Οργανισμός Φυσικού Περιβάλλοντος και Κλιματικής Αλλαγής,GR,GOV
+Περιφέρεια Ανατολικής Μακεδονίας και Θράκης,GR,GOV
+Περιφέρεια Αττικής,GR,GOV
+Περιφέρεια Βορείου Αιγαίου,GR,GOV
+Περιφέρεια Δυτικής Ελλάδας,GR,GOV
+Περιφέρεια Δυτικής Μακεδονίας,GR,GOV
+Περιφέρεια Ηπείρου,GR,GOV
+Περιφέρεια Θεσσαλίας,GR,GOV
+Περιφέρεια Ιονίων Νήσων,GR,GOV
+Περιφέρεια Κεντρικής Μακεδονίας,GR,GOV
+Περιφέρεια Κρήτης,GR,GOV
+Περιφέρεια Νοτίου Αιγαίου,GR,GOV
+Περιφέρεια Πελοποννήσου,GR,GOV
+Περιφέρεια Στερεάς Ελλάδας,GR,GOV
+Περιφερειακό Ταμείο Ανάπτυξης Αττικής,GR,GOV
+Προεδρία της Ελληνικής Δημοκρατίας,GR,GOV
+Προεδρία της Κυβέρνησης,GR,GOV
+Πυροσβεστικό Σώμα Ελλάδας,GR,GOV
+Ρυθμιστική Αρχή Λιμένων,GR,GOV
+Ρυθμιστική Αρχή Σιδηροδρόμων,GR,GOV
+Σταθερές Συγκοινωνίες,GR,GOV
 Συμβούλιο της Επικρατείας,GR,GOV
+Συνήγορος του Καταναλωτή,GR,GOV
+Συνήγορος του Πολίτη,GR,GOV
+Ταμείο Αρχαιολογικών Πόρων και Απαλλοτριώσεων,GR,GOV
+Ταμείο Επικουρικής Κεφαλαιοποιητικής Ασφάλισης,GR,GOV
+Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων,GR,GOV
+Υπουργείο Ανάπτυξης,GR,GOV
+Υπουργείο Δικαιοσύνης,GR,GOV
+Υπουργείο Εθνικής Άμυνας,GR,GOV
 Υπουργείο Εθνικής Οικονομίας και Οικονομικών,GR,GOV
+Υπουργείο Εξωτερικών,GR,GOV
+Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης,GR,GOV
+Υπουργείο Εσωτερικών,GR,GOV
+Υπουργείο Κλιματικής Κρίσης και Πολιτικής Προστασίας,GR,GOV
+Υπουργείο Κοινωνικής Συνοχής και Οικογένειας,GR,GOV
+Υπουργείο Μετανάστευσης και Ασύλου,GR,GOV
+Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής,GR,GOV
+Υπουργείο Παιδείας Θρησκευμάτων και Αθλητισμού,GR,GOV
+Υπουργείο Περιβάλλοντος και Ενέργειας,GR,GOV
+Υπουργείο Πολιτισμού,GR,GOV
+Υπουργείο Προστασίας του Πολίτη,GR,GOV
+Υπουργείο Τουρισμού,GR,GOV
+Υπουργείο Υγείας,GR,GOV
+Υπουργείο Υποδομών και Μεταφορών,GR,GOV
 Υπουργείο Ψηφιακής Διακυβέρνησης,GR,GOV
+Υφυπουργείο Μακεδονίας-Θράκης,GR,GOV
+Αρεταίειο Νοσοκομείο,GR,HEALTH
+Γενικό Νοσοκομείο Αθηνών Αλεξάνδρα,GR,HEALTH
+Γενικό Νοσοκομείο Αθηνών Γ. Γεννηματάς,GR,HEALTH
 Γενικό Νοσοκομείο Αθηνών Ευαγγελισμός,GR,HEALTH
 Γενικό Νοσοκομείο Αθηνών Λαϊκό,GR,HEALTH
+Γενικό Νοσοκομείο Αττικής ΚΑΤ,GR,HEALTH
+Γενικό Νοσοκομείο Θεσσαλονίκης Ιπποκράτειο,GR,HEALTH
+Γενικό Νοσοκομείο Θεσσαλονίκης Παπαγεωργίου,GR,HEALTH
 Γενικό Νοσοκομείο Νοσημάτων Θώρακος Αθηνών Η Σωτηρία,GR,HEALTH
+Γενικό Νοσοκομείο Παίδων Η Αγία Σοφία,GR,HEALTH
 Εθνικός Οργανισμός Δημόσιας Υγείας,GR,HEALTH
 Εθνικός Οργανισμός Παροχής Υπηρεσιών Υγείας,GR,HEALTH
+Ερρίκος Ντυνάν Νοσοκομειακό Κέντρο,GR,HEALTH
+Ιασώ,GR,HEALTH
+Ιατρικό Αθηνών ΕΑΕ,GR,HEALTH
 Πανεπιστημιακό Γενικό Νοσοκομείο Αττικόν,GR,HEALTH
+Πανεπιστημιακό Γενικό Νοσοκομείο Ηρακλείου,GR,HEALTH
+Πανεπιστημιακό Γενικό Νοσοκομείο Θεσσαλονίκης ΑΧΕΠΑ,GR,HEALTH
+Πανεπιστημιακό Γενικό Νοσοκομείο Ιωαννίνων,GR,HEALTH
+Σισμανόγλειο Γενικό Νοσοκομείο Αττικής,GR,HEALTH
+Υγεία Διαγνωστικό Θεραπευτικό Κέντρο Αθηνών,GR,HEALTH
+Ωνάσειο Καρδιοχειρουργικό Κέντρο,GR,HEALTH
 HELLENiQ Energy Holdings,GR,OIL_GAS
 Motor Oil Hellas Διυλιστήρια Κορίνθου,GR,OIL_GAS
 Αιγαίον Οϊλ,GR,OIL_GAS
 ΔΕΠΑ Εμπορίας,GR,OIL_GAS
 ΔΕΣΦΑ,GR,OIL_GAS
 Εταιρεία Διανομής Αερίου Αττικής,GR,OIL_GAS
+Byte Computer Α.Β.Ε.Ε.,GR,TECH
+Cosmos Business Systems Α.Ε.Β.Ε.,GR,TECH
+CPI Computer Peripherals International,GR,TECH
+Dotsoft,GR,TECH
 Entersoft,GR,TECH
 Epsilon Net,GR,TECH
+Gnomon Informatics Α.Ε.,GR,TECH
+Ideal Holdings Α.Ε.,GR,TECH
+Ilyda Α.Ε.,GR,TECH
+Intracom Holdings Α.Ε. Συμμετοχών,GR,TECH
+Intracom Telecom,GR,TECH
+Lancom Α.Ε.,GR,TECH
+Logismos Συστήματα Πληροφορικής Α.Ε.,GR,TECH
+Neurosoft Α.Ε.,GR,TECH
+Obrela Security Industries Μονοπρόσωπη Α.Ε.,GR,TECH
+Optronics Technologies Α.Ε.,GR,TECH
 Performance Technologies,GR,TECH
 Profile Systems and Software,GR,TECH
+Qualco Group Α.Ε.,GR,TECH
+Quality & Reliability Α.Β.Ε.Ε.,GR,TECH
+Quest Holdings,GR,TECH
 Real Consulting Παροχή Επιχειρησιακών Λύσεων Πληροφορικής,GR,TECH
+Skroutz Α.Ε.,GR,TECH
+Softweb Adaptive I.T. Solutions Α.Ε.,GR,TECH
 Space Hellas,GR,TECH
+Synapsecom Telecoms Α.Ε.,GR,TECH
+Hellas Sat Α.Ε.,GR,TELECOM
+Inalan,GR,TELECOM
+Nova Τηλεπικοινωνίες Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,TELECOM
+Skytelecom και Σια Ε.Ε.,GR,TELECOM
+Vodafone-Πάναφον Ανώνυμη Ελληνική Εταιρεία Τηλεπικοινωνιών,GR,TELECOM
+Εθνική Επιτροπή Τηλεπικοινωνιών και Ταχυδρομείων,GR,TELECOM
+Οργανισμός Τηλεπικοινωνιών Ελλάδος,GR,TELECOM
 Bank of China (Hong Kong) Limited,HK,BANKING
 Hang Seng Bank Limited,HK,BANKING
 Industrial and Commercial Bank of China (Asia) Limited,HK,BANKING
@@ -2491,25 +2864,38 @@ Alipay Financial Services (HK) Limited,HK,FINTECH
 Magnum Research Limited,HK,FINTECH
 Octopus Cards Limited,HK,FINTECH
 TNG (Asia) Limited,HK,FINTECH
-Commerce and Economic Development Bureau,HK,GOV
-Innovation Technology and Industry Bureau,HK,GOV
-Judiciary,HK,GOV
-Legislative Council of the Hong Kong Special Administrative Region,HK,GOV
-Security Bureau,HK,GOV
+Bupa (Asia) Limited,HK,HEALTH
+Canossa Hospital (Caritas),HK,HEALTH
 Department of Health,HK,HEALTH
+Gleneagles Hospital Hong Kong,HK,HEALTH
+Hong Kong Adventist Hospital,HK,HEALTH
 Hong Kong Baptist Hospital,HK,HEALTH
 Hong Kong Sanatorium & Hospital,HK,HEALTH
 Hospital Authority,HK,HEALTH
+Matilda International Hospital,HK,HEALTH
 Union Hospital,HK,HEALTH
+Beijing Gas Blue Sky Holdings Limited,HK,OIL_GAS
+China Gas Holdings Limited,HK,OIL_GAS
+China Oil And Gas Group Limited,HK,OIL_GAS
+ExxonMobil Hong Kong Limited,HK,OIL_GAS
+Shell Hong Kong Limited,HK,OIL_GAS
+Sinopec Kantons Holdings Limited,HK,OIL_GAS
+United Energy Group Limited,HK,OIL_GAS
+Yanchang Petroleum International Limited,HK,OIL_GAS
 GOGOX Holdings Limited,HK,TECH
 SenseTime Group Limited,HK,TECH
 SUNeVision Holdings Limited,HK,TECH
 VTech Holdings Limited,HK,TECH
 联想集团有限公司,HK,TECH
 China Mobile Hong Kong Company Limited,HK,TELECOM
+China Telecom Global Limited,HK,TELECOM
+China Unicom (Hong Kong) Operations Limited,HK,TELECOM
+HGC Global Communications Limited,HK,TELECOM
 HKBN Telecommunications Fixed Network Limited,HK,TELECOM
 HKT Limited,HK,TELECOM
 Hutchison Telephone Company Limited,HK,TELECOM
+i-CABLE Communications Limited,HK,TELECOM
+PCCW Limited,HK,TELECOM
 SmarTone Mobile Communications Limited,HK,TELECOM
 Erste Bank Hungary Zrt,HU,BANKING
 Kereskedelmi és Hitelbank Zrt,HU,BANKING
@@ -2523,6 +2909,12 @@ Magyar Energetikai és Közmű-szabályozási Hivatal,HU,ENERGY
 MAVIR Magyar Villamosenergia-ipari Átviteli Rendszerirányító Zrt,HU,ENERGY
 MVM Next Energiakereskedelmi Zrt,HU,ENERGY
 MVM Zrt,HU,ENERGY
+Barion Payment Zrt,HU,FINTECH
+Billingo Technologies Zrt,HU,FINTECH
+BinX Zrt,HU,FINTECH
+Cellum Global Innovation and Service Zrt,HU,FINTECH
+Netrisk Magyarország Kft,HU,FINTECH
+SimplePay Zrt,HU,FINTECH
 Alkotmánybíróság,HU,GOV
 Gazdasági Versenyhivatal,HU,GOV
 Központi Statisztikai Hivatal,HU,GOV
@@ -2535,6 +2927,15 @@ Nemzeti Egészségbiztosítási Alapkezelő,HU,HEALTH
 Országos Kórházi Főigazgatóság,HU,HEALTH
 Péterfy Sándor Utcai Kórház-Rendelőintézet és Baleseti Központ,HU,HEALTH
 Uzsoki utcai Kórház,HU,HEALTH
+Magyar Földgáztároló Zrt,HU,OIL_GAS
+Magyar Szénhidrogén Készletező Szövetség,HU,OIL_GAS
+MET Magyarország Zrt,HU,OIL_GAS
+MOL Magyar Olaj- és Gázipari Nyrt,HU,OIL_GAS
+OMV Hungária Ásványolaj Kft,HU,OIL_GAS
+OPUS TIGÁZ Zrt,HU,OIL_GAS
+Prímaenergia Zrt,HU,OIL_GAS
+Rotary Fúrási Zrt,HU,OIL_GAS
+Shell Hungary Zrt,HU,OIL_GAS
 Magyar Telekom Távközlési Nyrt,HU,TELECOM
 Nemzeti Média- és Hírközlési Hatóság,HU,TELECOM
 One Magyarország Zrt,HU,TELECOM
@@ -2542,21 +2943,36 @@ TARR Építő Szolgáltató és Kereskedelmi Kft,HU,TELECOM
 Yettel Magyarország Zrt,HU,TELECOM
 Bank Indonesia,ID,BANKING
 PT Bank Central Asia Tbk,ID,BANKING
+PT Bank CIMB Niaga Tbk,ID,BANKING
+PT Bank Danamon Indonesia Tbk,ID,BANKING
 PT Bank Mandiri (Persero) Tbk,ID,BANKING
 PT Bank Negara Indonesia (Persero) Tbk,ID,BANKING
+PT Bank Permata Tbk,ID,BANKING
 PT Bank Rakyat Indonesia (Persero) Tbk,ID,BANKING
+PT Bank Syariah Indonesia Tbk,ID,BANKING
+PT Bank Tabungan Negara (Persero) Tbk,ID,BANKING
 Kementerian Energi dan Sumber Daya Mineral,ID,ENERGY
 PT Geo Dipa Energi (Persero),ID,ENERGY
 PT PLN (Persero),ID,ENERGY
 PT PLN Indonesia Power,ID,ENERGY
 PT PLN Nusantara Power,ID,ENERGY
+PT Ajaib Sekuritas Asia,ID,FINTECH
 PT Akulaku Finance Indonesia,ID,FINTECH
+PT Amartha Mikro Fintek,ID,FINTECH
+PT Bibit Tumbuh Bersama,ID,FINTECH
 PT Dompet Anak Bangsa,ID,FINTECH
 PT Espay Debit Indonesia Koe,ID,FINTECH
 PT FinAccel Digital Indonesia,ID,FINTECH
+PT Indodax Nasional Indonesia,ID,FINTECH
+PT Pintu Kemana Saja,ID,FINTECH
 PT Visionet Internasional,ID,FINTECH
 Dewan Perwakilan Daerah Republik Indonesia,ID,GOV
 Dewan Perwakilan Rakyat Republik Indonesia,ID,GOV
+Kejaksaan Agung Republik Indonesia,ID,GOV
+Kementerian Dalam Negeri Republik Indonesia,ID,GOV
+Kementerian Keuangan Republik Indonesia,ID,GOV
+Kementerian Luar Negeri Republik Indonesia,ID,GOV
+Kementerian Pertahanan Republik Indonesia,ID,GOV
 Mahkamah Agung Republik Indonesia,ID,GOV
 Mahkamah Konstitusi Republik Indonesia,ID,GOV
 Majelis Permusyawaratan Rakyat Republik Indonesia,ID,GOV
@@ -2586,24 +3002,39 @@ Bank of Ireland Group plc,IE,BANKING
 EBS d.a.c.,IE,BANKING
 Permanent TSB plc,IE,BANKING
 An Coimisiun um Rialail Fontais,IE,ENERGY
+Bord Gais Energy,IE,ENERGY
 Bord na Mona,IE,ENERGY
 EirGrid plc,IE,ENERGY
 Electricity Supply Board,IE,ENERGY
+Energia Group,IE,ENERGY
+Flogas Ireland,IE,ENERGY
 Gas Networks Ireland,IE,ENERGY
+Pinergy,IE,ENERGY
+SSE Airtricity Limited,IE,ENERGY
 Conexim Advisors Limited,IE,FINTECH
 CurrencyFair Limited,IE,FINTECH
 Fire Financial Services Limited,IE,FINTECH
 InterPay Limited trading as TransferMate,IE,FINTECH
 Stripe Technology Europe Limited,IE,FINTECH
 An Garda Siochana,IE,GOV
+Central Statistics Office,IE,GOV
+Competition and Consumer Protection Commission,IE,GOV
 Courts Service,IE,GOV
+Data Protection Commission,IE,GOV
+Environmental Protection Agency,IE,GOV
 Houses of the Oireachtas,IE,GOV
 National Treasury Management Agency,IE,GOV
 Office of the Revenue Commissioners,IE,GOV
+Workplace Relations Commission,IE,GOV
 AXA Insurance dac trading as Laya Healthcare,IE,HEALTH
+Beacon Hospital,IE,HEALTH
+Blackrock Health,IE,HEALTH
+Bon Secours Health System,IE,HEALTH
+Children's Health Ireland,IE,HEALTH
 Feidhmeannacht na Seirbhise Slainte,IE,HEALTH
 Irish Life Health dac,IE,HEALTH
 Mater Misericordiae University Hospital,IE,HEALTH
+St. James's Hospital,IE,HEALTH
 Vhi Insurance DAC,IE,HEALTH
 Barryroe Offshore Energy plc,IE,OIL_GAS
 Certa Ireland,IE,OIL_GAS
@@ -2622,14 +3053,24 @@ Virgin Media Ireland,IE,TELECOM
 Vodafone Ireland,IE,TELECOM
 Bank Hapoalim B.M.,IL,BANKING
 Bank Leumi le-Israel B.M.,IL,BANKING
+Bank of Jerusalem Ltd.,IL,BANKING
 First International Bank of Israel Ltd.,IL,BANKING
 Israel Discount Bank Ltd.,IL,BANKING
 Mizrahi Tefahot Bank Ltd.,IL,BANKING
+בנק יהב לעובדי המדינה בעמ,IL,BANKING
+בנק ישראל,IL,BANKING
+בנק מרכנתיל דיסקונט בעמ,IL,BANKING
+וואן זירו הבנק הדיגיטלי בעמ,IL,BANKING
 Doral Group Renewable Energy Resources Ltd.,IL,ENERGY
 Enlight Renewable Energy Ltd.,IL,ENERGY
 O.P.C. Energy Ltd.,IL,ENERGY
 Shikun & Binui Energy Ltd.,IL,ENERGY
+אנלייט אנרגיה מתחדשת בעמ,IL,ENERGY
+דוראד אנרגיה בעמ,IL,ENERGY
+דליה אנרגיות בעמ,IL,ENERGY
 חברת החשמל לישראל בעמ,IL,ENERGY
+נגה החברה לניהול מערכת החשמל בעמ,IL,ENERGY
+קבוצת אדלטק,IL,ENERGY
 Isracard Ltd.,IL,FINTECH
 Nayax Ltd.,IL,FINTECH
 Rapyd Payments Israel Ltd,IL,FINTECH
@@ -2641,7 +3082,12 @@ Rapyd Payments Israel Ltd,IL,FINTECH
 משרד החוץ,IL,GOV
 משרד המשפטים,IL,GOV
 Amal Holdings A.D. Ltd.,IL,HEALTH
+המרכז הרפואי הדסה,IL,HEALTH
+המרכז הרפואי שיבא תל השומר,IL,HEALTH
+המרכז הרפואי שערי צדק,IL,HEALTH
+המרכז הרפואי תל אביב עש סוראסקי,IL,HEALTH
 מכבי שירותי בריאות,IL,HEALTH
+מרכז רפואי רמבם,IL,HEALTH
 קופת חולים מאוחדת,IL,HEALTH
 שירותי בריאות כללית,IL,HEALTH
 שירותי בריאות לאומית,IL,HEALTH
@@ -2650,11 +3096,16 @@ Navitas Petroleum Limited Partnership,IL,OIL_GAS
 NewMed Energy - Limited Partnership,IL,OIL_GAS
 Oil Refineries Ltd.,IL,OIL_GAS
 Paz Oil Company Ltd.,IL,OIL_GAS
+גלובל-אי אונליין,IL,TECH
 וויקס.קום,IL,TECH
+טאואר סמיקונדקטור,IL,TECH
 מאנדיי.קום,IL,TECH
+מטריקס אי.טי,IL,TECH
 נייס,IL,TECH
 סייבר-ארק סופטוור,IL,TECH
+פלייטיקה הולדינג,IL,TECH
 צ'ק פוינט סופטוור טכנולוגיות,IL,TECH
+קוונטום מכינס,IL,TECH
 Bezeq The Israeli Telecommunication Corp. Ltd.,IL,TELECOM
 Cellcom Israel Ltd.,IL,TELECOM
 Partner Communications Company Ltd.,IL,TELECOM
@@ -3363,11 +3814,28 @@ SK Broadband,KR,TELECOM
 SK Telecom,KR,TELECOM
 SK Telink,KR,TELECOM
 U+ U Mobile,KR,TELECOM
+Banque centrale du Luxembourg,LU,BANKING
+Banque de Luxembourg,LU,BANKING
+Banque et Caisse d'Épargne de l'État Luxembourg,LU,BANKING
+Banque Internationale à Luxembourg,LU,BANKING
+Banque Raiffeisen,LU,BANKING
+BGL BNP Paribas,LU,BANKING
+Clearstream Banking,LU,BANKING
+ING Luxembourg,LU,BANKING
+Quintet Private Bank (Europe),LU,BANKING
 Creos Luxembourg,LU,ENERGY
 Enovos Luxembourg,LU,ENERGY
 Institut Luxembourgeois de Régulation,LU,ENERGY
 LuxEnergie,LU,ENERGY
 Société Électrique de l'Our,LU,ENERGY
+Bitstamp Europe,LU,FINTECH
+Digicash Payments,LU,FINTECH
+Finologee,LU,FINTECH
+LUXHUB,LU,FINTECH
+MANGOPAY S.A.,LU,FINTECH
+Moventum S.C.A.,LU,FINTECH
+Sogexia S.A.,LU,FINTECH
+STOKR S.A.,LU,FINTECH
 Caisse Nationale de Santé,LU,HEALTH
 Centre Hospitalier de Luxembourg,LU,HEALTH
 Centre Hospitalier du Nord,LU,HEALTH
@@ -3379,6 +3847,11 @@ Esso Luxembourg S.à r.l.,LU,OIL_GAS
 Kuwait Petroleum (Luxembourg) S.A.,LU,OIL_GAS
 Shell Luxembourgeoise S.à r.l.,LU,OIL_GAS
 TotalEnergies Marketing Luxembourg S.A.,LU,OIL_GAS
+DEEP,LU,TECH
+INCERT,LU,TECH
+LuxConnect S.A.,LU,TECH
+LuxProvide S.A.,LU,TECH
+LuxTrust S.A.,LU,TECH
 Cegecom S.A.,LU,TELECOM
 Eltrona Interdiffusion S.A.,LU,TELECOM
 Orange Communications Luxembourg S.A.,LU,TELECOM
@@ -3806,16 +4279,43 @@ Eerste Kamer der Staten-Generaal,NL,GOV
 Hoge Raad der Nederlanden,NL,GOV
 Raad van State,NL,GOV
 Tweede Kamer der Staten-Generaal,NL,GOV
+Coöperatie VGZ U.A.,NL,HEALTH
 Erasmus Universitair Medisch Centrum Rotterdam,NL,HEALTH
+Menzis Zorgverzekeraar N.V.,NL,HEALTH
+Onderlinge Waarborgmaatschappij CZ groep U.A.,NL,HEALTH
 RIVM,NL,HEALTH
 Stichting Amsterdam UMC,NL,HEALTH
+Stichting Radboud universitair medisch centrum,NL,HEALTH
 Universitair Medisch Centrum Utrecht,NL,HEALTH
+Zilveren Kruis Zorgverzekeringen N.V.,NL,HEALTH
 Zorginstituut Nederland,NL,HEALTH
+Energie Beheer Nederland B.V.,NL,OIL_GAS
+Nederlandse Aardolie Maatschappij B.V.,NL,OIL_GAS
+ONE-Dyas B.V.,NL,OIL_GAS
+Royal Vopak N.V.,NL,OIL_GAS
+SBM Offshore N.V.,NL,OIL_GAS
+Shell Nederland B.V.,NL,OIL_GAS
+Wintershall Noordzee B.V.,NL,OIL_GAS
+Zeeland Refinery N.V.,NL,OIL_GAS
+AFAS Software B.V.,NL,TECH
 ASM International N.V.,NL,TECH
 ASML Holding N.V.,NL,TECH
 BE Semiconductor Industries N.V.,NL,TECH
+CM.com N.V.,NL,TECH
+Exact Group B.V.,NL,TECH
+Just Eat Takeaway.com N.V.,NL,TECH
+Prosus N.V.,NL,TECH
 TomTom N.V.,NL,TECH
 Wolters Kluwer N.V.,NL,TECH
+Budget Thuis B.V.,NL,TELECOM
+DELTA Fiber Nederland B.V.,NL,TELECOM
+Eurofiber Nederland B.V.,NL,TELECOM
+Freedom Internet B.V.,NL,TELECOM
+Koninklijke KPN N.V.,NL,TELECOM
+Lycamobile Netherlands Limited,NL,TELECOM
+Odido Netherlands B.V.,NL,TELECOM
+VodafoneZiggo Group B.V.,NL,TELECOM
+Voys B.V.,NL,TELECOM
 DNB Bank ASA,NO,BANKING
 SpareBank 1 SMN,NO,BANKING
 SpareBank 1 Sør-Norge ASA,NO,BANKING
@@ -3826,20 +4326,25 @@ Lyse AS,NO,ENERGY
 Statkraft AS,NO,ENERGY
 Statnett SF,NO,ENERGY
 Å Energi AS,NO,ENERGY
-Firi AS,NO,FINTECH
-FundingPartner AS,NO,FINTECH
-Kron AS,NO,FINTECH
-Neonomics AS,NO,FINTECH
-Vipps MobilePay AS,NO,FINTECH
 Arbeids- og velferdsetaten,NO,GOV
+Datatilsynet,NO,GOV
+Finanstilsynet,NO,GOV
 Forsvaret,NO,GOV
 Politidirektoratet,NO,GOV
+Riksrevisjonen,NO,GOV
 Skatteetaten,NO,GOV
+Statens vegvesen,NO,GOV
 Stortinget,NO,GOV
+Utlendingsdirektoratet,NO,GOV
 Aker BP ASA,NO,OIL_GAS
+ConocoPhillips Skandinavia AS,NO,OIL_GAS
+DNO ASA,NO,OIL_GAS
 Equinor ASA,NO,OIL_GAS
 Gassco AS,NO,OIL_GAS
+OMV Norge AS,NO,OIL_GAS
 Petoro AS,NO,OIL_GAS
+Sokkeldirektoratet,NO,OIL_GAS
+TotalEnergies EP Norge AS,NO,OIL_GAS
 Vår Energi ASA,NO,OIL_GAS
 Atea ASA,NO,TECH
 Cognite AS,NO,TECH
@@ -4028,18 +4533,41 @@ WOW Perú,PE,TELECOM
 Bangko Sentral ng Pilipinas,PH,BANKING
 Bank of the Philippine Islands,PH,BANKING
 BDO Unibank Inc.,PH,BANKING
+China Banking Corporation,PH,BANKING
 Land Bank of the Philippines,PH,BANKING
 Metropolitan Bank and Trust Company,PH,BANKING
+Philippine National Bank,PH,BANKING
+Rizal Commercial Banking Corporation,PH,BANKING
+Security Bank Corporation,PH,BANKING
+UnionBank of the Philippines,PH,BANKING
 Aboitiz Power Corporation,PH,ENERGY
+ACEN Corporation,PH,ENERGY
 Energy Regulatory Commission,PH,ENERGY
+First Gen Corporation,PH,ENERGY
 Manila Electric Company,PH,ENERGY
 National Grid Corporation of the Philippines,PH,ENERGY
+National Power Corporation,PH,ENERGY
+Philippine Electricity Market Corporation,PH,ENERGY
+Power Sector Assets and Liabilities Management Corporation,PH,ENERGY
 San Miguel Global Power Holdings Corp.,PH,ENERGY
+Kagawaran ng Impormasyon at Komunikasyong Teknolohiya,PH,GOV
+Kagawaran ng Kalakalan at Industriya,PH,GOV
+Kagawaran ng Katarungan,PH,GOV
+Kagawaran ng Pananalapi,PH,GOV
+Kapulungan ng mga Kinatawan ng Pilipinas,PH,GOV
+Korte Suprema ng Pilipinas,PH,GOV
+Senado ng Pilipinas,PH,GOV
+Tanggapan ng Pangulo ng Pilipinas,PH,GOV
 East Avenue Medical Center,PH,HEALTH
+Lung Center of the Philippines,PH,HEALTH
+Makati Medical Center,PH,HEALTH
+National Kidney and Transplant Institute,PH,HEALTH
 Philippine General Hospital,PH,HEALTH
 Philippine Health Insurance Corporation,PH,HEALTH
 Philippine Heart Center,PH,HEALTH
 Southern Philippines Medical Center,PH,HEALTH
+St. Luke's Medical Center,PH,HEALTH
+The Medical City,PH,HEALTH
 Chevron Philippines Inc,PH,OIL_GAS
 Petron Corporation,PH,OIL_GAS
 Philippine National Oil Company,PH,OIL_GAS
@@ -4055,6 +4583,16 @@ DITO Telecommunity Corporation,PH,TELECOM
 Eastern Telecommunications Philippines Inc,PH,TELECOM
 Globe Telecom Inc,PH,TELECOM
 PLDT Inc,PH,TELECOM
+Alior Bank S.A.,PL,BANKING
+Bank Gospodarstwa Krajowego,PL,BANKING
+Bank Millennium S.A.,PL,BANKING
+Bank Polska Kasa Opieki S.A.,PL,BANKING
+BNP Paribas Bank Polska S.A.,PL,BANKING
+ING Bank Śląski S.A.,PL,BANKING
+mBank S.A.,PL,BANKING
+Narodowy Bank Polski,PL,BANKING
+Powszechna Kasa Oszczędności Bank Polski S.A.,PL,BANKING
+Santander Bank Polska S.A.,PL,BANKING
 Enea S.A.,PL,ENERGY
 Energa S.A.,PL,ENERGY
 Polska Grupa Energetyczna S.A.,PL,ENERGY
@@ -4065,11 +4603,16 @@ Krajowa Izba Rozliczeniowa S.A.,PL,FINTECH
 Krajowy Integrator Płatności S.A.,PL,FINTECH
 PayPro S.A.,PL,FINTECH
 PayU S.A.,PL,FINTECH
+Główny Urząd Statystyczny,PL,GOV
 Kancelaria Sejmu,PL,GOV
 Kancelaria Senatu,PL,GOV
+Komisja Nadzoru Finansowego,PL,GOV
 Naczelny Sąd Administracyjny,PL,GOV
+Najwyższa Izba Kontroli,PL,GOV
 Sąd Najwyższy,PL,GOV
 Trybunał Konstytucyjny,PL,GOV
+Urząd Ochrony Konkurencji i Konsumentów,PL,GOV
+Zakład Ubezpieczeń Społecznych,PL,GOV
 Centrum Medyczne Enel-Med S.A.,PL,HEALTH
 Grupa LUX MED,PL,HEALTH
 Medicover Polska,PL,HEALTH
@@ -4080,6 +4623,11 @@ Operator Gazociągów Przesyłowych GAZ-SYSTEM S.A.,PL,OIL_GAS
 ORLEN,PL,OIL_GAS
 PERN S.A.,PL,OIL_GAS
 Polska Spółka Gazownictwa sp. z o.o.,PL,OIL_GAS
+Asseco Poland S.A.,PL,TECH
+Comarch S.A.,PL,TECH
+Comp S.A.,PL,TECH
+Ten Square Games S.A.,PL,TECH
+Vercom S.A.,PL,TECH
 Netia S.A.,PL,TELECOM
 Orange Polska S.A.,PL,TELECOM
 P4 Sp. z o.o.,PL,TELECOM
@@ -4196,6 +4744,13 @@ Repsol Portugal,PT,OIL_GAS
 Rubis Energia Portugal,PT,OIL_GAS
 Sonorgás,PT,OIL_GAS
 Tagusgás,PT,OIL_GAS
+Critical Software SA,PT,TECH
+Glintt Global Intelligent Technologies SA,PT,TECH
+Novabase SGPS SA,PT,TECH
+OutSystems Software em Rede SA,PT,TECH
+Reditus SGPS SA,PT,TECH
+Unipartner IT Services SA,PT,TECH
+WIT Software Consultoria e Software para a Internet Móvel SA,PT,TECH
 Ar Telecom,PT,TELECOM
 Claranet Portugal,PT,TELECOM
 DIGI Portugal,PT,TELECOM
@@ -4208,14 +4763,34 @@ NOWO,PT,TELECOM
 ONI,PT,TELECOM
 Proef,PT,TELECOM
 Vodafone Portugal,PT,TELECOM
+Banco Basa S.A.,PY,BANKING
 Banco Central del Paraguay,PY,BANKING
 Banco Continental S.A.E.C.A.,PY,BANKING
+Banco Familiar S.A.E.C.A.,PY,BANKING
+Banco GNB Paraguay S.A.,PY,BANKING
 Banco Itaú Paraguay S.A.,PY,BANKING
 Banco Nacional de Fomento,PY,BANKING
+Bancop S.A.,PY,BANKING
+Interfisa Banco S.A.E.C.A.,PY,BANKING
 Sudameris Bank S.A.E.C.A.,PY,BANKING
+ApiSolutions S.A.,PY,FINTECH
+Bancard S.A.,PY,FINTECH
+BEPSA del Paraguay S.A.E.C.A.,PY,FINTECH
+Credisolución S.A.E.C.A.,PY,FINTECH
+Financiera FIC S.A.E.C.A.,PY,FINTECH
+Netel Paraguay S.A.,PY,FINTECH
+Pagopar S.A.,PY,FINTECH
+Prester S.A.,PY,FINTECH
+Tu Financiera S.A.E.C.A.,PY,FINTECH
+Wepa S.A.,PY,FINTECH
 Corte Suprema de Justicia,PY,GOV
 Cámara de Diputados,PY,GOV
 Cámara de Senadores,PY,GOV
+Ministerio de Defensa Nacional,PY,GOV
+Ministerio de Economía y Finanzas,PY,GOV
+Ministerio de Industria y Comercio,PY,GOV
+Ministerio de Relaciones Exteriores,PY,GOV
+Ministerio de Tecnologías de la Información y Comunicación,PY,GOV
 Ministerio del Interior,PY,GOV
 Presidencia de la República del Paraguay,PY,GOV
 Asismed,PY,HEALTH
@@ -4487,7 +5062,12 @@ Zarubezhneft,RU,OIL_GAS
 Группа Позитив,RU,TECH
 МКПАО ВК,RU,TECH
 МКПАО Озон Холдингз,RU,TECH
+МКПАО Циан,RU,TECH
 МКПАО Яндекс,RU,TECH
+ПАО Группа Астра,RU,TECH
+ПАО Диасофт,RU,TECH
+ПАО ИВА,RU,TECH
+ПАО Софтлайн,RU,TECH
 ПАО Хэдхантер,RU,TECH
 Akado,RU,TELECOM
 Beeline,RU,TELECOM
@@ -4506,6 +5086,68 @@ Tattelecom,RU,TELECOM
 TransTeleCom,RU,TELECOM
 Ufanet,RU,TELECOM
 Yota,RU,TELECOM
+Al Rajhi Bank,SA,BANKING
+Alinma Bank,SA,BANKING
+Arab National Bank,SA,BANKING
+Bank AlBilad,SA,BANKING
+Bank AlJazira,SA,BANKING
+Banque Saudi Fransi,SA,BANKING
+Riyad Bank,SA,BANKING
+Saudi Awwal Bank,SA,BANKING
+Saudi Central Bank,SA,BANKING
+The Saudi National Bank,SA,BANKING
+Acwa Power Company,SA,ENERGY
+Rabigh Arabian Water and Electricity Company,SA,ENERGY
+Saudi Electricity Company,SA,ENERGY
+Saudi Electricity Regulatory Authority,SA,ENERGY
+Shuqaiq Water and Electricity Company,SA,ENERGY
+Geidea for Technology Company,SA,FINTECH
+Hala Company,SA,FINTECH
+HyperPay,SA,FINTECH
+Lean Technologies,SA,FINTECH
+Lendo Saudi for Financing Company,SA,FINTECH
+Tamara,SA,FINTECH
+Tap Financial Company,SA,FINTECH
+ديوان المظالم,SA,GOV
+مجلس الشورى,SA,GOV
+وزارة التجارة,SA,GOV
+وزارة التعليم,SA,GOV
+وزارة الخارجية,SA,GOV
+وزارة الداخلية,SA,GOV
+وزارة الدفاع,SA,GOV
+وزارة العدل,SA,GOV
+وزارة المالية,SA,GOV
+وزارة الموارد البشرية والتنمية الاجتماعية,SA,GOV
+Bupa Arabia for Cooperative Insurance,SA,HEALTH
+Dallah Healthcare Holding Company,SA,HEALTH
+Dr Sulaiman Al Habib Medical Group,SA,HEALTH
+King Faisal Specialist Hospital and Research Centre,SA,HEALTH
+Mediterranean and Gulf Insurance and Reinsurance Company,SA,HEALTH
+Ministry of Health,SA,HEALTH
+Ministry of National Guard Health Affairs,SA,HEALTH
+Mouwasat Medical Services Company,SA,HEALTH
+Public Health Authority,SA,HEALTH
+The Company for Cooperative Insurance Tawuniya,SA,HEALTH
+الشركة السعودية لمصافي الزيت,SA,OIL_GAS
+الشركة العربية للحفر,SA,OIL_GAS
+الشركة الوطنية للغازات الصناعية,SA,OIL_GAS
+شركة أديس القابضة,SA,OIL_GAS
+شركة أرامكو السعودية,SA,OIL_GAS
+شركة الدريس للخدمات البترولية والنقل,SA,OIL_GAS
+شركة ينبع للتكرير والبتروكيماويات (بترو رابغ),SA,OIL_GAS
+الشركة السعودية لتقنية المعلومات (سايت),SA,TECH
+حُمين,SA,TECH
+شركة المعمر لنظم المعلومات,SA,TECH
+شركة جاهز الدولية لتقنية نظم المعلومات,SA,TECH
+شركة سولوشنز باي stc (الشركة العربية لخدمات الإنترنت والاتصالات),SA,TECH
+شركة علم,SA,TECH
+شركة اتحاد اتصالات (موبايلي),SA,TELECOM
+شركة اتحاد عذيب للاتصالات,SA,TELECOM
+شركة الاتصالات السعودية,SA,TELECOM
+شركة الاتصالات المتكاملة (سلام),SA,TELECOM
+شركة الاتصالات المتنقلة السعودية (زين السعودية),SA,TELECOM
+فيرجن موبايل السعودية,SA,TELECOM
+هيئة الاتصالات والفضاء والتقنية,SA,TELECOM
 Avanza Bank,SE,BANKING
 Carnegie Investment Bank,SE,BANKING
 Handelsbanken,SE,BANKING
@@ -4658,6 +5300,16 @@ Ministry of Defence,SG,GOV
 Ministry of Finance,SG,GOV
 Parliament of Singapore,SG,GOV
 Prime Minister's Office,SG,GOV
+AIA Singapore Private Limited,SG,HEALTH
+Great Eastern Life Assurance Company Limited,SG,HEALTH
+Income Insurance Limited,SG,HEALTH
+Ministry of Health,SG,HEALTH
+National Healthcare Group,SG,HEALTH
+National University Health System,SG,HEALTH
+Prudential Assurance Company Singapore Pte Limited,SG,HEALTH
+Raffles Health Insurance Pte Ltd,SG,HEALTH
+Singapore Health Services,SG,HEALTH
+Singapore Life Ltd,SG,HEALTH
 Aster Chemicals and Energy Pte Ltd,SG,OIL_GAS
 City Energy Pte Ltd,SG,OIL_GAS
 Pavilion Energy Pte Ltd,SG,OIL_GAS
@@ -4838,6 +5490,62 @@ Turknet İletişim Hizmetleri A.Ş.,TR,TELECOM
 Türk Telekomünikasyon A.Ş.,TR,TELECOM
 Türksat Uydu Haberleşme Kablo TV ve İşletme A.Ş.,TR,TELECOM
 Vodafone Telekomünikasyon A.Ş.,TR,TELECOM
+中國信託商業銀行股份有限公司,TW,BANKING
+中央銀行,TW,BANKING
+兆豐國際商業銀行股份有限公司,TW,BANKING
+合作金庫商業銀行股份有限公司,TW,BANKING
+國泰世華商業銀行股份有限公司,TW,BANKING
+第一商業銀行股份有限公司,TW,BANKING
+臺灣土地銀行股份有限公司,TW,BANKING
+臺灣銀行股份有限公司,TW,BANKING
+華南商業銀行股份有限公司,TW,BANKING
+台灣汽電共生股份有限公司,TW,ENERGY
+台灣電力股份有限公司,TW,ENERGY
+和平電力股份有限公司,TW,ENERGY
+新桃電力股份有限公司,TW,ENERGY
+森霸電力股份有限公司,TW,ENERGY
+經濟部能源署,TW,ENERGY
+基富通證券股份有限公司,TW,FINTECH
+幣託科技股份有限公司,TW,FINTECH
+愛金卡股份有限公司,TW,FINTECH
+歐付寶電子支付股份有限公司,TW,FINTECH
+瑞保網路科技股份有限公司,TW,FINTECH
+街口電子支付股份有限公司,TW,FINTECH
+財金資訊股份有限公司,TW,FINTECH
+內政部,TW,GOV
+司法院,TW,GOV
+國防部,TW,GOV
+外交部,TW,GOV
+監察院,TW,GOV
+立法院,TW,GOV
+考試院,TW,GOV
+行政院,TW,GOV
+財政部,TW,GOV
+三軍總醫院,TW,HEALTH
+佛教慈濟醫療財團法人花蓮慈濟醫院,TW,HEALTH
+國立臺灣大學醫學院附設醫院,TW,HEALTH
+臺北榮民總醫院,TW,HEALTH
+衛生福利部,TW,HEALTH
+衛生福利部中央健康保險署,TW,HEALTH
+衛生福利部疾病管制署,TW,HEALTH
+長庚醫療財團法人,TW,HEALTH
+馬偕紀念醫院,TW,HEALTH
+高雄榮民總醫院,TW,HEALTH
+台塑石化股份有限公司,TW,OIL_GAS
+台灣中油股份有限公司,TW,OIL_GAS
+大台北區瓦斯股份有限公司,TW,OIL_GAS
+新海瓦斯股份有限公司,TW,OIL_GAS
+欣泰石油氣股份有限公司,TW,OIL_GAS
+欣雄天然氣股份有限公司,TW,OIL_GAS
+中華資安國際股份有限公司,TW,TECH
+台灣積體電路製造股份有限公司,TW,TECH
+台達電子工業股份有限公司,TW,TECH
+富邦媒體科技股份有限公司,TW,TECH
+愛卡拉互動媒體股份有限公司,TW,TECH
+精誠資訊股份有限公司,TW,TECH
+聯發科技股份有限公司,TW,TECH
+訊連科技股份有限公司,TW,TECH
+鴻海精密工業股份有限公司,TW,TECH
 Bank of America National Association,US,BANKING
 Board of Governors of the Federal Reserve System,US,BANKING
 Capital One National Association,US,BANKING
@@ -5075,3 +5783,76 @@ TDH Uruguay,UY,TELECOM
 Telecable Paysandú,UY,TELECOM
 TeleCable Uruguay,UY,TELECOM
 Ufinet Uruguay,UY,TELECOM
+Ngân hàng Nhà nước Việt Nam,VN,BANKING
+Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank),VN,BANKING
+Ngân hàng TMCP Công thương Việt Nam (VietinBank),VN,BANKING
+Ngân hàng TMCP Kỹ thương Việt Nam (Techcombank),VN,BANKING
+Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank),VN,BANKING
+Ngân hàng TMCP Quân đội (MB),VN,BANKING
+Ngân hàng TMCP Sài Gòn - Hà Nội (SHB),VN,BANKING
+Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank),VN,BANKING
+Ngân hàng TMCP Á Châu (ACB),VN,BANKING
+Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV),VN,BANKING
+Tập đoàn Điện lực Việt Nam (EVN),VN,ENERGY
+Tổng Công ty Phát điện 1 (EVNGENCO1),VN,ENERGY
+Tổng Công ty Phát điện 2 (EVNGENCO2),VN,ENERGY
+Tổng Công ty Phát điện 3 (EVNGENCO3),VN,ENERGY
+Tổng Công ty Truyền tải điện Quốc gia (EVNNPT),VN,ENERGY
+Tổng Công ty Điện lực Dầu khí Việt Nam (PV Power),VN,ENERGY
+Tổng Công ty Điện lực miền Bắc (EVNNPC),VN,ENERGY
+Tổng Công ty Điện lực miền Nam (EVNSPC),VN,ENERGY
+Tổng Công ty Điện lực Thành phố Hồ Chí Minh (EVNHCMC),VN,ENERGY
+Công ty Cổ phần 9Pay,VN,FINTECH
+Công ty Cổ phần Dịch vụ Di động Trực tuyến (M_Service - ví MoMo),VN,FINTECH
+Công ty Cổ phần Dịch vụ Trực tuyến Cộng đồng Việt (Payoo),VN,FINTECH
+Công ty Cổ phần Finhay,VN,FINTECH
+Công ty Cổ phần Giải pháp Thanh toán Việt Nam (VNPAY),VN,FINTECH
+Công ty Cổ phần Thanh toán Quốc gia Việt Nam (NAPAS),VN,FINTECH
+Công ty Cổ phần Tập đoàn Tima,VN,FINTECH
+Công ty TNHH Zion (ZaloPay),VN,FINTECH
+Tổng Công ty Dịch vụ số Viettel (Viettel Money),VN,FINTECH
+Tổng Công ty Truyền thông Đa phương tiện VTC (VTC Pay),VN,FINTECH
+Bộ Công an,VN,GOV
+Bộ Giáo dục và Đào tạo,VN,GOV
+Bộ Ngoại giao,VN,GOV
+Bộ Nội vụ,VN,GOV
+Bộ Quốc phòng,VN,GOV
+Bộ Tài chính,VN,GOV
+Bộ Tư pháp,VN,GOV
+Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam,VN,GOV
+Tòa án nhân dân tối cao,VN,GOV
+Viện kiểm sát nhân dân tối cao,VN,GOV
+Bảo hiểm Xã hội Việt Nam,VN,HEALTH
+Bệnh viện Bạch Mai,VN,HEALTH
+Bệnh viện K,VN,HEALTH
+Bệnh viện Nhi Trung ương,VN,HEALTH
+Bệnh viện Trung ương Huế,VN,HEALTH
+Bệnh viện Trung ương Quân đội 108,VN,HEALTH
+Hệ thống Bệnh viện Đa khoa Tâm Anh,VN,HEALTH
+Hệ thống Y tế Vinmec,VN,HEALTH
+Công ty cổ phần Lọc hóa dầu Bình Sơn,VN,OIL_GAS
+Liên doanh Việt - Nga Vietsovpetro,VN,OIL_GAS
+Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam,VN,OIL_GAS
+Tập đoàn Xăng dầu Việt Nam,VN,OIL_GAS
+Tổng Công ty cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam,VN,OIL_GAS
+Tổng Công ty cổ phần Khoan và Dịch vụ khoan Dầu khí,VN,OIL_GAS
+Tổng Công ty cổ phần Vận tải Dầu khí,VN,OIL_GAS
+Tổng Công ty Dầu Việt Nam - CTCP,VN,OIL_GAS
+Tổng Công ty Khí Việt Nam - CTCP,VN,OIL_GAS
+Công ty cổ phần Bkav,VN,TECH
+Công ty cổ phần Công nghệ - Viễn thông Elcom,VN,TECH
+Công ty cổ phần Công nghệ Công nghiệp Bưu chính Viễn thông VNPT Technology,VN,TECH
+Công ty cổ phần FPT,VN,TECH
+Công ty cổ phần MISA,VN,TECH
+Công ty cổ phần Rikkeisoft,VN,TECH
+Công ty cổ phần Ti Ki,VN,TECH
+Công ty cổ phần VNG,VN,TECH
+TMA Solutions,VN,TECH
+Công ty cổ phần Hạ tầng Viễn thông CMC,VN,TELECOM
+Công ty cổ phần Viễn thông Di động Vietnamobile,VN,TELECOM
+Công ty cổ phần Viễn thông FPT,VN,TELECOM
+Cục Viễn thông,VN,TELECOM
+Tập đoàn Bưu chính Viễn thông Việt Nam,VN,TELECOM
+Tập đoàn Công nghiệp - Viễn thông Quân đội,VN,TELECOM
+Tổng Công ty Viễn thông Di động Toàn cầu,VN,TELECOM
+Tổng Công ty Viễn thông MobiFone,VN,TELECOM
