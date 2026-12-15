@@ -115,6 +115,24 @@ class IndependentEndpointTests(unittest.TestCase):
         self.assertEqual(len(contacts),12 if health_ok else 5);self.assertEqual(len(contacts),len(set(contacts)))
     def test_all_failed_batches_complete_if_independent_health_ok(self): self.run_mock_campaign(True)
     def test_failed_own_control_stops_and_preserves_records(self): self.run_mock_campaign(False)
+    def test_the_pilot_network_guard_pauses_for_connectivity_not_for_review(self):
+        # Added on 2026-12-15: a batch the pilot ended because the workstation lost its network leaves a releasable pause.
+        fx=sectors.SectorGlobalTests();fx.setUp();self.addCleanup(fx.doCleanups)
+        st=state()
+        def batch(instance,cat,plan,*args,**kw):
+            hosts=[i['hostname'] for i in plan['items']]
+            st['reserved'].update(hosts);st['recent'].extend(hosts)
+            return {'reserved':len(hosts),'recorded':0,'results':[],'interrupted':'LOCAL_NETWORK'}
+        with patch.object(g.sc,'snapshot',side_effect=lambda *args:st),patch.object(p,'run',side_effect=batch),patch.object(g.time,'sleep'),patch.object(p,'capture',side_effect=AssertionError('network')):
+            nh,_,_,cap=fx.register('BANKING')
+            prop=sp.proposal(fx.root,fx.cat,nh,cap,fx.t,V5)
+            fh=sp.register(fx.root,fx.cat,prop,a.sha(a.canonical(prop)),'operator','v5-guard','actual review',True,fx.t)['frequency_policy_sha256']
+            r=g.run(fx.root,fx.cat,nh,fh,True,emit=lambda *args,**kw:None)
+        self.assertEqual(r['state'],'PAUSED_LOCAL_HEALTH')
+        stop=a.parse(a.private_read(g.n.global_root(fx.root,'BANKING')/'STOP',20000))
+        self.assertEqual(stop['reason'],'PAUSED_LOCAL_HEALTH');self.assertTrue(stop['trigger']['local_network_guard'])
+        from qmonitor import pause_release
+        self.assertEqual([m['sector'] for m in pause_release.markers(fx.root)],['BANKING'])
     def test_mixed_batch_no_extra_control(self):
         e=g.batch_evaluation([*OBSERVED[:4],good()],0,V5)
         self.assertIsNone(e['decision']);self.assertFalse(e['own_health_control_required'])

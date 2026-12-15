@@ -367,6 +367,15 @@ def load_plan(path):
         die('plan.json: priority_countries debe ser una lista de hasta 10 códigos de país')
     if type(plan['listing_cells']) is not int or not 1 <= plan['listing_cells'] <= 60:
         die('plan.json: listing_cells fuera de rango')
+    # Foco (desde el 14 de diciembre de 2026): un país e industria que se busca a fondo, con una celda por
+    # tema (ministerios, regiones, municipios...), cada noche, aunque la celda pase su objetivo o la cola esté llena.
+    plan.setdefault('focus', [])
+    def bad_focus(f):
+        return not isinstance(f, dict) or not re.fullmatch('[A-Z]{2}', str(f.get('country'))) or not re.fullmatch('[A-Z_]{2,20}', str(f.get('sector'))) \
+            or type(f.get('ask')) is not int or not 1 <= f['ask'] <= 40 or not isinstance(f.get('themes'), list) or not 1 <= len(f['themes']) <= 12 \
+            or any(not isinstance(t, str) or not 10 <= len(t) <= 400 or any(ord(ch) < 32 for ch in t) for t in f['themes'])
+    if not isinstance(plan['focus'], list) or len(plan['focus']) > 10 or any(bad_focus(f) for f in plan['focus']):
+        die('plan.json: focus debe ser una lista de hasta 10 {country, sector, ask (1-40), themes (1-12 textos)}')
     return plan
 
 
@@ -490,7 +499,8 @@ def targets(index, plan, rows, stats, day, lane='all'):
     counts = cell_counts(index, not_yet_merged(index, rows['queue']), rows['backlog'])
     urgent = set(plan['priority_countries'])
     full = len(rows['backlog']) >= 2 * plan['daily_max']
-    if full and not urgent:
+    focus = [f for f in plan['focus'] if f['sector'] in index['vocab']['sectors']] if lane != 'listings' else []
+    if full and not urgent and not focus:
         return {'date': day, 'phase': 'backlog', 'cells': [], 'note': 'hay pendientes para más de dos días: no se piden propuestas nuevas'}
     if full:
         # Con la cola llena se busca solo en los países urgentes: sus bolsas, y sus celdas de los registros oficiales.
@@ -520,7 +530,12 @@ def targets(index, plan, rows, stats, day, lane='all'):
         phase = 'listings' if phase == 'growth' else phase + '+listings'
     if full:
         phase = 'priority'
-    room = plan['cells_per_night'] - len(listed_cells)
+    # El foco va antes que todo: una celda por tema, sin objetivo ni descanso.
+    focused = [(f['country'], f['sector'], theme, f['ask']) for f in focus for theme in f['themes']]
+    focused = focused[:max(0, plan['cells_per_night'] - len(listed_cells))]
+    if focused:
+        phase = 'focus+' + phase
+    room = plan['cells_per_night'] - len(listed_cells) - len(focused)
     # Las celdas de siempre no repiten esta noche un país e industria que ya recorre una bolsa.
     taken = {(country, c['sector']) for c in listed_cells for country in c['countries']}
     pool = sorted((x for x in pool if not resting(x[0] + '|' + x[1]) and x not in taken), key=lambda x: (x[0] not in urgent, counts[x[0] + '|' + x[1]]))
@@ -535,14 +550,15 @@ def targets(index, plan, rows, stats, day, lane='all'):
     chosen = chosen[:room]
     chosen += [item for item in pool if item not in chosen][:room - len(chosen)]
     cells = list(listed_cells)
-    for country, sector in chosen:
+    for country, sector, theme, ask in focused + [(c, s, '', plan['ask_per_cell']) for c, s in chosen if (c, s) not in {(f['country'], f['sector']) for f in focus}]:
         key = country + '|' + sector
         mine = [r for name in ('queue', 'backlog', 'held') for r in rows[name] if cell(r) == key]
         # Los nombres conocidos son los de todo el país, en cualquier industria: una institución no se propone dos veces
         # con otro sitio ni bajo otra industria.
-        cells.append({'country': country, 'sector': sector, 'have': counts[key], 'ask': plan['ask_per_cell'],
+        cells.append(dict({'country': country, 'sector': sector, 'have': counts[key], 'ask': ask,
                       'known_domains': sorted(set(index['cells'].get(key, {}).get('domains', [])) | {r['domain'] for r in mine}),
-                      'known_names': sorted({r['institution_name'] for name in ('queue', 'backlog', 'held') for r in rows[name] if r['country'] == country})})
+                      'known_names': sorted({r['institution_name'] for name in ('queue', 'backlog', 'held') for r in rows[name] if r['country'] == country})},
+                      **({'focus': theme} if theme else {})))
     return {'date': day, 'phase': phase, 'cells': cells, 'note': ''}
 
 
@@ -587,7 +603,7 @@ def cmd_targets(a):
     else:
         print('Fase: %s%s' % (result['phase'], ' · ' + result['note'] if result['note'] else ''))
         for c in result['cells']:
-            print('  %s · %-8s tiene %3d · pedir %d%s' % (c['country'], c['sector'], c['have'], c['ask'], ' · bolsa (%d ya propuestas, %d países)' % (c['listed'], len(c['countries'])) if c.get('listing') else ''))
+            print('  %s · %-8s tiene %3d · pedir %d%s' % (c['country'], c['sector'], c['have'], c['ask'], ' · bolsa (%d ya propuestas, %d países)' % (c['listed'], len(c['countries'])) if c.get('listing') else (' · foco: ' + c['focus'][:60]) if c.get('focus') else ''))
     return 0 if result['cells'] else 3
 
 
@@ -621,6 +637,8 @@ def cmd_prompt(a):
                      % (c['market'], c['sector'], ', '.join(c['countries']), c['order'], c['listing'], ', '.join(c['evidence_hosts']))]
         else:
             lines = ['### %s · %s — propose up to %d' % (c['country'], c['sector'], c['ask'])]
+            if c.get('focus'):
+                lines.append('Focus of this cell: %s Several cells of tonight share this country and sector, each with its own focus: propose here only bodies of this focus, and cover it as completely as the official directory allows, largest or highest-ranking first.' % c['focus'])
         lines.append('Already known domains (do not propose): ' + (', '.join(c['known_domains']) or 'none yet'))
         if c['known_names']:
             lines.append('Institutions of %s already known, in any sector (do not propose them again, under any name or website): ' % ('these countries' if c.get('listing') else 'this country') + '; '.join(c['known_names']))
@@ -838,8 +856,15 @@ def cmd_build(a):
     for r in rows:
         in_master[r['domain'].lower().rstrip('.')].add(cell(r))
     added, skipped, merged, deferred, per_sector = [], [], 0, 0, collections.Counter()
+    try:
+        pending = json.loads(a.pending or '{}')
+    except ValueError:
+        pending = None
+    if not isinstance(pending, dict) or any(not isinstance(k, str) or type(v) is not int or v < 0 for k, v in pending.items()):
+        die('--pending debe ser un objeto JSON {industria: sitios que esperan su primera medición}')
     in_page = page_check(a.state)
-    for queued in read(a.state, 'queue'):
+    # Los países urgentes del plan entran primero en la edición (el resto conserva el orden de la cola).
+    for queued in sorted(read(a.state, 'queue'), key=lambda r: r['country'] not in plan['priority_countries']):
         if cell(queued) in in_master.get(queued['domain'], ()):
             merged += 1                                    # entró en una edición anterior
             continue
@@ -856,7 +881,9 @@ def cmd_build(a):
         if hits:
             skipped.append((queued['domain'], 'NAME_IN_PAGE', 'su %s «%s» aparece en %s: cambiar esa palabra de la página para que entre' % (hits[0][1], hits[0][2], hits[0][0])))
             continue
-        if (a.max and len(added) >= a.max) or (a.max_per_sector and per_sector[row['sector']] >= a.max_per_sector):
+        # El tope por industria descuenta los sitios que ya esperan su primera medición (--pending): entre los dos nunca
+        # superan lo que la autorización permanente deja medir por industria y corrida (15 de diciembre de 2026).
+        if (a.max and len(added) >= a.max) or (a.max_per_sector and per_sector[row['sector']] >= a.max_per_sector - pending.get(row['sector'], 0)):
             deferred += 1                                  # no se pierde: sigue en la cola y entra en la edición siguiente
             continue
         per_sector[row['sector']] += 1
@@ -956,6 +983,7 @@ def main(argv=None):
     p.add_argument('--output', required=True)
     p.add_argument('--max', type=int, default=0, help='altas como máximo en esta edición (0: todas); el resto queda en la cola')
     p.add_argument('--max-per-sector', type=int, default=0, help='altas como máximo por industria en esta edición (0: sin tope)')
+    p.add_argument('--pending', default='', help='JSON {industria: sitios que ya esperan su primera medición}: se descuentan del tope por industria')
     p.set_defaults(run=cmd_build)
     a = parser.parse_args(argv)
     return a.run(a) or 0

@@ -386,11 +386,15 @@ def aggregate(cat,selected,params,certs,cut,country_names,allowed, *, excluded=(
         science.update({k:provenance[k] for k in ('verified_records','eligible_records','rejected_records_or_batches','conflicting_latest_domains','unique_certificates','dns_indeterminate','tls_indeterminate','other_indeterminate')})
     # Why the latest observation was not conclusive: global counts of fixed classes, rare ones pooled
     # by the same rule as the algorithm distributions. Classes missing from the visible set add no scenario.
-    science['indeterminate_reasons']=None; science['sensitivity']=[]
+    science['indeterminate_reasons']=None; science['indeterminate_by_country']=None; science['sensitivity']=[]
     if reasons is not None:
         pending=sorted(d for d in all_hosts & selected.keys() if d not in valid)
         visible=distribution([reasons.get(d,'OTHER') for d in pending],set(REASONS))
         science['indeterminate_reasons']=visible
+        # The same classes by published country (added on 2026-12-15): where coverage is lost, so the search for domains can
+        # improve there. Counts of non-conclusive sites only, pooled by the same rule; no result of any site.
+        science['indeterminate_by_country']={c:{'missing':len(ds),'reasons':distribution([reasons.get(d,'OTHER') for d in ds],set(REASONS))}
+            for c in countries if by_country[c] for ds in [sorted(d for d in hosts(country=c) & selected.keys() if d not in valid)]}
         if visible and overall:
             base=overall['valid']
             for k in SENSITIVITY:
@@ -424,6 +428,31 @@ def aggregate(cat,selected,params,certs,cut,country_names,allowed, *, excluded=(
         ladder={'base':len(valid),'auth':len(au),'hybrid_shared':on_shared,'hybrid_other':len(hy)-(on_shared or 0),'classic':len(valid)-len(au)-len(hy)-zero,'no_tls13':zero or None}
         if (ladder['base'],ladder['auth'],ladder['classic']+zero,len(hy),on_shared)!=(overall['valid'],overall['auth'],overall['classic'],overall['hybrid']-overall['both'],overall['hybrid_shared']): raise ValueError('Escalera inconsistente con el total')
     return {'science':science,'schema':SCHEMA,'edition':EDITION,'low_coverage_pct':LOW_COVERAGE_PCT,'edge':edge,'infra':infra,'shared_minimum':SHARED_MIN,'ladder':ladder,'cut_utc':cut.isoformat(),'window_days':30,'minimum':MIN,'country_minimum':COUNTRY_MIN,'incoming':{c:country_names[c] for c in incoming},'sector_minimum':SECTOR_MIN,'incoming_sectors':[s for s in SECTORS if s in incoming_sectors],'scope':{'institutions':len(assoc),'domains':len(all_hosts),'countries':len(countries),'sectors':len(sectors),'regions':len(regions)},'overall':overall,'countries':{c:country_names[c] for c in countries},'country_regions':{c:next(a['region'] for a in assoc if a['country']==c) for c in countries},'country':by_country,'sector':by_sector,'region':by_region,'matrix':matrix,'algorithms':algs}
+
+def panel(cat,rows,cut,refused_reason=None,gap_days=7):
+    """The same sites over time (added on 2026-12-15): domains of the published catalogue with two conclusive observations at
+    least `gap_days` apart, the latest one and the latest one before it by that gap. Separates real change from catalogue
+    growth: a new country or industry moves the totals without any site changing. Global counts only, withheld below MIN_GROUP."""
+    from qmonitor import campaign,public_tls_pilot
+    domains={a['domain'] for a in cat['enabled']}; seen=collections.defaultdict(list)
+    for r in rows:
+        d=r['hostname']
+        if d not in domains or not campaign.bound(cat,r['catalogue_sha256'],d): continue
+        t=public_tls_pilot.utc(r['finished_at'])
+        if t>cut: continue
+        p=r.get('parameters') or {}
+        if r['state']=='CLASSIFIED' and p.get('verified_handshake') is True and p.get('key_exchange') in (CLASSIC,HYBRID) and p.get('authentication') in (CLASSIC,AUTH):
+            seen[d].append((t,p.get('key_exchange')==HYBRID or p.get('authentication')==AUTH))
+        elif (refused_reason or reason)(r)=='TLS13_REJECTED':
+            seen[d].append((t,False))
+    n=before=after=gained=lost=0
+    for d,obs in seen.items():
+        obs.sort(key=lambda o:o[0]); last=obs[-1]
+        prior=[o for o in obs if (last[0]-o[0]).days>=gap_days]
+        if not prior: continue
+        first=prior[-1]; n+=1; before+=first[1]; after+=last[1]; gained+=(not first[1]) and last[1]; lost+=first[1] and not last[1]
+    if n<MIN_GROUP: return None
+    return {'sites':n,'before':before,'after':after,'gained':gained,'lost':lost,'gap_days':gap_days}
 
 def compute(cat,rows,cut,*,excluded=(),rejected=0,networks_file=None):
     """The published figures, from a catalogue and observation records of any origin: the signed history (build) or records
@@ -469,6 +498,7 @@ def compute(cat,rows,cut,*,excluded=(),rejected=0,networks_file=None):
     sharing=block_sizes({d:r.get('selected_address') for d,(_,r) in newest.items() if r})
     networks={d:network_of(r.get('selected_address'),edge_meta) for d,(_,r) in newest.items() if r and (r['state']=='CLASSIFIED' or d in refused) and conclusive(d)} if edge_meta else None
     result=aggregate(cat,selected,params,certs,cut,names,allowed,incoming=incoming,incoming_sectors=incoming_sectors,excluded=excluded,reasons=reasons,refused=refused,networks=networks,edge_meta=edge_meta,sharing=sharing,provenance={'verified_records':len(rows),'eligible_records':quality['eligible_records'],'rejected_records_or_batches':rejected,'conflicting_latest_domains':quality['conflicting_latest_domains'],'unique_certificates':unique_certificates,'dns_indeterminate':dns,'tls_indeterminate':tls,'other_indeterminate':len(indeterminate)-dns-tls})
+    result['panel']=panel(cat,rows,cut)
     return result,cat
 def build(full=False):
     from qmonitor import campaign,attestation,public_tls_pilot

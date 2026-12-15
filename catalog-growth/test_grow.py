@@ -405,6 +405,20 @@ class Edition(Case):
         both = (folder / 'tres.csv').read_bytes()
         self.assertEqual((both.count(b',trece.com.ar,'), both.count(b',veinte.com.br,')), (1, 1))      # nada se pierde ni entra dos veces
 
+    def test_sites_already_waiting_their_first_measurement_count_against_the_industry_cap(self):
+        # 15 de diciembre de 2026: Gobierno quedó sin medir porque lo pendiente más lo nuevo pasó el tope de la autorización.
+        self.queue()
+        self.intake([proposal('Banco Veinte', 'BR', 'BANKING', 'veinte.com.br')])
+        self.run_cli('admit', '--no-dns', '--date', '2030-01-01')
+        folder = self.dir / 'edicion'
+        folder.mkdir()
+        code, out = self.run_cli('build-edition', '--catalog', str(self.master), '--output', str(folder / 'uno.csv'), '--max-per-sector', '2', '--pending', '{"BANKING": 1}')
+        self.assertIn('quedan en la cola para la edición siguiente (tope por edición): 1', out)          # dos bancos, lugar para uno
+        self.assertEqual((folder / 'uno.csv').read_bytes().count(b',BANKING,'), MASTER.count(b',BANKING,') + 1)
+        for bad in ('[1]', '{"BANKING": -1}', 'no'):
+            with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+                self.run_cli('build-edition', '--catalog', str(self.master), '--output', str(folder / 'dos.csv'), '--pending', bad)
+
     def test_two_institutions_confirmed_as_different_both_reach_the_edition(self):
         self.set_plan(daily_max=50)
         self.intake([proposal('First National Bank', 'US', 'BANKING', 'fnb-uno.com'), proposal('First National Bank', 'US', 'BANKING', 'fnb-dos.com')])
@@ -675,6 +689,26 @@ class PriorityCountries(Case):
         self.assertEqual(night['phase'], 'priority')
         self.assertEqual({c['country'] for c in night['cells']}, {'US'})
         self.assertEqual(len(night['cells']), len(VOCAB['sectors']))
+
+    def test_a_focus_gets_one_cell_per_theme_first_even_with_a_full_queue(self):
+        focus = [{'country': 'US', 'sector': 'GOV', 'ask': 25, 'themes': ['ministries and departments', 'counties and municipalities']}]
+        self.set_plan(daily_min=1, daily_max=1, cells_per_night=20, cell_target=1, focus=focus)
+        self.intake([proposal('Banco %d' % i, 'BR', 'BANKING', 'banco%d.com.br' % i) for i in range(3)])
+        night = json.loads(self.run_cli('targets', '--json', '--date', '2030-01-01')[1])
+        self.assertEqual([(c['country'], c['sector'], c['ask'], c.get('focus')) for c in night['cells'][:2]],
+                         [('US', 'GOV', 25, 'ministries and departments'), ('US', 'GOV', 25, 'counties and municipalities')])
+        self.assertEqual(sum(1 for c in night['cells'] if (c['country'], c['sector']) == ('US', 'GOV')), 2)
+        prompt = self.run_cli('prompt', '--targets', self.write_targets(night))[1] if hasattr(self, 'write_targets') else ''
+        if prompt:
+            self.assertIn('Focus of this cell: counties and municipalities', prompt)
+
+    def test_a_focus_is_checked(self):
+        for bad in ([{'country': 'US', 'sector': 'GOV', 'ask': 99, 'themes': ['ministries and departments']}],
+                    [{'country': 'US', 'sector': 'GOV', 'ask': 5, 'themes': []}], {'country': 'US'},
+                    [{'country': 'US', 'sector': 'GOV', 'ask': 5, 'themes': ['ministries and departments']}] * 11):
+            self.set_plan(focus=bad)
+            with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+                self.run_cli('status')
 
     def test_the_list_is_checked(self):
         for bad in (['usa'], 'US', ['US'] * 11):

@@ -158,10 +158,16 @@ def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     sub = p.add_subparsers(dest='command', required=True)
     q = sub.add_parser('plan'); q.add_argument('--out', type=pathlib.Path); q.add_argument('--at')
+    sub.add_parser('pending', help='JSON {industria: sitios que esperan su primera medición}; solo lee')
     for name in ('sector', 'check'):
         q = sub.add_parser(name); q.add_argument('dir'); q.add_argument('sector')
         if name == 'check': q.add_argument('result')
     args = p.parse_args(argv)
+    if args.command == 'pending':
+        try: first = engine(datetime.datetime.now(datetime.timezone.utc))[2]
+        except Exception as e:
+            print('No se pudo leer qué espera su primera medición: %s' % e, file=sys.stderr); return 3
+        print(json.dumps(first, sort_keys=True)); return 0
     if args.command == 'sector':
         count, days = planned(args.dir, args.sector)
         if count: print('%d\t%s' % (days, pathlib.Path(args.dir, args.sector + '.txt')))

@@ -318,6 +318,28 @@ def exclusions(root):
     return set(d)
 
 
+# Local network guard (added in place on 2026-12-15 at the operator's request). A failure that a broken network of this
+# workstation would also cause (no name resolution, a timeout, a refused or unreachable connection) is checked against one
+# control session to the operator's own domain before it is recorded. If that control fails too, the failure is ours, not
+# the site's: nothing is recorded for that site, the batch ends and the campaign pauses for connectivity. The site stays
+# reserved and unrecorded, like one an interrupted batch did not reach. No site is retried and nothing else changes.
+CONTROL_HOST='i-314.com'
+NETWORK_CODES={'DNS_RESOLUTION_FAILED','DNS_NO_PUBLIC_ADDRESS','PROCESS_TIMEOUT'}
+NETWORK_HINTS={'CONNECTION_REFUSED','CONNECTION_RESET','CONNECTION_TIMEOUT','NETWORK_UNREACHABLE'}
+
+def network_doubt(body):
+    d=body.get('failure_diagnostic')
+    if body.get('state')=='CLASSIFIED' or not isinstance(d,dict): return False
+    return d.get('code') in NETWORK_CODES or bool(NETWORK_HINTS & set(d.get('client_hints') or []))
+
+def local_network_ok(exe,version,ca):
+    try:
+        raw,body=capture(CONTROL_HOST,exe,version,ca)
+    except Exception:
+        return False
+    return raw is not None and body.get('state')=='CLASSIFIED' and (body.get('parameters') or {}).get('verified_handshake') is True
+
+
 def first_attempt_only(hosts,batches,renewals):
     """A revised frequency never authorizes reattempts.
 
@@ -368,7 +390,7 @@ def run(instance,cat,plan,expected,reviewer,reference,basis,confirmed=False,freq
         if frequency_policy is not None: review['frequency_policy_sha256']=frequency_policy
         a.write_atomic(dest/'plan.json',a.canonical(plan)); a.write_atomic(dest/'review.json',a.canonical(review))
         a.write_atomic(dest/'reservation.json',a.canonical({'reserved_at':now.isoformat(),'hosts':hosts}))
-        results=[]
+        results=[]; interrupted=None
         for i,host in enumerate(hosts):
             if i: time.sleep(3)
             if (root/'STOP').exists() or host in exclusions(root) or datetime.now(timezone.utc)>=utc(plan['expires_at']): break
@@ -378,6 +400,8 @@ def run(instance,cat,plan,expected,reviewer,reference,basis,confirmed=False,freq
             with a.locked(instance/'attestation'):
                 if a.state(instance/'attestation')['active']!=kid: raise ValueError('Clave activa cambió')
                 raw,body=capture(host,exe,version,ca)
+                if network_doubt(body) and not local_network_ok(exe,version,ca):
+                    interrupted='LOCAL_NETWORK'; break
                 if raw is not None: put_object(objects,raw)
                 body.update(plan_sha256=digest,review_sha256=a.sha(a.canonical(review)))
                 env=seal(body,kid,private,public)
@@ -386,7 +410,7 @@ def run(instance,cat,plan,expected,reviewer,reference,basis,confirmed=False,freq
             results.append({'hostname':host,'state':body['state'],'parameters':body['parameters'],'certificate_sha256':body['certificate_sha256'],
                             **({'failure_diagnostic':body['failure_diagnostic']} if 'failure_diagnostic' in body else {})})
         return {'engine':ENGINE,'plan_sha256':digest,'reserved':len(hosts),'recorded':len(results),
-                'results':results,'publication_enabled':False,'llm_calls':0}
+                'results':results,'publication_enabled':False,'llm_calls':0,**({'interrupted':interrupted} if interrupted else {})}
 
 
 def verified_history(instance):

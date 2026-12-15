@@ -434,6 +434,12 @@ def run(instance,cat,nh,fh,confirmed,emit=print):
                 st=sc.snapshot(instance,now()); v=campaign_progress(instance,cat,st,policy); summary['final']=v; save()
                 emit(json.dumps({'batch':len(batches),'reserved':reserved,'recorded':recorded,'results':results,
                     'remaining_initial_budget':budget,**compact(v)},ensure_ascii=False),flush=True)
+                # The pilot's network guard ended the batch: the workstation lost its network, so the campaign pauses for
+                # connectivity (released automatically after a control session) instead of stopping for review.
+                if result.get('interrupted')=='LOCAL_NETWORK' and recorded<reserved and not (st['rejected'] or st['stopped'] or (root/'STOP').exists()):
+                    summary['state']='PAUSED_LOCAL_HEALTH'
+                    a.write_atomic(root/'STOP',a.canonical({'reason':summary['state'],'at':now().isoformat(),'run':str(checkpoint),'trigger':{'local_network_guard':True}}),replace=True)
+                    break
                 if recorded!=reserved or st['rejected'] or st['stopped'] or (root/'STOP').exists():
                     summary['state']='STOPPED_FOR_REVIEW'; break
                 evaluation=batch_evaluation(results,consecutive,rule)
