@@ -9,6 +9,7 @@
 [![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-529a63.svg)](https://csrc.nist.gov/pubs/fips/203/final)
 [![pruebas](https://img.shields.io/badge/pruebas-570%20correctas-brightgreen.svg)](#correr-las-pruebas)
 [![reproducible](https://img.shields.io/badge/cifras-reproducibles-5c8ec9.svg)](REPRODUCIR.txt)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216931.svg)](https://doi.org/10.5281/zenodo.25216931)
 
 **[Tablero en vivo](https://qmonitor.i-314.com/?lang=es)** · **[Reproducir las cifras](REPRODUCIR.txt)** · **[Datos abiertos](reproduce/published/)** · **[Lista de objetivos](reproduce/targets.csv)**
 
@@ -127,6 +128,23 @@ Comprobado el 12 de diciembre de 2026: corriendo los dos últimos pasos sobre lo
 El colector abre una sesión TLS por sitio y no envía nada más. Si repetís la medición, mantené la pausa y la pasada única. Quien opera un sitio y quiere que quede afuera, o que se revise un resultado, puede escribir a **contact@i-314.com** desde una dirección de la institución; un sitio excluido no vuelve a contactarse y sale de las cifras y de las listas.
 
 ## Cómo citar
+
+El paper del método (corte de datos del 14 de diciembre de 2026, commit `d341dd3`):
+
+```bibtex
+@techreport{brana2026qmonitor,
+  author      = {Bra{\~n}a, Juan Pablo},
+  title       = {{Q-MONITOR-314}: An Open, Reproducible Method for Measuring Post-Quantum Key Exchange on Institutional Websites, and the Effect of Shared Infrastructure},
+  institution = {I-314, Research Division},
+  type        = {Technical report},
+  year        = {2026},
+  publisher   = {Zenodo},
+  doi         = {10.5281/zenodo.25216931},
+  url         = {https://doi.org/10.5281/zenodo.25216931}
+}
+```
+
+El software y los datos abiertos:
 
 ```bibtex
 @misc{i314qmonitor2026,

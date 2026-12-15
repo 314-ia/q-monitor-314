@@ -23,3 +23,18 @@ keywords:
   - "X25519MLKEM768"
   - "internet measurement"
   - "NIST FIPS 203"
+preferred-citation:
+  type: report
+  title: "Q-MONITOR-314: An Open, Reproducible Method for Measuring Post-Quantum Key Exchange on Institutional Websites, and the Effect of Shared Infrastructure"
+  authors:
+    - family-names: "Braña"
+      given-names: "Juan Pablo"
+      orcid: "https://orcid.org/0009-0003-8930-0164"
+      affiliation: "I-314"
+  institution:
+    name: "I-314, Research Division"
+  publisher:
+    name: "Zenodo"
+  year: 2026
+  doi: "10.5281/zenodo.25216931"
+  url: "https://doi.org/10.5281/zenodo.25216931"

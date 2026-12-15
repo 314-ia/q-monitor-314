@@ -9,6 +9,7 @@
 [![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-529a63.svg)](https://csrc.nist.gov/pubs/fips/203/final)
 [![tests](https://img.shields.io/badge/tests-570%20passing-brightgreen.svg)](#run-the-tests)
 [![reproducible](https://img.shields.io/badge/figures-reproducible-5c8ec9.svg)](REPRODUCE.txt)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216931.svg)](https://doi.org/10.5281/zenodo.25216931)
 
 **[Live dashboard](https://qmonitor.i-314.com)** · **[Reproduce the figures](REPRODUCE.txt)** · **[Open data](reproduce/published/)** · **[Target list](reproduce/targets.csv)**
 
@@ -127,6 +128,23 @@ Checked on 12 December 2026: running the last two steps on the observatory's own
 The collector opens one TLS session per website and sends nothing else. If you repeat the measurement, keep the pause and the single pass. Operators who want a site left out, or a result reviewed, can write to **contact@i-314.com** from an address of the institution; an excluded site is not contacted again and leaves the figures and the lists.
 
 ## How to cite
+
+The method paper (data cut-off 14 December 2026, commit `d341dd3`):
+
+```bibtex
+@techreport{brana2026qmonitor,
+  author      = {Bra{\~n}a, Juan Pablo},
+  title       = {{Q-MONITOR-314}: An Open, Reproducible Method for Measuring Post-Quantum Key Exchange on Institutional Websites, and the Effect of Shared Infrastructure},
+  institution = {I-314, Research Division},
+  type        = {Technical report},
+  year        = {2026},
+  publisher   = {Zenodo},
+  doi         = {10.5281/zenodo.25216931},
+  url         = {https://doi.org/10.5281/zenodo.25216931}
+}
+```
+
+The software and the open data:
 
 ```bibtex
 @misc{i314qmonitor2026,
