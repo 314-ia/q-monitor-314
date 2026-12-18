@@ -92,10 +92,16 @@ run_watched() {   # run_watched SECTOR WORK → the run's exit code, or 124 if i
 }
 paused() { compgen -G "$ROOT/instance/public-tls-pilot/STOP" > /dev/null || compgen -G "$ROOT/instance/*-global/STOP" > /dev/null; }
 
-DONE=(); SKIPPED=(); FAILED=()
+# Optional hour limit (QMONITOR_DEADLINE, seconds since the epoch; set by catalog-growth/cycle.sh since 2026-12-18 so the
+# night ends by 08:00): past it no new sector starts. A sector already running finishes; the rest wait for the next night
+# with nothing reserved, and the run ends with code 4 instead of 0.
+DONE=(); SKIPPED=(); FAILED=(); LATE=()
 for SECTOR in $SECTORS; do
   echo; echo "=== $SECTOR ==="
   if measured "$SECTOR"; then echo "Ya medido bajo esta etiqueta: no se vuelve a preguntar."; DONE+=("$SECTOR"); continue; fi
+  if [[ "${QMONITOR_DEADLINE:-}" =~ ^[0-9]+$ ]] && (( $(date +%s) >= QMONITOR_DEADLINE )); then
+    echo "Fuera de horario: $SECTOR queda para la noche siguiente."; LATE+=("$SECTOR"); continue
+  fi
   for TRY in 1 2; do
     WORK="$ROOT/instance/${SECTOR,,}-global/review-$LABEL"; [[ $TRY == 1 ]] || WORK="$WORK-reintento"
     OUTCOME=''
@@ -135,3 +141,4 @@ for SECTOR in $SECTORS; do
 done
 echo; echo "Completos: ${DONE[*]:-ninguno}"; echo "Sin nada por medir: ${SKIPPED[*]:-ninguno}"
 if (( ${#FAILED[@]} )); then printf 'Para revisar: %s\n' "${FAILED[@]}"; exit 2; fi
+if (( ${#LATE[@]} )); then echo "Para la noche siguiente (hora límite): ${LATE[*]}"; exit 4; fi
