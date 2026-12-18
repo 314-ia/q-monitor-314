@@ -413,6 +413,11 @@ def run(instance,cat,plan,expected,reviewer,reference,basis,confirmed=False,freq
                 'results':results,'publication_enabled':False,'llm_calls':0,**({'interrupted':interrupted} if interrupted else {})}
 
 
+# A batch plan lists every catalogue domain outside the batch ('excluded'), so it grows with the catalogue: at 7162 rows
+# it passed the old 100 kB read limit and the engine could not read back a batch it had just written (2026-12-16). The
+# limit is raised in place; no record or verification rule changes.
+MAX_PLAN=8_000_000
+
 def verified_history(instance):
     root=instance/'public-tls-pilot'; rows=[]; rejected=0; reserved=0
     if (root/'batches').exists():
@@ -420,7 +425,7 @@ def verified_history(instance):
         for p in sorted(batches.iterdir()):
             try:
                 a.private_dir(p,False)
-                plan=a.parse(a.private_read(p/'plan.json',100000)); review=a.parse(a.private_read(p/'review.json',20000)); reservation=a.parse(a.private_read(p/'reservation.json',20000))
+                plan=a.parse(a.private_read(p/'plan.json',MAX_PLAN)); review=a.parse(a.private_read(p/'review.json',20000)); reservation=a.parse(a.private_read(p/'reservation.json',20000))
                 if p.name!=a.sha(a.canonical(plan)) or reservation['hosts']!=[r['hostname'] for r in plan['items']] or reservation['reserved_at']!=review['reviewed_at']: raise ValueError('Lote inválido')
                 reserved+=len(reservation['hosts'])
                 for i,host in enumerate(reservation['hosts']):
@@ -464,7 +469,7 @@ def main():
                 plan=prepare(cat,args.country,args.sector,args.limit,args.exclude); raw=a.canonical(plan);a.write_atomic(Path(args.out),raw)
                 result={**plan,'plan_sha256':a.sha(raw)}
             else:
-                plan=a.parse(a.private_read(Path(args.plan),100000));result=run(instance,cat,plan,args.expect_plan_sha256,args.reviewer,args.review_reference,args.review_basis,args.confirm_reviewed_method)
+                plan=a.parse(a.private_read(Path(args.plan),MAX_PLAN));result=run(instance,cat,plan,args.expect_plan_sha256,args.reviewer,args.review_reference,args.review_basis,args.confirm_reviewed_method)
         print(json.dumps(result,indent=2,ensure_ascii=False))
     except (ValueError,OSError,KeyError,TypeError,RuntimeError,subprocess.TimeoutExpired) as exc: p.exit(1,f'Operación rechazada: {exc}\n')
 

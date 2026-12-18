@@ -246,7 +246,7 @@ class Pace(Case):
         self.assertEqual([(c['country'], c['sector']) for c in week['cells']], [('BR', s) for s in VOCAB['sectors']])
         self.set_plan(cells_per_night=9)
         more = json.loads(self.run_cli('targets', '--json', '--date', '2030-01-01')[1])
-        self.assertEqual([(c['country'], c['sector']) for c in more['cells']][7:], [('US', 'BANKING'), ('US', 'FINTECH')])
+        self.assertEqual([(c['country'], c['sector']) for c in more['cells']][7:], [('US', 'BANKING'), ('CA', 'BANKING')])
         every = [proposal('%s %s %d' % (c, s, i), c, s, '%s%d.%s.example' % (s.lower().replace('_', ''), i, c.lower()), subsector='PAYMENTS' if s == 'FINTECH' else '')
                  for c in PLAN['new_countries'] for s in VOCAB['sectors'] for i in range(2)]
         self.set_plan(daily_max=200)
@@ -531,7 +531,7 @@ class SeveralRequests(Case):
         self.assertEqual(self.run_cli('parts', '--targets', str(empty), '--prefix', str(self.dir / 'vacio')), (3, ''))
 
     def test_plan_rejects_settings_out_of_range(self):
-        for bad in ({'cells_per_call': 0}, {'new_sectors': {'TECH': 0}}, {'new_sectors': ['TECH']}, {'daily_max': 1001}, {'listing_cells': 0}, {'auto_association': 'si'}):
+        for bad in ({'cells_per_call': 0}, {'new_sectors': {'TECH': 0}}, {'new_sectors': ['TECH']}, {'daily_max': 2001}, {'listing_cells': 0}, {'auto_association': 'si'}):
             self.set_plan(**bad)
             with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
                 self.run_cli('status')
@@ -662,10 +662,10 @@ class TwoAgents(Case):
         self.assertEqual(code, 3)
         self.assertEqual(json.loads(out)['cells'], [])
 
-    def test_the_daily_intake_can_reach_a_thousand_and_no_more(self):
-        self.set_plan(listings=LISTINGS, daily_max=1000)
+    def test_the_daily_intake_can_reach_two_thousand_and_no_more(self):
+        self.set_plan(listings=LISTINGS, daily_max=2000)
         grow.load_plan(self.plan)
-        self.set_plan(listings=LISTINGS, daily_max=1001)
+        self.set_plan(listings=LISTINGS, daily_max=2001)
         with self.assertRaises(SystemExit):
             grow.load_plan(self.plan)
 
@@ -701,6 +701,19 @@ class PriorityCountries(Case):
         prompt = self.run_cli('prompt', '--targets', self.write_targets(night))[1] if hasattr(self, 'write_targets') else ''
         if prompt:
             self.assertIn('Focus of this cell: counties and municipalities', prompt)
+
+    def test_cells_left_after_a_focus_go_to_several_new_countries(self):
+        # 16 de diciembre de 2026: las celdas del país del foco ocupaban lugares que después se descartaban, y los
+        # lugares que quedaban iban todos al mismo país nuevo.
+        focus = [{'country': 'US', 'sector': s, 'ask': 25, 'themes': ['official register of this industry']} for s in ('GOV', 'BANKING')]
+        self.set_plan(daily_min=1, daily_max=100, cells_per_night=12, cell_target=5, focus=focus, priority_countries=['US'],
+                      new_countries={'US': 'NORTH_AMERICA', 'ZA': 'AFRICA', 'KE': 'AFRICA', 'AU': 'OCEANIA'})
+        night = json.loads(self.run_cli('targets', '--json', '--date', '2030-01-01')[1])
+        cells = [(c['country'], c['sector']) for c in night['cells']]
+        self.assertEqual(len(cells), 12)
+        self.assertEqual(len([c for c in night['cells'] if c.get('focus')]), 2)
+        self.assertEqual(len(cells), len(set((c['country'], c['sector'], c.get('focus')) for c in night['cells'])))
+        self.assertTrue({'ZA', 'KE', 'AU'} <= {c for c, _ in cells})
 
     def test_a_focus_is_checked(self):
         for bad in ([{'country': 'US', 'sector': 'GOV', 'ask': 99, 'themes': ['ministries and departments']}],

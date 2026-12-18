@@ -21,7 +21,11 @@ COUNTRY_ES={'BR':'Brasil','CA':'Canadá','US':'Estados Unidos',
             'PY':'Paraguay',   # added 2026-12-13 at the operator's request
             # Europe and Asia, added 2026-12-13 at the operator's request.
             'CZ':'República Checa','GR':'Grecia','HU':'Hungría','RO':'Rumania','TR':'Turquía',
-            'ID':'Indonesia','IL':'Israel','PH':'Filipinas','SA':'Arabia Saudita','SG':'Singapur','TH':'Tailandia','TW':'Taiwán','VN':'Vietnam'}
+            'ID':'Indonesia','IL':'Israel','PH':'Filipinas','SA':'Arabia Saudita','SG':'Singapur','TH':'Tailandia','TW':'Taiwán','VN':'Vietnam',
+            # Africa and Oceania, added 2026-12-16 at the operator's request.
+            'AO':'Angola','CD':'República Democrática del Congo','CI':'Costa de Marfil','CM':'Camerún','DZ':'Argelia','EG':'Egipto','ET':'Etiopía',
+            'GH':'Ghana','KE':'Kenia','MA':'Marruecos','NG':'Nigeria','TN':'Túnez','TZ':'Tanzania','UG':'Uganda','ZA':'Sudáfrica',
+            'AU':'Australia','NZ':'Nueva Zelanda'}
 def spanish_names(names,codes):
     unnamed=sorted(c for c in codes if c not in FIRST_COUNTRIES and c not in COUNTRY_ES)
     if unnamed: raise ValueError('Falta el nombre en español de '+', '.join(unnamed)+': agregarlo a COUNTRY_ES en generate.py. No se genera publicación.')

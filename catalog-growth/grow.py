@@ -317,7 +317,7 @@ def load_index(state):
 def load_plan(path):
     plan = read_json(Path(path))
     numbers = ('daily_min', 'daily_max', 'cells_per_night', 'ask_per_cell', 'cell_target', 'rest_days')
-    if any(type(plan.get(k)) is not int or plan[k] < 1 for k in numbers) or plan['daily_min'] > plan['daily_max'] or plan['daily_max'] > 1000:
+    if any(type(plan.get(k)) is not int or plan[k] < 1 for k in numbers) or plan['daily_min'] > plan['daily_max'] or plan['daily_max'] > 2000:
         die('plan.json: valores fuera de rango')
     # Opcionales: cuántas celdas lleva cada consulta al agente, y las industrias que se están sumando al catálogo
     # (industria → instituciones por país que se buscan antes de tratarla como a las demás).
@@ -538,7 +538,9 @@ def targets(index, plan, rows, stats, day, lane='all'):
     room = plan['cells_per_night'] - len(listed_cells) - len(focused)
     # Las celdas de siempre no repiten esta noche un país e industria que ya recorre una bolsa.
     taken = {(country, c['sector']) for c in listed_cells for country in c['countries']}
-    pool = sorted((x for x in pool if not resting(x[0] + '|' + x[1]) and x not in taken), key=lambda x: (x[0] not in urgent, counts[x[0] + '|' + x[1]]))
+    # Lo que ya recorre el foco tampoco entra aquí: antes ocupaba lugares que después se descartaban (16 de diciembre de 2026).
+    focus_pairs = {(f['country'], f['sector']) for f in focus}
+    pool = sorted((x for x in pool if not resting(x[0] + '|' + x[1]) and x not in taken and x not in focus_pairs), key=lambda x: (x[0] not in urgent, counts[x[0] + '|' + x[1]]))
     # Una celda por industria (la que menos tiene); si quedan lugares, las siguientes más chicas. Ninguna noche es de una sola industria.
     # Antes, todas las celdas de los países urgentes.
     chosen = [item for item in pool if item[0] in urgent][:room]
@@ -547,8 +549,16 @@ def targets(index, plan, rows, stats, day, lane='all'):
         if item[1] not in seen and item not in chosen:
             chosen.append(item)
             seen.add(item[1])
+    # Los lugares que quedan se reparten entre países: a igual cantidad, primero el país con menos celdas esta noche, así
+    # varios países nuevos avanzan juntos y no uno por noche (16 de diciembre de 2026).
+    tonight = collections.Counter(c for c, _ in chosen)
+    rest = [x for x in pool if x not in chosen]
+    while rest and len(chosen) < room:
+        item = min(rest, key=lambda x: (x[0] not in urgent, counts[x[0] + '|' + x[1]], tonight[x[0]]))
+        rest.remove(item)
+        chosen.append(item)
+        tonight[item[0]] += 1
     chosen = chosen[:room]
-    chosen += [item for item in pool if item not in chosen][:room - len(chosen)]
     cells = list(listed_cells)
     for country, sector, theme, ask in focused + [(c, s, '', plan['ask_per_cell']) for c, s in chosen if (c, s) not in {(f['country'], f['sector']) for f in focus}]:
         key = country + '|' + sector

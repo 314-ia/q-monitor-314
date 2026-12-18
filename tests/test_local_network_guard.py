@@ -57,3 +57,13 @@ class LocalNetworkGuardTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class BatchPlanSizeTests(unittest.TestCase):
+    # 2026-12-16: a batch plan lists every catalogue domain outside the batch, so it grows with the catalogue; at 7162 rows it
+    # passed the old 100 kB read limit and the engine rejected a batch it had just written.
+    def test_a_plan_for_a_catalogue_of_100000_domains_can_be_read_back(self):
+        from qmonitor import attestation as a, public_tls_pilot as p
+        excluded = ['site%06d.example.com' % i for i in range(100000)]
+        self.assertGreater(len(a.canonical({'excluded': excluded})), 100000)
+        self.assertLess(len(a.canonical({'excluded': excluded})), p.MAX_PLAN)

@@ -38,7 +38,14 @@ HORIZON = 8       # horas: los sitios que cumplen MIN_AGE días mientras corren 
 MARGIN = 20       # reservas que se dejan sin usar en cada tope (controles del motor y lo que aquí no se modela)
 ROOM = 150        # lugar que se deja en el tope de la primera industria para su campaña de mañana
 PRIORITY_MAX = 200  # sitios cuya última sesión no fue concluyente que pasan primero, como mucho por noche
-NIGHT_MAX = 800   # renovaciones como mucho por noche: unas 4 horas a unos 18 segundos por sitio (medido el 13 de diciembre de 2026)
+# Renovaciones como mucho por noche, aparte de las altas (desde el 18 de diciembre de 2026: antes este tope de 800 contaba
+# también las altas, y con 800 o más altas por noche no se renovaba nada). 300 son unas 2 horas y media a unos 30 segundos
+# por sitio. QMONITOR_RENEWAL_NIGHT_MAX lo cambia para una corrida (1 a 5000).
+NIGHT_MAX = 300
+try: NIGHT_MAX = int(os.environ['QMONITOR_RENEWAL_NIGHT_MAX']) if 1 <= int(os.environ.get('QMONITOR_RENEWAL_NIGHT_MAX', '0')) <= 5000 else NIGHT_MAX
+except ValueError: pass
+# Corrida forzada (QMONITOR_RENEWAL_EAGER=1): renueva los de sesión más antigua hasta NIGHT_MAX, no solo los que pide el ritmo parejo.
+EAGER = os.environ.get('QMONITOR_RENEWAL_EAGER') == '1'
 
 
 def nights(age):
@@ -68,7 +75,7 @@ def select(ready, at, caps, first, recent, inconclusive=frozenset()):
     want = need([(at - last).total_seconds() / 86400 for last, _, _ in queue])
     used = {s: first.get(s, 0) for s in order}
     chosen = {s: [] for s in order}
-    night = min(caps[order[0]] - ROOM, NIGHT_MAX) if order else 0
+    quota = caps[order[0]] - ROOM if order else 0   # todo lo que se reserva esta noche, altas incluidas
 
     def fits(sector):
         reserved = recent
@@ -79,12 +86,12 @@ def select(ready, at, caps, first, recent, inconclusive=frozenset()):
 
     early = 0
     for last, host, sector in queue:
-        if early >= PRIORITY_MAX or sum(used.values()) >= night: break
+        if early >= PRIORITY_MAX or early >= NIGHT_MAX or sum(used.values()) >= quota: break
         if host in inconclusive and fits(sector): chosen[sector].append(host); used[sector] += 1; early += 1
     first_pass = {h for hosts in chosen.values() for h in hosts}
     taken = 0
     for last, host, sector in queue:
-        if taken >= want or sum(used.values()) >= night: break
+        if (taken >= want and not EAGER) or early + taken >= NIGHT_MAX or sum(used.values()) >= quota: break
         if host in first_pass: continue
         if fits(sector): chosen[sector].append(host); used[sector] += 1; taken += 1
     return chosen, want
@@ -99,7 +106,9 @@ def summary(ready, chosen, want, at, inconclusive=frozenset()):
     if last: text += ' · la más antigua tiene %.1f días' % max(map(age, last))
     early = len(keep & set(inconclusive))
     if early: text += ' · %d de ellos por no haber sido concluyentes' % early
-    if len(keep) < want: text += ' · el cupo de 24 h del motor no alcanza para los %d que harían falta' % want
+    if len(keep) < want:
+        text += (' · el tope de %d renovaciones por noche no alcanza para los %d que harían falta' % (NIGHT_MAX, want) if len(keep) >= NIGHT_MAX
+                 else ' · el cupo de 24 h del motor no alcanza para los %d que harían falta' % want)
     if late: text += ' · AVISO: %d sitios pasan de %d días y no entran esta noche' % (late, ALERT_AGE)
     return text
 

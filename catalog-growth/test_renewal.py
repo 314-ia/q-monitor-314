@@ -1,5 +1,7 @@
 import contextlib, datetime, io, json, pathlib, tempfile, unittest
 import renewal as r
+# The tests check the defaults: a forced run's variables (QMONITOR_RENEWAL_NIGHT_MAX, QMONITOR_RENEWAL_EAGER) must not change them.
+r.NIGHT_MAX, r.EAGER = 300, False
 
 AT = datetime.datetime(2026, 12, 20, 6, tzinfo=datetime.timezone.utc)
 ago = lambda days, i=0: AT - datetime.timedelta(days=days) + datetime.timedelta(seconds=i)
@@ -54,6 +56,10 @@ class TestQuota(unittest.TestCase):
     # Ceilings as the engine gives them: cumulative in rollout order, shared by everything reserved in the last 24 hours.
     CAPS = {'A': 571, 'B': 1216, 'C': 1860}
 
+    def setUp(self):
+        # These tests are about the engine's 24 h quota: the nightly renewal limit is set out of the way.
+        saved = r.NIGHT_MAX; r.NIGHT_MAX = 10 ** 6; self.addCleanup(setattr, r, 'NIGHT_MAX', saved)
+
     def ready(self, **sizes):
         # Every site is at the target age, so all of them are wanted tonight and only the quota decides.
         return {s: {'%s%04d.example' % (s.lower(), i): ago(r.TARGET_AGE, i + 5000 * 'ABC'.index(s)) for i in range(n)} for s, n in sizes.items()}
@@ -79,6 +85,28 @@ class TestQuota(unittest.TestCase):
         chosen, want = r.select(self.ready(A=100, B=100), AT, self.CAPS, {'A': 240, 'B': 200}, 0)
         self.assertEqual(count(chosen), 0)
         text = r.summary(self.ready(A=100, B=100), chosen, want, AT); self.assertIn('el cupo de 24 h del motor no alcanza para los 200', text); self.assertNotIn('AVISO', text)
+
+    def test_renewals_have_their_own_nightly_limit_apart_from_the_additions(self):
+        # 18 de diciembre de 2026: con 867 altas el tope de la noche (que las contaba) no dejaba renovar nada.
+        r.NIGHT_MAX = 300
+        ready = {'A': {'s%04d.example' % i: ago(21, i) for i in range(2000)}}
+        chosen, want = r.select(ready, AT, WIDE, {'A': 900}, 0)
+        self.assertEqual(count(chosen), r.NIGHT_MAX)
+        self.assertIn('el tope de %d renovaciones por noche' % r.NIGHT_MAX, r.summary(ready, chosen, want, AT))
+        inconclusive = set(list(ready['A'])[:r.PRIORITY_MAX])
+        chosen, _ = r.select(ready, AT, WIDE, {'A': 900}, 0, inconclusive)
+        self.assertEqual(count(chosen), r.NIGHT_MAX)
+        self.assertTrue(inconclusive <= set(chosen['A']))
+
+    def test_a_forced_run_renews_the_oldest_up_to_the_limit_not_only_the_even_pace(self):
+        ready = {'A': {'s%04d.example' % i: ago(10, i) for i in range(2000)}}
+        saved = r.NIGHT_MAX, r.EAGER; self.addCleanup(lambda: (setattr(r, 'NIGHT_MAX', saved[0]), setattr(r, 'EAGER', saved[1])))
+        r.NIGHT_MAX, r.EAGER = 1500, False
+        self.assertLess(count(r.select(ready, AT, WIDE, {}, 0)[0]), 1500)
+        r.EAGER = True
+        chosen, _ = r.select(ready, AT, WIDE, {'A': 900}, 0)
+        self.assertEqual(count(chosen), 1500)
+        self.assertEqual(sorted(chosen['A']), sorted(ready['A'])[:1500])
 
     def test_summary_warns_when_a_site_close_to_leaving_the_figures_is_left_out(self):
         ready = {'A': {'s%04d.example' % i: ago(26, i) for i in range(500)}}
