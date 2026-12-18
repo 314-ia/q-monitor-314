@@ -62,7 +62,10 @@ LOW_COVERAGE_PCT=40
 DATA_JSON='qmonitor-tls-aggregates.json';DATA_CSV='qmonitor-tls-aggregates.csv'
 # The institutions of the catalogue, by name: a separate file, with no result of any of them (see listing()).
 LIST_FILE='qmonitor-institutions.csv'
-FILES=('index.html','style.css','app.js','map.js','data.js',DATA_JSON,DATA_CSV,LIST_FILE,'MANIFEST.sha256')
+# Research section (2026-12-18): papers published as they were handed in, from the project's research/ folder. Each one is
+# pinned by its SHA-256, so a different file under the same name is refused until this list is changed on purpose.
+RESEARCH={'litterio-2026-pqc-white-paper.pdf':('research/Q-MONITOR-314_White_Paper_final.pdf','68a00468ae6bf546020efc578c13782449ff7659c05a4d86f31f1cb1a7e6cde6')}
+FILES=('index.html','style.css','app.js','map.js','data.js',DATA_JSON,DATA_CSV,LIST_FILE,*RESEARCH,'MANIFEST.sha256')
 LIST_MIN=5      # new names of a country × industry join the list in groups of at least this many
 LIST_SAME=0.8   # a group is not named while this share of its sites, or more, was measured without PQC, nor while all of them have it
 LIST_STATE=HERE/'listing-state'                          # private: per cell, the figures published when its names were last added
@@ -561,6 +564,10 @@ def release(data, base, names=(), state=None):
         # the edge tells browsers to keep scripts and styles for hours: without the version a returning visitor could
         # mix the new page with the previous edition's data or code. Only index.html must be revalidated, and it is.
         static_values(dest,data); versioned(dest)
+        for name,(src,digest) in RESEARCH.items():
+            raw=(ROOT/src).read_bytes()
+            if hashlib.sha256(raw).hexdigest()!=digest: raise ValueError('El trabajo de Research cambió: '+src+' (revisarlo y actualizar RESEARCH en generate.py)')
+            (dest/name).write_bytes(raw)
         (dest/DATA_JSON).write_text(encode(data)+'\n');(dest/DATA_CSV).write_text(dataset_csv(data));(dest/LIST_FILE).write_text(listing_csv(names))
         if state is not None:
             # Kept beside the releases, never inside one: it is what the next edition compares its figures with.
