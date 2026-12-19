@@ -6052,7 +6052,9 @@ GH-FINTECH-001,MobileMoney Limited,GH,FINTECH,PRIVATE,mtn.com.gh,https://mtn.com
 CI-BANK-001,Société Générale Côte d'Ivoire,CI,BANKING,PRIVATE,societegenerale.ci,https://societegenerale.ci/,true,,AFRICA
 CI-FINTECH-001,Orange Money Côte d'Ivoire,CI,FINTECH,PRIVATE,orange.ci,https://orange.ci/,true,WALLET,AFRICA
 TZ-BANK-001,Bank of Tanzania,TZ,BANKING,PUBLIC,bot.go.tz,https://bot.go.tz/,true,,AFRICA
+CD-BANK-001,Banque Centrale du Congo,CD,BANKING,PUBLIC,bcc.cd,https://bcc.cd/,true,,AFRICA
 UG-BANK-001,Bank of Uganda,UG,BANKING,PUBLIC,bou.or.ug,https://bou.or.ug/,true,,AFRICA
+CM-BANK-001,Banque des Etats de l'Afrique Centrale,CM,BANKING,PUBLIC,beac.int,https://beac.int/,true,,AFRICA
 ZA-BANK-002,The Standard Bank of South Africa Limited,ZA,BANKING,PRIVATE,standardbank.co.za,https://standardbank.co.za/,true,,AFRICA
 ZA-FINTECH-002,EasyEquities,ZA,FINTECH,PRIVATE,easyequities.co.za,https://easyequities.co.za/,true,WEALTHTECH,AFRICA
 ZA-HEALTH-002,Life Healthcare Group Holdings Limited,ZA,HEALTH,PRIVATE,lifehealthcare.co.za,https://lifehealthcare.co.za/,true,,AFRICA
@@ -6080,7 +6082,9 @@ GH-FINTECH-002,Airtel Mobile Commerce (Ghana) Limited,GH,FINTECH,PUBLIC,at.com.g
 CI-BANK-002,Banque Nationale d'Investissement,CI,BANKING,PUBLIC,www.bni.ci,https://www.bni.ci/,true,,AFRICA
 CI-FINTECH-002,Moov Money Côte d'Ivoire,CI,FINTECH,PRIVATE,moov-africa.ci,https://moov-africa.ci/,true,WALLET,AFRICA
 TZ-BANK-002,CRDB Bank PLC,TZ,BANKING,PRIVATE,crdbbank.co.tz,https://crdbbank.co.tz/,true,,AFRICA
+CD-BANK-002,Rawbank SA,CD,BANKING,PRIVATE,rawbank.cd,https://rawbank.cd/,true,,AFRICA
 UG-BANK-002,Stanbic Bank Uganda Limited,UG,BANKING,PRIVATE,www.stanbicbank.co.ug,https://www.stanbicbank.co.ug/,true,,AFRICA
+CM-BANK-002,Afriland First Bank,CM,BANKING,PRIVATE,afrilandfirstbank.com,https://afrilandfirstbank.com/,true,,AFRICA
 ZA-BANK-003,FirstRand Bank Limited,ZA,BANKING,PRIVATE,fnb.co.za,https://fnb.co.za/,true,,AFRICA
 ZA-FINTECH-003,Adumo,ZA,FINTECH,PRIVATE,adumo.com,https://adumo.com/,true,PAYMENTS,AFRICA
 ZA-HEALTH-003,Mediclinic Southern Africa,ZA,HEALTH,PRIVATE,mediclinic.co.za,https://mediclinic.co.za/,true,,AFRICA
@@ -6108,7 +6112,9 @@ GH-FINTECH-003,Telecel Ghana Mobile Financial Services Limited,GH,FINTECH,MIXED,
 CI-BANK-003,NSIA Banque Côte d'Ivoire,CI,BANKING,PRIVATE,nsiabanque.ci,https://nsiabanque.ci/,true,,AFRICA
 CI-FINTECH-003,MTN Mobile Financial Services Côte d'Ivoire,CI,FINTECH,PRIVATE,mtn.ci,https://mtn.ci/,true,WALLET,AFRICA
 TZ-BANK-003,NMB Bank PLC,TZ,BANKING,MIXED,nmbbank.co.tz,https://nmbbank.co.tz/,true,,AFRICA
+CD-BANK-003,Equity Banque Commerciale du Congo SA,CD,BANKING,PRIVATE,equitybcdc.cd,https://equitybcdc.cd/,true,,AFRICA
 UG-BANK-003,Centenary Bank Limited,UG,BANKING,PRIVATE,centenarybank.co.ug,https://centenarybank.co.ug/,true,,AFRICA
+CM-BANK-003,General Bank of Cameroon,CM,BANKING,PUBLIC,societegenerale.cm,https://societegenerale.cm/,true,,AFRICA
 ZA-BANK-004,Absa Bank Limited,ZA,BANKING,PRIVATE,absa.co.za,https://absa.co.za/,true,,AFRICA
 ZA-FINTECH-004,Peach Payments,ZA,FINTECH,PRIVATE,peachpayments.com,https://peachpayments.com/,true,PAYMENTS,AFRICA
 ZA-HEALTH-004,Discovery Health Medical Scheme,ZA,HEALTH,PRIVATE,discovery.co.za,https://discovery.co.za/,true,,AFRICA
@@ -6136,7 +6142,9 @@ GH-FINTECH-004,Hubtel Limited,GH,FINTECH,PRIVATE,hubtel.com,https://hubtel.com/,
 CI-BANK-004,Société Ivoirienne de Banque,CI,BANKING,PRIVATE,sib.ci,https://sib.ci/,true,,AFRICA
 CI-FINTECH-004,Djamo,CI,FINTECH,PRIVATE,djamo.ci,https://djamo.ci/,true,WALLET,AFRICA
 TZ-BANK-004,National Bank of Commerce Limited,TZ,BANKING,PRIVATE,nbc.co.tz,https://nbc.co.tz/,true,,AFRICA
+CD-BANK-004,Trust Merchant Bank SA,CD,BANKING,PRIVATE,tmb.cd,https://tmb.cd/,true,,AFRICA
 UG-BANK-004,Absa Bank Uganda Limited,UG,BANKING,PRIVATE,absa.co.ug,https://absa.co.ug/,true,,AFRICA
+CM-BANK-004,Banque Internationale du Cameroun pour l'Epargne et le Credit,CM,BANKING,PRIVATE,bicec.com,https://bicec.com/,true,,AFRICA
 ZA-BANK-005,Nedbank Limited,ZA,BANKING,PRIVATE,nedbank.co.za,https://nedbank.co.za/,true,,AFRICA
 ZA-FINTECH-005,Ozow,ZA,FINTECH,PRIVATE,ozow.com,https://ozow.com/,true,PAYMENTS,AFRICA
 ZA-HEALTH-005,Bonitas Medical Fund,ZA,HEALTH,PRIVATE,bonitas.co.za,https://bonitas.co.za/,true,,AFRICA
@@ -6164,7 +6172,9 @@ GH-FINTECH-005,Zeepay Ghana Limited,GH,FINTECH,PRIVATE,myzeepay.com,https://myze
 CI-BANK-005,AFG Bank Côte d'Ivoire,CI,BANKING,PRIVATE,afgbankcotedivoire.com,https://afgbankcotedivoire.com/,true,,AFRICA
 CI-FINTECH-005,Julaya,CI,FINTECH,PRIVATE,julaya.co,https://julaya.co/,true,PAYMENTS,AFRICA
 TZ-BANK-005,Tanzania Commercial Bank PLC,TZ,BANKING,PUBLIC,tcbbank.co.tz,https://tcbbank.co.tz/,true,,AFRICA
+CD-BANK-005,Afriland First Bank CD SA,CD,BANKING,PRIVATE,afrilandfirstbankcd.com,https://afrilandfirstbankcd.com/,true,,AFRICA
 UG-BANK-005,dfcu Bank Limited,UG,BANKING,PRIVATE,dfcugroup.com,https://dfcugroup.com/,true,,AFRICA
+CM-BANK-005,Societe Commerciale de Banque Cameroun,CM,BANKING,PRIVATE,scbcameroun.net,https://scbcameroun.net/,true,,AFRICA
 ZA-BANK-006,Capitec Bank Limited,ZA,BANKING,PRIVATE,capitecbank.co.za,https://capitecbank.co.za/,true,,AFRICA
 ZA-FINTECH-006,Yoco,ZA,FINTECH,PRIVATE,yoco.com,https://yoco.com/,true,PAYMENTS,AFRICA
 ZA-HEALTH-006,Government Employees Medical Scheme,ZA,HEALTH,PUBLIC,gems.gov.za,https://gems.gov.za/,true,,AFRICA
@@ -6192,7 +6202,9 @@ GH-FINTECH-006,ExpressPay Ghana Limited,GH,FINTECH,PRIVATE,expresspaygh.com,http
 CI-BANK-006,Coris Bank International Côte d'Ivoire,CI,BANKING,PRIVATE,cotedivoire.coris.bank,https://cotedivoire.coris.bank/,true,,AFRICA
 CI-FINTECH-006,CinetPay,CI,FINTECH,PRIVATE,cinetpay.com,https://cinetpay.com/,true,PAYMENTS,AFRICA
 TZ-BANK-006,Exim Bank Tanzania Limited,TZ,BANKING,PRIVATE,eximbank.co.tz,https://eximbank.co.tz/,true,,AFRICA
+CD-BANK-006,Standard Bank RDC SARL,CD,BANKING,PRIVATE,standardbank.cd,https://standardbank.cd/,true,,AFRICA
 UG-BANK-006,Equity Bank Uganda Limited,UG,BANKING,PRIVATE,ug.equitybankgroup.com,https://ug.equitybankgroup.com/,true,,AFRICA
+CM-BANK-006,United Bank for Africa Cameroun,CM,BANKING,PRIVATE,ubacameroon.com,https://ubacameroon.com/,true,,AFRICA
 ZA-BANK-007,Investec Bank Limited,ZA,BANKING,PRIVATE,investec.co.za,https://investec.co.za/,true,,AFRICA
 ZA-FINTECH-007,iKhokha,ZA,FINTECH,PRIVATE,ikhokha.com,https://ikhokha.com/,true,PAYMENTS,AFRICA
 ZA-HEALTH-007,Bestmed Medical Scheme,ZA,HEALTH,PRIVATE,bestmed.co.za,https://bestmed.co.za/,true,,AFRICA
@@ -6218,7 +6230,9 @@ GH-FINTECH-007,PaySwitch Company Limited,GH,FINTECH,PRIVATE,payswitch.com.gh,htt
 CI-BANK-007,UBA Côte d'Ivoire,CI,BANKING,PRIVATE,ubacotedivoire.com,https://ubacotedivoire.com/,true,,AFRICA
 CI-FINTECH-007,SycaPay,CI,FINTECH,PRIVATE,sycapay.net,https://sycapay.net/,true,PAYMENTS,AFRICA
 TZ-BANK-007,Stanbic Bank Tanzania Ltd,TZ,BANKING,PRIVATE,www.stanbicbank.co.tz,https://www.stanbicbank.co.tz/,true,,AFRICA
+CD-BANK-007,Sofibanque SA,CD,BANKING,PRIVATE,sofibanque.com,https://sofibanque.com/,true,,AFRICA
 UG-BANK-007,Diamond Trust Bank Uganda Limited,UG,BANKING,PRIVATE,dtbu.dtbafrica.com,https://dtbu.dtbafrica.com/,true,,AFRICA
+CM-BANK-007,National Financial Credit Bank,CM,BANKING,PRIVATE,nfcbank.com,https://nfcbank.com/,true,,AFRICA
 ZA-BANK-008,African Bank Limited,ZA,BANKING,MIXED,africanbank.co.za,https://africanbank.co.za/,true,,AFRICA
 ZA-FINTECH-008,Stitch,ZA,FINTECH,PRIVATE,stitch.money,https://stitch.money/,true,OPEN_FINANCE,AFRICA
 IL-OILGAS-008,Modiin Energy Limited Partnership,IL,OIL_GAS,PRIVATE,modiin-energy.com,https://modiin-energy.com/,true,,Asia
@@ -6243,7 +6257,9 @@ GH-BANK-008,Standard Chartered Bank Ghana Plc,GH,BANKING,PRIVATE,sc.com,https://
 CI-BANK-008,Guaranty Trust Bank Côte d'Ivoire,CI,BANKING,PRIVATE,gtbankci.com,https://gtbankci.com/,true,,AFRICA
 CI-FINTECH-008,Paymetrust,CI,FINTECH,PRIVATE,paymetrust.net,https://paymetrust.net/,true,PAYMENTS,AFRICA
 TZ-BANK-008,ABSA Bank Tanzania Limited,TZ,BANKING,PRIVATE,absa.co.tz,https://absa.co.tz/,true,,AFRICA
+CD-BANK-008,CRDB Bank DR Congo SA,CD,BANKING,PRIVATE,crdbbank.cd,https://crdbbank.cd/,true,,AFRICA
 UG-BANK-008,Housing Finance Bank Limited,UG,BANKING,MIXED,housingfinance.co.ug,https://housingfinance.co.ug/,true,,AFRICA
+CM-BANK-008,Commercial Bank of Cameroon,CM,BANKING,PRIVATE,commercialbank-cm.com,https://commercialbank-cm.com/,true,,AFRICA
 ZA-BANK-009,TymeBank Limited,ZA,BANKING,PRIVATE,tymebank.co.za,https://tymebank.co.za/,true,,AFRICA
 ZA-FINTECH-009,Mukuru,ZA,FINTECH,PRIVATE,mukuru.com,https://mukuru.com/,true,PAYMENTS,AFRICA
 IL-OILGAS-009,Givot Olam Oil Exploration Limited Partnership (1993),IL,OIL_GAS,PRIVATE,givot.co.il,https://givot.co.il/,true,,Asia
@@ -6264,7 +6280,9 @@ AO-BANK-009,Banco Millennium Atlântico,AO,BANKING,PRIVATE,atlantico.ao,https://
 GH-BANK-009,CalBank PLC,GH,BANKING,PRIVATE,calbank.net,https://calbank.net/,true,,AFRICA
 CI-BANK-009,Bank of Africa Côte d'Ivoire,CI,BANKING,PRIVATE,boacoteivoire.com,https://boacoteivoire.com/,true,,AFRICA
 TZ-BANK-009,Diamond Trust Bank Tanzania Public Limited Company,TZ,BANKING,PRIVATE,diamondtrust.co.tz,https://diamondtrust.co.tz/,true,,AFRICA
+CD-BANK-009,FBNBank DRC SA,CD,BANKING,PRIVATE,fbnbankrdc.com,https://fbnbankrdc.com/,true,,AFRICA
 UG-BANK-009,Exim Bank Uganda Limited,UG,BANKING,PRIVATE,eximbank-ug.com,https://eximbank-ug.com/,true,,AFRICA
+CM-BANK-009,Union Bank of Cameroon,CM,BANKING,MIXED,unionbankcameroon.com,https://unionbankcameroon.com/,true,,AFRICA
 AU-BANK-009,Reserve Bank of Australia,AU,BANKING,PUBLIC,rba.gov.au,https://rba.gov.au/,true,,OCEANIA
 ZA-BANK-010,Bidvest Bank Limited,ZA,BANKING,PRIVATE,bidvestbank.co.za,https://bidvestbank.co.za/,true,,AFRICA
 ZA-FINTECH-010,VALR,ZA,FINTECH,PRIVATE,valr.com,https://valr.com/,true,CRYPTO_EXCHANGE,AFRICA
@@ -6283,7 +6301,9 @@ AO-BANK-010,Banco de Negócios Internacional,AO,BANKING,PRIVATE,bni.ao,https://b
 GH-BANK-010,Societe Generale Ghana Plc,GH,BANKING,PRIVATE,societegenerale.com.gh,https://societegenerale.com.gh/,true,,AFRICA
 CI-BANK-010,Afriland First Bank Côte d'Ivoire,CI,BANKING,PRIVATE,afrilandfirstbankci.com,https://afrilandfirstbankci.com/,true,,AFRICA
 TZ-BANK-010,Equity Bank Tanzania Limited,TZ,BANKING,PRIVATE,tz.equitybankgroup.com,https://tz.equitybankgroup.com/,true,,AFRICA
+CD-BANK-010,United Bank For Africa RDC SA,CD,BANKING,PRIVATE,ubardc.com,https://ubardc.com/,true,,AFRICA
 UG-BANK-010,Finance Trust Bank Limited,UG,BANKING,PRIVATE,financetrust.co.ug,https://financetrust.co.ug/,true,,AFRICA
+CM-BANK-010,BANGE Bank Cameroun,CM,BANKING,PRIVATE,bangecmr.com,https://bangecmr.com/,true,,AFRICA
 AU-BANK-010,Macquarie Bank,AU,BANKING,PRIVATE,macquarie.com.au,https://macquarie.com.au/,true,,OCEANIA
 CN-TECH-011,科大讯飞股份有限公司,CN,TECH,MIXED,iflytek.com,https://iflytek.com/,true,AI,Asia
 IL-TECH-011,Nova Ltd,IL,TECH,PRIVATE,novami.com,https://novami.com/,true,HARDWARE,Asia
@@ -6305,7 +6325,9 @@ AO-BANK-011,Banco Sol,AO,BANKING,PRIVATE,bancosol.ao,https://bancosol.ao/,true,,
 GH-BANK-011,Agricultural Development Bank Plc,GH,BANKING,PUBLIC,agricbank.com,https://agricbank.com/,true,,AFRICA
 CI-BANK-011,Afrika Banque Côte d'Ivoire,CI,BANKING,PRIVATE,afrikabanque.ci,https://afrikabanque.ci/,true,,AFRICA
 TZ-BANK-011,Ecobank Tanzania Limited,TZ,BANKING,PRIVATE,ecobank.co.tz,https://ecobank.co.tz/,true,,AFRICA
+CD-BANK-011,Solidaire Banque SA,CD,BANKING,PRIVATE,solidairebanque.com,https://solidairebanque.com/,true,,AFRICA
 UG-BANK-011,Tropical Bank Limited,UG,BANKING,PRIVATE,trobank.com,https://trobank.com/,true,,AFRICA
+CM-BANK-011,La Regionale Bank,CM,BANKING,PRIVATE,laregionalebank.com,https://laregionalebank.com/,true,,AFRICA
 AU-BANK-011,ING Bank Australia,AU,BANKING,PRIVATE,ing.com.au,https://ing.com.au/,true,,OCEANIA
 US-TECH-012,Meta Platforms Inc.,US,TECH,PRIVATE,meta.com,https://meta.com/,true,PLATFORM,NORTH_AMERICA
 US-TELECOM-012,Globalstar Inc.,US,TELECOM,PRIVATE,globalstar.com,https://globalstar.com/,true,,NORTH_AMERICA
@@ -6331,6 +6353,7 @@ GH-BANK-012,Guaranty Trust Bank (Ghana) Limited,GH,BANKING,PRIVATE,gtbghana.com,
 CI-BANK-012,Banque de l'Habitat de Côte d'Ivoire,CI,BANKING,PUBLIC,bhci.ci,https://bhci.ci/,true,,AFRICA
 TZ-BANK-012,Bank of Africa Tanzania Limited,TZ,BANKING,PRIVATE,boatanzania.com,https://boatanzania.com/,true,,AFRICA
 UG-BANK-012,Bank of Baroda Uganda Limited,UG,BANKING,PRIVATE,bankofbaroda.ug,https://bankofbaroda.ug/,true,,AFRICA
+CM-BANK-012,Credit Communautaire d'Afrique Bank,CM,BANKING,PRIVATE,cca-bank.com,https://cca-bank.com/,true,,AFRICA
 AU-BANK-012,HSBC Bank Australia,AU,BANKING,PRIVATE,hsbc.com.au,https://hsbc.com.au/,true,,OCEANIA
 US-TECH-013,Advanced Micro Devices Inc.,US,TECH,PRIVATE,amd.com,https://amd.com/,true,HARDWARE,NORTH_AMERICA
 US-TELECOM-013,Viasat Inc.,US,TELECOM,PRIVATE,viasat.com,https://viasat.com/,true,,NORTH_AMERICA
@@ -6356,6 +6379,7 @@ GH-BANK-013,Bank of Africa Ghana Limited,GH,BANKING,PRIVATE,boaghana.com,https:/
 CI-BANK-013,Versus Bank,CI,BANKING,PUBLIC,versusbank.ci,https://versusbank.ci/,true,,AFRICA
 TZ-BANK-013,Guaranty Trust Bank Tanzania Limited,TZ,BANKING,PRIVATE,gtbank.co.tz,https://gtbank.co.tz/,true,,AFRICA
 UG-BANK-013,Cairo Bank Uganda Limited,UG,BANKING,PRIVATE,cbu.co.ug,https://cbu.co.ug/,true,,AFRICA
+CM-BANK-013,Banque Camerounaise des Petites et Moyennes Entreprises,CM,BANKING,PUBLIC,bc-pme.com,https://bc-pme.com/,true,,AFRICA
 AU-BANK-013,Rabobank Australia,AU,BANKING,PRIVATE,rabobank.com.au,https://rabobank.com.au/,true,,OCEANIA
 US-TECH-014,Cisco Systems Inc.,US,TECH,PRIVATE,cisco.com,https://cisco.com/,true,HARDWARE,NORTH_AMERICA
 US-TELECOM-014,EchoStar Corporation,US,TELECOM,PRIVATE,echostar.com,https://echostar.com/,true,,NORTH_AMERICA
@@ -6813,6 +6837,7 @@ EG-ENERGY-001,Egyptian Electricity Holding Company,EG,ENERGY,PUBLIC,eehc.gov.eg,
 EG-OILGAS-001,الهيئة المصرية العامة للبترول,EG,OIL_GAS,PUBLIC,egpc.com.eg,https://egpc.com.eg/,true,,AFRICA
 EG-GOVERNMENT-001,مجلس النواب,EG,GOV,PUBLIC,parliament.gov.eg,https://parliament.gov.eg/,true,,AFRICA
 EG-TELECOM-001,الجهاز القومي لتنظيم الاتصالات,EG,TELECOM,PUBLIC,ntra.gov.eg,https://ntra.gov.eg/,true,,AFRICA
+CD-FINTECH-001,Vodacash SA,CD,FINTECH,PRIVATE,m-pesa.cd,https://m-pesa.cd/,true,WALLET,AFRICA
 NG-HEALTH-001,Total Health Trust Limited,NG,HEALTH,PRIVATE,totalhealthtrust.com,https://totalhealthtrust.com/,true,,AFRICA
 NG-ENERGY-001,Egbin Power Plc,NG,ENERGY,PRIVATE,egbin-power.com,https://egbin-power.com/,true,,AFRICA
 MA-HEALTH-001,Centre Hospitalier Universitaire Ibn Sina,MA,HEALTH,PUBLIC,www.gst-rsk.ma,https://www.gst-rsk.ma/,true,,AFRICA
@@ -6827,6 +6852,7 @@ TZ-HEALTH-001,Muhimbili National Hospital,TZ,HEALTH,PUBLIC,mnh.or.tz,https://mnh
 TZ-ENERGY-001,Tanzania Electric Supply Company Limited,TZ,ENERGY,PUBLIC,tanesco.co.tz,https://tanesco.co.tz/,true,,AFRICA
 UG-FINTECH-001,Eversend Limited,UG,FINTECH,PRIVATE,eversend.co,https://eversend.co/,true,WALLET,AFRICA
 UG-HEALTH-001,Mulago National Referral Hospital,UG,HEALTH,PUBLIC,mulagohospital.go.ug,https://mulagohospital.go.ug/,true,,AFRICA
+CM-FINTECH-001,Orange Money Cameroun,CM,FINTECH,PRIVATE,orangemoney.orange.cm,https://orangemoney.orange.cm/,true,PAYMENTS,AFRICA
 AU-ENERGY-002,Origin Energy Limited,AU,ENERGY,PRIVATE,originenergy.com.au,https://originenergy.com.au/,true,,OCEANIA
 AU-OILGAS-002,Santos Limited,AU,OIL_GAS,PRIVATE,santos.com,https://santos.com/,true,,OCEANIA
 AU-TELECOM-002,TPG Telecom Limited,AU,TELECOM,PRIVATE,tpgtelecom.com.au,https://tpgtelecom.com.au/,true,,OCEANIA
@@ -6836,6 +6862,7 @@ EG-ENERGY-002,Egyptian Electricity Transmission Company,EG,ENERGY,PUBLIC,eetc.ne
 EG-OILGAS-002,الشركة المصرية القابضة للغازات الطبيعية (EGAS),EG,OIL_GAS,PUBLIC,egas.com.eg,https://egas.com.eg/,true,,AFRICA
 EG-GOVERNMENT-002,مجلس الشيوخ,EG,GOV,PUBLIC,senate.eg,https://senate.eg/,true,,AFRICA
 EG-TELECOM-002,الشركة المصرية للاتصالات,EG,TELECOM,MIXED,te.eg,https://te.eg/,true,,AFRICA
+CD-FINTECH-002,Airtel Money RDC SA,CD,FINTECH,PRIVATE,airtelmoney.cd,https://airtelmoney.cd/,true,WALLET,AFRICA
 NG-HEALTH-002,Hygeia HMO Limited,NG,HEALTH,PRIVATE,hygeiahmo.com,https://hygeiahmo.com/,true,,AFRICA
 NG-ENERGY-002,Transcorp Power Plc,NG,ENERGY,PRIVATE,transcorppower.com,https://transcorppower.com/,true,,AFRICA
 MA-HEALTH-002,Centre Hospitalier Universitaire Ibn Rochd,MA,HEALTH,PUBLIC,chuibnrochd.ma,https://chuibnrochd.ma/,true,,AFRICA
@@ -6850,6 +6877,7 @@ TZ-HEALTH-002,Kilimanjaro Christian Medical Centre,TZ,HEALTH,PRIVATE,kcmc.ac.tz,
 TZ-ENERGY-002,Energy and Water Utilities Regulatory Authority,TZ,ENERGY,PUBLIC,ewura.go.tz,https://ewura.go.tz/,true,,AFRICA
 UG-FINTECH-002,Numida Technologies Limited,UG,FINTECH,PRIVATE,ug.numida.com,https://ug.numida.com/,true,LENDING,AFRICA
 UG-HEALTH-002,Butabika National Referral Hospital,UG,HEALTH,PUBLIC,butabikahospital.go.ug,https://butabikahospital.go.ug/,true,,AFRICA
+CM-FINTECH-002,Konoom Cameroun,CM,FINTECH,PRIVATE,konoom-money.com,https://konoom-money.com/,true,PAYMENTS,AFRICA
 AU-OILGAS-003,Ampol Limited,AU,OIL_GAS,PRIVATE,ampol.com.au,https://ampol.com.au/,true,,OCEANIA
 AU-TELECOM-003,Aussie Broadband Limited,AU,TELECOM,PRIVATE,aussiebroadband.com.au,https://aussiebroadband.com.au/,true,,OCEANIA
 NZ-HEALTH-003,Arvida Group Limited,NZ,HEALTH,PRIVATE,arvida.co.nz,https://arvida.co.nz/,true,,OCEANIA
@@ -6858,6 +6886,7 @@ EG-ENERGY-003,Egyptian Electric Utility and Consumer Protection Regulatory Agenc
 EG-OILGAS-003,شركة جنوب الوادي القابضة للبترول (GANOPE),EG,OIL_GAS,PUBLIC,ganope.com,https://ganope.com/,true,,AFRICA
 EG-GOVERNMENT-003,المحكمة الدستورية العليا,EG,GOV,PUBLIC,sccourt.gov.eg,https://sccourt.gov.eg/,true,,AFRICA
 EG-TELECOM-003,فودافون مصر,EG,TELECOM,PRIVATE,vodafone.com.eg,https://vodafone.com.eg/,true,,AFRICA
+CD-FINTECH-003,Multipay Congo SA,CD,FINTECH,PRIVATE,multipay.cd,https://multipay.cd/,true,PAYMENTS,AFRICA
 NG-HEALTH-003,Avon Healthcare Limited,NG,HEALTH,PRIVATE,avonhealthcare.com,https://avonhealthcare.com/,true,,AFRICA
 NG-ENERGY-003,Mainstream Energy Solutions Limited,NG,ENERGY,PRIVATE,mainstream.com.ng,https://mainstream.com.ng/,true,,AFRICA
 MA-HEALTH-003,Centre Hospitalier Universitaire Mohammed VI de Marrakech,MA,HEALTH,PUBLIC,chumarrakech.ma,https://chumarrakech.ma/,true,,AFRICA
@@ -6872,6 +6901,7 @@ TZ-HEALTH-003,Benjamin Mkapa Hospital,TZ,HEALTH,PUBLIC,bmh.or.tz,https://bmh.or.
 TZ-ENERGY-003,Rural Energy Agency,TZ,ENERGY,PUBLIC,rea.go.tz,https://rea.go.tz/,true,,AFRICA
 UG-FINTECH-003,Pegasus Technologies Limited,UG,FINTECH,PRIVATE,pegasus.co.ug,https://pegasus.co.ug/,true,PAYMENTS,AFRICA
 UG-HEALTH-003,Mbarara Regional Referral Hospital,UG,HEALTH,PUBLIC,mbararahospital.go.ug,https://mbararahospital.go.ug/,true,,AFRICA
+CM-FINTECH-003,Maviance PLC,CM,FINTECH,PRIVATE,corporate.maviance.cm,https://corporate.maviance.cm/,true,PAYMENTS,AFRICA
 AU-ENERGY-003,EnergyAustralia Holdings Limited,AU,ENERGY,PRIVATE,energyaustralia.com.au,https://energyaustralia.com.au/,true,,OCEANIA
 AU-OILGAS-004,Viva Energy Group Limited,AU,OIL_GAS,PRIVATE,vivaenergy.com.au,https://vivaenergy.com.au/,true,,OCEANIA
 AU-TELECOM-004,Superloop Limited,AU,TELECOM,PRIVATE,superloop.com,https://superloop.com/,true,,OCEANIA
@@ -6881,6 +6911,7 @@ EG-ENERGY-004,New and Renewable Energy Authority,EG,ENERGY,PUBLIC,nrea.gov.eg,ht
 EG-OILGAS-004,Arab Petroleum Pipelines Company (SUMED),EG,OIL_GAS,MIXED,sumed.org,https://sumed.org/,true,,AFRICA
 EG-GOVERNMENT-004,محكمة النقض,EG,GOV,PUBLIC,cc.gov.eg,https://cc.gov.eg/,true,,AFRICA
 EG-TELECOM-004,أورنج مصر,EG,TELECOM,PRIVATE,orange.eg,https://orange.eg/,true,,AFRICA
+CD-FINTECH-004,PayWay Congo SARL,CD,FINTECH,PRIVATE,paywaycongo.com,https://paywaycongo.com/,true,PAYMENTS,AFRICA
 NG-HEALTH-004,Clearline International Limited,NG,HEALTH,PRIVATE,clearlinehmo.com,https://clearlinehmo.com/,true,,AFRICA
 NG-ENERGY-004,North South Power Company Limited,NG,ENERGY,PRIVATE,northsouthpower.com,https://northsouthpower.com/,true,,AFRICA
 MA-HEALTH-004,Centre Hospitalier Universitaire Hassan II,MA,HEALTH,PUBLIC,chu-fes.ma,https://chu-fes.ma/,true,,AFRICA
@@ -6895,6 +6926,7 @@ TZ-HEALTH-004,Mbeya Zonal Referral Hospital,TZ,HEALTH,PUBLIC,mzrh.go.tz,https://
 TZ-ENERGY-004,Zanzibar Electricity Corporation,TZ,ENERGY,PUBLIC,zeco.co.tz,https://zeco.co.tz/,true,,AFRICA
 UG-FINTECH-004,Yo Uganda Limited,UG,FINTECH,PRIVATE,yo.co.ug,https://yo.co.ug/,true,PAYMENTS,AFRICA
 UG-HEALTH-004,Jinja Regional Referral Hospital,UG,HEALTH,PUBLIC,jinjahospital.go.ug,https://jinjahospital.go.ug/,true,,AFRICA
+CM-FINTECH-004,Ejara,CM,FINTECH,PRIVATE,ejara.io,https://ejara.io/,true,CRYPTO_EXCHANGE,AFRICA
 AU-ENERGY-004,Snowy Hydro Limited,AU,ENERGY,PUBLIC,snowyhydro.com.au,https://snowyhydro.com.au/,true,,OCEANIA
 AU-OILGAS-005,APA Group,AU,OIL_GAS,PRIVATE,apa.com.au,https://apa.com.au/,true,,OCEANIA
 AU-TELECOM-005,Macquarie Technology Group Limited,AU,TELECOM,PRIVATE,macquarietechnologygroup.com,https://macquarietechnologygroup.com/,true,,OCEANIA
@@ -6903,6 +6935,7 @@ EG-ENERGY-005,Cairo Electricity Production Company,EG,ENERGY,PUBLIC,cairoepc.com
 EG-OILGAS-005,Engineering for the Petroleum and Process Industries (ENPPI),EG,OIL_GAS,PUBLIC,enppi.com,https://enppi.com/,true,,AFRICA
 EG-GOVERNMENT-005,مجلس الدولة,EG,GOV,PUBLIC,esc.gov.eg,https://esc.gov.eg/,true,,AFRICA
 EG-TELECOM-005,اتصالات مصر,EG,TELECOM,PRIVATE,etisalat.com.eg,https://etisalat.com.eg/,true,,AFRICA
+CD-FINTECH-005,Okapi RDC,CD,FINTECH,PRIVATE,okapi-rdc.com,https://okapi-rdc.com/,true,PAYMENTS,AFRICA
 NG-HEALTH-005,Lagos University Teaching Hospital,NG,HEALTH,PUBLIC,luth.gov.ng,https://luth.gov.ng/,true,,AFRICA
 NG-ENERGY-005,Geregu Power Plc,NG,ENERGY,PRIVATE,geregupowerplc.com,https://geregupowerplc.com/,true,,AFRICA
 MA-HEALTH-005,Centre Hospitalier Universitaire Mohammed VI d'Oujda,MA,HEALTH,PUBLIC,chuoujda.ma,https://chuoujda.ma/,true,,AFRICA
@@ -6917,6 +6950,7 @@ TZ-HEALTH-005,Ocean Road Cancer Institute,TZ,HEALTH,PUBLIC,orci.or.tz,https://or
 TZ-ENERGY-005,Zanzibar Utilities Regulatory Authority,TZ,ENERGY,PUBLIC,zura.go.tz,https://zura.go.tz/,true,,AFRICA
 UG-FINTECH-005,Xente Tech Limited,UG,FINTECH,PRIVATE,xente.co,https://xente.co/,true,PAYMENTS,AFRICA
 UG-HEALTH-005,National Medical Stores,UG,HEALTH,PUBLIC,nms.go.ug,https://nms.go.ug/,true,,AFRICA
+CM-FINTECH-005,Diool,CM,FINTECH,PRIVATE,diool.com,https://diool.com/,true,PAYMENTS,AFRICA
 AU-ENERGY-005,Transgrid,AU,ENERGY,PRIVATE,transgrid.com.au,https://transgrid.com.au/,true,,OCEANIA
 NZ-HEALTH-005,Te Whatu Ora Health New Zealand,NZ,HEALTH,PUBLIC,tewhatuora.govt.nz,https://tewhatuora.govt.nz/,true,,OCEANIA
 AU-OILGAS-006,Beach Energy Limited,AU,OIL_GAS,PRIVATE,beachenergy.com.au,https://beachenergy.com.au/,true,,OCEANIA
@@ -6938,6 +6972,7 @@ CI-HEALTH-006,Centre National de Transfusion Sanguine,CI,HEALTH,PUBLIC,cntsci.ci
 TZ-HEALTH-006,Muhimbili Orthopaedic Institute,TZ,HEALTH,PUBLIC,moi.ac.tz,https://moi.ac.tz/,true,,AFRICA
 UG-FINTECH-006,Ensibuuko Tech Limited,UG,FINTECH,PRIVATE,ensibuuko.com,https://ensibuuko.com/,true,LENDING,AFRICA
 UG-HEALTH-006,Nakasero Hospital Limited,UG,HEALTH,PRIVATE,nakaserohospital.com,https://nakaserohospital.com/,true,,AFRICA
+CM-FINTECH-006,NOKASH,CM,FINTECH,PRIVATE,nokash.co,https://nokash.co/,true,PAYMENTS,AFRICA
 AU-ENERGY-006,Ausgrid,AU,ENERGY,MIXED,ausgrid.com.au,https://ausgrid.com.au/,true,,OCEANIA
 NZ-HEALTH-006,Ministry of Health Manatu Hauora,NZ,HEALTH,PUBLIC,health.govt.nz,https://health.govt.nz/,true,,OCEANIA
 AU-OILGAS-007,Strike Energy Limited,AU,OIL_GAS,PRIVATE,strikeenergy.com.au,https://strikeenergy.com.au/,true,,OCEANIA
@@ -6957,6 +6992,7 @@ GH-ENERGY-007,Bui Power Authority,GH,ENERGY,PUBLIC,buipower.com,https://buipower
 CI-HEALTH-007,Institut National d'Hygiène Publique,CI,HEALTH,PUBLIC,inhp.ci,https://inhp.ci/,true,,AFRICA
 TZ-HEALTH-007,Mirembe National Mental Health Hospital,TZ,HEALTH,PUBLIC,mirembe.or.tz,https://mirembe.or.tz/,true,,AFRICA
 UG-HEALTH-007,Case Medical Centre,UG,HEALTH,PRIVATE,casemedcare.org,https://casemedcare.org/,true,,AFRICA
+CM-FINTECH-007,Fapshi,CM,FINTECH,PRIVATE,fapshi.com,https://fapshi.com/,true,PAYMENTS,AFRICA
 AU-ENERGY-007,Energex Limited,AU,ENERGY,PUBLIC,energex.com.au,https://energex.com.au/,true,,OCEANIA
 NZ-HEALTH-007,Pharmaceutical Management Agency,NZ,HEALTH,PUBLIC,pharmac.govt.nz,https://pharmac.govt.nz/,true,,OCEANIA
 AU-OILGAS-008,Cooper Energy Limited,AU,OIL_GAS,PRIVATE,cooperenergy.com.au,https://cooperenergy.com.au/,true,,OCEANIA
@@ -6973,6 +7009,7 @@ GH-HEALTH-008,National Health Insurance Authority,GH,HEALTH,PUBLIC,nhis.gov.gh,h
 GH-ENERGY-008,Sunon Asogli Power Ghana Limited,GH,ENERGY,PRIVATE,sunonasogli.com,https://sunonasogli.com/,true,,AFRICA
 TZ-HEALTH-008,National Health Insurance Fund,TZ,HEALTH,PUBLIC,nhif.or.tz,https://nhif.or.tz/,true,,AFRICA
 UG-HEALTH-008,Mengo Hospital,UG,HEALTH,PRIVATE,mengohospital.org,https://mengohospital.org/,true,,AFRICA
+CM-FINTECH-008,PayUnit,CM,FINTECH,PRIVATE,payunit.net,https://payunit.net/,true,PAYMENTS,AFRICA
 AU-ENERGY-008,Ergon Energy,AU,ENERGY,PUBLIC,ergon.com.au,https://ergon.com.au/,true,,OCEANIA
 NZ-HEALTH-008,Accident Compensation Corporation,NZ,HEALTH,PUBLIC,acc.co.nz,https://acc.co.nz/,true,,OCEANIA
 AU-OILGAS-009,Carnarvon Energy Limited,AU,OIL_GAS,PRIVATE,carnarvon.com.au,https://carnarvon.com.au/,true,,OCEANIA
@@ -7205,6 +7242,7 @@ NG-OILGAS-001,Nigerian Upstream Petroleum Regulatory Commission,NG,OIL_GAS,PUBLI
 NG-GOVERNMENT-001,National Assembly of Nigeria,NG,GOV,PUBLIC,nass.gov.ng,https://nass.gov.ng/,true,,AFRICA
 NG-TELECOM-001,MTN Nigeria Communications Plc,NG,TELECOM,PRIVATE,mtnonline.com,https://mtnonline.com/,true,,AFRICA
 NG-TECH-001,CWG Plc,NG,TECH,PRIVATE,cwg-plc.com,https://cwg-plc.com/,true,IT_SERVICES,AFRICA
+CD-OILGAS-001,Société Nationale des Hydrocarbures du Congo SA,CD,OIL_GAS,PUBLIC,sonahydroc.cd,https://sonahydroc.cd/,true,,AFRICA
 AU-TECH-001,WiseTech Global Limited,AU,TECH,PRIVATE,wisetechglobal.com,https://wisetechglobal.com/,true,SOFTWARE,OCEANIA
 NZ-OILGAS-001,Todd Energy Limited,NZ,OIL_GAS,PRIVATE,toddenergy.co.nz,https://toddenergy.co.nz/,true,,OCEANIA
 NZ-TECH-001,Gentrack Group Limited,NZ,TECH,PRIVATE,gentrack.com,https://gentrack.com/,true,SOFTWARE,OCEANIA
@@ -7223,11 +7261,13 @@ CI-GOVERNMENT-001,Présidence de la République de Côte d'Ivoire,CI,GOV,PUBLIC,
 TZ-OILGAS-001,Petroleum Upstream Regulatory Authority,TZ,OIL_GAS,PUBLIC,pura.go.tz,https://pura.go.tz/,true,,AFRICA
 TZ-GOVERNMENT-001,Bunge la Tanzania,TZ,GOV,PUBLIC,parliament.go.tz,https://parliament.go.tz/,true,,AFRICA
 UG-ENERGY-001,Electricity Regulatory Authority,UG,ENERGY,PUBLIC,era.go.ug,https://era.go.ug/,true,,AFRICA
+CM-HEALTH-001,Ministere de la Sante Publique,CM,HEALTH,PUBLIC,minsante.cm,https://minsante.cm/,true,,AFRICA
 AU-GOVERNMENT-001,Parliament of Australia,AU,GOV,PUBLIC,aph.gov.au,https://aph.gov.au/,true,,OCEANIA
 NG-OILGAS-002,Nigerian Midstream and Downstream Petroleum Regulatory Authority,NG,OIL_GAS,PUBLIC,nmdpra.gov.ng,https://nmdpra.gov.ng/,true,,AFRICA
 NG-GOVERNMENT-002,Supreme Court of Nigeria,NG,GOV,PUBLIC,supremecourt.gov.ng,https://supremecourt.gov.ng/,true,,AFRICA
 NG-TELECOM-002,Globacom Limited,NG,TELECOM,PRIVATE,gloworld.com,https://gloworld.com/,true,,AFRICA
 NG-TECH-002,Omatek Ventures Plc,NG,TECH,PRIVATE,omatek.ng,https://omatek.ng/,true,HARDWARE,AFRICA
+CD-OILGAS-002,Société Congolaise des Industries de Raffinage SA,CD,OIL_GAS,MIXED,socir.com,https://socir.com/,true,,AFRICA
 AU-TECH-002,TechnologyOne Limited,AU,TECH,PRIVATE,technologyonecorp.com,https://technologyonecorp.com/,true,SOFTWARE,OCEANIA
 NZ-OILGAS-002,Greymouth Petroleum Limited,NZ,OIL_GAS,PRIVATE,greymouthpetroleum.co.nz,https://greymouthpetroleum.co.nz/,true,,OCEANIA
 NZ-TECH-002,Vista Group International Limited,NZ,TECH,PRIVATE,vista.co,https://vista.co/,true,SOFTWARE,OCEANIA
@@ -7246,11 +7286,13 @@ CI-GOVERNMENT-002,Cabinet du Premier Ministre,CI,GOV,PUBLIC,primature.ci,https:/
 TZ-OILGAS-002,Tanzania Petroleum Development Corporation,TZ,OIL_GAS,PUBLIC,tpdc.co.tz,https://tpdc.co.tz/,true,,AFRICA
 TZ-GOVERNMENT-002,Mahakama ya Tanzania,TZ,GOV,PUBLIC,judiciary.go.tz,https://judiciary.go.tz/,true,,AFRICA
 UG-ENERGY-002,Uganda Electricity Generation Company Limited,UG,ENERGY,PUBLIC,uegcl.com,https://uegcl.com/,true,,AFRICA
+CM-HEALTH-002,Hopital Laquintinie de Douala,CM,HEALTH,PUBLIC,hopitallaquintinie.cm,https://hopitallaquintinie.cm/,true,,AFRICA
 AU-GOVERNMENT-002,High Court of Australia,AU,GOV,PUBLIC,hcourt.gov.au,https://hcourt.gov.au/,true,,OCEANIA
 NG-OILGAS-003,NNPC Limited,NG,OIL_GAS,PUBLIC,nnpcgroup.com,https://nnpcgroup.com/,true,,AFRICA
 NG-GOVERNMENT-003,The Presidency,NG,GOV,PUBLIC,statehouse.gov.ng,https://statehouse.gov.ng/,true,,AFRICA
 NG-TELECOM-003,Airtel Networks Limited,NG,TELECOM,PRIVATE,airtel.com.ng,https://airtel.com.ng/,true,,AFRICA
 NG-TECH-003,Zinox Technologies Limited,NG,TECH,PRIVATE,zinoxtechnologies.com,https://zinoxtechnologies.com/,true,HARDWARE,AFRICA
+CD-OILGAS-003,Cobil SA,CD,OIL_GAS,PUBLIC,cobil.cd,https://cobil.cd/,true,,AFRICA
 AU-TECH-003,NEXTDC Limited,AU,TECH,PRIVATE,nextdc.com,https://nextdc.com/,true,CLOUD,OCEANIA
 NZ-OILGAS-003,OMV New Zealand Limited,NZ,OIL_GAS,PRIVATE,omv.nz,https://omv.nz/,true,,OCEANIA
 NZ-TECH-003,Serko Limited,NZ,TECH,PRIVATE,serko.com,https://serko.com/,true,SOFTWARE,OCEANIA
@@ -7269,11 +7311,13 @@ CI-GOVERNMENT-003,Assemblée Nationale de Côte d'Ivoire,CI,GOV,PUBLIC,assnat.ci
 TZ-OILGAS-003,Pan African Energy Tanzania Limited,TZ,OIL_GAS,PRIVATE,panafricanenergy.com,https://panafricanenergy.com/,true,,AFRICA
 TZ-GOVERNMENT-003,Ikulu Ofisi ya Rais,TZ,GOV,PUBLIC,ikulu.go.tz,https://ikulu.go.tz/,true,,AFRICA
 UG-ENERGY-003,Uganda Electricity Transmission Company Limited,UG,ENERGY,PUBLIC,uetcl.go.ug,https://uetcl.go.ug/,true,,AFRICA
+CM-HEALTH-003,Hopital Central de Yaounde,CM,HEALTH,PUBLIC,hopitalcentralyaounde.cm,https://hopitalcentralyaounde.cm/,true,,AFRICA
 AU-GOVERNMENT-003,Federal Court of Australia,AU,GOV,PUBLIC,fedcourt.gov.au,https://fedcourt.gov.au/,true,,OCEANIA
 NG-OILGAS-004,Seplat Energy Plc,NG,OIL_GAS,PRIVATE,seplatenergy.com,https://seplatenergy.com/,true,,AFRICA
 NG-GOVERNMENT-004,Federal Ministry of Finance,NG,GOV,PUBLIC,finance.gov.ng,https://finance.gov.ng/,true,,AFRICA
 NG-TELECOM-004,Emerging Markets Telecommunication Services Limited,NG,TELECOM,PRIVATE,9mobile.com.ng,https://9mobile.com.ng/,true,,AFRICA
 NG-TECH-004,Galaxy Backbone Limited,NG,TECH,PUBLIC,galaxybackbone.com.ng,https://galaxybackbone.com.ng/,true,CLOUD,AFRICA
+CD-OILGAS-004,SEP Congo,CD,OIL_GAS,MIXED,sepcongo.com,https://sepcongo.com/,true,,AFRICA
 AU-TECH-004,REA Group Limited,AU,TECH,PRIVATE,rea-group.com,https://rea-group.com/,true,PLATFORM,OCEANIA
 NZ-OILGAS-004,First Gas Limited,NZ,OIL_GAS,PRIVATE,firstgas.co.nz,https://firstgas.co.nz/,true,,OCEANIA
 NZ-TECH-004,EROAD Limited,NZ,TECH,PRIVATE,eroad.co.nz,https://eroad.co.nz/,true,SOFTWARE,OCEANIA
@@ -7292,11 +7336,13 @@ CI-GOVERNMENT-004,Sénat de Côte d'Ivoire,CI,GOV,PUBLIC,senat.ci,https://senat.
 TZ-OILGAS-004,Tanzania International Petroleum Reserves Limited,TZ,OIL_GAS,MIXED,tiper.co.tz,https://tiper.co.tz/,true,,AFRICA
 TZ-GOVERNMENT-004,Ofisi ya Waziri Mkuu,TZ,GOV,PUBLIC,pmo.go.tz,https://pmo.go.tz/,true,,AFRICA
 UG-ENERGY-004,Uganda Electricity Distribution Company Limited,UG,ENERGY,PUBLIC,uedcl.co.ug,https://uedcl.co.ug/,true,,AFRICA
+CM-HEALTH-004,Centre Pasteur du Cameroun,CM,HEALTH,PUBLIC,pasteur-yaounde.org,https://pasteur-yaounde.org/,true,,AFRICA
 AU-GOVERNMENT-004,Department of the Prime Minister and Cabinet,AU,GOV,PUBLIC,pmc.gov.au,https://pmc.gov.au/,true,,OCEANIA
 NG-OILGAS-005,Oando Plc,NG,OIL_GAS,PRIVATE,oandoplc.com,https://oandoplc.com/,true,,AFRICA
 NG-GOVERNMENT-005,Federal Ministry of Justice,NG,GOV,PUBLIC,justice.gov.ng,https://justice.gov.ng/,true,,AFRICA
 NG-TELECOM-005,ipNX Nigeria Limited,NG,TELECOM,PRIVATE,ipnxnigeria.net,https://ipnxnigeria.net/,true,,AFRICA
 NG-TECH-005,Chams Holding Company Plc,NG,TECH,PRIVATE,chamsplc.com,https://chamsplc.com/,true,SOFTWARE,AFRICA
+CD-OILGAS-005,Engen RDC SA,CD,OIL_GAS,PRIVATE,www.engendrc.cd,https://www.engendrc.cd/,true,,AFRICA
 AU-TECH-005,CAR Group Limited,AU,TECH,PRIVATE,cargroup.com,https://cargroup.com/,true,PLATFORM,OCEANIA
 NZ-OILGAS-005,Powerco Limited,NZ,OIL_GAS,PRIVATE,powerco.co.nz,https://powerco.co.nz/,true,,OCEANIA
 NZ-TECH-005,Enprise Group Limited,NZ,TECH,PRIVATE,enprisegroup.com,https://enprisegroup.com/,true,SOFTWARE,OCEANIA
@@ -7315,6 +7361,7 @@ CI-GOVERNMENT-005,Conseil Constitutionnel de Côte d'Ivoire,CI,GOV,PUBLIC,consei
 TZ-OILGAS-005,World Oil Tanzania Limited,TZ,OIL_GAS,PRIVATE,worldoil.co.tz,https://worldoil.co.tz/,true,,AFRICA
 TZ-GOVERNMENT-005,Wizara ya Fedha,TZ,GOV,PUBLIC,mof.go.tz,https://mof.go.tz/,true,,AFRICA
 UG-ENERGY-005,Umeme Limited,UG,ENERGY,PRIVATE,umeme.co.ug,https://umeme.co.ug/,true,,AFRICA
+CM-HEALTH-005,Hopital General de Yaounde,CM,HEALTH,PUBLIC,hopitalgeneraldeyaounde.cm,https://hopitalgeneraldeyaounde.cm/,true,,AFRICA
 AU-GOVERNMENT-005,Department of the Treasury,AU,GOV,PUBLIC,treasury.gov.au,https://treasury.gov.au/,true,,OCEANIA
 NG-OILGAS-006,Conoil Plc,NG,OIL_GAS,PRIVATE,conoilplc.com,https://conoilplc.com/,true,,AFRICA
 NG-GOVERNMENT-006,Federal Ministry of Foreign Affairs,NG,GOV,PUBLIC,foreignaffairs.gov.ng,https://foreignaffairs.gov.ng/,true,,AFRICA
@@ -7337,6 +7384,7 @@ CI-GOVERNMENT-006,Cour des Comptes de Côte d'Ivoire,CI,GOV,PUBLIC,courdescompte
 TZ-OILGAS-006,Lake Oil (T) Limited,TZ,OIL_GAS,PRIVATE,lakeoilgroup.com,https://lakeoilgroup.com/,true,,AFRICA
 TZ-GOVERNMENT-006,Wizara ya Mambo ya Nje na Ushirikiano wa Afrika Mashariki,TZ,GOV,PUBLIC,foreign.go.tz,https://foreign.go.tz/,true,,AFRICA
 UG-ENERGY-006,Rural Electrification Agency,UG,ENERGY,PUBLIC,rea.or.ug,https://rea.or.ug/,true,,AFRICA
+CM-HEALTH-006,Hopital Gyneco-Obstetrique et Pediatrique de Douala,CM,HEALTH,PUBLIC,hgoped.cm,https://hgoped.cm/,true,,AFRICA
 AU-GOVERNMENT-006,Department of Finance,AU,GOV,PUBLIC,finance.gov.au,https://finance.gov.au/,true,,OCEANIA
 NG-OILGAS-007,Eterna Plc,NG,OIL_GAS,PRIVATE,eternaplc.com,https://eternaplc.com/,true,,AFRICA
 NG-GOVERNMENT-007,Federal Ministry of Petroleum Resources,NG,GOV,PUBLIC,petroleumresources.gov.ng,https://petroleumresources.gov.ng/,true,,AFRICA
@@ -7564,3 +7612,193 @@ US-OILGAS-058,Vital Energy Inc,US,OIL_GAS,PRIVATE,vitalenergy.com,https://vitale
 US-BANK-058,Renasant Corporation,US,BANKING,PRIVATE,renasant.com,https://renasant.com/,true,,NORTH_AMERICA
 US-BANK-059,Bank of Hawaii Corporation,US,BANKING,PRIVATE,boh.com,https://boh.com/,true,,NORTH_AMERICA
 US-BANK-060,Hope Bancorp Inc,US,BANKING,PRIVATE,bankofhope.com,https://bankofhope.com/,true,,NORTH_AMERICA
+GR-FINTECH-027,BETA Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,betasecurities.com,https://betasecurities.com/,true,WEALTHTECH,Europa
+GR-FINTECH-028,EUROXX Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,euroxx.gr,https://euroxx.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-029,AXON Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,axonsec.gr,https://axonsec.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-030,Α. Σαρρής Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,sarris-invest.gr,https://sarris-invest.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-031,ΚΥΚΛΟΣ Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,www.cyclos.gr,https://www.cyclos.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-032,EUROCORP Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,eurocorp.gr,https://eurocorp.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-033,EUROTRUST Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,eurotrust.gr,https://eurotrust.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-034,MERIT Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,merit.gr,https://merit.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-035,Γ. Α. Περβανάς Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,pervanas.gr,https://pervanas.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-036,Ελληνοαμερικανική Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,hellenicamerican.gr,https://hellenicamerican.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-037,Ι. Χ. Μαυρίκης Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,mavrikis.gr,https://mavrikis.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-038,ΚΑΠΠΑ Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,kappasec.gr,https://kappasec.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-039,Καραμανώφ Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,karamanofaxe.gr,https://karamanofaxe.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-040,Λέων Δεπόλας Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,depolasaxe.gr,https://depolasaxe.gr/,true,WEALTHTECH,Europa
+GR-TECH-040,Bally's Intralot A.E.,GR,TECH,PRIVATE,ballysintralot.com,https://ballysintralot.com/,true,SOFTWARE,Europa
+GR-FINTECH-041,NUNTIUS Χρηματιστηριακή Μονοπρόσωπη Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,nuntiuscapital.com,https://nuntiuscapital.com/,true,WEALTHTECH,Europa
+GR-TECH-041,Intertech A.E. Διεθνείς Τεχνολογίες,GR,TECH,PRIVATE,intertech.gr,https://intertech.gr/,true,HARDWARE,Europa
+GR-FINTECH-042,SOLIDUS SECURITIES Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,solidus.gr,https://solidus.gr/,true,WEALTHTECH,Europa
+GR-TECH-042,SingularLogic,GR,TECH,PRIVATE,singularlogic.eu,https://singularlogic.eu/,true,SOFTWARE,Europa
+GR-FINTECH-043,VIGOR FINANCE Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,vigor.finance,https://vigor.finance/,true,WEALTHTECH,Europa
+GR-TECH-043,Open Technology Services A.E.,GR,TECH,PRIVATE,ots.gr,https://ots.gr/,true,SOFTWARE,Europa
+GR-FINTECH-044,Ν. Χρυσοχοΐδης Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,chryssochoidis.gr,https://chryssochoidis.gr/,true,WEALTHTECH,Europa
+GR-TECH-044,Natech,GR,TECH,PRIVATE,natechbanking.com,https://natechbanking.com/,true,SOFTWARE,Europa
+GR-FINTECH-045,Στ. Εμ. Λαυρεντάκης Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,lavrentakis.gr,https://lavrentakis.gr/,true,WEALTHTECH,Europa
+GR-TECH-045,ADACOM A.E.,GR,TECH,PRIVATE,adacom.com,https://adacom.com/,true,CYBERSECURITY,Europa
+GR-TECH-046,Active Computer Systems A.E.,GR,TECH,PRIVATE,active.gr,https://active.gr/,true,IT_SERVICES,Europa
+GR-TECH-047,Athens Technology Center A.E.,GR,TECH,PRIVATE,atc.gr,https://atc.gr/,true,SOFTWARE,Europa
+GR-TECH-048,Scytalys,GR,TECH,PRIVATE,scytalys.com,https://scytalys.com/,true,SOFTWARE,Europa
+GR-TECH-049,Prisma Electronics A.E.,GR,TECH,PRIVATE,prismaelectronics.eu,https://prismaelectronics.eu/,true,HARDWARE,Europa
+GR-TECH-050,Unixfor A.E.,GR,TECH,PRIVATE,unixfor.gr,https://unixfor.gr/,true,HARDWARE,Europa
+GR-TECH-051,Cognity,GR,TECH,PRIVATE,cognity.gr,https://cognity.gr/,true,IT_SERVICES,Europa
+GR-TECH-052,Agile Actors,GR,TECH,PRIVATE,agileactors.com,https://agileactors.com/,true,IT_SERVICES,Europa
+GR-TECH-053,BestPrice,GR,TECH,PRIVATE,bestprice.gr,https://bestprice.gr/,true,PLATFORM,Europa
+GR-HEALTH-058,Πανεπιστημιακό Γενικό Νοσοκομείο Λάρισας,GR,HEALTH,PUBLIC,uhl.gr,https://uhl.gr/,true,,Europa
+GR-HEALTH-059,Πανεπιστημιακό Γενικό Νοσοκομείο Αλεξανδρούπολης,GR,HEALTH,PUBLIC,pgna.gr,https://pgna.gr/,true,,Europa
+GR-HEALTH-060,Γενικό Νοσοκομείο Βόλου Αχιλλοπούλειο,GR,HEALTH,PUBLIC,ghv.gr,https://ghv.gr/,true,,Europa
+GR-HEALTH-061,Γενικό Νοσοκομείο Θεσσαλονίκης Άγιος Παύλος,GR,HEALTH,PUBLIC,agpavlos.gr,https://agpavlos.gr/,true,,Europa
+GR-HEALTH-062,Γενικό Νοσοκομείο Χανίων Ο Άγιος Γεώργιος,GR,HEALTH,PUBLIC,chaniahospital.gr,https://chaniahospital.gr/,true,,Europa
+GR-HEALTH-063,Γενικό Νοσοκομείο Καβάλας,GR,HEALTH,PUBLIC,kavalahospital.gr,https://kavalahospital.gr/,true,,Europa
+GR-HEALTH-064,Γενικό Νοσοκομείο Θεσσαλονίκης Γ. Γεννηματάς - Ο Άγιος Δημήτριος,GR,HEALTH,PUBLIC,www.gennimatas-thess.gr,https://www.gennimatas-thess.gr/,true,,Europa
+GR-HEALTH-065,Γενικό Νοσοκομείο Σερρών,GR,HEALTH,PUBLIC,hospser.gr,https://hospser.gr/,true,,Europa
+GR-HEALTH-066,Γενικό Νοσοκομείο Έλενα Βενιζέλου,GR,HEALTH,PUBLIC,hospital-elena.gr,https://hospital-elena.gr/,true,,Europa
+GR-HEALTH-067,Γενικό Νοσοκομείο Παμμακάριστος,GR,HEALTH,PUBLIC,pammakaristos-hosp.gr,https://pammakaristos-hosp.gr/,true,,Europa
+GR-HEALTH-068,Γενικό Νοσοκομείο Κοζάνης Μαμάτσειο,GR,HEALTH,PUBLIC,mamatsio.gr,https://mamatsio.gr/,true,,Europa
+GR-HEALTH-069,Γενικό Νοσοκομείο Κατερίνης,GR,HEALTH,PUBLIC,gnkaterini.gr,https://gnkaterini.gr/,true,,Europa
+GR-HEALTH-070,Γενικό Νοσοκομείο Ξάνθης,GR,HEALTH,PUBLIC,hosp-xanthi.gr,https://hosp-xanthi.gr/,true,,Europa
+GR-HEALTH-071,Γενικό Νοσοκομείο Κομοτηνής,GR,HEALTH,PUBLIC,komotini-hospital.gr,https://komotini-hospital.gr/,true,,Europa
+GR-HEALTH-072,Γενικό Νοσοκομείο Δράμας,GR,HEALTH,PUBLIC,dramahospital.gr,https://dramahospital.gr/,true,,Europa
+GR-HEALTH-073,Γενικό Νοσοκομείο Ημαθίας,GR,HEALTH,PUBLIC,verhospi.gr,https://verhospi.gr/,true,,Europa
+GR-HEALTH-074,Γενικό Νοσοκομείο Ρεθύμνου,GR,HEALTH,PUBLIC,www.rethymnohospital.gr,https://www.rethymnohospital.gr/,true,,Europa
+GR-HEALTH-075,Γενικό Νοσοκομείο Πτολεμαΐδας Μποδοσάκειο,GR,HEALTH,PUBLIC,mpodosakeio.gr,https://mpodosakeio.gr/,true,,Europa
+GR-HEALTH-076,Γενικό Νοσοκομείο Χαλκιδικής,GR,HEALTH,PUBLIC,hospitalchalkidiki.gr,https://hospitalchalkidiki.gr/,true,,Europa
+GR-HEALTH-077,Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης,GR,HEALTH,PUBLIC,psychothes.gr,https://psychothes.gr/,true,,Europa
+GR-HEALTH-078,Γενικό Νοσοκομείο Κιλκίς,GR,HEALTH,PUBLIC,ghkilkis.gr,https://ghkilkis.gr/,true,,Europa
+GR-HEALTH-079,Γενικό Ογκολογικό Νοσοκομείο Κηφισιάς Οι Άγιοι Ανάργυροι,GR,HEALTH,PUBLIC,gonkhosp.gr,https://gonkhosp.gr/,true,,Europa
+GR-HEALTH-080,Γενικό Νοσοκομείο Καστοριάς,GR,HEALTH,PUBLIC,kastoriahospital.gr,https://kastoriahospital.gr/,true,,Europa
+GR-HEALTH-081,Γενικό Νοσοκομείο Αγίου Νικολάου,GR,HEALTH,PUBLIC,agnhosp.gr,https://agnhosp.gr/,true,,Europa
+GR-HEALTH-082,Γενικό Νοσοκομείο Έδεσσας,GR,HEALTH,PUBLIC,gnedessas.gov.gr,https://gnedessas.gov.gr/,true,,Europa
+GR-GOVERNMENT-449,Γενική Γραμματεία Νομικών και Κοινοβουλευτικών Θεμάτων,GR,GOV,PUBLIC,gslegal.gov.gr,https://gslegal.gov.gr/,true,,Europa
+GR-GOVERNMENT-450,Γενική Γραμματεία Επικοινωνίας και Ενημέρωσης,GR,GOV,PUBLIC,media.gov.gr,https://media.gov.gr/,true,,Europa
+GR-GOVERNMENT-451,Γενική Γραμματεία Ισότητας και Ανθρωπίνων Δικαιωμάτων,GR,GOV,PUBLIC,isotita.gr,https://isotita.gr/,true,,Europa
+GR-GOVERNMENT-452,Ελληνικό Δημοσιονομικό Συμβούλιο,GR,GOV,PUBLIC,hfisc.gr,https://hfisc.gr/,true,,Europa
+GR-GOVERNMENT-453,Εθνικός Οργανισμός Διερεύνησης Αεροπορικών και Σιδηροδρομικών Ατυχημάτων και Ασφάλειας Μεταφορών,GR,GOV,PUBLIC,harsia.gr,https://harsia.gr/,true,,Europa
+GR-GOVERNMENT-454,Ενιαίος Φορέας Ελέγχου Τροφίμων,GR,GOV,PUBLIC,efet.gr,https://efet.gr/,true,,Europa
+GR-GOVERNMENT-455,Ελληνικός Οργανισμός Ανακύκλωσης,GR,GOV,PUBLIC,eoan.gr,https://eoan.gr/,true,,Europa
+GR-GOVERNMENT-456,Πράσινο Ταμείο,GR,GOV,PUBLIC,prasinotameio.gr,https://prasinotameio.gr/,true,,Europa
+GR-GOVERNMENT-457,Οργανισμός Αντισεισμικού Σχεδιασμού και Προστασίας,GR,GOV,PUBLIC,oasp.gr,https://oasp.gr/,true,,Europa
+GR-GOVERNMENT-458,Εθνικό Κέντρο Κοινωνικής Αλληλεγγύης,GR,GOV,PUBLIC,ekka.org.gr,https://ekka.org.gr/,true,,Europa
+GR-GOVERNMENT-459,Εθνικός Οργανισμός Πρόληψης και Αντιμετώπισης Εξαρτήσεων,GR,GOV,PUBLIC,eopae.gr,https://eopae.gr/,true,,Europa
+GR-GOVERNMENT-460,Μονάδα Οργάνωσης της Διαχείρισης Αναπτυξιακών Προγραμμάτων Α.Ε.,GR,GOV,PUBLIC,mou.gr,https://mou.gr/,true,,Europa
+GR-GOVERNMENT-461,Ολυμπιακό Αθλητικό Κέντρο Αθηνών Σπύρος Λούης,GR,GOV,PUBLIC,oaka.com.gr,https://oaka.com.gr/,true,,Europa
+GR-GOVERNMENT-462,Εθνικό Κέντρο Αξιολόγησης της Ποιότητας και Τεχνολογίας στην Υγεία,GR,GOV,PUBLIC,www.ekapty.gr,https://www.ekapty.gr/,true,,Europa
+GR-GOVERNMENT-463,Γεωγραφική Υπηρεσία Στρατού,GR,GOV,PUBLIC,www.gys.gr,https://www.gys.gr/,true,,Europa
+GR-GOVERNMENT-464,Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού,GR,GOV,PUBLIC,hnhs.gr,https://hnhs.gr/,true,,Europa
+GR-GOVERNMENT-465,Γενικό Επιτελείο Εθνικής Άμυνας,GR,GOV,PUBLIC,geetha.mil.gr,https://geetha.mil.gr/,true,,Europa
+GR-GOVERNMENT-466,Γενικό Επιτελείο Στρατού,GR,GOV,PUBLIC,army.gr,https://army.gr/,true,,Europa
+GR-GOVERNMENT-467,Γενικό Επιτελείο Ναυτικού,GR,GOV,PUBLIC,hellenicnavy.gr,https://hellenicnavy.gr/,true,,Europa
+GR-GOVERNMENT-468,Γενικό Επιτελείο Αεροπορίας,GR,GOV,PUBLIC,www.haf.gr,https://www.haf.gr/,true,,Europa
+GR-GOVERNMENT-469,Κέντρο Μελετών Ασφάλειας,GR,GOV,PUBLIC,kemea-research.gr,https://kemea-research.gr/,true,,Europa
+GR-GOVERNMENT-470,Ταμείο Χρηματοδοτήσεως Δικαστικών Κτιρίων,GR,GOV,PUBLIC,taxdik.gr,https://taxdik.gr/,true,,Europa
+GR-GOVERNMENT-471,Εφετείο Αθηνών,GR,GOV,PUBLIC,efeteioathinon.gr,https://efeteioathinon.gr/,true,,Europa
+GR-GOVERNMENT-472,Εφετείο Πειραιώς,GR,GOV,PUBLIC,efeteio-peir.gr,https://efeteio-peir.gr/,true,,Europa
+GR-GOVERNMENT-473,Εφετείο Θεσσαλονίκης,GR,GOV,PUBLIC,efeteio-thess.gr,https://efeteio-thess.gr/,true,,Europa
+GR-GOVERNMENT-474,Πρωτοδικείο Αθηνών,GR,GOV,PUBLIC,www.protodikeio-ath.gr,https://www.protodikeio-ath.gr/,true,,Europa
+GR-GOVERNMENT-475,Πρωτοδικείο Πειραιώς,GR,GOV,PUBLIC,www.protodikeio-peir.gr,https://www.protodikeio-peir.gr/,true,,Europa
+GR-GOVERNMENT-476,Πρωτοδικείο Θεσσαλονίκης,GR,GOV,PUBLIC,www.protodikeio-thes.gr,https://www.protodikeio-thes.gr/,true,,Europa
+GR-GOVERNMENT-477,Εισαγγελία Εφετών Αθηνών,GR,GOV,PUBLIC,prosec.gov.gr,https://prosec.gov.gr/,true,,Europa
+GR-GOVERNMENT-478,Εισαγγελία Πρωτοδικών Αθηνών,GR,GOV,PUBLIC,www.eispa.gr,https://www.eispa.gr/,true,,Europa
+GR-GOVERNMENT-479,Εισαγγελία Εφετών Πειραιώς,GR,GOV,PUBLIC,eisef-peir.gr,https://eisef-peir.gr/,true,,Europa
+GR-GOVERNMENT-480,Εισαγγελία Πρωτοδικών Πειραιά,GR,GOV,PUBLIC,eispp.gov.gr,https://eispp.gov.gr/,true,,Europa
+GR-GOVERNMENT-481,Εισαγγελία Εφετών Θεσσαλονίκης,GR,GOV,PUBLIC,eisefet-thess.gov.gr,https://eisefet-thess.gov.gr/,true,,Europa
+GR-GOVERNMENT-482,Εισαγγελία Πρωτοδικών Θεσσαλονίκης,GR,GOV,PUBLIC,ppothess.gr,https://ppothess.gr/,true,,Europa
+GR-GOVERNMENT-483,Πρωτοδικείο Αχαΐας,GR,GOV,PUBLIC,protodikeio-achaias.gov.gr,https://protodikeio-achaias.gov.gr/,true,,Europa
+GR-GOVERNMENT-484,Πρωτοδικείο Ηρακλείου,GR,GOV,PUBLIC,protodikio-her.gr,https://protodikio-her.gr/,true,,Europa
+GR-GOVERNMENT-485,Πρωτοδικείο Λάρισας,GR,GOV,PUBLIC,protodikeio-larisas.gov.gr,https://protodikeio-larisas.gov.gr/,true,,Europa
+GR-GOVERNMENT-486,Εφετείο Λάρισας,GR,GOV,PUBLIC,efeteio-larisas.gov.gr,https://efeteio-larisas.gov.gr/,true,,Europa
+GR-GOVERNMENT-487,Εφετείο Κρήτης,GR,GOV,PUBLIC,efeteio-kritis.gov.gr,https://efeteio-kritis.gov.gr/,true,,Europa
+GR-GOVERNMENT-488,Εφετείο Ιωαννίνων,GR,GOV,PUBLIC,efeteio-ioanninon.gov.gr,https://efeteio-ioanninon.gov.gr/,true,,Europa
+GR-GOVERNMENT-489,Εφετείο Καλαμάτας,GR,GOV,PUBLIC,efeteiokalamatas.gov.gr,https://efeteiokalamatas.gov.gr/,true,,Europa
+GR-GOVERNMENT-490,Εφετείο Κέρκυρας,GR,GOV,PUBLIC,efeteio-kerkyras.gov.gr,https://efeteio-kerkyras.gov.gr/,true,,Europa
+GR-GOVERNMENT-491,Εφετείο Δυτικής Στερεάς Ελλάδας,GR,GOV,PUBLIC,westcourts.gr,https://westcourts.gr/,true,,Europa
+GR-GOVERNMENT-492,Πρωτοδικείο Ιωαννίνων,GR,GOV,PUBLIC,protodikeio-ioanninon.gov.gr,https://protodikeio-ioanninon.gov.gr/,true,,Europa
+GR-GOVERNMENT-493,Πρωτοδικείο Κοζάνης,GR,GOV,PUBLIC,dikastiriakozanis.gr,https://dikastiriakozanis.gr/,true,,Europa
+GR-GOVERNMENT-494,Πρωτοδικείο Ροδόπης,GR,GOV,PUBLIC,dmkomotinis.gr,https://dmkomotinis.gr/,true,,Europa
+GR-GOVERNMENT-495,Πρωτοδικείο Καρδίτσας,GR,GOV,PUBLIC,protodikeio-karditsas.gov.gr,https://protodikeio-karditsas.gov.gr/,true,,Europa
+GR-GOVERNMENT-496,Πρωτοδικείο Κέρκυρας,GR,GOV,PUBLIC,protodikeio-kerkyras.gov.gr,https://protodikeio-kerkyras.gov.gr/,true,,Europa
+GR-GOVERNMENT-497,Πρωτοδικείο Κορίνθου,GR,GOV,PUBLIC,protodikeio-korinthou.gov.gr,https://protodikeio-korinthou.gov.gr/,true,,Europa
+GR-GOVERNMENT-498,Πρωτοδικείο Κω,GR,GOV,PUBLIC,protodikeio-ko.gov.gr,https://protodikeio-ko.gov.gr/,true,,Europa
+GR-GOVERNMENT-499,Πρωτοδικείο Λακωνίας,GR,GOV,PUBLIC,protodikeio-spartis.gov.gr,https://protodikeio-spartis.gov.gr/,true,,Europa
+GR-GOVERNMENT-500,Πρωτοδικείο Λευκάδας,GR,GOV,PUBLIC,protodikeio-lefkadas.gov.gr,https://protodikeio-lefkadas.gov.gr/,true,,Europa
+GR-GOVERNMENT-501,Πρωτοδικείο Ξάνθης,GR,GOV,PUBLIC,protodikeio-xanthis.gov.gr,https://protodikeio-xanthis.gov.gr/,true,,Europa
+GR-GOVERNMENT-502,Πρωτοδικείο Ρεθύμνης,GR,GOV,PUBLIC,protodikeio-rethymnis.gov.gr,https://protodikeio-rethymnis.gov.gr/,true,,Europa
+GR-GOVERNMENT-503,Πρωτοδικείο Σάμου,GR,GOV,PUBLIC,protodikeio-samou.gov.gr,https://protodikeio-samou.gov.gr/,true,,Europa
+GR-GOVERNMENT-504,Πρωτοδικείο Τρίπολης,GR,GOV,PUBLIC,protodikeio-tripolis.gov.gr,https://protodikeio-tripolis.gov.gr/,true,,Europa
+GR-GOVERNMENT-505,Πρωτοδικείο Χανίων,GR,GOV,PUBLIC,protodikeio-chanion.gov.gr,https://protodikeio-chanion.gov.gr/,true,,Europa
+GR-GOVERNMENT-506,Δήμος Χερσονήσου,GR,GOV,PUBLIC,hersonisos.gr,https://hersonisos.gr/,true,,Europa
+GR-GOVERNMENT-507,Αρχαιολογικό Μουσείο Ηρακλείου,GR,GOV,PUBLIC,heraklionmuseum.gr,https://heraklionmuseum.gr/,true,,Europa
+GR-GOVERNMENT-508,Νομισματικό Μουσείο,GR,GOV,PUBLIC,nummus.gr,https://nummus.gr/,true,,Europa
+GR-GOVERNMENT-509,Μουσείο Νεότερου Ελληνικού Πολιτισμού,GR,GOV,PUBLIC,mnep.gr,https://mnep.gr/,true,,Europa
+GR-GOVERNMENT-510,Μουσείο Ασιατικής Τέχνης Κέρκυρας,GR,GOV,PUBLIC,matk.gr,https://matk.gr/,true,,Europa
+GR-GOVERNMENT-511,Πολεμικό Μουσείο,GR,GOV,PUBLIC,warmuseum.gr,https://warmuseum.gr/,true,,Europa
+GR-GOVERNMENT-512,Κρατική Σχολή Ορχηστικής Τέχνης,GR,GOV,PUBLIC,ksot.gr,https://ksot.gr/,true,,Europa
+GR-GOVERNMENT-513,Φεστιβάλ Κινηματογράφου Θεσσαλονίκης,GR,GOV,PUBLIC,filmfestival.gr,https://filmfestival.gr/,true,,Europa
+GR-GOVERNMENT-514,Ερευνητικό Πανεπιστημιακό Ινστιτούτο Ψυχικής Υγείας Νευροεπιστημών και Ιατρικής Ακριβείας Κώστας Στεφανής,GR,GOV,PUBLIC,epipsi.gr,https://epipsi.gr/,true,,Europa
+GR-GOVERNMENT-515,Ερευνητικό Πανεπιστημιακό Ινστιτούτο Συστημάτων Επικοινωνιών και Υπολογιστών,GR,GOV,PUBLIC,iccs.gr,https://iccs.gr/,true,,Europa
+GR-GOVERNMENT-516,Δήμος Κιλελέρ,GR,GOV,PUBLIC,kileler.gov.gr,https://kileler.gov.gr/,true,,Europa
+GR-GOVERNMENT-517,Δήμος Διδυμοτείχου,GR,GOV,PUBLIC,didymoteicho.gr,https://didymoteicho.gr/,true,,Europa
+GR-GOVERNMENT-518,Δήμος Ηράκλειας,GR,GOV,PUBLIC,dimosiraklias.gr,https://dimosiraklias.gr/,true,,Europa
+GR-GOVERNMENT-519,Δήμος Ξυλοκάστρου Ευρωστίνης,GR,GOV,PUBLIC,xylokastro-evrostini.gov.gr,https://xylokastro-evrostini.gov.gr/,true,,Europa
+GR-GOVERNMENT-520,Δήμος Πλατανιά,GR,GOV,PUBLIC,platanias.gr,https://platanias.gr/,true,,Europa
+GR-GOVERNMENT-521,Δήμος Αρριανών,GR,GOV,PUBLIC,arriana.gr,https://arriana.gr/,true,,Europa
+GR-GOVERNMENT-522,Δήμος Γόρτυνας,GR,GOV,PUBLIC,gortyna.gov.gr,https://gortyna.gov.gr/,true,,Europa
+GR-GOVERNMENT-523,Δήμος Μινώα Πεδιάδας,GR,GOV,PUBLIC,minoapediadas.gr,https://minoapediadas.gr/,true,,Europa
+GR-GOVERNMENT-524,Δήμος Ερμιονίδας,GR,GOV,PUBLIC,ermionida.gr,https://ermionida.gr/,true,,Europa
+GR-GOVERNMENT-525,Δήμος Μακρακώμης,GR,GOV,PUBLIC,dimosmakrakomis.gov.gr,https://dimosmakrakomis.gov.gr/,true,,Europa
+GR-GOVERNMENT-526,Δήμος Θάσου,GR,GOV,PUBLIC,thassos.gr,https://thassos.gr/,true,,Europa
+GR-GOVERNMENT-527,Δήμος Αίγινας,GR,GOV,PUBLIC,aegina.gr,https://aegina.gr/,true,,Europa
+GR-GOVERNMENT-528,Δήμος Ερέτριας,GR,GOV,PUBLIC,eretria.gr,https://eretria.gr/,true,,Europa
+GR-GOVERNMENT-529,Δήμος Δυτικής Σάμου,GR,GOV,PUBLIC,mwsamos.gr,https://mwsamos.gr/,true,,Europa
+GR-GOVERNMENT-530,Δήμος Αποκορώνου,GR,GOV,PUBLIC,apokoronas.gov.gr,https://apokoronas.gov.gr/,true,,Europa
+GR-GOVERNMENT-531,Δήμος Ιάσμου,GR,GOV,PUBLIC,iasmos.gr,https://iasmos.gr/,true,,Europa
+GR-GOVERNMENT-532,Δήμος Μαντουδίου Λίμνης Αγίας Άννας,GR,GOV,PUBLIC,malian.gov.gr,https://malian.gov.gr/,true,,Europa
+GR-GOVERNMENT-533,Δήμος Δωρίδος,GR,GOV,PUBLIC,dorida.gr,https://dorida.gr/,true,,Europa
+GR-GOVERNMENT-534,Δήμος Τεμπών,GR,GOV,PUBLIC,dimostempon.gr,https://dimostempon.gr/,true,,Europa
+GR-GOVERNMENT-535,Δήμος Σουφλίου,GR,GOV,PUBLIC,soufli.gr,https://soufli.gr/,true,,Europa
+GR-GOVERNMENT-536,Δήμος Στυλίδας,GR,GOV,PUBLIC,stylida.gr,https://stylida.gr/,true,,Europa
+GR-GOVERNMENT-537,Δήμος Ανδρίτσαινας Κρεστένων,GR,GOV,PUBLIC,andritsainas-krestenon.gov.gr,https://andritsainas-krestenon.gov.gr/,true,,Europa
+GR-GOVERNMENT-538,Δήμος Αρχαίας Ολυμπίας,GR,GOV,PUBLIC,arxaiaolympia.gov.gr,https://arxaiaolympia.gov.gr/,true,,Europa
+GR-GOVERNMENT-539,Δήμος Προσοτσάνης,GR,GOV,PUBLIC,prosotsani.gr,https://prosotsani.gr/,true,,Europa
+GR-GOVERNMENT-540,Δήμος Κισσάμου,GR,GOV,PUBLIC,kissamos.gr,https://kissamos.gr/,true,,Europa
+GR-GOVERNMENT-541,Δήμος Ξηρομέρου,GR,GOV,PUBLIC,dimosxiromerou.gr,https://dimosxiromerou.gr/,true,,Europa
+GR-GOVERNMENT-542,Δήμος Τοπείρου,GR,GOV,PUBLIC,topeiros.gr,https://topeiros.gr/,true,,Europa
+GR-GOVERNMENT-543,Δήμος Δομοκού,GR,GOV,PUBLIC,domokos.gr,https://domokos.gr/,true,,Europa
+GR-GOVERNMENT-544,Εθνική Κεντρική Αρχή Προμηθειών Υγείας,GR,GOV,PUBLIC,ekapy.gov.gr,https://ekapy.gov.gr/,true,,Europa
+GR-GOVERNMENT-545,Μετοχικό Ταμείο Πολιτικών Υπαλλήλων,GR,GOV,PUBLIC,mtpy.gr,https://mtpy.gr/,true,,Europa
+GR-GOVERNMENT-546,Στάδιο Ειρήνης και Φιλίας,GR,GOV,PUBLIC,sef-stadium.gr,https://sef-stadium.gr/,true,,Europa
+GR-GOVERNMENT-547,Σιβιτανίδειος Δημόσια Σχολή Τεχνών και Επαγγελμάτων,GR,GOV,PUBLIC,sivitanidios.edu.gr,https://sivitanidios.edu.gr/,true,,Europa
+GR-GOVERNMENT-548,Γεωτεχνικό Επιμελητήριο Ελλάδας,GR,GOV,PUBLIC,geotee.gr,https://geotee.gr/,true,,Europa
+GR-GOVERNMENT-549,Πανελλήνιος Ιατρικός Σύλλογος,GR,GOV,PUBLIC,pis.gr,https://pis.gr/,true,,Europa
+GR-GOVERNMENT-550,Πανελλήνιος Φαρμακευτικός Σύλλογος,GR,GOV,PUBLIC,pfs.gr,https://pfs.gr/,true,,Europa
+GR-GOVERNMENT-551,Ελληνική Οδοντιατρική Ομοσπονδία,GR,GOV,PUBLIC,eoo.gr,https://eoo.gr/,true,,Europa
+GR-GOVERNMENT-552,Δικηγορικός Σύλλογος Αθηνών,GR,GOV,PUBLIC,dsa.gr,https://dsa.gr/,true,,Europa
+GR-GOVERNMENT-553,Εμπορικό και Βιομηχανικό Επιμελητήριο Αθηνών,GR,GOV,PUBLIC,acci.gr,https://acci.gr/,true,,Europa
+GR-GOVERNMENT-554,Εμπορικό και Βιομηχανικό Επιμελητήριο Θεσσαλονίκης,GR,GOV,PUBLIC,ebeth.gr,https://ebeth.gr/,true,,Europa
+GR-GOVERNMENT-555,Επαγγελματικό Επιμελητήριο Αθηνών,GR,GOV,PUBLIC,eea.gr,https://eea.gr/,true,,Europa
+GR-GOVERNMENT-556,Επιμελητήριο Ηρακλείου,GR,GOV,PUBLIC,ebeh.gr,https://ebeh.gr/,true,,Europa
+GR-GOVERNMENT-557,Ελληνική Αεροπορική Βιομηχανία,GR,GOV,PUBLIC,haicorp.com,https://haicorp.com/,true,,Europa
+GR-GOVERNMENT-558,Εγνατία Οδός,GR,GOV,PUBLIC,egnatia.eu,https://egnatia.eu/,true,,Europa
+GR-GOVERNMENT-559,Export Credit Greece,GR,GOV,PUBLIC,ecg.gr,https://ecg.gr/,true,,Europa
+GR-GOVERNMENT-560,Ελληνική Αναπτυξιακή Τράπεζα Επενδύσεων,GR,GOV,PUBLIC,hdbi.gr,https://hdbi.gr/,true,,Europa
+GR-GOVERNMENT-561,Ινστιτούτο Φαρμακευτικής Έρευνας και Τεχνολογίας,GR,GOV,PUBLIC,ifet.gr,https://ifet.gr/,true,,Europa
+GR-GOVERNMENT-562,Ελληνική Εταιρεία Τοπικής Ανάπτυξης και Αυτοδιοίκησης,GR,GOV,PUBLIC,eetaa.gr,https://eetaa.gr/,true,,Europa
+GR-GOVERNMENT-563,Οργανισμός Λιμένος Κέρκυρας,GR,GOV,PUBLIC,corfuport.gr,https://corfuport.gr/,true,,Europa
+GR-GOVERNMENT-564,Ειδικός Διαβαθμιδικός Σύνδεσμος Νομού Αττικής,GR,GOV,PUBLIC,edsna.gr,https://edsna.gr/,true,,Europa
+GR-GOVERNMENT-565,ΦοΔΣΑ Κεντρικής Μακεδονίας,GR,GOV,PUBLIC,fodsakm.gr,https://fodsakm.gr/,true,,Europa
+GR-GOVERNMENT-566,Φορέας Διαχείρισης Στερεών Αποβλήτων Περιφέρειας Θεσσαλίας,GR,GOV,PUBLIC,fodsath.gr,https://fodsath.gr/,true,,Europa
+GR-GOVERNMENT-567,Περιφερειακός ΦοΔΣΑ Στερεάς Ελλάδας,GR,GOV,PUBLIC,fodsaste.gr,https://fodsaste.gr/,true,,Europa
+GR-GOVERNMENT-568,ΦοΔΣΑ Περιφέρειας Πελοποννήσου,GR,GOV,PUBLIC,fodsapel.gr,https://fodsapel.gr/,true,,Europa
+GR-GOVERNMENT-569,Ενιαίος Σύνδεσμος Διαχείρισης Απορριμμάτων Κρήτης,GR,GOV,PUBLIC,esdak.gr,https://esdak.gr/,true,,Europa
+GR-GOVERNMENT-570,ΔΙΑΑΜΑΘ Αναπτυξιακή Ανώνυμη Εταιρεία,GR,GOV,PUBLIC,diaamath.gr,https://diaamath.gr/,true,,Europa
+GR-GOVERNMENT-571,ΔΕΔΙΣΑ,GR,GOV,PUBLIC,dedisa.gr,https://dedisa.gr/,true,,Europa
+GR-GOVERNMENT-572,ΑΝΚΟ Δυτικής Μακεδονίας,GR,GOV,PUBLIC,anko.gr,https://anko.gr/,true,,Europa
+GR-GOVERNMENT-573,Ήπειρος Αναπτυξιακή,GR,GOV,PUBLIC,epirussa.gr,https://epirussa.gr/,true,,Europa
+GR-GOVERNMENT-574,Αναπτυξιακή Χαλκιδικής,GR,GOV,PUBLIC,anetxa.gr,https://anetxa.gr/,true,,Europa
+GR-GOVERNMENT-575,Αναπτυξιακή Βορείου Πελοποννήσου,GR,GOV,PUBLIC,anvope.gr,https://anvope.gr/,true,,Europa
+GR-GOVERNMENT-576,Περιφερειακή Ένωση Δήμων Αττικής,GR,GOV,PUBLIC,pedattikis.gr,https://pedattikis.gr/,true,,Europa
+GR-GOVERNMENT-577,Περιφερειακή Ένωση Δήμων Κεντρικής Μακεδονίας,GR,GOV,PUBLIC,pedkm.gr,https://pedkm.gr/,true,,Europa
+GR-GOVERNMENT-578,Περιφερειακή Ένωση Δήμων Θεσσαλίας,GR,GOV,PUBLIC,pedthessalias.gr,https://pedthessalias.gr/,true,,Europa
+GR-GOVERNMENT-579,Περιφερειακή Ένωση Δήμων Στερεάς Ελλάδας,GR,GOV,PUBLIC,pedstereas.gr,https://pedstereas.gr/,true,,Europa
+GR-GOVERNMENT-580,Περιφερειακή Ένωση Δήμων Ηπείρου,GR,GOV,PUBLIC,pedepirus.gr,https://pedepirus.gr/,true,,Europa

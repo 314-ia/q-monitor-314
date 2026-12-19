@@ -1041,6 +1041,27 @@ TekSavvy Solutions Inc.,CA,TELECOM
 Telesat Canada,CA,TELECOM
 Telus Communications Inc.,CA,TELECOM
 Videotron Ltd.,CA,TELECOM
+Afriland First Bank CD SA,CD,BANKING
+Banque Centrale du Congo,CD,BANKING
+CRDB Bank DR Congo SA,CD,BANKING
+Equity Banque Commerciale du Congo SA,CD,BANKING
+FBNBank DRC SA,CD,BANKING
+Rawbank SA,CD,BANKING
+Sofibanque SA,CD,BANKING
+Solidaire Banque SA,CD,BANKING
+Standard Bank RDC SARL,CD,BANKING
+Trust Merchant Bank SA,CD,BANKING
+United Bank For Africa RDC SA,CD,BANKING
+Airtel Money RDC SA,CD,FINTECH
+Multipay Congo SA,CD,FINTECH
+Okapi RDC,CD,FINTECH
+PayWay Congo SARL,CD,FINTECH
+Vodacash SA,CD,FINTECH
+Cobil SA,CD,OIL_GAS
+Engen RDC SA,CD,OIL_GAS
+SEP Congo,CD,OIL_GAS
+Société Congolaise des Industries de Raffinage SA,CD,OIL_GAS
+Société Nationale des Hydrocarbures du Congo SA,CD,OIL_GAS
 Banque Cantonale Vaudoise,CH,BANKING
 Basler Kantonalbank,CH,BANKING
 Berner Kantonalbank AG,CH,BANKING
@@ -1313,6 +1334,33 @@ Virgin Mobile Chile,CL,TELECOM
 VTR,CL,TELECOM
 WOM Chile,CL,TELECOM
 Zapping,CL,TELECOM
+Afriland First Bank,CM,BANKING
+BANGE Bank Cameroun,CM,BANKING
+Banque Camerounaise des Petites et Moyennes Entreprises,CM,BANKING
+Banque des Etats de l'Afrique Centrale,CM,BANKING
+Banque Internationale du Cameroun pour l'Epargne et le Credit,CM,BANKING
+Commercial Bank of Cameroon,CM,BANKING
+Credit Communautaire d'Afrique Bank,CM,BANKING
+General Bank of Cameroon,CM,BANKING
+La Regionale Bank,CM,BANKING
+National Financial Credit Bank,CM,BANKING
+Societe Commerciale de Banque Cameroun,CM,BANKING
+Union Bank of Cameroon,CM,BANKING
+United Bank for Africa Cameroun,CM,BANKING
+Diool,CM,FINTECH
+Ejara,CM,FINTECH
+Fapshi,CM,FINTECH
+Konoom Cameroun,CM,FINTECH
+Maviance PLC,CM,FINTECH
+NOKASH,CM,FINTECH
+Orange Money Cameroun,CM,FINTECH
+PayUnit,CM,FINTECH
+Centre Pasteur du Cameroun,CM,HEALTH
+Hopital Central de Yaounde,CM,HEALTH
+Hopital General de Yaounde,CM,HEALTH
+Hopital Gyneco-Obstetrique et Pediatrique de Douala,CM,HEALTH
+Hopital Laquintinie de Douala,CM,HEALTH
+Ministere de la Sante Publique,CM,HEALTH
 Agricultural Bank of China,CN,BANKING
 Agricultural Development Bank of China,CN,BANKING
 Bank of Beijing,CN,BANKING
@@ -3131,27 +3179,46 @@ Watt+Volt Α.Ε.,GR,ENERGY
 AFI Microfinance Ανώνυμη Εταιρεία,GR,FINTECH
 Agreed Payments Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
 ALPHA TRUST Ανώνυμη Εταιρεία Συμμετοχών,GR,FINTECH
+AXON Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Bcash Ανώνυμη Εταιρεία,GR,FINTECH
+BETA Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Brikbee Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,FINTECH
 Capital Wallet Greece Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,FINTECH
 Cardlink Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
 Direct Pay Ανώνυμη Εταιρεία Ίδρυμα Πληρωμών,GR,FINTECH
+EUROCORP Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Euronet Merchant Services Payment Institution Single Member S.A.,GR,FINTECH
+EUROTRUST Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+EUROXX Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 EveryPay Α.Ε.,GR,FINTECH
 Intel Express Α.Ε.,GR,FINTECH
 ITBS Finance Μονοπρόσωπη Ι.Κ.Ε.,GR,FINTECH
+MERIT Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 NBG Pay Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
 Nexi Ελλάς Ίδρυμα Πληρωμών Α.Ε.,GR,FINTECH
+NUNTIUS Χρηματιστηριακή Μονοπρόσωπη Α.Ε.Π.Ε.Υ.,GR,FINTECH
 One Three Capital Ανώνυμη Εταιρεία,GR,FINTECH
 Otro Pay Μονοπρόσωπη Α.Ε.,GR,FINTECH
 Plag N' Pay Payment Institution S.A.,GR,FINTECH
 Printec Payments Payment Institution Single Member S.A.,GR,FINTECH
+SOLIDUS SECURITIES Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Telekom Payments Υπηρεσίες Ηλεκτρονικού Χρήματος Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,FINTECH
 Tora Wallet Μονοπρόσωπη Α.Ε.,GR,FINTECH
+VIGOR FINANCE Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Viva Payment Services,GR,FINTECH
 Worldbridge Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
 Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Έξυπνες Μικροπιστώσεις Ανώνυμη Εταιρεία,GR,FINTECH
+Α. Σαρρής Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Γ. Α. Περβανάς Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Ελληνοαμερικανική Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Ι. Χ. Μαυρίκης Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+ΚΑΠΠΑ Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Καραμανώφ Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+ΚΥΚΛΟΣ Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Λέων Δεπόλας Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Ν. Χρυσοχοΐδης Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Στ. Εμ. Λαυρεντάκης Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 ΤΜΕΔΕ Microfinance Solutions Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,FINTECH
 Τρίλια Νετ Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
 1η Υγειονομική Περιφέρεια Αττικής,GR,GOV
@@ -3162,15 +3229,20 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 5η Υγειονομική Περιφέρεια Θεσσαλίας και Στερεάς Ελλάδας,GR,GOV
 6η Υγειονομική Περιφέρεια Πελοποννήσου Ηπείρου και Δυτικής Ελλάδας,GR,GOV
 7η Υγειονομική Περιφέρεια Κρήτης,GR,GOV
+Export Credit Greece,GR,GOV
 Άρειος Πάγος,GR,GOV
 Ένωση Περιφερειών Ελλάδας,GR,GOV
+Ήπειρος Αναπτυξιακή,GR,GOV
 Ίδρυμα Ιατροβιολογικών Ερευνών Ακαδημίας Αθηνών,GR,GOV
 Ίδρυμα Κρατικών Υποτροφιών,GR,GOV
 Ίδρυμα Νεολαίας και Δια Βίου Μάθησης,GR,GOV
 Ίδρυμα Τεχνολογίας και Έρευνας,GR,GOV
 Ακαδημία Αθηνών,GR,GOV
+Αναπτυξιακή Βορείου Πελοποννήσου,GR,GOV
 Αναπτυξιακή Κρήτης,GR,GOV
+Αναπτυξιακή Χαλκιδικής,GR,GOV
 Ανεξάρτητη Αρχή Δημοσίων Εσόδων,GR,GOV
+ΑΝΚΟ Δυτικής Μακεδονίας,GR,GOV
 Ανώνυμη Εταιρεία Διώρυγας Κορίνθου,GR,GOV
 Ανώνυμη Εταιρεία Μονάδων Υγείας,GR,GOV
 Ανώτατο Συμβούλιο Επιλογής Προσωπικού,GR,GOV
@@ -3186,6 +3258,7 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Αρχή Καταπολέμησης της Νομιμοποίησης Εσόδων από Εγκληματικές Δραστηριότητες,GR,GOV
 Αρχή Πολιτικής Αεροπορίας,GR,GOV
 Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα,GR,GOV
+Αρχαιολογικό Μουσείο Ηρακλείου,GR,GOV
 Αρχαιολογικό Μουσείο Θεσσαλονίκης,GR,GOV
 Αττικό Μετρό,GR,GOV
 Βουλή των Ελλήνων,GR,GOV
@@ -3194,13 +3267,23 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Γενικά Αρχεία του Κράτους,GR,GOV
 Γενική Γραμματεία Έρευνας και Καινοτομίας,GR,GOV
 Γενική Γραμματεία Αντεγκληματικής Πολιτικής,GR,GOV
+Γενική Γραμματεία Επικοινωνίας και Ενημέρωσης,GR,GOV
+Γενική Γραμματεία Ισότητας και Ανθρωπίνων Δικαιωμάτων,GR,GOV
+Γενική Γραμματεία Νομικών και Κοινοβουλευτικών Θεμάτων,GR,GOV
 Γενική Γραμματεία Πληροφοριακών Συστημάτων Δημόσιας Διοίκησης,GR,GOV
+Γενικό Επιτελείο Αεροπορίας,GR,GOV
+Γενικό Επιτελείο Εθνικής Άμυνας,GR,GOV
+Γενικό Επιτελείο Ναυτικού,GR,GOV
+Γενικό Επιτελείο Στρατού,GR,GOV
 Γενικός Επιθεωρητής Δημόσιας Διοίκησης,GR,GOV
+Γεωγραφική Υπηρεσία Στρατού,GR,GOV
+Γεωτεχνικό Επιμελητήριο Ελλάδας,GR,GOV
 Δήμος Άνδρου,GR,GOV
 Δήμος Άργους Μυκηνών,GR,GOV
 Δήμος Άργους Ορεστικού,GR,GOV
 Δήμος Έδεσσας,GR,GOV
 Δήμος Ήλιδας,GR,GOV
+Δήμος Αίγινας,GR,GOV
 Δήμος Αβδήρων,GR,GOV
 Δήμος Αγίας Βαρβάρας,GR,GOV
 Δήμος Αγίας Παρασκευής,GR,GOV
@@ -3224,10 +3307,14 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Αμφιλοχίας,GR,GOV
 Δήμος Ανατολικής Μάνης,GR,GOV
 Δήμος Ανατολικής Σάμου,GR,GOV
+Δήμος Ανδρίτσαινας Κρεστένων,GR,GOV
 Δήμος Ανδραβίδας Κυλλήνης,GR,GOV
+Δήμος Αποκορώνου,GR,GOV
 Δήμος Αργοστολίου,GR,GOV
 Δήμος Αριστοτέλη,GR,GOV
+Δήμος Αρριανών,GR,GOV
 Δήμος Αρταίων,GR,GOV
+Δήμος Αρχαίας Ολυμπίας,GR,GOV
 Δήμος Ασπροπύργου,GR,GOV
 Δήμος Αχαρνών,GR,GOV
 Δήμος Βάρης Βούλας Βουλιαγμένης,GR,GOV
@@ -3244,19 +3331,26 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Γλυφάδας,GR,GOV
 Δήμος Γορτυνίας,GR,GOV
 Δήμος Γρεβενών,GR,GOV
+Δήμος Γόρτυνας,GR,GOV
 Δήμος Δάφνης Υμηττού,GR,GOV
 Δήμος Δέλτα,GR,GOV
 Δήμος Δίου Ολύμπου,GR,GOV
 Δήμος Δελφών,GR,GOV
+Δήμος Διδυμοτείχου,GR,GOV
 Δήμος Διονύσου,GR,GOV
+Δήμος Δομοκού,GR,GOV
 Δήμος Δράμας,GR,GOV
 Δήμος Δυτικής Αχαΐας,GR,GOV
 Δήμος Δυτικής Λέσβου,GR,GOV
+Δήμος Δυτικής Σάμου,GR,GOV
+Δήμος Δωρίδος,GR,GOV
 Δήμος Ελασσόνας,GR,GOV
 Δήμος Ελευσίνας,GR,GOV
 Δήμος Ελληνικού Αργυρούπολης,GR,GOV
 Δήμος Εμμανουήλ Παππά,GR,GOV
 Δήμος Εορδαίας,GR,GOV
+Δήμος Ερέτριας,GR,GOV
+Δήμος Ερμιονίδας,GR,GOV
 Δήμος Ερυμάνθου,GR,GOV
 Δήμος Ευρώτα,GR,GOV
 Δήμος Ζίτσας,GR,GOV
@@ -3264,14 +3358,17 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Ζωγράφου,GR,GOV
 Δήμος Ηγουμενίτσας,GR,GOV
 Δήμος Ηλιούπολης,GR,GOV
+Δήμος Ηράκλειας,GR,GOV
 Δήμος Ηρακλείου,GR,GOV
 Δήμος Ηρακλείου Αττικής,GR,GOV
 Δήμος Ηρωικής Πόλης Νάουσας,GR,GOV
+Δήμος Θάσου,GR,GOV
 Δήμος Θέρμης,GR,GOV
 Δήμος Θήρας,GR,GOV
 Δήμος Θερμαϊκού,GR,GOV
 Δήμος Θεσσαλονίκης,GR,GOV
 Δήμος Θηβαίων,GR,GOV
+Δήμος Ιάσμου,GR,GOV
 Δήμος Ιεράπετρας,GR,GOV
 Δήμος Ιεράς Πόλεως Μεσολογγίου,GR,GOV
 Δήμος Ιθάκης,GR,GOV
@@ -3293,7 +3390,9 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων,GR,GOV
 Δήμος Κερατσινίου Δραπετσώνας,GR,GOV
 Δήμος Κηφισιάς,GR,GOV
+Δήμος Κιλελέρ,GR,GOV
 Δήμος Κιλκίς,GR,GOV
+Δήμος Κισσάμου,GR,GOV
 Δήμος Κοζάνης,GR,GOV
 Δήμος Κομοτηνής,GR,GOV
 Δήμος Κορδελιού Ευόσμου,GR,GOV
@@ -3313,7 +3412,9 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Λουτρακίου Περαχώρας Αγίων Θεοδώρων,GR,GOV
 Δήμος Λυκόβρυσης Πεύκης,GR,GOV
 Δήμος Μάνδρας Ειδυλλίας,GR,GOV
+Δήμος Μακρακώμης,GR,GOV
 Δήμος Μαλεβιζίου,GR,GOV
+Δήμος Μαντουδίου Λίμνης Αγίας Άννας,GR,GOV
 Δήμος Μαραθώνος,GR,GOV
 Δήμος Μαρκοπούλου Μεσογαίας,GR,GOV
 Δήμος Μεγαλόπολης,GR,GOV
@@ -3321,6 +3422,7 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Μεσσήνης,GR,GOV
 Δήμος Μεταμόρφωσης,GR,GOV
 Δήμος Μετεώρων,GR,GOV
+Δήμος Μινώα Πεδιάδας,GR,GOV
 Δήμος Μονεμβασίας,GR,GOV
 Δήμος Μοσχάτου Ταύρου,GR,GOV
 Δήμος Μουζακίου,GR,GOV
@@ -3340,6 +3442,8 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Νικολάου Σκουφά,GR,GOV
 Δήμος Νότιας Κέρκυρας,GR,GOV
 Δήμος Ξάνθης,GR,GOV
+Δήμος Ξηρομέρου,GR,GOV
+Δήμος Ξυλοκάστρου Ευρωστίνης,GR,GOV
 Δήμος Ορεστιάδας,GR,GOV
 Δήμος Ορχομενού,GR,GOV
 Δήμος Πάργας,GR,GOV
@@ -3359,8 +3463,10 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Περιστερίου,GR,GOV
 Δήμος Πετρούπολης,GR,GOV
 Δήμος Πηνειού,GR,GOV
+Δήμος Πλατανιά,GR,GOV
 Δήμος Πολυγύρου,GR,GOV
 Δήμος Πρέβεζας,GR,GOV
+Δήμος Προσοτσάνης,GR,GOV
 Δήμος Πυλαίας Χορτιάτη,GR,GOV
 Δήμος Πύδνας Κολινδρού,GR,GOV
 Δήμος Πύλης,GR,GOV
@@ -3379,12 +3485,16 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Σκιάθου,GR,GOV
 Δήμος Σκύδρας,GR,GOV
 Δήμος Σουλίου,GR,GOV
+Δήμος Σουφλίου,GR,GOV
 Δήμος Σοφάδων,GR,GOV
 Δήμος Σπάρτης,GR,GOV
 Δήμος Σπάτων Αρτέμιδος,GR,GOV
+Δήμος Στυλίδας,GR,GOV
 Δήμος Σύρου Ερμούπολης,GR,GOV
 Δήμος Τήνου,GR,GOV
 Δήμος Τανάγρας,GR,GOV
+Δήμος Τεμπών,GR,GOV
+Δήμος Τοπείρου,GR,GOV
 Δήμος Τρίπολης,GR,GOV
 Δήμος Τρικκαίων,GR,GOV
 Δήμος Τριφυλίας,GR,GOV
@@ -3401,12 +3511,17 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Δήμος Χαλκιδέων,GR,GOV
 Δήμος Χανίων,GR,GOV
 Δήμος Χαϊδαρίου,GR,GOV
+Δήμος Χερσονήσου,GR,GOV
 Δήμος Ωραιοκάστρου,GR,GOV
 Δήμος Ωρωπού,GR,GOV
+ΔΕΔΙΣΑ,GR,GOV
 Δημόσια Υπηρεσία Απασχόλησης,GR,GOV
+ΔΙΑΑΜΑΘ Αναπτυξιακή Ανώνυμη Εταιρεία,GR,GOV
 Διεθνής Έκθεση Θεσσαλονίκης Helexpo,GR,GOV
 Διεθνής Αερολιμένας Αθηνών,GR,GOV
 Διεπιστημονικός Οργανισμός Αναγνώρισης Τίτλων Ακαδημαϊκών και Πληροφόρησης,GR,GOV
+Δικηγορικός Σύλλογος Αθηνών,GR,GOV
+Εγνατία Οδός,GR,GOV
 Εθνική Αρχή Ανώτατης Εκπαίδευσης,GR,GOV
 Εθνική Αρχή Διαφάνειας,GR,GOV
 Εθνική Αρχή Ιατρικώς Υποβοηθούμενης Αναπαραγωγής,GR,GOV
@@ -3414,6 +3529,7 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Εθνική Βιβλιοθήκη της Ελλάδος,GR,GOV
 Εθνική Επιτροπή Βιοηθικής και Τεχνοηθικής,GR,GOV
 Εθνική Επιτροπή για τα Δικαιώματα του Ανθρώπου,GR,GOV
+Εθνική Κεντρική Αρχή Προμηθειών Υγείας,GR,GOV
 Εθνική Λυρική Σκηνή,GR,GOV
 Εθνική Μετεωρολογική Υπηρεσία,GR,GOV
 Εθνική Πινακοθήκη Μουσείο Αλεξάνδρου Σούτζου,GR,GOV
@@ -3431,7 +3547,9 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Εθνικό Κέντρο Έρευνας και Τεχνολογικής Ανάπτυξης,GR,GOV
 Εθνικό Κέντρο Έρευνας Φυσικών Επιστημών Δημόκριτος,GR,GOV
 Εθνικό Κέντρο Αιμοδοσίας,GR,GOV
+Εθνικό Κέντρο Αξιολόγησης της Ποιότητας και Τεχνολογίας στην Υγεία,GR,GOV
 Εθνικό Κέντρο Δημόσιας Διοίκησης και Αυτοδιοίκησης,GR,GOV
+Εθνικό Κέντρο Κοινωνικής Αλληλεγγύης,GR,GOV
 Εθνικό Κέντρο Κοινωνικών Ερευνών,GR,GOV
 Εθνικό Κέντρο Τεκμηρίωσης και Ηλεκτρονικού Περιεχομένου,GR,GOV
 Εθνικό Μητρώο Νεοφυών Επιχειρήσεων Elevate Greece,GR,GOV
@@ -3441,23 +3559,37 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Εθνικό Σύστημα Διαπίστευσης,GR,GOV
 Εθνικό Σύστημα Υποδομών Ποιότητας,GR,GOV
 Εθνικό Τυπογραφείο,GR,GOV
+Εθνικός Οργανισμός Διερεύνησης Αεροπορικών και Σιδηροδρομικών Ατυχημάτων και Ασφάλειας Μεταφορών,GR,GOV
 Εθνικός Οργανισμός Μεταμοσχεύσεων,GR,GOV
 Εθνικός Οργανισμός Πιστοποίησης Προσόντων και Επαγγελματικού Προσανατολισμού,GR,GOV
+Εθνικός Οργανισμός Πρόληψης και Αντιμετώπισης Εξαρτήσεων,GR,GOV
 Εθνικός Οργανισμός Φαρμάκων,GR,GOV
+Ειδικός Διαβαθμιδικός Σύνδεσμος Νομού Αττικής,GR,GOV
 Εισαγγελία Αρείου Πάγου,GR,GOV
+Εισαγγελία Εφετών Αθηνών,GR,GOV
+Εισαγγελία Εφετών Θεσσαλονίκης,GR,GOV
+Εισαγγελία Εφετών Πειραιώς,GR,GOV
+Εισαγγελία Πρωτοδικών Αθηνών,GR,GOV
+Εισαγγελία Πρωτοδικών Θεσσαλονίκης,GR,GOV
+Εισαγγελία Πρωτοδικών Πειραιά,GR,GOV
 Ελεγκτικό Συνέδριο,GR,GOV
 Ελληνικά Αμυντικά Συστήματα,GR,GOV
 Ελληνικά Ταχυδρομεία,GR,GOV
 Ελληνικές Αλυκές,GR,GOV
+Ελληνική Αεροπορική Βιομηχανία,GR,GOV
+Ελληνική Αναπτυξιακή Τράπεζα Επενδύσεων,GR,GOV
 Ελληνική Αρχή Γεωλογικών και Μεταλλευτικών Ερευνών,GR,GOV
 Ελληνική Αστυνομία,GR,GOV
 Ελληνική Επιτροπή Ατομικής Ενέργειας,GR,GOV
 Ελληνική Εταιρεία Επενδύσεων και Εξωτερικού Εμπορίου,GR,GOV
 Ελληνική Εταιρεία Συμμετοχών και Περιουσίας,GR,GOV
+Ελληνική Εταιρεία Τοπικής Ανάπτυξης και Αυτοδιοίκησης,GR,GOV
+Ελληνική Οδοντιατρική Ομοσπονδία,GR,GOV
 Ελληνική Ραδιοφωνία Τηλεόραση,GR,GOV
 Ελληνική Στατιστική Αρχή,GR,GOV
 Ελληνικό Ίδρυμα Έρευνας και Καινοτομίας,GR,GOV
 Ελληνικό Ίδρυμα Πολιτισμού,GR,GOV
+Ελληνικό Δημοσιονομικό Συμβούλιο,GR,GOV
 Ελληνικό Ινστιτούτο Παστέρ,GR,GOV
 Ελληνικό Ινστιτούτο Υγιεινής και Ασφάλειας της Εργασίας,GR,GOV
 Ελληνικό Κέντρο Αμυντικής Καινοτομίας,GR,GOV
@@ -3468,28 +3600,48 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Ελληνικό Ταμείο Καινοτομίας και Υποδομών,GR,GOV
 Ελληνικό Φεστιβάλ Α.Ε.,GR,GOV
 Ελληνικός Γεωργικός Οργανισμός Δήμητρα,GR,GOV
+Ελληνικός Οργανισμός Ανακύκλωσης,GR,GOV
 Ελληνικός Οργανισμός Τουρισμού,GR,GOV
 Ελληνικός Οργανισμός Τυποποίησης,GR,GOV
+Εμπορικό και Βιομηχανικό Επιμελητήριο Αθηνών,GR,GOV
+Εμπορικό και Βιομηχανικό Επιμελητήριο Θεσσαλονίκης,GR,GOV
 Ενιαία Ανεξάρτητη Αρχή Δημοσίων Συμβάσεων,GR,GOV
+Ενιαίος Σύνδεσμος Διαχείρισης Απορριμμάτων Κρήτης,GR,GOV
+Ενιαίος Φορέας Ελέγχου Τροφίμων,GR,GOV
+Επαγγελματικό Επιμελητήριο Αθηνών,GR,GOV
 Επιθεώρηση Εργασίας,GR,GOV
+Επιμελητήριο Ηρακλείου,GR,GOV
 Επιτροπή Ανταγωνισμού,GR,GOV
 Επιτροπή Εποπτείας και Ελέγχου Παιγνίων,GR,GOV
 Επιτροπή Κεφαλαιαγοράς,GR,GOV
 Επιτροπή Λογιστικής Τυποποίησης και Ελέγχων,GR,GOV
 Ερευνητικό Κέντρο Βιοϊατρικών Επιστημών Αλέξανδρος Φλέμιγκ,GR,GOV
 Ερευνητικό Κέντρο Καινοτομίας στις Τεχνολογίες της Πληροφορίας των Επικοινωνιών και της Γνώσης Αθηνά,GR,GOV
+Ερευνητικό Πανεπιστημιακό Ινστιτούτο Συστημάτων Επικοινωνιών και Υπολογιστών,GR,GOV
+Ερευνητικό Πανεπιστημιακό Ινστιτούτο Ψυχικής Υγείας Νευροεπιστημών και Ιατρικής Ακριβείας Κώστας Στεφανής,GR,GOV
 Εταιρεία Ακινήτων Δημοσίου,GR,GOV
 Εταιρεία Υδρεύσεως και Αποχετεύσεως Πρωτευούσης,GR,GOV
 Εταιρεία Ύδρευσης και Αποχέτευσης Θεσσαλονίκης,GR,GOV
 ΕΤΒΑ Βιομηχανικές Περιοχές,GR,GOV
+Εφετείο Αθηνών,GR,GOV
+Εφετείο Δυτικής Στερεάς Ελλάδας,GR,GOV
+Εφετείο Θεσσαλονίκης,GR,GOV
+Εφετείο Ιωαννίνων,GR,GOV
+Εφετείο Κέρκυρας,GR,GOV
+Εφετείο Καλαμάτας,GR,GOV
+Εφετείο Κρήτης,GR,GOV
+Εφετείο Λάρισας,GR,GOV
+Εφετείο Πειραιώς,GR,GOV
 Ηλεκτρονική Διακυβέρνηση Υγείας και Κοινωνικής Ασφάλισης,GR,GOV
 Ηλεκτρονικός Εθνικός Φορέας Κοινωνικής Ασφάλισης,GR,GOV
 Ινστιτούτο Εκπαιδευτικής Πολιτικής,GR,GOV
 Ινστιτούτο Τεχνολογίας Υπολογιστών και Εκδόσεων Διόφαντος,GR,GOV
+Ινστιτούτο Φαρμακευτικής Έρευνας και Τεχνολογίας,GR,GOV
 Κέντρο Ανανεώσιμων Πηγών και Εξοικονόμησης Ενέργειας,GR,GOV
 Κέντρο Διάδοσης Επιστημών και Μουσείο Τεχνολογίας Νόησις,GR,GOV
 Κέντρο Ελληνικής Γλώσσας,GR,GOV
 Κέντρο Θεραπείας Εξαρτημένων Ατόμων,GR,GOV
+Κέντρο Μελετών Ασφάλειας,GR,GOV
 Κέντρο Προγραμματισμού και Οικονομικών Ερευνών,GR,GOV
 Κεντρική Ένωση Δήμων Ελλάδας,GR,GOV
 Κεντρική Ένωση Επιμελητηρίων Ελλάδος,GR,GOV
@@ -3497,18 +3649,26 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Κοινωνία της Πληροφορίας,GR,GOV
 Κρατική Ορχήστρα Αθηνών,GR,GOV
 Κρατική Ορχήστρα Θεσσαλονίκης,GR,GOV
+Κρατική Σχολή Ορχηστικής Τέχνης,GR,GOV
 Κρατικό Θέατρο Βορείου Ελλάδος,GR,GOV
 Κρατικό Ωδείο Θεσσαλονίκης,GR,GOV
 Κτιριακές Υποδομές,GR,GOV
 Λιμενικό Σώμα Ελληνική Ακτοφυλακή,GR,GOV
+Μετοχικό Ταμείο Πολιτικών Υπαλλήλων,GR,GOV
 Μητροπολιτικός Οργανισμός Μουσείων Εικαστικών Τεχνών Θεσσαλονίκης,GR,GOV
+Μονάδα Οργάνωσης της Διαχείρισης Αναπτυξιακών Προγραμμάτων Α.Ε.,GR,GOV
 Μουσείο Ακρόπολης,GR,GOV
+Μουσείο Ασιατικής Τέχνης Κέρκυρας,GR,GOV
 Μουσείο Βυζαντινού Πολιτισμού,GR,GOV
+Μουσείο Νεότερου Ελληνικού Πολιτισμού,GR,GOV
 Μπενάκειο Φυτοπαθολογικό Ινστιτούτο,GR,GOV
 Νομικό Συμβούλιο του Κράτους,GR,GOV
+Νομισματικό Μουσείο,GR,GOV
 Ξενοδοχειακό Επιμελητήριο Ελλάδος,GR,GOV
 Οδικές Συγκοινωνίες,GR,GOV
 Οικονομικό Επιμελητήριο Ελλάδος,GR,GOV
+Ολυμπιακό Αθλητικό Κέντρο Αθηνών Σπύρος Λούης,GR,GOV
+Οργανισμός Αντισεισμικού Σχεδιασμού και Προστασίας,GR,GOV
 Οργανισμός Αστικών Συγκοινωνιών Αθηνών,GR,GOV
 Οργανισμός Αστικών Συγκοινωνιών Θεσσαλονίκης,GR,GOV
 Οργανισμός Βιομηχανικής Ιδιοκτησίας,GR,GOV
@@ -3522,6 +3682,7 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Οργανισμός Λιμένος Ηγουμενίτσας,GR,GOV
 Οργανισμός Λιμένος Ηρακλείου,GR,GOV
 Οργανισμός Λιμένος Θεσσαλονίκης,GR,GOV
+Οργανισμός Λιμένος Κέρκυρας,GR,GOV
 Οργανισμός Λιμένος Καβάλας,GR,GOV
 Οργανισμός Λιμένος Λαυρίου,GR,GOV
 Οργανισμός Λιμένος Πατρών,GR,GOV
@@ -3532,6 +3693,8 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Οργανισμός Προνοιακών Επιδομάτων και Κοινωνικής Αλληλεγγύης,GR,GOV
 Οργανισμός Σιδηροδρόμων Ελλάδος,GR,GOV
 Οργανισμός Φυσικού Περιβάλλοντος και Κλιματικής Αλλαγής,GR,GOV
+Πανελλήνιος Ιατρικός Σύλλογος,GR,GOV
+Πανελλήνιος Φαρμακευτικός Σύλλογος,GR,GOV
 Περιφέρεια Ανατολικής Μακεδονίας και Θράκης,GR,GOV
 Περιφέρεια Αττικής,GR,GOV
 Περιφέρεια Βορείου Αιγαίου,GR,GOV
@@ -3545,6 +3708,11 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Περιφέρεια Νοτίου Αιγαίου,GR,GOV
 Περιφέρεια Πελοποννήσου,GR,GOV
 Περιφέρεια Στερεάς Ελλάδας,GR,GOV
+Περιφερειακή Ένωση Δήμων Αττικής,GR,GOV
+Περιφερειακή Ένωση Δήμων Ηπείρου,GR,GOV
+Περιφερειακή Ένωση Δήμων Θεσσαλίας,GR,GOV
+Περιφερειακή Ένωση Δήμων Κεντρικής Μακεδονίας,GR,GOV
+Περιφερειακή Ένωση Δήμων Στερεάς Ελλάδας,GR,GOV
 Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Ανατολικής Μακεδονίας Θράκης,GR,GOV
 Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Αττικής,GR,GOV
 Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Δυτικής Ελλάδας,GR,GOV
@@ -3568,11 +3736,36 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Περιφερειακό Ταμείο Ανάπτυξης Νοτίου Αιγαίου,GR,GOV
 Περιφερειακό Ταμείο Ανάπτυξης Περιφέρειας Δυτικής Ελλάδας,GR,GOV
 Περιφερειακό Ταμείο Ανάπτυξης Στερεάς Ελλάδας,GR,GOV
+Περιφερειακός ΦοΔΣΑ Στερεάς Ελλάδας,GR,GOV
+Πολεμικό Μουσείο,GR,GOV
+Πράσινο Ταμείο,GR,GOV
 Προεδρία της Ελληνικής Δημοκρατίας,GR,GOV
 Προεδρία της Κυβέρνησης,GR,GOV
+Πρωτοδικείο Αθηνών,GR,GOV
+Πρωτοδικείο Αχαΐας,GR,GOV
+Πρωτοδικείο Ηρακλείου,GR,GOV
+Πρωτοδικείο Θεσσαλονίκης,GR,GOV
+Πρωτοδικείο Ιωαννίνων,GR,GOV
+Πρωτοδικείο Κέρκυρας,GR,GOV
+Πρωτοδικείο Καρδίτσας,GR,GOV
+Πρωτοδικείο Κοζάνης,GR,GOV
+Πρωτοδικείο Κορίνθου,GR,GOV
+Πρωτοδικείο Κω,GR,GOV
+Πρωτοδικείο Λάρισας,GR,GOV
+Πρωτοδικείο Λακωνίας,GR,GOV
+Πρωτοδικείο Λευκάδας,GR,GOV
+Πρωτοδικείο Ξάνθης,GR,GOV
+Πρωτοδικείο Πειραιώς,GR,GOV
+Πρωτοδικείο Ρεθύμνης,GR,GOV
+Πρωτοδικείο Ροδόπης,GR,GOV
+Πρωτοδικείο Σάμου,GR,GOV
+Πρωτοδικείο Τρίπολης,GR,GOV
+Πρωτοδικείο Χανίων,GR,GOV
 Πυροσβεστικό Σώμα Ελλάδας,GR,GOV
 Ρυθμιστική Αρχή Λιμένων,GR,GOV
 Ρυθμιστική Αρχή Σιδηροδρόμων,GR,GOV
+Σιβιτανίδειος Δημόσια Σχολή Τεχνών και Επαγγελμάτων,GR,GOV
+Στάδιο Ειρήνης και Φιλίας,GR,GOV
 Σταθερές Συγκοινωνίες,GR,GOV
 Συμβούλιο της Επικρατείας,GR,GOV
 Συνήγορος του Καταναλωτή,GR,GOV
@@ -3580,7 +3773,9 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Ταμείο Αρχαιολογικών Πόρων και Απαλλοτριώσεων,GR,GOV
 Ταμείο Εγγύησης Καταθέσεων και Επενδύσεων,GR,GOV
 Ταμείο Επικουρικής Κεφαλαιοποιητικής Ασφάλισης,GR,GOV
+Ταμείο Χρηματοδοτήσεως Δικαστικών Κτιρίων,GR,GOV
 Τεχνικό Επιμελητήριο Ελλάδος,GR,GOV
+Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού,GR,GOV
 Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων,GR,GOV
 Υπουργείο Ανάπτυξης,GR,GOV
 Υπουργείο Δικαιοσύνης,GR,GOV
@@ -3602,6 +3797,10 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Υπουργείο Υποδομών και Μεταφορών,GR,GOV
 Υπουργείο Ψηφιακής Διακυβέρνησης,GR,GOV
 Υφυπουργείο Μακεδονίας-Θράκης,GR,GOV
+Φεστιβάλ Κινηματογράφου Θεσσαλονίκης,GR,GOV
+ΦοΔΣΑ Κεντρικής Μακεδονίας,GR,GOV
+ΦοΔΣΑ Περιφέρειας Πελοποννήσου,GR,GOV
+Φορέας Διαχείρισης Στερεών Αποβλήτων Περιφέρειας Θεσσαλίας,GR,GOV
 Creta InterClinic Γενική Κλινική Μητέρα Κρήτης,GR,HEALTH
 Euromedica Ανώνυμη Εταιρεία Παροχής Ιατρικών Υπηρεσιών,GR,HEALTH
 Euromedica Γενική Κλινική Ζωοδόχος Πηγή Κοζάνης,GR,HEALTH
@@ -3613,6 +3812,9 @@ Metropolitan Hospital,GR,HEALTH
 Γενική Κλινική Ρόδου,GR,HEALTH
 Γενικό Αντικαρκινικό Νοσοκομείο Πειραιά Μεταξά,GR,HEALTH
 Γενικό Αντικαρκινικό-Ογκολογικό Νοσοκομείο Αθηνών Ο Άγιος Σάββας,GR,HEALTH
+Γενικό Νοσοκομείο Έδεσσας,GR,HEALTH
+Γενικό Νοσοκομείο Έλενα Βενιζέλου,GR,HEALTH
+Γενικό Νοσοκομείο Αγίου Νικολάου,GR,HEALTH
 Γενικό Νοσοκομείο Αθηνών Αλεξάνδρα,GR,HEALTH
 Γενικό Νοσοκομείο Αθηνών Γ. Γεννηματάς,GR,HEALTH
 Γενικό Νοσοκομείο Αθηνών Ευαγγελισμός,GR,HEALTH
@@ -3623,21 +3825,40 @@ Metropolitan Hospital,GR,HEALTH
 Γενικό Νοσοκομείο Αθηνών Οφθαλμιατρείο,GR,HEALTH
 Γενικό Νοσοκομείο Ασκληπιείο Βούλας,GR,HEALTH
 Γενικό Νοσοκομείο Αττικής ΚΑΤ,GR,HEALTH
+Γενικό Νοσοκομείο Βόλου Αχιλλοπούλειο,GR,HEALTH
+Γενικό Νοσοκομείο Δράμας,GR,HEALTH
 Γενικό Νοσοκομείο Ελευσίνας Θριάσιο,GR,HEALTH
+Γενικό Νοσοκομείο Ημαθίας,GR,HEALTH
 Γενικό Νοσοκομείο Ηρακλείου Βενιζέλειο-Πανάνειο,GR,HEALTH
+Γενικό Νοσοκομείο Θεσσαλονίκης Άγιος Παύλος,GR,HEALTH
+Γενικό Νοσοκομείο Θεσσαλονίκης Γ. Γεννηματάς - Ο Άγιος Δημήτριος,GR,HEALTH
 Γενικό Νοσοκομείο Θεσσαλονίκης Γ. Παπανικολάου,GR,HEALTH
 Γενικό Νοσοκομείο Θεσσαλονίκης Ιπποκράτειο,GR,HEALTH
 Γενικό Νοσοκομείο Θεσσαλονίκης Παπαγεωργίου,GR,HEALTH
 Γενικό Νοσοκομείο Ιωαννίνων Γ. Χατζηκώστα,GR,HEALTH
+Γενικό Νοσοκομείο Καβάλας,GR,HEALTH
+Γενικό Νοσοκομείο Καστοριάς,GR,HEALTH
+Γενικό Νοσοκομείο Κατερίνης,GR,HEALTH
+Γενικό Νοσοκομείο Κιλκίς,GR,HEALTH
+Γενικό Νοσοκομείο Κοζάνης Μαμάτσειο,GR,HEALTH
+Γενικό Νοσοκομείο Κομοτηνής,GR,HEALTH
 Γενικό Νοσοκομείο Λάρισας,GR,HEALTH
 Γενικό Νοσοκομείο Νέας Ιωνίας Κωνσταντοπούλειο-Πατησίων,GR,HEALTH
 Γενικό Νοσοκομείο Νίκαιας Πειραιά Άγιος Παντελεήμων,GR,HEALTH
 Γενικό Νοσοκομείο Νοσημάτων Θώρακος Αθηνών Η Σωτηρία,GR,HEALTH
+Γενικό Νοσοκομείο Ξάνθης,GR,HEALTH
 Γενικό Νοσοκομείο Παίδων Αθηνών Παναγιώτη και Αγλαΐας Κυριακού,GR,HEALTH
 Γενικό Νοσοκομείο Παίδων Η Αγία Σοφία,GR,HEALTH
 Γενικό Νοσοκομείο Παίδων Πεντέλης,GR,HEALTH
+Γενικό Νοσοκομείο Παμμακάριστος,GR,HEALTH
 Γενικό Νοσοκομείο Πατρών Ο Άγιος Ανδρέας,GR,HEALTH
 Γενικό Νοσοκομείο Πειραιά Τζάνειο,GR,HEALTH
+Γενικό Νοσοκομείο Πτολεμαΐδας Μποδοσάκειο,GR,HEALTH
+Γενικό Νοσοκομείο Ρεθύμνου,GR,HEALTH
+Γενικό Νοσοκομείο Σερρών,GR,HEALTH
+Γενικό Νοσοκομείο Χαλκιδικής,GR,HEALTH
+Γενικό Νοσοκομείο Χανίων Ο Άγιος Γεώργιος,GR,HEALTH
+Γενικό Ογκολογικό Νοσοκομείο Κηφισιάς Οι Άγιοι Ανάργυροι,GR,HEALTH
 Εθνικός Οργανισμός Δημόσιας Υγείας,GR,HEALTH
 Εθνικός Οργανισμός Παροχής Υπηρεσιών Υγείας,GR,HEALTH
 Ερρίκος Ντυνάν Νοσοκομειακό Κέντρο,GR,HEALTH
@@ -3649,14 +3870,17 @@ Metropolitan Hospital,GR,HEALTH
 Κυανούς Σταυρός,GR,HEALTH
 Μητέρα Γενική Μαιευτική Γυναικολογική και Χειρουργική Κλινική,GR,HEALTH
 Νοσοκομείο Αφροδισίων και Δερματικών Νόσων Αθηνών Ανδρέας Συγγρός,GR,HEALTH
+Πανεπιστημιακό Γενικό Νοσοκομείο Αλεξανδρούπολης,GR,HEALTH
 Πανεπιστημιακό Γενικό Νοσοκομείο Αττικόν,GR,HEALTH
 Πανεπιστημιακό Γενικό Νοσοκομείο Ηρακλείου,GR,HEALTH
 Πανεπιστημιακό Γενικό Νοσοκομείο Θεσσαλονίκης ΑΧΕΠΑ,GR,HEALTH
 Πανεπιστημιακό Γενικό Νοσοκομείο Ιωαννίνων,GR,HEALTH
+Πανεπιστημιακό Γενικό Νοσοκομείο Λάρισας,GR,HEALTH
 Πανεπιστημιακό Γενικό Νοσοκομείο Πατρών,GR,HEALTH
 Σισμανόγλειο Γενικό Νοσοκομείο Αττικής,GR,HEALTH
 Υγεία Διαγνωστικό Θεραπευτικό Κέντρο Αθηνών,GR,HEALTH
 Ψυχιατρικό Νοσοκομείο Αττικής Δρομοκαΐτειο,GR,HEALTH
+Ψυχιατρικό Νοσοκομείο Θεσσαλονίκης,GR,HEALTH
 Ωνάσειο Καρδιοχειρουργικό Κέντρο,GR,HEALTH
 Όμιλος Εταιρειών Υγείας Βιοιατρική,GR,HEALTH
 Avinoil Μονοπρόσωπη Α.Ε.,GR,OIL_GAS
@@ -3678,10 +3902,17 @@ Motor Oil Hellas Διυλιστήρια Κορίνθου,GR,OIL_GAS
 Πετρογκάζ Ανώνυμη Ελληνική Εταιρία Υγραερίων Βιομηχανικών Προϊόντων και Γενικών Επιχειρήσεων,GR,OIL_GAS
 Προμηθέας Gas Α.Ε.,GR,OIL_GAS
 Ρεβόιλ,GR,OIL_GAS
+Active Computer Systems A.E.,GR,TECH
+ADACOM A.E.,GR,TECH
+Agile Actors,GR,TECH
 Atcom,GR,TECH
+Athens Technology Center A.E.,GR,TECH
 Aventurine,GR,TECH
+Bally's Intralot A.E.,GR,TECH
+BestPrice,GR,TECH
 Byte Computer Α.Β.Ε.Ε.,GR,TECH
 Census,GR,TECH
+Cognity,GR,TECH
 Convert Group,GR,TECH
 Cosmos Business Systems Α.Ε.Β.Ε.,GR,TECH
 CPI Computer Peripherals International,GR,TECH
@@ -3691,23 +3922,29 @@ Epsilon Net,GR,TECH
 Gnomon Informatics Α.Ε.,GR,TECH
 Ideal Holdings Α.Ε.,GR,TECH
 Ilyda Α.Ε.,GR,TECH
+Intertech A.E. Διεθνείς Τεχνολογίες,GR,TECH
 Intracom Holdings Α.Ε. Συμμετοχών,GR,TECH
 Intracom Telecom,GR,TECH
 Lamda Hellix,GR,TECH
 Lancom Α.Ε.,GR,TECH
 Logismos Συστήματα Πληροφορικής Α.Ε.,GR,TECH
 MarineTraffic,GR,TECH
+Natech,GR,TECH
 Neuropublic,GR,TECH
 Neurosoft Α.Ε.,GR,TECH
 Obrela Security Industries Μονοπρόσωπη Α.Ε.,GR,TECH
+Open Technology Services A.E.,GR,TECH
 Optronics Technologies Α.Ε.,GR,TECH
 PeopleCert,GR,TECH
 Performance Technologies,GR,TECH
+Prisma Electronics A.E.,GR,TECH
 Profile Systems and Software,GR,TECH
 Qualco Group Α.Ε.,GR,TECH
 Quality & Reliability Α.Β.Ε.Ε.,GR,TECH
 Quest Holdings,GR,TECH
 Real Consulting Παροχή Επιχειρησιακών Λύσεων Πληροφορικής,GR,TECH
+Scytalys,GR,TECH
+SingularLogic,GR,TECH
 Skroutz Α.Ε.,GR,TECH
 Softweb Adaptive I.T. Solutions Α.Ε.,GR,TECH
 Space Hellas,GR,TECH
@@ -3715,6 +3952,7 @@ Synapsecom Telecoms Α.Ε.,GR,TECH
 Theon International,GR,TECH
 UBITECH,GR,TECH
 Uni Systems,GR,TECH
+Unixfor A.E.,GR,TECH
 Upstream Systems,GR,TECH
 Vidavo S.A.,GR,TECH
 Grid Telecom Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,TELECOM

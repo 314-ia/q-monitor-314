@@ -52,13 +52,13 @@ Lo que distingue al método: **no escanea, pregunta una vez**. Un solo saludo, e
 ## Qué muestra el tablero
 
 <!-- figures:begin · se reescribe desde reproduce/published/qmonitor-tls-aggregates.json cada vez que se actualiza el tablero -->
-Corte del 2026-12-18: 8.003 instituciones, 7.857 sitios web, 62 países, 8 industrias. 5.915 sitios tienen una medición concluyente; los porcentajes son sobre esos.
+Corte del 2026-12-19: 8.333 instituciones, 8.187 sitios web, 64 países, 8 industrias. 6.232 sitios tienen una medición concluyente; los porcentajes son sobre esos.
 
 | Qué negoció el sitio | Sitios | Proporción |
 |---|---|---|
-| ✳️ Intercambio de claves post-cuántico en una **dirección no compartida**: posiblemente un despliegue propio de la institución | 1.222 | **20,7%** |
-| 🔷 Intercambio de claves post-cuántico en **infraestructura compartida**: por lo general lo activó un proveedor para todos sus clientes | 2.333 | **39,4%** |
-| Solo intercambio de claves clásico, o TLS 1.3 rechazado | 2.360 | **39,9%** |
+| ✳️ Intercambio de claves post-cuántico en una **dirección no compartida**: posiblemente un despliegue propio de la institución | 1.256 | **20,2%** |
+| 🔷 Intercambio de claves post-cuántico en **infraestructura compartida**: por lo general lo activó un proveedor para todos sus clientes | 2.435 | **39,1%** |
+| Solo intercambio de claves clásico, o TLS 1.3 rechazado | 2.541 | **40,8%** |
 | Autenticación post-cuántica (firma ML-DSA en el saludo) | 0 | 0,0% |
 <!-- figures:end -->
 
