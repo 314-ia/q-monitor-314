@@ -52,13 +52,13 @@ What sets the method apart: **it does not scan, it asks once**. A single handsha
 ## What the dashboard shows
 
 <!-- figures:begin · rewritten from reproduce/published/qmonitor-tls-aggregates.json every time the dashboard is updated -->
-Cut-off of 2026-12-19: 8,333 institutions, 8,187 websites, 64 countries, 8 industries. 6,232 websites have a conclusive measurement; the percentages are over those.
+Cut-off of 2026-12-20: 8,885 institutions, 8,739 websites, 65 countries, 8 industries. 6,356 websites have a conclusive measurement; the percentages are over those.
 
 | What the website negotiated | Websites | Share |
 |---|---|---|
-| ✳️ Post-quantum key exchange on a **non-shared address**: possibly the institution's own deployment | 1,256 | **20.2%** |
-| 🔷 Post-quantum key exchange on **shared infrastructure**: usually enabled by a provider for all its clients | 2,435 | **39.1%** |
-| Classical key exchange only, or TLS 1.3 rejected | 2,541 | **40.8%** |
+| ✳️ Post-quantum key exchange on a **non-shared address**: possibly the institution's own deployment | 1,283 | **20.2%** |
+| 🔷 Post-quantum key exchange on **shared infrastructure**: usually enabled by a provider for all its clients | 2,468 | **38.8%** |
+| Classical key exchange only, or TLS 1.3 rejected | 2,605 | **41.0%** |
 | Post-quantum authentication (ML-DSA signature in the handshake) | 0 | 0.0% |
 <!-- figures:end -->
 

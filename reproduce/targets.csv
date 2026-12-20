@@ -4068,6 +4068,7 @@ IN-TECH-001,Tata Consultancy Services Limited,IN,TECH,PRIVATE,tcs.com,https://tc
 IT-TECH-001,Reply S.p.A.,IT,TECH,PRIVATE,reply.com,https://reply.com/,true,IT_SERVICES,Europa
 KR-TECH-001,Samsung Electronics,KR,TECH,PRIVATE,samsung.com,https://samsung.com/,true,HARDWARE,Asia
 MY-TECH-001,Inari Amertron Berhad,MY,TECH,PRIVATE,inari-amertron.com,https://inari-amertron.com/,true,HARDWARE,Asia
+PE-TECH-001,Canvia,PE,TECH,PRIVATE,canvia.com,https://canvia.com/,true,CLOUD,LATAM
 BR-TECH-002,Locaweb Serviços de Internet S.A.,BR,TECH,PRIVATE,locaweb.com.br,https://locaweb.com.br/,true,CLOUD,LATAM
 CA-TECH-002,Constellation Software Inc.,CA,TECH,PRIVATE,csisoftware.com,https://csisoftware.com/,true,SOFTWARE,NORTH_AMERICA
 US-TECH-002,Microsoft Corporation,US,TECH,PRIVATE,microsoft.com,https://microsoft.com/,true,SOFTWARE,NORTH_AMERICA
@@ -4086,6 +4087,7 @@ IN-TECH-002,Infosys Limited,IN,TECH,PRIVATE,infosys.com,https://infosys.com/,tru
 IT-TECH-002,Sesa S.p.A.,IT,TECH,PRIVATE,sesa.it,https://sesa.it/,true,IT_SERVICES,Europa
 KR-TECH-002,SK hynix,KR,TECH,PRIVATE,skhynix.com,https://skhynix.com/,true,HARDWARE,Asia
 MY-TECH-002,ViTrox Corporation Berhad,MY,TECH,PRIVATE,vitrox.com,https://vitrox.com/,true,HARDWARE,Asia
+PE-TECH-002,Cosapi Data,PE,TECH,PRIVATE,cosapidata.com.pe,https://cosapidata.com.pe/,true,IT_SERVICES,LATAM
 BR-TECH-003,Positivo Tecnologia S.A.,BR,TECH,PRIVATE,positivotecnologia.com.br,https://positivotecnologia.com.br/,true,HARDWARE,LATAM
 CA-TECH-003,CGI Inc.,CA,TECH,PRIVATE,cgi.com,https://cgi.com/,true,IT_SERVICES,NORTH_AMERICA
 US-TECH-003,Alphabet Inc.,US,TECH,PRIVATE,abc.xyz,https://abc.xyz/,true,PLATFORM,NORTH_AMERICA
@@ -4104,6 +4106,7 @@ IN-TECH-003,HCL Technologies Limited,IN,TECH,PRIVATE,hcltech.com,https://hcltech
 IT-TECH-003,Esprinet S.p.A.,IT,TECH,PRIVATE,esprinet.com,https://esprinet.com/,true,IT_SERVICES,Europa
 KR-TECH-003,NAVER Corporation,KR,TECH,PRIVATE,navercorp.com,https://navercorp.com/,true,PLATFORM,Asia
 MY-TECH-003,Malaysian Pacific Industries Berhad,MY,TECH,PRIVATE,mpind.my,https://mpind.my/,true,HARDWARE,Asia
+PE-TECH-003,Tumi Robotics,PE,TECH,PRIVATE,tumirobotics.com,https://tumirobotics.com/,true,AI,LATAM
 BR-TECH-004,Intelbras S.A.,BR,TECH,PRIVATE,intelbras.com,https://intelbras.com/,true,HARDWARE,LATAM
 CA-TECH-004,Open Text Corporation,CA,TECH,PRIVATE,opentext.com,https://opentext.com/,true,SOFTWARE,NORTH_AMERICA
 US-TECH-004,Amazon.com Inc.,US,TECH,PRIVATE,amazon.com,https://amazon.com/,true,PLATFORM,NORTH_AMERICA
@@ -4121,6 +4124,7 @@ IN-TECH-004,Wipro Limited,IN,TECH,PRIVATE,wipro.com,https://wipro.com/,true,IT_S
 IT-TECH-004,Datalogic S.p.A.,IT,TECH,PRIVATE,datalogic.com,https://datalogic.com/,true,HARDWARE,Europa
 KR-TECH-004,Kakao Corp,KR,TECH,PRIVATE,kakaocorp.com,https://kakaocorp.com/,true,PLATFORM,Asia
 MY-TECH-004,Zetrix AI Berhad,MY,TECH,PRIVATE,myeg.com.my,https://myeg.com.my/,true,PLATFORM,Asia
+PE-TECH-004,Chazki,PE,TECH,PRIVATE,chazki.com,https://chazki.com/,true,PLATFORM,LATAM
 BR-TECH-005,CI&T Software S.A.,BR,TECH,PRIVATE,ciandt.com,https://ciandt.com/,true,IT_SERVICES,LATAM
 CA-TECH-005,Celestica Inc.,CA,TECH,PRIVATE,celestica.com,https://celestica.com/,true,HARDWARE,NORTH_AMERICA
 US-TECH-005,NVIDIA Corporation,US,TECH,PRIVATE,nvidia.com,https://nvidia.com/,true,HARDWARE,NORTH_AMERICA
@@ -4237,6 +4241,7 @@ NL-ENERGY-001,TenneT TSO B.V.,NL,ENERGY,PUBLIC,tennet.eu,https://tennet.eu/,true
 PY-BANK-001,Banco Central del Paraguay,PY,BANKING,PUBLIC,www.bcp.gov.py,https://www.bcp.gov.py/,true,,LATAM
 PY-FINTECH-001,Bancard S.A.,PY,FINTECH,PRIVATE,www.bancard.com.py,https://www.bancard.com.py/,true,PAYMENTS,LATAM
 PY-HEALTH-001,Ministerio de Salud Pública y Bienestar Social,PY,HEALTH,PUBLIC,www.mspbs.gov.py,https://www.mspbs.gov.py/,true,,LATAM
+PY-ENERGY-001,Administración Nacional de Electricidad,PY,ENERGY,PUBLIC,www.ande.gov.py,https://www.ande.gov.py/,true,,LATAM
 NL-OILGAS-001,Nederlandse Aardolie Maatschappij B.V.,NL,OIL_GAS,PRIVATE,nam.nl,https://nam.nl/,true,,Europa
 NL-GOVERNMENT-001,Tweede Kamer der Staten-Generaal,NL,GOV,PUBLIC,tweedekamer.nl,https://tweedekamer.nl/,true,,Europa
 NL-TELECOM-001,Koninklijke KPN N.V.,NL,TELECOM,PRIVATE,kpn.com,https://kpn.com/,true,,Europa
@@ -4280,6 +4285,7 @@ LU-BANK-001,Banque centrale du Luxembourg,LU,BANKING,PUBLIC,bcl.lu,https://bcl.l
 LU-FINTECH-001,LUXHUB,LU,FINTECH,MIXED,luxhub.com,https://luxhub.com/,true,OPEN_FINANCE,Europa
 LU-HEALTH-001,Hôpitaux Robert Schuman,LU,HEALTH,PRIVATE,hopitauxschuman.lu,https://hopitauxschuman.lu/,true,,Europa
 LU-ENERGY-001,Creos Luxembourg,LU,ENERGY,MIXED,creos-net.lu,https://creos-net.lu/,true,,Europa
+SE-TECH-001,Hexagon AB,SE,TECH,PRIVATE,hexagon.com,https://hexagon.com/,true,HARDWARE,Europa
 TR-BANK-001,Türkiye Cumhuriyet Merkez Bankası,TR,BANKING,PUBLIC,tcmb.gov.tr,https://tcmb.gov.tr/,true,,Europa
 TR-FINTECH-001,Papara Elektronik Para ve Ödeme Hizmetleri A.Ş.,TR,FINTECH,PRIVATE,papara.com,https://papara.com/,true,WALLET,Europa
 TR-ENERGY-001,Enerji Piyasası Düzenleme Kurumu,TR,ENERGY,PUBLIC,epdk.gov.tr,https://epdk.gov.tr/,true,,Europa
@@ -4311,6 +4317,7 @@ RO-GOVERNMENT-001,Camera Deputaților,RO,GOV,PUBLIC,cdep.ro,https://cdep.ro/,tru
 RO-TELECOM-001,ANCOM,RO,TELECOM,PUBLIC,ancom.ro,https://ancom.ro/,true,,Europa
 RO-TECH-001,Bitdefender,RO,TECH,PRIVATE,bitdefender.com,https://bitdefender.com/,true,CYBERSECURITY,Europa
 RO-BANK-001,Banca Națională a României,RO,BANKING,PUBLIC,bnr.ro,https://bnr.ro/,true,,Europa
+RO-FINTECH-001,NETOPIA Financial Services S.A.,RO,FINTECH,PRIVATE,netopia-payments.com,https://netopia-payments.com/,true,PAYMENTS,Europa
 RO-HEALTH-001,Casa Națională de Asigurări de Sănătate,RO,HEALTH,PUBLIC,cnas.ro,https://cnas.ro/,true,,Europa
 RO-ENERGY-001,Autoritatea Națională de Reglementare în Domeniul Energiei,RO,ENERGY,PUBLIC,anre.ro,https://anre.ro/,true,,Europa
 HU-BANK-001,OTP Bank Nyrt,HU,BANKING,PRIVATE,otpbank.hu,https://otpbank.hu/,true,,Europa
@@ -4330,6 +4337,7 @@ JP-HEALTH-001,独立行政法人国立病院機構,JP,HEALTH,PUBLIC,nho.hosp.go.
 HK-BANK-001,The Hongkong and Shanghai Banking Corporation Limited,HK,BANKING,PRIVATE,hsbc.com.hk,https://hsbc.com.hk/,true,,Asia
 HK-FINTECH-001,Alipay Financial Services (HK) Limited,HK,FINTECH,PRIVATE,alipayhk.com,https://alipayhk.com/,true,WALLET,Asia
 HK-HEALTH-001,Hospital Authority,HK,HEALTH,PUBLIC,www.ha.org.hk,https://www.ha.org.hk/,true,,Asia
+HK-ENERGY-001,CLP Power Hong Kong Limited,HK,ENERGY,PRIVATE,clp.com.hk,https://clp.com.hk/,true,,Asia
 SG-BANK-001,Monetary Authority of Singapore,SG,BANKING,PUBLIC,www.mas.gov.sg,https://www.mas.gov.sg/,true,,Asia
 SG-FINTECH-001,StraitsX Payment Services Pte Ltd,SG,FINTECH,PRIVATE,straitsx.com,https://straitsx.com/,true,PAYMENTS,Asia
 SG-HEALTH-001,Ministry of Health,SG,HEALTH,PUBLIC,moh.gov.sg,https://moh.gov.sg/,true,,Asia
@@ -4346,6 +4354,7 @@ TW-HEALTH-001,衛生福利部,TW,HEALTH,PUBLIC,mohw.gov.tw,https://mohw.gov.tw/,
 TW-ENERGY-001,經濟部能源署,TW,ENERGY,PUBLIC,www.moeaea.gov.tw,https://www.moeaea.gov.tw/,true,,Asia
 TW-OILGAS-001,台灣中油股份有限公司,TW,OIL_GAS,PUBLIC,www.cpc.com.tw,https://www.cpc.com.tw/,true,,Asia
 TW-GOVERNMENT-001,立法院,TW,GOV,PUBLIC,www.ly.gov.tw,https://www.ly.gov.tw/,true,,Asia
+TW-TELECOM-001,中華電信股份有限公司,TW,TELECOM,MIXED,www.cht.com.tw,https://www.cht.com.tw/,true,,Asia
 TW-TECH-001,台灣積體電路製造股份有限公司,TW,TECH,PRIVATE,tsmc.com,https://tsmc.com/,true,HARDWARE,Asia
 IL-BANK-001,Bank Hapoalim B.M.,IL,BANKING,PRIVATE,bankhapoalim.co.il,https://bankhapoalim.co.il/,true,,Asia
 IL-FINTECH-001,Isracard Ltd.,IL,FINTECH,PRIVATE,isracard.co.il,https://isracard.co.il/,true,PAYMENTS,Asia
@@ -4394,7 +4403,9 @@ PH-OILGAS-001,Petron Corporation,PH,OIL_GAS,PRIVATE,petron.com,https://petron.co
 PH-GOVERNMENT-001,Senado ng Pilipinas,PH,GOV,PUBLIC,senate.gov.ph,https://senate.gov.ph/,true,,Asia
 PH-TELECOM-001,PLDT Inc,PH,TELECOM,PRIVATE,pldt.com,https://pldt.com/,true,,Asia
 PH-TECH-001,Integrated Micro-Electronics Inc,PH,TECH,MIXED,global-imi.com,https://global-imi.com/,true,HARDWARE,Asia
+UY-TECH-001,MercadoLibre,UY,TECH,PRIVATE,mercadolibre.com,https://mercadolibre.com/,true,PLATFORM,LATAM
 PT-TECH-001,Novabase SGPS SA,PT,TECH,PRIVATE,novabase.com,https://novabase.com/,true,IT_SERVICES,Europa
+QA-TECH-001,Mannai Corporation QPSC,QA,TECH,PRIVATE,mannai.com,https://mannai.com/,true,IT_SERVICES,Asia
 RU-TECH-001,МКПАО Яндекс,RU,TECH,PRIVATE,ya.ru,https://ya.ru/,true,PLATFORM,Europa
 PY-OILGAS-002,Barcos y Rodados S.A.,PY,OIL_GAS,PRIVATE,shell.com.py,https://shell.com.py/,true,,LATAM
 PY-GOVERNMENT-002,Cámara de Diputados,PY,GOV,PUBLIC,diputados.gov.py,https://diputados.gov.py/,true,,LATAM
@@ -4407,6 +4418,7 @@ NL-ENERGY-002,N.V. Nederlandse Gasunie,NL,ENERGY,PUBLIC,gasunie.nl,https://gasun
 PY-BANK-002,Banco Continental S.A.E.C.A.,PY,BANKING,PRIVATE,bancontinental.com.py,https://bancontinental.com.py/,true,,LATAM
 PY-FINTECH-002,Pagopar S.A.,PY,FINTECH,PRIVATE,pagopar.com,https://pagopar.com/,true,PAYMENTS,LATAM
 PY-HEALTH-002,Instituto de Previsión Social,PY,HEALTH,PUBLIC,ips.gov.py,https://ips.gov.py/,true,,LATAM
+PY-ENERGY-002,Itaipú Binacional,PY,ENERGY,PUBLIC,itaipu.gov.py,https://itaipu.gov.py/,true,,LATAM
 NL-OILGAS-002,Energie Beheer Nederland B.V.,NL,OIL_GAS,PUBLIC,ebn.nl,https://ebn.nl/,true,,Europa
 NL-GOVERNMENT-002,Eerste Kamer der Staten-Generaal,NL,GOV,PUBLIC,eerstekamer.nl,https://eerstekamer.nl/,true,,Europa
 NL-TELECOM-002,VodafoneZiggo Group B.V.,NL,TELECOM,PRIVATE,vodafoneziggo.nl,https://vodafoneziggo.nl/,true,,Europa
@@ -4481,6 +4493,7 @@ RO-GOVERNMENT-002,Senatul României,RO,GOV,PUBLIC,senat.ro,https://senat.ro/,tru
 RO-TELECOM-002,Orange România,RO,TELECOM,PRIVATE,orange.ro,https://orange.ro/,true,,Europa
 RO-TECH-002,SIVECO România,RO,TECH,PRIVATE,siveco.ro,https://siveco.ro/,true,IT_SERVICES,Europa
 RO-BANK-002,Banca Transilvania S.A.,RO,BANKING,PRIVATE,bancatransilvania.ro,https://bancatransilvania.ro/,true,,Europa
+RO-FINTECH-002,SelfPay S.A.,RO,FINTECH,PRIVATE,selfpay.ro,https://selfpay.ro/,true,PAYMENTS,Europa
 RO-HEALTH-002,Institutul Național de Sănătate Publică,RO,HEALTH,PUBLIC,insp.gov.ro,https://insp.gov.ro/,true,,Europa
 RO-ENERGY-002,Compania Națională de Transport al Energiei Electrice Transelectrica S.A.,RO,ENERGY,MIXED,transelectrica.ro,https://transelectrica.ro/,true,,Europa
 HU-BANK-002,MBH Bank Nyrt,HU,BANKING,MIXED,mbhbank.hu,https://mbhbank.hu/,true,,Europa
@@ -4500,6 +4513,7 @@ JP-HEALTH-002,日本赤十字社,JP,HEALTH,MIXED,jrc.or.jp,https://jrc.or.jp/,tr
 HK-BANK-002,Bank of China (Hong Kong) Limited,HK,BANKING,MIXED,bochk.com,https://bochk.com/,true,,Asia
 HK-FINTECH-002,Octopus Cards Limited,HK,FINTECH,PRIVATE,octopus.com.hk,https://octopus.com.hk/,true,PAYMENTS,Asia
 HK-HEALTH-002,Department of Health,HK,HEALTH,PUBLIC,dh.gov.hk,https://dh.gov.hk/,true,,Asia
+HK-ENERGY-002,The Hongkong Electric Company Limited,HK,ENERGY,PRIVATE,hkelectric.com,https://hkelectric.com/,true,,Asia
 SG-BANK-002,DBS Bank Ltd,SG,BANKING,MIXED,dbs.com.sg,https://dbs.com.sg/,true,,Asia
 SG-FINTECH-002,SBI Coinhako Technology Pte Ltd,SG,FINTECH,PRIVATE,coinhako.com,https://coinhako.com/,true,CRYPTO_EXCHANGE,Asia
 SG-HEALTH-002,Singapore Health Services,SG,HEALTH,PUBLIC,singhealth.com.sg,https://singhealth.com.sg/,true,,Asia
@@ -4517,6 +4531,7 @@ TW-HEALTH-002,衛生福利部中央健康保險署,TW,HEALTH,PUBLIC,nhi.gov.tw,h
 TW-ENERGY-002,台灣電力股份有限公司,TW,ENERGY,PUBLIC,www.taipower.com.tw,https://www.taipower.com.tw/,true,,Asia
 TW-OILGAS-002,台塑石化股份有限公司,TW,OIL_GAS,PRIVATE,www.fpcc.com.tw,https://www.fpcc.com.tw/,true,,Asia
 TW-GOVERNMENT-002,司法院,TW,GOV,PUBLIC,judicial.gov.tw,https://judicial.gov.tw/,true,,Asia
+TW-TELECOM-002,台灣大哥大股份有限公司,TW,TELECOM,PRIVATE,taiwanmobile.com,https://taiwanmobile.com/,true,,Asia
 TW-TECH-002,鴻海精密工業股份有限公司,TW,TECH,PRIVATE,www.honhai.com,https://www.honhai.com/,true,HARDWARE,Asia
 IL-BANK-002,Bank Leumi le-Israel B.M.,IL,BANKING,PRIVATE,leumi.co.il,https://leumi.co.il/,true,,Asia
 IL-FINTECH-002,Nayax Ltd.,IL,FINTECH,PRIVATE,nayax.com,https://nayax.com/,true,PAYMENTS,Asia
@@ -4565,8 +4580,11 @@ PH-OILGAS-002,Shell Pilipinas Corporation,PH,OIL_GAS,PRIVATE,pilipinas.shell.com
 PH-GOVERNMENT-002,Kapulungan ng mga Kinatawan ng Pilipinas,PH,GOV,PUBLIC,congress.gov.ph,https://congress.gov.ph/,true,,Asia
 PH-TELECOM-002,Globe Telecom Inc,PH,TELECOM,PRIVATE,globe.com.ph,https://globe.com.ph/,true,,Asia
 PH-TECH-002,Xurpas Inc,PH,TECH,PRIVATE,xurpasgroup.com,https://xurpasgroup.com/,true,SOFTWARE,Asia
+UY-TECH-002,Quanam,UY,TECH,PRIVATE,quanam.com,https://quanam.com/,true,IT_SERVICES,LATAM
 PT-TECH-002,Glintt Global Intelligent Technologies SA,PT,TECH,PRIVATE,glinttglobal.com,https://glinttglobal.com/,true,SOFTWARE,Europa
+QA-TECH-002,Qatar Electronic Systems Company Techno Q QPSC,QA,TECH,PRIVATE,technoq.com,https://technoq.com/,true,IT_SERVICES,Asia
 RU-TECH-002,МКПАО ВК,RU,TECH,MIXED,vk.company,https://vk.company/,true,PLATFORM,Europa
+SE-TECH-002,Evolution AB,SE,TECH,PRIVATE,evolution.com,https://evolution.com/,true,PLATFORM,Europa
 PY-OILGAS-003,Copetrol S.A.,PY,OIL_GAS,PRIVATE,copetrol.com.py,https://copetrol.com.py/,true,,LATAM
 PY-GOVERNMENT-003,Corte Suprema de Justicia,PY,GOV,PUBLIC,pj.gov.py,https://pj.gov.py/,true,,LATAM
 PY-TELECOM-003,AMX Paraguay S.A. (Claro),PY,TELECOM,PRIVATE,claro.com.py,https://claro.com.py/,true,,LATAM
@@ -4578,6 +4596,7 @@ NL-ENERGY-003,Liander N.V.,NL,ENERGY,PUBLIC,liander.nl,https://liander.nl/,true,
 PY-BANK-003,Sudameris Bank S.A.E.C.A.,PY,BANKING,PRIVATE,www.sudameris.com.py,https://www.sudameris.com.py/,true,,LATAM
 PY-FINTECH-003,Wepa S.A.,PY,FINTECH,PRIVATE,wepa.com.py,https://wepa.com.py/,true,PAYMENTS,LATAM
 PY-HEALTH-003,Hospital Nacional de Itauguá,PY,HEALTH,PUBLIC,hospitalnacional.gov.py,https://hospitalnacional.gov.py/,true,,LATAM
+PY-ENERGY-003,Entidad Binacional Yacyretá,PY,ENERGY,PUBLIC,eby.gov.py,https://eby.gov.py/,true,,LATAM
 NL-OILGAS-003,Royal Vopak N.V.,NL,OIL_GAS,PRIVATE,vopak.com,https://vopak.com/,true,,Europa
 NL-GOVERNMENT-003,Hoge Raad der Nederlanden,NL,GOV,PUBLIC,hogeraad.nl,https://hogeraad.nl/,true,,Europa
 NL-TELECOM-003,Odido Netherlands B.V.,NL,TELECOM,PRIVATE,odido.nl,https://odido.nl/,true,,Europa
@@ -4652,6 +4671,7 @@ RO-GOVERNMENT-003,Curtea Constituțională a României,RO,GOV,PUBLIC,ccr.ro,http
 RO-TELECOM-003,Vodafone România,RO,TELECOM,PRIVATE,vodafone.ro,https://vodafone.ro/,true,,Europa
 RO-TECH-003,TotalSoft,RO,TECH,PRIVATE,totalsoft.ro,https://totalsoft.ro/,true,SOFTWARE,Europa
 RO-BANK-003,Banca Comercială Română S.A.,RO,BANKING,PRIVATE,bcr.ro,https://bcr.ro/,true,,Europa
+RO-FINTECH-003,Smart Fintech S.R.L.,RO,FINTECH,PRIVATE,smartfintech.eu,https://smartfintech.eu/,true,OPEN_FINANCE,Europa
 RO-HEALTH-003,Agenția Națională a Medicamentului și a Dispozitivelor Medicale,RO,HEALTH,PUBLIC,anm.ro,https://anm.ro/,true,,Europa
 RO-ENERGY-003,Societatea de Producere a Energiei Electrice în Hidrocentrale Hidroelectrica S.A.,RO,ENERGY,MIXED,hidroelectrica.ro,https://hidroelectrica.ro/,true,,Europa
 HU-BANK-003,Kereskedelmi és Hitelbank Zrt,HU,BANKING,PRIVATE,kh.hu,https://kh.hu/,true,,Europa
@@ -4671,6 +4691,7 @@ JP-HEALTH-003,社会福祉法人恩賜財団済生会,JP,HEALTH,MIXED,saiseikai.
 HK-BANK-003,Standard Chartered Bank (Hong Kong) Limited,HK,BANKING,PRIVATE,sc.com,https://sc.com/,true,,Asia
 HK-FINTECH-003,TNG (Asia) Limited,HK,FINTECH,PRIVATE,tngwallet.hk,https://tngwallet.hk/,true,WALLET,Asia
 HK-HEALTH-003,Hong Kong Sanatorium & Hospital,HK,HEALTH,PRIVATE,hksh.com,https://hksh.com/,true,,Asia
+HK-ENERGY-003,The Hong Kong and China Gas Company Limited,HK,ENERGY,PRIVATE,www.towngas.com,https://www.towngas.com/,true,,Asia
 SG-BANK-003,Oversea-Chinese Banking Corporation Limited,SG,BANKING,PRIVATE,ocbc.com,https://ocbc.com/,true,,Asia
 SG-FINTECH-003,Nium Pte Ltd,SG,FINTECH,PRIVATE,nium.com,https://nium.com/,true,PAYMENTS,Asia
 SG-HEALTH-003,National Healthcare Group,SG,HEALTH,PUBLIC,www.nhg.com.sg,https://www.nhg.com.sg/,true,,Asia
@@ -4687,6 +4708,7 @@ TW-HEALTH-003,衛生福利部疾病管制署,TW,HEALTH,PUBLIC,cdc.gov.tw,https:/
 TW-ENERGY-003,和平電力股份有限公司,TW,ENERGY,MIXED,www.hppc.com.tw,https://www.hppc.com.tw/,true,,Asia
 TW-OILGAS-003,大台北區瓦斯股份有限公司,TW,OIL_GAS,PRIVATE,taipeigas.com.tw,https://taipeigas.com.tw/,true,,Asia
 TW-GOVERNMENT-003,考試院,TW,GOV,PUBLIC,www.exam.gov.tw,https://www.exam.gov.tw/,true,,Asia
+TW-TELECOM-003,遠傳電信股份有限公司,TW,TELECOM,PRIVATE,fetnet.net,https://fetnet.net/,true,,Asia
 TW-TECH-003,聯發科技股份有限公司,TW,TECH,PRIVATE,mediatek.com,https://mediatek.com/,true,HARDWARE,Asia
 IL-BANK-003,Mizrahi Tefahot Bank Ltd.,IL,BANKING,PRIVATE,mizrahi-tefahot.co.il,https://mizrahi-tefahot.co.il/,true,,Asia
 SA-BANK-003,Al Rajhi Bank,SA,BANKING,PRIVATE,alrajhibank.com.sa,https://alrajhibank.com.sa/,true,,Asia
@@ -4735,8 +4757,10 @@ PH-OILGAS-003,Chevron Philippines Inc,PH,OIL_GAS,PRIVATE,caltex.com.ph,https://c
 PH-GOVERNMENT-003,Korte Suprema ng Pilipinas,PH,GOV,PUBLIC,sc.judiciary.gov.ph,https://sc.judiciary.gov.ph/,true,,Asia
 PH-TELECOM-003,DITO Telecommunity Corporation,PH,TELECOM,PRIVATE,dito.ph,https://dito.ph/,true,,Asia
 PH-TECH-003,DFNN Inc,PH,TECH,PRIVATE,dfnn.com,https://dfnn.com/,true,IT_SERVICES,Asia
+UY-TECH-003,Bantotal,UY,TECH,PRIVATE,bantotal.com,https://bantotal.com/,true,SOFTWARE,LATAM
 PT-TECH-003,Reditus SGPS SA,PT,TECH,PRIVATE,reditus.pt,https://reditus.pt/,true,IT_SERVICES,Europa
 RU-TECH-003,МКПАО Озон Холдингз,RU,TECH,PRIVATE,ozon.ru,https://ozon.ru/,true,PLATFORM,Europa
+SE-TECH-003,Sinch AB,SE,TECH,PRIVATE,sinch.com,https://sinch.com/,true,CLOUD,Europa
 PY-OILGAS-004,Petrobras Paraguay Distribución Limited,PY,OIL_GAS,PRIVATE,petrobrasdistribucion.com.py,https://petrobrasdistribucion.com.py/,true,,LATAM
 PY-GOVERNMENT-004,Presidencia de la República del Paraguay,PY,GOV,PUBLIC,presidencia.gov.py,https://presidencia.gov.py/,true,,LATAM
 PY-TELECOM-004,Compañía Paraguaya de Comunicaciones S.A. (Copaco),PY,TELECOM,PUBLIC,copaco.com.py,https://copaco.com.py/,true,,LATAM
@@ -4820,6 +4844,7 @@ RO-GOVERNMENT-004,Înalta Curte de Casație și Justiție,RO,GOV,PUBLIC,scj.ro,h
 RO-TELECOM-004,Digi România (RCS & RDS),RO,TELECOM,PRIVATE,digi.ro,https://digi.ro/,true,,Europa
 RO-TECH-004,Bittnet Systems,RO,TECH,PRIVATE,bittnet.ro,https://bittnet.ro/,true,IT_SERVICES,Europa
 RO-BANK-004,BRD Groupe Societe Generale S.A.,RO,BANKING,PRIVATE,brd.ro,https://brd.ro/,true,,Europa
+RO-FINTECH-004,Finqware S.R.L.,RO,FINTECH,PRIVATE,finqware.com,https://finqware.com/,true,OPEN_FINANCE,Europa
 RO-HEALTH-004,Institutul Clinic Fundeni,RO,HEALTH,PUBLIC,icfundeni.ro,https://icfundeni.ro/,true,,Europa
 RO-ENERGY-004,Societatea Națională Nuclearelectrica S.A.,RO,ENERGY,MIXED,nuclearelectrica.ro,https://nuclearelectrica.ro/,true,,Europa
 HU-BANK-004,UniCredit Bank Hungary Zrt,HU,BANKING,PRIVATE,unicreditbank.hu,https://unicreditbank.hu/,true,,Europa
@@ -4839,6 +4864,7 @@ JP-ENERGY-004,東北電力株式会社,JP,ENERGY,PRIVATE,www.tohoku-epco.co.jp,h
 HK-BANK-004,Hang Seng Bank Limited,HK,BANKING,PRIVATE,hangseng.com,https://hangseng.com/,true,,Asia
 HK-FINTECH-004,Airwallex (Hong Kong) Limited,HK,FINTECH,PRIVATE,airwallex.com,https://airwallex.com/,true,PAYMENTS,Asia
 HK-HEALTH-004,Hong Kong Baptist Hospital,HK,HEALTH,PRIVATE,hkbh.org.hk,https://hkbh.org.hk/,true,,Asia
+HK-ENERGY-004,Electrical and Mechanical Services Department,HK,ENERGY,PUBLIC,emsd.gov.hk,https://emsd.gov.hk/,true,,Asia
 SG-BANK-004,United Overseas Bank Limited,SG,BANKING,PRIVATE,uobgroup.com,https://uobgroup.com/,true,,Asia
 SG-FINTECH-004,Thunes Asia Private Limited,SG,FINTECH,PRIVATE,thunes.com,https://thunes.com/,true,PAYMENTS,Asia
 SG-HEALTH-004,National University Health System,SG,HEALTH,PUBLIC,nuhs.edu.sg,https://nuhs.edu.sg/,true,,Asia
@@ -4855,6 +4881,7 @@ TW-HEALTH-004,國立臺灣大學醫學院附設醫院,TW,HEALTH,PUBLIC,www.ntuh.
 TW-ENERGY-004,台灣汽電共生股份有限公司,TW,ENERGY,MIXED,cogen.com.tw,https://cogen.com.tw/,true,,Asia
 TW-OILGAS-004,欣雄天然氣股份有限公司,TW,OIL_GAS,PRIVATE,shng.com.tw,https://shng.com.tw/,true,,Asia
 TW-GOVERNMENT-004,監察院,TW,GOV,PUBLIC,www.cy.gov.tw,https://www.cy.gov.tw/,true,,Asia
+TW-TELECOM-004,新世紀資通股份有限公司,TW,TELECOM,PRIVATE,seed.net.tw,https://seed.net.tw/,true,,Asia
 TW-TECH-004,台達電子工業股份有限公司,TW,TECH,PRIVATE,deltaww.com,https://deltaww.com/,true,HARDWARE,Asia
 IL-BANK-004,Israel Discount Bank Ltd.,IL,BANKING,PRIVATE,discountbank.co.il,https://discountbank.co.il/,true,,Asia
 SA-BANK-004,Riyad Bank,SA,BANKING,MIXED,riyadbank.com,https://riyadbank.com/,true,,Asia
@@ -4903,7 +4930,9 @@ PH-OILGAS-004,Philippine National Oil Company,PH,OIL_GAS,PUBLIC,pnoc.com.ph,http
 PH-GOVERNMENT-004,Kagawaran ng Pananalapi,PH,GOV,PUBLIC,dof.gov.ph,https://dof.gov.ph/,true,,Asia
 PH-TELECOM-004,Converge ICT Solutions Inc,PH,TELECOM,PRIVATE,convergeict.com,https://convergeict.com/,true,,Asia
 PH-TECH-004,Stratpoint Technologies Inc,PH,TECH,PRIVATE,stratpoint.com,https://stratpoint.com/,true,CLOUD,Asia
+UY-TECH-004,Arnaldo C. Castro S.A.,UY,TECH,PRIVATE,arnaldocastro.com.uy,https://arnaldocastro.com.uy/,true,IT_SERVICES,LATAM
 RU-TECH-004,ПАО Хэдхантер,RU,TECH,PRIVATE,hh.ru,https://hh.ru/,true,PLATFORM,Europa
+SE-TECH-004,Embracer Group AB,SE,TECH,PRIVATE,embracer.com,https://embracer.com/,true,SOFTWARE,Europa
 PY-OILGAS-005,Puma Energy Paraguay S.A.,PY,OIL_GAS,PRIVATE,puma-energy.com.py,https://puma-energy.com.py/,true,,LATAM
 PY-GOVERNMENT-005,Ministerio del Interior,PY,GOV,PUBLIC,mdi.gov.py,https://mdi.gov.py/,true,,LATAM
 PY-TELECOM-005,Comisión Nacional de Telecomunicaciones (CONATEL),PY,TELECOM,PUBLIC,conatel.gov.py,https://conatel.gov.py/,true,,LATAM
@@ -5264,6 +5293,7 @@ PH-GOVERNMENT-005,Kagawaran ng Impormasyon at Komunikasyong Teknolohiya,PH,GOV,P
 PH-TELECOM-005,Eastern Telecommunications Philippines Inc,PH,TELECOM,PRIVATE,eastern.com.ph,https://eastern.com.ph/,true,,Asia
 PH-TECH-005,White Cloak Technologies Inc,PH,TECH,PRIVATE,whitecloak.com,https://whitecloak.com/,true,CYBERSECURITY,Asia
 RU-TECH-005,Группа Позитив,RU,TECH,PRIVATE,ptsecurity.com,https://ptsecurity.com/,true,CYBERSECURITY,Europa
+SE-TECH-005,Truecaller AB,SE,TECH,PRIVATE,truecaller.com,https://truecaller.com/,true,PLATFORM,Europa
 PY-GOVERNMENT-006,Ministerio de Relaciones Exteriores,PY,GOV,PUBLIC,mre.gov.py,https://mre.gov.py/,true,,LATAM
 NL-BANK-006,NIBC Bank N.V.,NL,BANKING,PRIVATE,nibc.nl,https://nibc.nl/,true,,Europa
 NL-HEALTH-006,Stichting Radboud universitair medisch centrum,NL,HEALTH,PUBLIC,radboudumc.nl,https://radboudumc.nl/,true,,Europa
@@ -5486,8 +5516,11 @@ PL-TECH-001,Asseco Poland S.A.,PL,TECH,PRIVATE,asseco.com,https://asseco.com/,tr
 PL-TECH-002,Comarch S.A.,PL,TECH,PRIVATE,comarch.com,https://comarch.com/,true,SOFTWARE,Europa
 PL-TECH-003,Comp S.A.,PL,TECH,PRIVATE,comp.com.pl,https://comp.com.pl/,true,CYBERSECURITY,Europa
 HK-OILGAS-003,United Energy Group Limited,HK,OIL_GAS,PRIVATE,uegl.com.hk,https://uegl.com.hk/,true,,Asia
+QA-TECH-003,Mekdam Holding Group QPSC,QA,TECH,PRIVATE,mekdamholding.com,https://mekdamholding.com/,true,IT_SERVICES,Asia
 PL-TECH-004,Ten Square Games S.A.,PL,TECH,PRIVATE,tensquaregames.com,https://tensquaregames.com/,true,SOFTWARE,Europa
 HK-OILGAS-004,China Oil And Gas Group Limited,HK,OIL_GAS,PRIVATE,hk603.com,https://hk603.com/,true,,Asia
+QA-TECH-004,Snoonu Trading and Services,QA,TECH,PRIVATE,snoonu.com,https://snoonu.com/,true,PLATFORM,Asia
+PY-ENERGY-004,Paracel S.A.,PY,ENERGY,PRIVATE,paracel.com.py,https://paracel.com.py/,true,,LATAM
 HU-FINTECH-004,Billingo Technologies Zrt,HU,FINTECH,PRIVATE,billingo.hu,https://billingo.hu/,true,PAYMENTS,Europa
 HU-OILGAS-004,OPUS TIGÁZ Zrt,HU,OIL_GAS,PRIVATE,opustigaz.hu,https://opustigaz.hu/,true,,Europa
 AE-TECH-004,Alef Education Holding plc,AE,TECH,PRIVATE,alefeducation.com,https://alefeducation.com/,true,AI,Asia
@@ -5502,6 +5535,7 @@ AE-TECH-005,Phoenix Group Plc,AE,TECH,PRIVATE,phoenixgroupuae.com,https://phoeni
 PT-TECH-005,Critical Software SA,PT,TECH,PRIVATE,criticalsoftware.com,https://criticalsoftware.com/,true,SOFTWARE,Europa
 NL-TELECOM-005,Freedom Internet B.V.,NL,TELECOM,PRIVATE,freedom.nl,https://freedom.nl/,true,,Europa
 LU-FINTECH-005,MANGOPAY S.A.,LU,FINTECH,PRIVATE,mangopay.com,https://mangopay.com/,true,PAYMENTS,Europa
+HK-FINTECH-006,Bowtie Life Insurance Company Limited,HK,FINTECH,PRIVATE,bowtie.com.hk,https://bowtie.com.hk/,true,INSURTECH,Asia
 HK-HEALTH-006,Hong Kong Adventist Hospital,HK,HEALTH,PRIVATE,hkah.org.hk,https://hkah.org.hk/,true,,Asia
 SG-HEALTH-006,Great Eastern Life Assurance Company Limited,SG,HEALTH,PRIVATE,greateasternlife.com,https://greateasternlife.com/,true,,Asia
 HK-TELECOM-006,HGC Global Communications Limited,HK,TELECOM,PRIVATE,hgc.com.hk,https://hgc.com.hk/,true,,Asia
@@ -5540,6 +5574,7 @@ PH-HEALTH-006,Lung Center of the Philippines,PH,HEALTH,PUBLIC,lcp.gov.ph,https:/
 PH-ENERGY-006,First Gen Corporation,PH,ENERGY,PRIVATE,firstgen.com.ph,https://firstgen.com.ph/,true,,Asia
 PH-GOVERNMENT-006,Kagawaran ng Kalakalan at Industriya,PH,GOV,PUBLIC,www.dti.gov.ph,https://www.dti.gov.ph/,true,,Asia
 RU-TECH-006,ПАО Группа Астра,RU,TECH,PRIVATE,astra.ru,https://astra.ru/,true,SOFTWARE,Europa
+SE-TECH-006,Fortnox AB,SE,TECH,PRIVATE,fortnox.se,https://fortnox.se/,true,SOFTWARE,Europa
 HK-OILGAS-006,China Gas Holdings Limited,HK,OIL_GAS,MIXED,chinagasholdings.com.hk,https://chinagasholdings.com.hk/,true,,Asia
 HU-FINTECH-006,Cellum Global Innovation and Service Zrt,HU,FINTECH,PRIVATE,cellum.hu,https://cellum.hu/,true,WALLET,Europa
 HU-OILGAS-006,MET Magyarország Zrt,HU,OIL_GAS,PRIVATE,hugas.met.com,https://hugas.met.com/,true,,Europa
@@ -5570,6 +5605,7 @@ PL-GOVERNMENT-007,Urząd Ochrony Konkurencji i Konsumentów,PL,GOV,PUBLIC,uokik.
 PL-BANK-007,Alior Bank S.A.,PL,BANKING,MIXED,aliorbank.pl,https://aliorbank.pl/,true,,Europa
 LU-BANK-007,ING Luxembourg,LU,BANKING,PRIVATE,ing.lu,https://ing.lu/,true,,Europa
 CN-TECH-007,中芯国际集成电路制造有限公司,CN,TECH,MIXED,smics.com,https://smics.com/,true,HARDWARE,Asia
+HK-FINTECH-007,OneDegree Hong Kong Limited,HK,FINTECH,PRIVATE,onedegree.hk,https://onedegree.hk/,true,INSURTECH,Asia
 HK-HEALTH-007,Canossa Hospital (Caritas),HK,HEALTH,PRIVATE,canossahospital.org.hk,https://canossahospital.org.hk/,true,,Asia
 SG-HEALTH-007,AIA Singapore Private Limited,SG,HEALTH,PRIVATE,aia.com.sg,https://aia.com.sg/,true,,Asia
 HK-TELECOM-007,China Unicom (Hong Kong) Operations Limited,HK,TELECOM,MIXED,chinaunicom.com.hk,https://chinaunicom.com.hk/,true,,Asia
@@ -5606,6 +5642,7 @@ PH-HEALTH-007,National Kidney and Transplant Institute,PH,HEALTH,PUBLIC,nkti.gov
 PH-ENERGY-007,ACEN Corporation,PH,ENERGY,PRIVATE,acenrenewables.com,https://acenrenewables.com/,true,,Asia
 PH-GOVERNMENT-007,Kagawaran ng Katarungan,PH,GOV,PUBLIC,doj.gov.ph,https://doj.gov.ph/,true,,Asia
 RU-TECH-007,ПАО Диасофт,RU,TECH,PRIVATE,diasoft.ru,https://diasoft.ru/,true,SOFTWARE,Europa
+SE-TECH-007,Vitec Software Group AB,SE,TECH,PRIVATE,vitecsoftware.com,https://vitecsoftware.com/,true,SOFTWARE,Europa
 HK-OILGAS-007,Sinopec Kantons Holdings Limited,HK,OIL_GAS,MIXED,sinopec.com.hk,https://sinopec.com.hk/,true,,Asia
 HU-OILGAS-007,Rotary Fúrási Zrt,HU,OIL_GAS,PRIVATE,rotarydrilling.hu,https://rotarydrilling.hu/,true,,Europa
 PT-TECH-007,WIT Software Consultoria e Software para a Internet Móvel SA,PT,TECH,PRIVATE,wit-software.com,https://wit-software.com/,true,SOFTWARE,Europa
@@ -5798,6 +5835,7 @@ PL-GOVERNMENT-008,Komisja Nadzoru Finansowego,PL,GOV,PUBLIC,knf.gov.pl,https://k
 PL-BANK-008,BNP Paribas Bank Polska S.A.,PL,BANKING,PRIVATE,bnpparibas.pl,https://bnpparibas.pl/,true,,Europa
 LU-BANK-008,Clearstream Banking,LU,BANKING,PRIVATE,clearstream.com,https://clearstream.com/,true,,Europa
 CN-TECH-008,杭州海康威视数字技术股份有限公司,CN,TECH,MIXED,hikvision.com,https://hikvision.com/,true,HARDWARE,Asia
+HK-FINTECH-008,OSL Digital Securities Limited,HK,FINTECH,PRIVATE,osl.com,https://osl.com/,true,CRYPTO_EXCHANGE,Asia
 HK-HEALTH-008,Matilda International Hospital,HK,HEALTH,PRIVATE,matilda.org,https://matilda.org/,true,,Asia
 SG-HEALTH-008,Prudential Assurance Company Singapore Pte Limited,SG,HEALTH,PRIVATE,prudential.com.sg,https://prudential.com.sg/,true,,Asia
 HK-TELECOM-008,China Telecom Global Limited,HK,TELECOM,MIXED,www.chinatelecomglobal.com,https://www.chinatelecomglobal.com/,true,,Asia
@@ -5828,6 +5866,7 @@ PH-HEALTH-008,St. Luke's Medical Center,PH,HEALTH,PRIVATE,stlukes.com.ph,https:/
 PH-ENERGY-008,National Power Corporation,PH,ENERGY,PUBLIC,www.napocor.gov.ph,https://www.napocor.gov.ph/,true,,Asia
 PH-GOVERNMENT-008,Tanggapan ng Pangulo ng Pilipinas,PH,GOV,PUBLIC,op-proper.gov.ph,https://op-proper.gov.ph/,true,,Asia
 RU-TECH-008,МКПАО Циан,RU,TECH,PRIVATE,cian.ru,https://cian.ru/,true,PLATFORM,Europa
+SE-TECH-008,Lime Technologies AB,SE,TECH,PRIVATE,lime-technologies.com,https://lime-technologies.com/,true,SOFTWARE,Europa
 HU-OILGAS-008,Shell Hungary Zrt,HU,OIL_GAS,PRIVATE,shell.hu,https://shell.hu/,true,,Europa
 NL-OILGAS-008,Zeeland Refinery N.V.,NL,OIL_GAS,PRIVATE,zeelandrefinery.nl,https://zeelandrefinery.nl/,true,,Europa
 NL-TELECOM-008,Voys B.V.,NL,TELECOM,PRIVATE,voys.nl,https://voys.nl/,true,,Europa
@@ -5854,6 +5893,7 @@ PL-GOVERNMENT-009,Główny Urząd Statystyczny,PL,GOV,PUBLIC,stat.gov.pl,https:/
 PL-BANK-009,Bank Gospodarstwa Krajowego,PL,BANKING,PUBLIC,bgk.pl,https://bgk.pl/,true,,Europa
 LU-BANK-009,Quintet Private Bank (Europe),LU,BANKING,PRIVATE,quintet.com,https://quintet.com/,true,,Europa
 CN-TECH-009,立讯精密工业股份有限公司,CN,TECH,PRIVATE,luxshare-ict.com,https://luxshare-ict.com/,true,HARDWARE,Asia
+HK-FINTECH-009,Hash Blockchain Limited,HK,FINTECH,PRIVATE,hashkey.com,https://hashkey.com/,true,CRYPTO_EXCHANGE,Asia
 HK-HEALTH-009,Gleneagles Hospital Hong Kong,HK,HEALTH,PRIVATE,gleneagles.hk,https://gleneagles.hk/,true,,Asia
 SG-HEALTH-009,Raffles Health Insurance Pte Ltd,SG,HEALTH,PRIVATE,raffleshealthinsurance.com,https://raffleshealthinsurance.com/,true,,Asia
 TW-BANK-009,中國信託商業銀行股份有限公司,TW,BANKING,PRIVATE,www.ctbcbank.com,https://www.ctbcbank.com/,true,,Asia
@@ -6033,12 +6073,15 @@ ZA-OILGAS-001,PetroSA (South African National Petroleum Company SOC Ltd),ZA,OIL_
 ZA-GOVERNMENT-001,The Presidency,ZA,GOV,PUBLIC,thepresidency.gov.za,https://thepresidency.gov.za/,true,,AFRICA
 AU-BANK-001,Commonwealth Bank of Australia,AU,BANKING,PRIVATE,commbank.com.au,https://commbank.com.au/,true,,OCEANIA
 AU-FINTECH-001,Zip Co Limited,AU,FINTECH,PRIVATE,zip.co,https://zip.co/,true,LENDING,OCEANIA
+AU-HEALTH-001,Ramsay Health Care Limited,AU,HEALTH,PRIVATE,ramsayhealth.com,https://ramsayhealth.com/,true,,OCEANIA
 ZA-TELECOM-001,Vodacom South Africa,ZA,TELECOM,PRIVATE,vodacom.co.za,https://vodacom.co.za/,true,,AFRICA
 ZA-TECH-001,Naspers Limited,ZA,TECH,PRIVATE,naspers.com,https://naspers.com/,true,PLATFORM,AFRICA
 EG-BANK-001,National Bank of Egypt,EG,BANKING,PUBLIC,nbe.com.eg,https://nbe.com.eg/,true,,AFRICA
 EG-FINTECH-001,Fawry for Banking Technology and Electronic Payments,EG,FINTECH,PRIVATE,fawry.com,https://fawry.com/,true,PAYMENTS,AFRICA
 NG-BANK-001,Central Bank of Nigeria,NG,BANKING,PUBLIC,cbn.gov.ng,https://cbn.gov.ng/,true,,AFRICA
 NG-FINTECH-001,Interswitch Limited,NG,FINTECH,PRIVATE,interswitchgroup.com,https://interswitchgroup.com/,true,PAYMENTS,AFRICA
+DZ-BANK-001,Banque d'Algérie,DZ,BANKING,PUBLIC,bank-of-algeria.dz,https://bank-of-algeria.dz/,true,,AFRICA
+DZ-FINTECH-001,Société d'Automatisation des Transactions Interbancaires et de Monétique,DZ,FINTECH,PUBLIC,satim.dz,https://satim.dz/,true,PAYMENTS,AFRICA
 MA-BANK-001,Attijariwafa Bank,MA,BANKING,PRIVATE,attijariwafabank.com,https://attijariwafabank.com/,true,,AFRICA
 MA-FINTECH-001,Cash Plus,MA,FINTECH,PRIVATE,cashplus.ma,https://cashplus.ma/,true,PAYMENTS,AFRICA
 KE-BANK-001,Central Bank of Kenya,KE,BANKING,PUBLIC,centralbank.go.ke,https://centralbank.go.ke/,true,,AFRICA
@@ -6052,6 +6095,7 @@ GH-FINTECH-001,MobileMoney Limited,GH,FINTECH,PRIVATE,mtn.com.gh,https://mtn.com
 CI-BANK-001,Société Générale Côte d'Ivoire,CI,BANKING,PRIVATE,societegenerale.ci,https://societegenerale.ci/,true,,AFRICA
 CI-FINTECH-001,Orange Money Côte d'Ivoire,CI,FINTECH,PRIVATE,orange.ci,https://orange.ci/,true,WALLET,AFRICA
 TZ-BANK-001,Bank of Tanzania,TZ,BANKING,PUBLIC,bot.go.tz,https://bot.go.tz/,true,,AFRICA
+TZ-FINTECH-001,Selcom Paytech Limited,TZ,FINTECH,PRIVATE,selcom.net,https://selcom.net/,true,PAYMENTS,AFRICA
 CD-BANK-001,Banque Centrale du Congo,CD,BANKING,PUBLIC,bcc.cd,https://bcc.cd/,true,,AFRICA
 UG-BANK-001,Bank of Uganda,UG,BANKING,PUBLIC,bou.or.ug,https://bou.or.ug/,true,,AFRICA
 CM-BANK-001,Banque des Etats de l'Afrique Centrale,CM,BANKING,PUBLIC,beac.int,https://beac.int/,true,,AFRICA
@@ -6063,12 +6107,15 @@ ZA-OILGAS-002,Sasol Limited,ZA,OIL_GAS,PRIVATE,sasol.com,https://sasol.com/,true
 ZA-GOVERNMENT-002,Parliament of the Republic of South Africa,ZA,GOV,PUBLIC,parliament.gov.za,https://parliament.gov.za/,true,,AFRICA
 AU-BANK-002,Westpac Banking Corporation,AU,BANKING,PRIVATE,westpac.com.au,https://westpac.com.au/,true,,OCEANIA
 AU-FINTECH-002,EML Payments Limited,AU,FINTECH,PRIVATE,emlpayments.com,https://emlpayments.com/,true,PAYMENTS,OCEANIA
+AU-HEALTH-002,Medibank Private Limited,AU,HEALTH,PRIVATE,medibank.com.au,https://medibank.com.au/,true,,OCEANIA
 ZA-TELECOM-002,MTN South Africa,ZA,TELECOM,PRIVATE,mtn.co.za,https://mtn.co.za/,true,,AFRICA
 ZA-TECH-002,Datatec Limited,ZA,TECH,PRIVATE,datatec.co.za,https://datatec.co.za/,true,IT_SERVICES,AFRICA
 EG-BANK-002,Banque Misr,EG,BANKING,PUBLIC,banquemisr.com,https://banquemisr.com/,true,,AFRICA
 EG-FINTECH-002,Paymob,EG,FINTECH,PRIVATE,paymob.com,https://paymob.com/,true,PAYMENTS,AFRICA
 NG-BANK-002,United Bank for Africa Plc,NG,BANKING,PRIVATE,ubagroup.com,https://ubagroup.com/,true,,AFRICA
 NG-FINTECH-002,Flutterwave Technology Solutions Limited,NG,FINTECH,PRIVATE,flutterwave.com,https://flutterwave.com/,true,PAYMENTS,AFRICA
+DZ-BANK-002,Banque Extérieure d'Algérie,DZ,BANKING,PUBLIC,bea.dz,https://bea.dz/,true,,AFRICA
+DZ-FINTECH-002,Chargily,DZ,FINTECH,PRIVATE,chargily.com,https://chargily.com/,true,PAYMENTS,AFRICA
 MA-BANK-002,Banque Centrale Populaire,MA,BANKING,PRIVATE,groupebcp.com,https://groupebcp.com/,true,,AFRICA
 MA-FINTECH-002,Wafacash,MA,FINTECH,PRIVATE,wafacash.com,https://wafacash.com/,true,PAYMENTS,AFRICA
 KE-BANK-002,KCB Bank Kenya Limited,KE,BANKING,PRIVATE,kcbgroup.com,https://kcbgroup.com/,true,,AFRICA
@@ -6082,6 +6129,7 @@ GH-FINTECH-002,Airtel Mobile Commerce (Ghana) Limited,GH,FINTECH,PUBLIC,at.com.g
 CI-BANK-002,Banque Nationale d'Investissement,CI,BANKING,PUBLIC,www.bni.ci,https://www.bni.ci/,true,,AFRICA
 CI-FINTECH-002,Moov Money Côte d'Ivoire,CI,FINTECH,PRIVATE,moov-africa.ci,https://moov-africa.ci/,true,WALLET,AFRICA
 TZ-BANK-002,CRDB Bank PLC,TZ,BANKING,PRIVATE,crdbbank.co.tz,https://crdbbank.co.tz/,true,,AFRICA
+TZ-FINTECH-002,AzamPay Tanzania Limited,TZ,FINTECH,PRIVATE,azampay.com,https://azampay.com/,true,PAYMENTS,AFRICA
 CD-BANK-002,Rawbank SA,CD,BANKING,PRIVATE,rawbank.cd,https://rawbank.cd/,true,,AFRICA
 UG-BANK-002,Stanbic Bank Uganda Limited,UG,BANKING,PRIVATE,www.stanbicbank.co.ug,https://www.stanbicbank.co.ug/,true,,AFRICA
 CM-BANK-002,Afriland First Bank,CM,BANKING,PRIVATE,afrilandfirstbank.com,https://afrilandfirstbank.com/,true,,AFRICA
@@ -6093,12 +6141,15 @@ ZA-OILGAS-003,Engen Petroleum Limited,ZA,OIL_GAS,PRIVATE,engen.co.za,https://eng
 ZA-GOVERNMENT-003,Constitutional Court of South Africa,ZA,GOV,PUBLIC,concourt.org.za,https://concourt.org.za/,true,,AFRICA
 AU-BANK-003,National Australia Bank Limited,AU,BANKING,PRIVATE,nab.com.au,https://nab.com.au/,true,,OCEANIA
 AU-FINTECH-003,Tyro Payments Limited,AU,FINTECH,PRIVATE,tyro.com,https://tyro.com/,true,PAYMENTS,OCEANIA
+AU-HEALTH-003,nib holdings limited,AU,HEALTH,PRIVATE,nib.com.au,https://nib.com.au/,true,,OCEANIA
 ZA-TELECOM-003,Telkom SOC Ltd,ZA,TELECOM,MIXED,telkom.co.za,https://telkom.co.za/,true,,AFRICA
 ZA-TECH-003,Altron Limited,ZA,TECH,PRIVATE,altron.com,https://altron.com/,true,IT_SERVICES,AFRICA
 EG-BANK-003,Commercial International Bank Egypt,EG,BANKING,PRIVATE,cibeg.com,https://cibeg.com/,true,,AFRICA
 EG-FINTECH-003,MNT Tech Holding for Financial Investments,EG,FINTECH,PRIVATE,mnt-halan.com,https://mnt-halan.com/,true,LENDING,AFRICA
 NG-BANK-003,Zenith Bank Plc,NG,BANKING,PRIVATE,zenithbank.com,https://zenithbank.com/,true,,AFRICA
 NG-FINTECH-003,Paystack Payment Limited,NG,FINTECH,PRIVATE,paystack.com,https://paystack.com/,true,PAYMENTS,AFRICA
+DZ-BANK-003,Banque Nationale d'Algérie,DZ,BANKING,PUBLIC,www.bna.dz,https://www.bna.dz/,true,,AFRICA
+DZ-FINTECH-003,Digital Finance Algeria,DZ,FINTECH,PRIVATE,dzpay.digital,https://dzpay.digital/,true,OPEN_FINANCE,AFRICA
 MA-BANK-003,Bank of Africa,MA,BANKING,PRIVATE,bankofafrica.ma,https://bankofafrica.ma/,true,,AFRICA
 MA-FINTECH-003,M2T,MA,FINTECH,PRIVATE,m2t.ma,https://m2t.ma/,true,PAYMENTS,AFRICA
 KE-BANK-003,Equity Bank Kenya Limited,KE,BANKING,PRIVATE,equitygroupholdings.com,https://equitygroupholdings.com/,true,,AFRICA
@@ -6112,6 +6163,7 @@ GH-FINTECH-003,Telecel Ghana Mobile Financial Services Limited,GH,FINTECH,MIXED,
 CI-BANK-003,NSIA Banque Côte d'Ivoire,CI,BANKING,PRIVATE,nsiabanque.ci,https://nsiabanque.ci/,true,,AFRICA
 CI-FINTECH-003,MTN Mobile Financial Services Côte d'Ivoire,CI,FINTECH,PRIVATE,mtn.ci,https://mtn.ci/,true,WALLET,AFRICA
 TZ-BANK-003,NMB Bank PLC,TZ,BANKING,MIXED,nmbbank.co.tz,https://nmbbank.co.tz/,true,,AFRICA
+TZ-FINTECH-003,DLT CP Tanzania Company Limited (ClickPesa),TZ,FINTECH,PRIVATE,clickpesa.com,https://clickpesa.com/,true,PAYMENTS,AFRICA
 CD-BANK-003,Equity Banque Commerciale du Congo SA,CD,BANKING,PRIVATE,equitybcdc.cd,https://equitybcdc.cd/,true,,AFRICA
 UG-BANK-003,Centenary Bank Limited,UG,BANKING,PRIVATE,centenarybank.co.ug,https://centenarybank.co.ug/,true,,AFRICA
 CM-BANK-003,General Bank of Cameroon,CM,BANKING,PUBLIC,societegenerale.cm,https://societegenerale.cm/,true,,AFRICA
@@ -6129,6 +6181,8 @@ EG-BANK-004,Banque du Caire,EG,BANKING,PUBLIC,banqueducaire.com,https://banquedu
 EG-FINTECH-004,U Consumer Finance (Valu),EG,FINTECH,PRIVATE,valu.com.eg,https://valu.com.eg/,true,LENDING,AFRICA
 NG-BANK-004,First Bank of Nigeria Limited,NG,BANKING,PRIVATE,www.firstbanknigeria.com,https://www.firstbanknigeria.com/,true,,AFRICA
 NG-FINTECH-004,TeamApt Limited,NG,FINTECH,PRIVATE,moniepoint.com,https://moniepoint.com/,true,PAYMENTS,AFRICA
+DZ-BANK-004,Crédit Populaire d'Algérie,DZ,BANKING,PUBLIC,cpa-bank.dz,https://cpa-bank.dz/,true,,AFRICA
+DZ-FINTECH-004,UbexPay,DZ,FINTECH,PRIVATE,ubexpay.com,https://ubexpay.com/,true,PAYMENTS,AFRICA
 MA-BANK-004,BMCI,MA,BANKING,PRIVATE,bmci.ma,https://bmci.ma/,true,,AFRICA
 MA-FINTECH-004,NAPS,MA,FINTECH,PRIVATE,naps.ma,https://naps.ma/,true,PAYMENTS,AFRICA
 KE-BANK-004,Co-operative Bank of Kenya Limited,KE,BANKING,PRIVATE,co-opbank.co.ke,https://co-opbank.co.ke/,true,,AFRICA
@@ -6142,6 +6196,7 @@ GH-FINTECH-004,Hubtel Limited,GH,FINTECH,PRIVATE,hubtel.com,https://hubtel.com/,
 CI-BANK-004,Société Ivoirienne de Banque,CI,BANKING,PRIVATE,sib.ci,https://sib.ci/,true,,AFRICA
 CI-FINTECH-004,Djamo,CI,FINTECH,PRIVATE,djamo.ci,https://djamo.ci/,true,WALLET,AFRICA
 TZ-BANK-004,National Bank of Commerce Limited,TZ,BANKING,PRIVATE,nbc.co.tz,https://nbc.co.tz/,true,,AFRICA
+TZ-FINTECH-004,Jamii Africa Limited,TZ,FINTECH,PRIVATE,jamiiafrica.com,https://jamiiafrica.com/,true,INSURTECH,AFRICA
 CD-BANK-004,Trust Merchant Bank SA,CD,BANKING,PRIVATE,tmb.cd,https://tmb.cd/,true,,AFRICA
 UG-BANK-004,Absa Bank Uganda Limited,UG,BANKING,PRIVATE,absa.co.ug,https://absa.co.ug/,true,,AFRICA
 CM-BANK-004,Banque Internationale du Cameroun pour l'Epargne et le Credit,CM,BANKING,PRIVATE,bicec.com,https://bicec.com/,true,,AFRICA
@@ -6159,6 +6214,7 @@ EG-BANK-005,QNB Egypt,EG,BANKING,PRIVATE,qnb.com.eg,https://qnb.com.eg/,true,,AF
 EG-FINTECH-005,Telda,EG,FINTECH,PRIVATE,telda.app,https://telda.app/,true,WALLET,AFRICA
 NG-BANK-005,Guaranty Trust Bank Limited,NG,BANKING,PRIVATE,gtbank.com,https://gtbank.com/,true,,AFRICA
 NG-FINTECH-005,Opay Digital Services Limited,NG,FINTECH,PRIVATE,opayweb.com,https://opayweb.com/,true,WALLET,AFRICA
+DZ-BANK-005,Banque de l'Agriculture et du Développement Rural,DZ,BANKING,PUBLIC,badrbank.dz,https://badrbank.dz/,true,,AFRICA
 MA-BANK-005,Crédit Agricole du Maroc,MA,BANKING,PUBLIC,creditagricole.ma,https://creditagricole.ma/,true,,AFRICA
 MA-FINTECH-005,Damane Cash,MA,FINTECH,PRIVATE,damanecash.ma,https://damanecash.ma/,true,PAYMENTS,AFRICA
 KE-BANK-005,NCBA Bank Kenya PLC,KE,BANKING,PRIVATE,ncbagroup.com,https://ncbagroup.com/,true,,AFRICA
@@ -6189,6 +6245,7 @@ EG-BANK-006,Arab African International Bank,EG,BANKING,MIXED,aaib.com,https://aa
 EG-FINTECH-006,Contact Financial Holding,EG,FINTECH,PRIVATE,contact.eg,https://contact.eg/,true,LENDING,AFRICA
 NG-BANK-006,Fidelity Bank Plc,NG,BANKING,PRIVATE,fidelitybank.ng,https://fidelitybank.ng/,true,,AFRICA
 NG-FINTECH-006,PalmPay Limited,NG,FINTECH,PRIVATE,palmpay.com,https://palmpay.com/,true,WALLET,AFRICA
+DZ-BANK-006,Banque de Développement Local,DZ,BANKING,PUBLIC,bdl.dz,https://bdl.dz/,true,,AFRICA
 MA-BANK-006,CIH Bank,MA,BANKING,PUBLIC,cihbank.ma,https://cihbank.ma/,true,,AFRICA
 MA-FINTECH-006,Centre Monétique Interbancaire,MA,FINTECH,MIXED,cmi.co.ma,https://cmi.co.ma/,true,PAYMENTS,AFRICA
 KE-BANK-006,Absa Bank Kenya PLC,KE,BANKING,PRIVATE,absabank.co.ke,https://absabank.co.ke/,true,,AFRICA
@@ -6218,6 +6275,7 @@ EG-BANK-007,Faisal Islamic Bank of Egypt,EG,BANKING,PRIVATE,www.faisalbank.com.e
 EG-FINTECH-007,Khazna,EG,FINTECH,PRIVATE,khazna.app,https://khazna.app/,true,WALLET,AFRICA
 NG-BANK-007,Stanbic IBTC Bank Plc,NG,BANKING,PRIVATE,stanbicibtcbank.com,https://stanbicibtcbank.com/,true,,AFRICA
 NG-FINTECH-007,Pagatech Limited,NG,FINTECH,PRIVATE,paga.com,https://paga.com/,true,WALLET,AFRICA
+DZ-BANK-007,Caisse Nationale d'Épargne et de Prévoyance,DZ,BANKING,PUBLIC,cnepbanque.dz,https://cnepbanque.dz/,true,,AFRICA
 MA-BANK-007,Crédit du Maroc,MA,BANKING,PRIVATE,creditdumaroc.ma,https://creditdumaroc.ma/,true,,AFRICA
 MA-FINTECH-007,Lana Cash,MA,FINTECH,PUBLIC,lanacash.ma,https://lanacash.ma/,true,WALLET,AFRICA
 KE-BANK-007,Stanbic Bank Kenya Limited,KE,BANKING,PRIVATE,stanbicbank.co.ke,https://stanbicbank.co.ke/,true,,AFRICA
@@ -6246,6 +6304,7 @@ ZA-TECH-008,ISA Holdings Limited,ZA,TECH,PRIVATE,isaholdings.co.za,https://isaho
 EG-BANK-008,Housing and Development Bank,EG,BANKING,PUBLIC,hdb-egy.com,https://hdb-egy.com/,true,,AFRICA
 NG-BANK-008,Union Bank of Nigeria Plc,NG,BANKING,PRIVATE,unionbankng.com,https://unionbankng.com/,true,,AFRICA
 NG-FINTECH-008,eTranzact International Limited,NG,FINTECH,PRIVATE,etranzact.com,https://etranzact.com/,true,PAYMENTS,AFRICA
+DZ-BANK-008,Banque Nationale de l'Habitat,DZ,BANKING,PUBLIC,bnh.dz,https://bnh.dz/,true,,AFRICA
 MA-BANK-008,Al Barid Bank,MA,BANKING,PUBLIC,albaridbank.ma,https://albaridbank.ma/,true,,AFRICA
 MA-FINTECH-008,Barid Cash,MA,FINTECH,PUBLIC,www.baridcash.ma,https://www.baridcash.ma/,true,PAYMENTS,AFRICA
 KE-BANK-008,I&M Bank Limited,KE,BANKING,PRIVATE,imbankgroup.com,https://imbankgroup.com/,true,,AFRICA
@@ -6271,6 +6330,7 @@ ZA-TECH-009,Sebata Holdings Limited,ZA,TECH,PRIVATE,sebataholdings.com,https://s
 EG-BANK-009,Al Baraka Bank Egypt,EG,BANKING,PRIVATE,albaraka.com.eg,https://albaraka.com.eg/,true,,AFRICA
 NG-BANK-009,First City Monument Bank Limited,NG,BANKING,PRIVATE,fcmb.com,https://fcmb.com/,true,,AFRICA
 NG-FINTECH-009,Remita Payment Service Limited,NG,FINTECH,PRIVATE,remita.net,https://remita.net/,true,PAYMENTS,AFRICA
+DZ-BANK-009,Banque Al Baraka d'Algérie,DZ,BANKING,MIXED,albaraka-bank.dz,https://albaraka-bank.dz/,true,,AFRICA
 MA-BANK-009,Saham Bank,MA,BANKING,PRIVATE,sahambank.com,https://sahambank.com/,true,,AFRICA
 KE-BANK-009,Bank of Baroda (Kenya) Limited,KE,BANKING,PUBLIC,bankofbarodakenya.co.ke,https://bankofbarodakenya.co.ke/,true,,AFRICA
 KE-FINTECH-009,Zenka Digital Limited,KE,FINTECH,PRIVATE,zenka.co.ke,https://zenka.co.ke/,true,LENDING,AFRICA
@@ -6293,6 +6353,7 @@ ZA-TELECOM-010,MetroFibre Networx,ZA,TELECOM,PRIVATE,metrofibre.co.za,https://me
 EG-BANK-010,Suez Canal Bank,EG,BANKING,MIXED,scbank.com.eg,https://scbank.com.eg/,true,,AFRICA
 NG-BANK-010,Sterling Bank Limited,NG,BANKING,PRIVATE,sterling.ng,https://sterling.ng/,true,,AFRICA
 NG-FINTECH-010,Cellulant Nigeria Limited,NG,FINTECH,PRIVATE,www.cellulant.com,https://www.cellulant.com/,true,PAYMENTS,AFRICA
+DZ-BANK-010,Société Générale Algérie,DZ,BANKING,PRIVATE,societegenerale.dz,https://societegenerale.dz/,true,,AFRICA
 MA-BANK-010,CFG Bank,MA,BANKING,PRIVATE,cfgbank.com,https://cfgbank.com/,true,,AFRICA
 KE-BANK-010,Prime Bank Limited,KE,BANKING,PRIVATE,primebank.co.ke,https://primebank.co.ke/,true,,AFRICA
 ET-BANK-010,Cooperative Bank of Oromia S.C.,ET,BANKING,PRIVATE,coopbankoromia.com.et,https://coopbankoromia.com.et/,true,,AFRICA
@@ -6317,6 +6378,7 @@ ZA-TELECOM-011,Octotel,ZA,TELECOM,PRIVATE,octotel.co.za,https://octotel.co.za/,t
 EG-BANK-011,Egyptian Gulf Bank,EG,BANKING,PRIVATE,eg-bank.com,https://eg-bank.com/,true,,AFRICA
 NG-BANK-011,Wema Bank Plc,NG,BANKING,PRIVATE,wemabank.com,https://wemabank.com/,true,,AFRICA
 NG-FINTECH-011,Unified Payment Services Limited,NG,FINTECH,PRIVATE,unifiedpayments.com,https://unifiedpayments.com/,true,PAYMENTS,AFRICA
+DZ-BANK-011,BNP Paribas El Djazaïr,DZ,BANKING,PRIVATE,bnpparibas.dz,https://bnpparibas.dz/,true,,AFRICA
 MA-BANK-011,Arab Bank Maroc,MA,BANKING,PRIVATE,arabbank.ma,https://arabbank.ma/,true,,AFRICA
 KE-BANK-011,Family Bank Limited,KE,BANKING,PRIVATE,familybank.co.ke,https://familybank.co.ke/,true,,AFRICA
 ET-BANK-011,Anbesa Bank S.C.,ET,BANKING,PRIVATE,anbesabank.com,https://anbesabank.com/,true,,AFRICA
@@ -6344,6 +6406,7 @@ ZA-TELECOM-012,Vumatel,ZA,TELECOM,PRIVATE,vumatel.co.za,https://vumatel.co.za/,t
 EG-BANK-012,Credit Agricole Egypt,EG,BANKING,PRIVATE,ca-egypt.com,https://ca-egypt.com/,true,,AFRICA
 NG-BANK-012,Polaris Bank Limited,NG,BANKING,PRIVATE,polarisbanklimited.com,https://polarisbanklimited.com/,true,,AFRICA
 NG-FINTECH-012,Coralpay Technology Nigeria Limited,NG,FINTECH,PRIVATE,coralpay.com,https://coralpay.com/,true,PAYMENTS,AFRICA
+DZ-BANK-012,Natixis Algérie,DZ,BANKING,PRIVATE,natixis.dz,https://natixis.dz/,true,,AFRICA
 MA-BANK-012,Fonds d'Équipement Communal,MA,BANKING,PUBLIC,fec.ma,https://fec.ma/,true,,AFRICA
 KE-BANK-012,National Bank of Kenya Limited,KE,BANKING,PRIVATE,nationalbank.co.ke,https://nationalbank.co.ke/,true,,AFRICA
 ET-BANK-012,Oromia Bank S.C.,ET,BANKING,PRIVATE,oromiabank.com,https://oromiabank.com/,true,,AFRICA
@@ -6370,6 +6433,7 @@ ZA-TELECOM-013,Herotel,ZA,TELECOM,PRIVATE,herotel.com,https://herotel.com/,true,
 EG-BANK-013,Abu Dhabi Islamic Bank Egypt,EG,BANKING,PRIVATE,adib.eg,https://adib.eg/,true,,AFRICA
 NG-BANK-013,Keystone Bank Limited,NG,BANKING,PUBLIC,keystonebankng.com,https://keystonebankng.com/,true,,AFRICA
 NG-FINTECH-013,Habaripay Limited,NG,FINTECH,PRIVATE,habaripay.com,https://habaripay.com/,true,PAYMENTS,AFRICA
+DZ-BANK-013,Arab Bank PLC Algeria,DZ,BANKING,PRIVATE,arabbank.dz,https://arabbank.dz/,true,,AFRICA
 MA-BANK-013,Bank Assafa,MA,BANKING,PRIVATE,bankassafa.com,https://bankassafa.com/,true,,AFRICA
 KE-BANK-013,SBM Bank Kenya Limited,KE,BANKING,PRIVATE,sbmbank.co.ke,https://sbmbank.co.ke/,true,,AFRICA
 ET-BANK-013,Zemen Bank S.C.,ET,BANKING,PRIVATE,zemenbank.com,https://zemenbank.com/,true,,AFRICA
@@ -6394,6 +6458,7 @@ ZA-GOVERNMENT-014,Department of Water and Sanitation,ZA,GOV,PUBLIC,dws.gov.za,ht
 ZA-TELECOM-014,RSAWEB,ZA,TELECOM,PRIVATE,rsaweb.co.za,https://rsaweb.co.za/,true,,AFRICA
 NG-BANK-014,Providus Bank Limited,NG,BANKING,PRIVATE,www.providusbank.com,https://www.providusbank.com/,true,,AFRICA
 NG-FINTECH-014,Zone Payment Network Limited,NG,FINTECH,PRIVATE,zonenetwork.com,https://zonenetwork.com/,true,PAYMENTS,AFRICA
+DZ-BANK-014,Arab Banking Corporation Algeria,DZ,BANKING,PRIVATE,arabbanking.com.dz,https://arabbanking.com.dz/,true,,AFRICA
 MA-BANK-014,Umnia Bank,MA,BANKING,MIXED,umniabank.ma,https://umniabank.ma/,true,,AFRICA
 KE-BANK-014,HFC Limited,KE,BANKING,PRIVATE,hfgroup.co.ke,https://hfgroup.co.ke/,true,,AFRICA
 ET-BANK-014,Bunna Bank S.C.,ET,BANKING,PRIVATE,bunnabanksc.com,https://bunnabanksc.com/,true,,AFRICA
@@ -6416,6 +6481,7 @@ ZA-GOVERNMENT-015,Department of Social Development,ZA,GOV,PUBLIC,www.dsd.gov.za,
 ZA-TELECOM-015,Afrihost,ZA,TELECOM,PRIVATE,afrihost.com,https://afrihost.com/,true,,AFRICA
 NG-BANK-015,Globus Bank Limited,NG,BANKING,PRIVATE,globusbank.com,https://globusbank.com/,true,,AFRICA
 NG-FINTECH-015,KongaPay Technologies Limited,NG,FINTECH,PRIVATE,kongapay.com,https://kongapay.com/,true,WALLET,AFRICA
+DZ-BANK-015,Trust Bank Algeria,DZ,BANKING,PRIVATE,www.trustbank.dz,https://www.trustbank.dz/,true,,AFRICA
 MA-BANK-015,Al Akhdar Bank,MA,BANKING,MIXED,alakhdarbank.ma,https://alakhdarbank.ma/,true,,AFRICA
 KE-BANK-015,Victoria Commercial Bank,KE,BANKING,PRIVATE,victoriabank.co.ke,https://victoriabank.co.ke/,true,,AFRICA
 ET-BANK-015,Berhan Bank S.C.,ET,BANKING,PRIVATE,berhanbanksc.com,https://berhanbanksc.com/,true,,AFRICA
@@ -6442,6 +6508,7 @@ ZA-GOVERNMENT-016,Electoral Commission of South Africa,ZA,GOV,PUBLIC,www.electio
 ZA-TELECOM-016,MWEB,ZA,TELECOM,PRIVATE,mweb.co.za,https://mweb.co.za/,true,,AFRICA
 NG-BANK-016,Titan Trust Bank Limited,NG,BANKING,PRIVATE,titantrustbank.com,https://titantrustbank.com/,true,,AFRICA
 NG-FINTECH-016,FairMoney Microfinance Bank,NG,FINTECH,PRIVATE,fairmoney.io,https://fairmoney.io/,true,LENDING,AFRICA
+DZ-BANK-016,The Housing Bank For Trade and Finance Algeria,DZ,BANKING,PRIVATE,housingbankdz.com,https://housingbankdz.com/,true,,AFRICA
 MA-BANK-016,Bank Al Yousr,MA,BANKING,PRIVATE,alyousr.ma,https://alyousr.ma/,true,,AFRICA
 KE-BANK-016,Sidian Bank Limited,KE,BANKING,PRIVATE,sidianbank.co.ke,https://sidianbank.co.ke/,true,,AFRICA
 ET-BANK-016,Abay Bank S.C.,ET,BANKING,PRIVATE,abaybank.com.et,https://abaybank.com.et/,true,,AFRICA
@@ -6470,6 +6537,7 @@ ZA-HEALTH-017,Council for Medical Schemes,ZA,HEALTH,PUBLIC,medicalschemes.co.za,
 ZA-GOVERNMENT-017,Public Protector South Africa,ZA,GOV,PUBLIC,pprotect.org,https://pprotect.org/,true,,AFRICA
 NG-BANK-017,Optimus Bank Limited,NG,BANKING,PRIVATE,optimusbank.com,https://optimusbank.com/,true,,AFRICA
 NG-FINTECH-017,Kuda Microfinance Bank,NG,FINTECH,PRIVATE,kuda.com,https://kuda.com/,true,WALLET,AFRICA
+DZ-BANK-017,Gulf Bank Algérie,DZ,BANKING,PRIVATE,ag-bank.com,https://ag-bank.com/,true,,AFRICA
 MA-BANK-017,Bti Bank,MA,BANKING,PRIVATE,btibank.ma,https://btibank.ma/,true,,AFRICA
 KE-BANK-017,Gulf African Bank Limited,KE,BANKING,PRIVATE,gulfafricanbank.com,https://gulfafricanbank.com/,true,,AFRICA
 ET-BANK-017,Addis Bank S.C.,ET,BANKING,PRIVATE,addisbanksc.com,https://addisbanksc.com/,true,,AFRICA
@@ -6500,6 +6568,7 @@ ZA-GOVERNMENT-018,Auditor-General of South Africa,ZA,GOV,PUBLIC,agsa.co.za,https
 ZA-HEALTH-018,AfroCentric Investment Corporation Limited,ZA,HEALTH,PRIVATE,afrocentric.za.com,https://afrocentric.za.com/,true,,AFRICA
 NG-BANK-018,Parallex Bank Limited,NG,BANKING,PRIVATE,parallexbank.com,https://parallexbank.com/,true,,AFRICA
 NG-FINTECH-018,Quidax Technologies Limited,NG,FINTECH,PRIVATE,quidax.io,https://quidax.io/,true,CRYPTO_EXCHANGE,AFRICA
+DZ-BANK-018,Fransabank El Djazaïr,DZ,BANKING,PRIVATE,fransabank.dz,https://fransabank.dz/,true,,AFRICA
 KE-BANK-018,Guaranty Trust Bank (Kenya) Limited,KE,BANKING,PRIVATE,gtbank.co.ke,https://gtbank.co.ke/,true,,AFRICA
 ET-BANK-018,Enat Bank S.C.,ET,BANKING,PRIVATE,enatbanksc.com,https://enatbanksc.com/,true,,AFRICA
 GH-BANK-018,OmniBSIC Bank Ghana Limited,GH,BANKING,PRIVATE,omnibsic.com.gh,https://omnibsic.com.gh/,true,,AFRICA
@@ -6527,6 +6596,7 @@ ZA-BANK-019,Standard Bank Group Limited,ZA,BANKING,PRIVATE,standardbank.com,http
 ZA-FINTECH-018,Purple Group Limited,ZA,FINTECH,PRIVATE,purplegroup.co.za,https://purplegroup.co.za/,true,WEALTHTECH,AFRICA
 NG-BANK-019,SunTrust Bank Nigeria Limited,NG,BANKING,PRIVATE,suntrustng.com,https://suntrustng.com/,true,,AFRICA
 NG-FINTECH-019,Busha Digital Limited,NG,FINTECH,PRIVATE,busha.co,https://busha.co/,true,CRYPTO_EXCHANGE,AFRICA
+DZ-BANK-019,Al Salam Bank Algeria,DZ,BANKING,PRIVATE,alsalamalgeria.com,https://alsalamalgeria.com/,true,,AFRICA
 ET-BANK-019,Global Bank S.C.,ET,BANKING,PRIVATE,globalbankethiopia.com,https://globalbankethiopia.com/,true,,AFRICA
 AU-BANK-019,IMB Bank,AU,BANKING,PRIVATE,imb.com.au,https://imb.com.au/,true,,OCEANIA
 BR-BANK-020,Banco BV S.A.,BR,BANKING,MIXED,bv.com.br,https://bv.com.br/,true,,LATAM
@@ -6832,21 +6902,29 @@ AU-ENERGY-001,AGL Energy Limited,AU,ENERGY,PRIVATE,agl.com.au,https://agl.com.au
 AU-OILGAS-001,Woodside Energy Group Ltd,AU,OIL_GAS,PRIVATE,woodside.com,https://woodside.com/,true,,OCEANIA
 AU-TELECOM-001,Telstra Group Limited,AU,TELECOM,PRIVATE,telstra.com.au,https://telstra.com.au/,true,,OCEANIA
 NZ-HEALTH-001,Ryman Healthcare Limited,NZ,HEALTH,PRIVATE,rymanhealthcare.co.nz,https://rymanhealthcare.co.nz/,true,,OCEANIA
+NZ-ENERGY-001,Meridian Energy Limited,NZ,ENERGY,MIXED,meridianenergy.co.nz,https://meridianenergy.co.nz/,true,,OCEANIA
 EG-HEALTH-001,Cleopatra Hospitals Group,EG,HEALTH,PRIVATE,cleopatrahospitals.com,https://cleopatrahospitals.com/,true,,AFRICA
 EG-ENERGY-001,Egyptian Electricity Holding Company,EG,ENERGY,PUBLIC,eehc.gov.eg,https://eehc.gov.eg/,true,,AFRICA
 EG-OILGAS-001,الهيئة المصرية العامة للبترول,EG,OIL_GAS,PUBLIC,egpc.com.eg,https://egpc.com.eg/,true,,AFRICA
 EG-GOVERNMENT-001,مجلس النواب,EG,GOV,PUBLIC,parliament.gov.eg,https://parliament.gov.eg/,true,,AFRICA
 EG-TELECOM-001,الجهاز القومي لتنظيم الاتصالات,EG,TELECOM,PUBLIC,ntra.gov.eg,https://ntra.gov.eg/,true,,AFRICA
+EG-TECH-001,Xpress Integration,EG,TECH,PRIVATE,xpressintegration.com,https://xpressintegration.com/,true,IT_SERVICES,AFRICA
 CD-FINTECH-001,Vodacash SA,CD,FINTECH,PRIVATE,m-pesa.cd,https://m-pesa.cd/,true,WALLET,AFRICA
+CD-HEALTH-001,Cliniques Universitaires de Kinshasa,CD,HEALTH,PUBLIC,cliniquesuniversitairekinshasa.net,https://cliniquesuniversitairekinshasa.net/,true,,AFRICA
 NG-HEALTH-001,Total Health Trust Limited,NG,HEALTH,PRIVATE,totalhealthtrust.com,https://totalhealthtrust.com/,true,,AFRICA
 NG-ENERGY-001,Egbin Power Plc,NG,ENERGY,PRIVATE,egbin-power.com,https://egbin-power.com/,true,,AFRICA
+DZ-ENERGY-001,Société Nationale de l'Électricité et du Gaz,DZ,ENERGY,PUBLIC,www.sonelgaz.dz,https://www.sonelgaz.dz/,true,,AFRICA
+DZ-HEALTH-001,Caisse Nationale des Assurances Sociales des Travailleurs Salariés,DZ,HEALTH,PUBLIC,cnas.dz,https://cnas.dz/,true,,AFRICA
 MA-HEALTH-001,Centre Hospitalier Universitaire Ibn Sina,MA,HEALTH,PUBLIC,www.gst-rsk.ma,https://www.gst-rsk.ma/,true,,AFRICA
 MA-ENERGY-001,Office National de l'Électricité et de l'Eau Potable,MA,ENERGY,PUBLIC,www.onee.ma,https://www.onee.ma/,true,,AFRICA
 KE-HEALTH-001,Kenyatta National Hospital,KE,HEALTH,PUBLIC,knh.or.ke,https://knh.or.ke/,true,,AFRICA
 KE-ENERGY-001,Kenya Electricity Generating Company,KE,ENERGY,PUBLIC,kengen.co.ke,https://kengen.co.ke/,true,,AFRICA
 ET-HEALTH-001,Ethiopian Health Insurance Service,ET,HEALTH,PUBLIC,ehis.gov.et,https://ehis.gov.et/,true,,AFRICA
+AO-ENERGY-001,Empresa Nacional de Distribuição de Electricidade,AO,ENERGY,PUBLIC,ende.co.ao,https://ende.co.ao/,true,,AFRICA
+AO-HEALTH-001,Clínica Girassol,AO,HEALTH,MIXED,clinicagirassol.co.ao,https://clinicagirassol.co.ao/,true,,AFRICA
 GH-HEALTH-001,Korle-Bu Teaching Hospital,GH,HEALTH,PUBLIC,kbth.gov.gh,https://kbth.gov.gh/,true,,AFRICA
 GH-ENERGY-001,Electricity Company of Ghana Limited,GH,ENERGY,PUBLIC,ecg.com.gh,https://ecg.com.gh/,true,,AFRICA
+CI-ENERGY-001,Côte d'Ivoire Énergies,CI,ENERGY,PUBLIC,www.cinergies.ci,https://www.cinergies.ci/,true,,AFRICA
 CI-HEALTH-001,Centre Hospitalier Universitaire de Cocody,CI,HEALTH,PUBLIC,chu-cocody.ci,https://chu-cocody.ci/,true,,AFRICA
 TZ-HEALTH-001,Muhimbili National Hospital,TZ,HEALTH,PUBLIC,mnh.or.tz,https://mnh.or.tz/,true,,AFRICA
 TZ-ENERGY-001,Tanzania Electric Supply Company Limited,TZ,ENERGY,PUBLIC,tanesco.co.tz,https://tanesco.co.tz/,true,,AFRICA
@@ -6857,21 +6935,28 @@ AU-ENERGY-002,Origin Energy Limited,AU,ENERGY,PRIVATE,originenergy.com.au,https:
 AU-OILGAS-002,Santos Limited,AU,OIL_GAS,PRIVATE,santos.com,https://santos.com/,true,,OCEANIA
 AU-TELECOM-002,TPG Telecom Limited,AU,TELECOM,PRIVATE,tpgtelecom.com.au,https://tpgtelecom.com.au/,true,,OCEANIA
 NZ-HEALTH-002,Summerset Group Holdings Limited,NZ,HEALTH,PRIVATE,summerset.co.nz,https://summerset.co.nz/,true,,OCEANIA
+NZ-ENERGY-002,Mercury NZ Limited,NZ,ENERGY,MIXED,mercury.co.nz,https://mercury.co.nz/,true,,OCEANIA
 EG-HEALTH-002,Alameda Healthcare Group,EG,HEALTH,PRIVATE,alameda-hc.com,https://alameda-hc.com/,true,,AFRICA
 EG-ENERGY-002,Egyptian Electricity Transmission Company,EG,ENERGY,PUBLIC,eetc.net.eg,https://eetc.net.eg/,true,,AFRICA
 EG-OILGAS-002,الشركة المصرية القابضة للغازات الطبيعية (EGAS),EG,OIL_GAS,PUBLIC,egas.com.eg,https://egas.com.eg/,true,,AFRICA
 EG-GOVERNMENT-002,مجلس الشيوخ,EG,GOV,PUBLIC,senate.eg,https://senate.eg/,true,,AFRICA
 EG-TELECOM-002,الشركة المصرية للاتصالات,EG,TELECOM,MIXED,te.eg,https://te.eg/,true,,AFRICA
+EG-TECH-002,CyShield,EG,TECH,PRIVATE,cyshield.com,https://cyshield.com/,true,CYBERSECURITY,AFRICA
 CD-FINTECH-002,Airtel Money RDC SA,CD,FINTECH,PRIVATE,airtelmoney.cd,https://airtelmoney.cd/,true,WALLET,AFRICA
 NG-HEALTH-002,Hygeia HMO Limited,NG,HEALTH,PRIVATE,hygeiahmo.com,https://hygeiahmo.com/,true,,AFRICA
 NG-ENERGY-002,Transcorp Power Plc,NG,ENERGY,PRIVATE,transcorppower.com,https://transcorppower.com/,true,,AFRICA
+DZ-ENERGY-002,Société Algérienne de Production de l'Électricité,DZ,ENERGY,PUBLIC,www.spe.dz,https://www.spe.dz/,true,,AFRICA
+DZ-HEALTH-002,Caisse Nationale de Sécurité Sociale des Non-Salariés,DZ,HEALTH,PUBLIC,casnos.dz,https://casnos.dz/,true,,AFRICA
 MA-HEALTH-002,Centre Hospitalier Universitaire Ibn Rochd,MA,HEALTH,PUBLIC,chuibnrochd.ma,https://chuibnrochd.ma/,true,,AFRICA
 MA-ENERGY-002,Autorité Nationale de Régulation de l'Électricité,MA,ENERGY,PUBLIC,anre.ma,https://anre.ma/,true,,AFRICA
 KE-HEALTH-002,Moi Teaching and Referral Hospital,KE,HEALTH,PUBLIC,mtrh.go.ke,https://mtrh.go.ke/,true,,AFRICA
 KE-ENERGY-002,Kenya Power and Lighting Company,KE,ENERGY,MIXED,kplc.co.ke,https://kplc.co.ke/,true,,AFRICA
 ET-HEALTH-002,St. Amanuel Mental Specialized Hospital,ET,HEALTH,PUBLIC,amsh.gov.et,https://amsh.gov.et/,true,,AFRICA
+AO-ENERGY-002,Rede Nacional de Transporte de Electricidade,AO,ENERGY,PUBLIC,rnt.co.ao,https://rnt.co.ao/,true,,AFRICA
+AO-HEALTH-002,Clínica Sagrada Esperança,AO,HEALTH,PRIVATE,clinicasagradaesperanca.co.ao,https://clinicasagradaesperanca.co.ao/,true,,AFRICA
 GH-HEALTH-002,Komfo Anokye Teaching Hospital,GH,HEALTH,PUBLIC,kath.gov.gh,https://kath.gov.gh/,true,,AFRICA
 GH-ENERGY-002,Ghana Grid Company Limited,GH,ENERGY,PUBLIC,gridcogh.com,https://gridcogh.com/,true,,AFRICA
+CI-ENERGY-002,Autorité Nationale de Régulation du secteur de l'Électricité,CI,ENERGY,PUBLIC,anare.ci,https://anare.ci/,true,,AFRICA
 CI-HEALTH-002,Centre Hospitalier Universitaire de Yopougon,CI,HEALTH,PUBLIC,chuyopougon.ci,https://chuyopougon.ci/,true,,AFRICA
 TZ-HEALTH-002,Kilimanjaro Christian Medical Centre,TZ,HEALTH,PRIVATE,kcmc.ac.tz,https://kcmc.ac.tz/,true,,AFRICA
 TZ-ENERGY-002,Energy and Water Utilities Regulatory Authority,TZ,ENERGY,PUBLIC,ewura.go.tz,https://ewura.go.tz/,true,,AFRICA
@@ -6881,21 +6966,27 @@ CM-FINTECH-002,Konoom Cameroun,CM,FINTECH,PRIVATE,konoom-money.com,https://konoo
 AU-OILGAS-003,Ampol Limited,AU,OIL_GAS,PRIVATE,ampol.com.au,https://ampol.com.au/,true,,OCEANIA
 AU-TELECOM-003,Aussie Broadband Limited,AU,TELECOM,PRIVATE,aussiebroadband.com.au,https://aussiebroadband.com.au/,true,,OCEANIA
 NZ-HEALTH-003,Arvida Group Limited,NZ,HEALTH,PRIVATE,arvida.co.nz,https://arvida.co.nz/,true,,OCEANIA
+NZ-ENERGY-003,Contact Energy Limited,NZ,ENERGY,PRIVATE,contact.co.nz,https://contact.co.nz/,true,,OCEANIA
 EG-HEALTH-003,Children's Cancer Hospital Egypt 57357,EG,HEALTH,PRIVATE,57357.org,https://57357.org/,true,,AFRICA
 EG-ENERGY-003,Egyptian Electric Utility and Consumer Protection Regulatory Agency,EG,ENERGY,PUBLIC,egyptera.org,https://egyptera.org/,true,,AFRICA
 EG-OILGAS-003,شركة جنوب الوادي القابضة للبترول (GANOPE),EG,OIL_GAS,PUBLIC,ganope.com,https://ganope.com/,true,,AFRICA
 EG-GOVERNMENT-003,المحكمة الدستورية العليا,EG,GOV,PUBLIC,sccourt.gov.eg,https://sccourt.gov.eg/,true,,AFRICA
 EG-TELECOM-003,فودافون مصر,EG,TELECOM,PRIVATE,vodafone.com.eg,https://vodafone.com.eg/,true,,AFRICA
+EG-TECH-003,DIGITIZE for Investment and Technology,EG,TECH,PRIVATE,digitize.org,https://digitize.org/,true,CLOUD,AFRICA
 CD-FINTECH-003,Multipay Congo SA,CD,FINTECH,PRIVATE,multipay.cd,https://multipay.cd/,true,PAYMENTS,AFRICA
 NG-HEALTH-003,Avon Healthcare Limited,NG,HEALTH,PRIVATE,avonhealthcare.com,https://avonhealthcare.com/,true,,AFRICA
 NG-ENERGY-003,Mainstream Energy Solutions Limited,NG,ENERGY,PRIVATE,mainstream.com.ng,https://mainstream.com.ng/,true,,AFRICA
+DZ-ENERGY-003,Sonelgaz Distribution,DZ,ENERGY,PUBLIC,www.sonelgaz-distribution.dz,https://www.sonelgaz-distribution.dz/,true,,AFRICA
 MA-HEALTH-003,Centre Hospitalier Universitaire Mohammed VI de Marrakech,MA,HEALTH,PUBLIC,chumarrakech.ma,https://chumarrakech.ma/,true,,AFRICA
 MA-ENERGY-003,Agence Marocaine pour l'Energie Durable,MA,ENERGY,PUBLIC,masen.ma,https://masen.ma/,true,,AFRICA
 KE-HEALTH-003,Social Health Authority,KE,HEALTH,PUBLIC,sha.go.ke,https://sha.go.ke/,true,,AFRICA
 KE-ENERGY-003,Kenya Electricity Transmission Company,KE,ENERGY,PUBLIC,ketraco.co.ke,https://ketraco.co.ke/,true,,AFRICA
 ET-HEALTH-003,Saint Gabriel General Hospital,ET,HEALTH,PRIVATE,saintgabrielgeneralhospitalplc.com,https://saintgabrielgeneralhospitalplc.com/,true,,AFRICA
+AO-ENERGY-003,Empresa Pública de Produção de Electricidade,AO,ENERGY,PUBLIC,prodel.co.ao,https://prodel.co.ao/,true,,AFRICA
+AO-HEALTH-003,Clínica Multiperfil,AO,HEALTH,PUBLIC,multiperfil.co.ao,https://multiperfil.co.ao/,true,,AFRICA
 GH-HEALTH-003,Tamale Teaching Hospital,GH,HEALTH,PUBLIC,tth.gov.gh,https://tth.gov.gh/,true,,AFRICA
 GH-ENERGY-003,Volta River Authority,GH,ENERGY,PUBLIC,vra.com,https://vra.com/,true,,AFRICA
+CI-ENERGY-003,Compagnie Ivoirienne d'Electricité,CI,ENERGY,PRIVATE,www.cie.ci,https://www.cie.ci/,true,,AFRICA
 CI-HEALTH-003,Centre Hospitalier Universitaire de Bouaké,CI,HEALTH,PUBLIC,chubouake.com,https://chubouake.com/,true,,AFRICA
 TZ-HEALTH-003,Benjamin Mkapa Hospital,TZ,HEALTH,PUBLIC,bmh.or.tz,https://bmh.or.tz/,true,,AFRICA
 TZ-ENERGY-003,Rural Energy Agency,TZ,ENERGY,PUBLIC,rea.go.tz,https://rea.go.tz/,true,,AFRICA
@@ -6906,21 +6997,27 @@ AU-ENERGY-003,EnergyAustralia Holdings Limited,AU,ENERGY,PRIVATE,energyaustralia
 AU-OILGAS-004,Viva Energy Group Limited,AU,OIL_GAS,PRIVATE,vivaenergy.com.au,https://vivaenergy.com.au/,true,,OCEANIA
 AU-TELECOM-004,Superloop Limited,AU,TELECOM,PRIVATE,superloop.com,https://superloop.com/,true,,OCEANIA
 NZ-HEALTH-004,Oceania Healthcare Limited,NZ,HEALTH,PRIVATE,oceaniahealthcare.co.nz,https://oceaniahealthcare.co.nz/,true,,OCEANIA
+NZ-ENERGY-004,Vector Limited,NZ,ENERGY,MIXED,vector.co.nz,https://vector.co.nz/,true,,OCEANIA
 EG-HEALTH-004,General Authority for Healthcare Accreditation and Regulation,EG,HEALTH,PUBLIC,gahar.gov.eg,https://gahar.gov.eg/,true,,AFRICA
 EG-ENERGY-004,New and Renewable Energy Authority,EG,ENERGY,PUBLIC,nrea.gov.eg,https://nrea.gov.eg/,true,,AFRICA
 EG-OILGAS-004,Arab Petroleum Pipelines Company (SUMED),EG,OIL_GAS,MIXED,sumed.org,https://sumed.org/,true,,AFRICA
 EG-GOVERNMENT-004,محكمة النقض,EG,GOV,PUBLIC,cc.gov.eg,https://cc.gov.eg/,true,,AFRICA
 EG-TELECOM-004,أورنج مصر,EG,TELECOM,PRIVATE,orange.eg,https://orange.eg/,true,,AFRICA
+EG-TECH-004,ITWorx,EG,TECH,PRIVATE,itworx.com,https://itworx.com/,true,IT_SERVICES,AFRICA
 CD-FINTECH-004,PayWay Congo SARL,CD,FINTECH,PRIVATE,paywaycongo.com,https://paywaycongo.com/,true,PAYMENTS,AFRICA
 NG-HEALTH-004,Clearline International Limited,NG,HEALTH,PRIVATE,clearlinehmo.com,https://clearlinehmo.com/,true,,AFRICA
 NG-ENERGY-004,North South Power Company Limited,NG,ENERGY,PRIVATE,northsouthpower.com,https://northsouthpower.com/,true,,AFRICA
+DZ-ENERGY-004,Société Algérienne de Gestion du Réseau de Transport de l'Électricité,DZ,ENERGY,PUBLIC,www.grte.dz,https://www.grte.dz/,true,,AFRICA
 MA-HEALTH-004,Centre Hospitalier Universitaire Hassan II,MA,HEALTH,PUBLIC,chu-fes.ma,https://chu-fes.ma/,true,,AFRICA
 MA-ENERGY-004,TAQA Morocco,MA,ENERGY,PRIVATE,taqamorocco.ma,https://taqamorocco.ma/,true,,AFRICA
 KE-HEALTH-004,The Nairobi Hospital,KE,HEALTH,PRIVATE,nairobihospital.org,https://nairobihospital.org/,true,,AFRICA
 KE-ENERGY-004,Energy and Petroleum Regulatory Authority,KE,ENERGY,PUBLIC,epra.go.ke,https://epra.go.ke/,true,,AFRICA
 ET-HEALTH-004,Myungsung Christian Medical Center,ET,HEALTH,PRIVATE,mcmet.org,https://mcmet.org/,true,,AFRICA
+AO-ENERGY-004,Instituto Regulador dos Serviços de Electricidade e das Águas,AO,ENERGY,PUBLIC,irsea.gov.ao,https://irsea.gov.ao/,true,,AFRICA
+AO-HEALTH-004,Clínica Espírito Santo,AO,HEALTH,PRIVATE,clinicaespiritosanto.net,https://clinicaespiritosanto.net/,true,,AFRICA
 GH-HEALTH-004,Ho Teaching Hospital,GH,HEALTH,PUBLIC,hth.gov.gh,https://hth.gov.gh/,true,,AFRICA
 GH-ENERGY-004,Energy Commission,GH,ENERGY,PUBLIC,energycom.gov.gh,https://energycom.gov.gh/,true,,AFRICA
+CI-ENERGY-004,Compagnie Ivoirienne de Production d'Electricité,CI,ENERGY,PRIVATE,ciprel.ci,https://ciprel.ci/,true,,AFRICA
 CI-HEALTH-004,Institut Pasteur de Côte d'Ivoire,CI,HEALTH,PUBLIC,pasteur.ci,https://pasteur.ci/,true,,AFRICA
 TZ-HEALTH-004,Mbeya Zonal Referral Hospital,TZ,HEALTH,PUBLIC,mzrh.go.tz,https://mzrh.go.tz/,true,,AFRICA
 TZ-ENERGY-004,Zanzibar Electricity Corporation,TZ,ENERGY,PUBLIC,zeco.co.tz,https://zeco.co.tz/,true,,AFRICA
@@ -6930,6 +7027,7 @@ CM-FINTECH-004,Ejara,CM,FINTECH,PRIVATE,ejara.io,https://ejara.io/,true,CRYPTO_E
 AU-ENERGY-004,Snowy Hydro Limited,AU,ENERGY,PUBLIC,snowyhydro.com.au,https://snowyhydro.com.au/,true,,OCEANIA
 AU-OILGAS-005,APA Group,AU,OIL_GAS,PRIVATE,apa.com.au,https://apa.com.au/,true,,OCEANIA
 AU-TELECOM-005,Macquarie Technology Group Limited,AU,TELECOM,PRIVATE,macquarietechnologygroup.com,https://macquarietechnologygroup.com/,true,,OCEANIA
+NZ-ENERGY-005,Genesis Energy Limited,NZ,ENERGY,MIXED,genesisenergy.co.nz,https://genesisenergy.co.nz/,true,,OCEANIA
 EG-HEALTH-005,Universal Health Insurance Authority,EG,HEALTH,PUBLIC,uhia.gov.eg,https://uhia.gov.eg/,true,,AFRICA
 EG-ENERGY-005,Cairo Electricity Production Company,EG,ENERGY,PUBLIC,cairoepc.com,https://cairoepc.com/,true,,AFRICA
 EG-OILGAS-005,Engineering for the Petroleum and Process Industries (ENPPI),EG,OIL_GAS,PUBLIC,enppi.com,https://enppi.com/,true,,AFRICA
@@ -6938,6 +7036,7 @@ EG-TELECOM-005,اتصالات مصر,EG,TELECOM,PRIVATE,etisalat.com.eg,https://
 CD-FINTECH-005,Okapi RDC,CD,FINTECH,PRIVATE,okapi-rdc.com,https://okapi-rdc.com/,true,PAYMENTS,AFRICA
 NG-HEALTH-005,Lagos University Teaching Hospital,NG,HEALTH,PUBLIC,luth.gov.ng,https://luth.gov.ng/,true,,AFRICA
 NG-ENERGY-005,Geregu Power Plc,NG,ENERGY,PRIVATE,geregupowerplc.com,https://geregupowerplc.com/,true,,AFRICA
+DZ-ENERGY-005,Commission de Régulation de l'Électricité et du Gaz,DZ,ENERGY,PUBLIC,creg.gov.dz,https://creg.gov.dz/,true,,AFRICA
 MA-HEALTH-005,Centre Hospitalier Universitaire Mohammed VI d'Oujda,MA,HEALTH,PUBLIC,chuoujda.ma,https://chuoujda.ma/,true,,AFRICA
 MA-ENERGY-005,Nareva Holding,MA,ENERGY,PRIVATE,nareva.ma,https://nareva.ma/,true,,AFRICA
 KE-HEALTH-005,The Karen Hospital,KE,HEALTH,PRIVATE,karenhospital.org,https://karenhospital.org/,true,,AFRICA
@@ -6959,8 +7058,10 @@ EG-HEALTH-006,Egyptian Healthcare Authority,EG,HEALTH,PUBLIC,eha.gov.eg,https://
 EG-ENERGY-006,East Delta Electricity Production Company,EG,ENERGY,PUBLIC,edepco.com.eg,https://edepco.com.eg/,true,,AFRICA
 EG-OILGAS-006,Petroleum Projects and Technical Consultations Company (Petrojet),EG,OIL_GAS,PUBLIC,petrojet.com.eg,https://petrojet.com.eg/,true,,AFRICA
 EG-GOVERNMENT-006,وزارة المالية,EG,GOV,PUBLIC,mof.gov.eg,https://mof.gov.eg/,true,,AFRICA
+IE-BANK-006,Barclays Bank Ireland plc,IE,BANKING,PRIVATE,barclays.ie,https://barclays.ie/,true,,Europa
 NG-HEALTH-006,University College Hospital,NG,HEALTH,PUBLIC,uch-ibadan.org.ng,https://uch-ibadan.org.ng/,true,,AFRICA
 NG-ENERGY-006,Niger Delta Power Holding Company Limited,NG,ENERGY,PUBLIC,ndphc.net,https://ndphc.net/,true,,AFRICA
+DZ-ENERGY-006,Commissariat à l'Énergie Atomique,DZ,ENERGY,PUBLIC,comena.dz,https://comena.dz/,true,,AFRICA
 MA-HEALTH-006,Centre Hospitalier Universitaire Mohammed VI de Tanger,MA,HEALTH,PUBLIC,chutanger.ma,https://chutanger.ma/,true,,AFRICA
 MA-ENERGY-006,Lyonnaise des Eaux de Casablanca,MA,ENERGY,PRIVATE,lydec.ma,https://lydec.ma/,true,,AFRICA
 KE-HEALTH-006,Mater Misericordiae Hospital,KE,HEALTH,PRIVATE,materkenya.com,https://materkenya.com/,true,,AFRICA
@@ -6981,8 +7082,10 @@ EG-HEALTH-007,General Authority for Health Insurance,EG,HEALTH,PUBLIC,hio.gov.eg
 EG-ENERGY-007,West Delta Electricity Production Company,EG,ENERGY,PUBLIC,wdpc-alex.com,https://wdpc-alex.com/,true,,AFRICA
 EG-OILGAS-007,Sidi Kerir Petrochemicals Company (Sidpec),EG,OIL_GAS,MIXED,sidpec.com,https://sidpec.com/,true,,AFRICA
 EG-GOVERNMENT-007,وزارة الخارجية,EG,GOV,PUBLIC,mfa.gov.eg,https://mfa.gov.eg/,true,,AFRICA
+IE-BANK-007,Investec Bank Europe Designated Activity Company,IE,BANKING,PRIVATE,investec.ie,https://investec.ie/,true,,Europa
 NG-HEALTH-007,National Hospital Abuja,NG,HEALTH,PUBLIC,nationalhospital.gov.ng,https://nationalhospital.gov.ng/,true,,AFRICA
 NG-ENERGY-007,Transmission Company of Nigeria Plc,NG,ENERGY,PUBLIC,tcn.org.ng,https://tcn.org.ng/,true,,AFRICA
+DZ-ENERGY-007,Agence Nationale pour la Promotion et la Rationalisation de l'Utilisation de l'Énergie,DZ,ENERGY,PUBLIC,aprue.org.dz,https://aprue.org.dz/,true,,AFRICA
 MA-HEALTH-007,Caisse Nationale de Sécurité Sociale,MA,HEALTH,PUBLIC,cnss.ma,https://cnss.ma/,true,,AFRICA
 MA-ENERGY-007,Redal,MA,ENERGY,PRIVATE,redal.ma,https://redal.ma/,true,,AFRICA
 KE-HEALTH-007,MP Shah Hospital,KE,HEALTH,PRIVATE,mpshahhosp.org,https://mpshahhosp.org/,true,,AFRICA
@@ -7001,6 +7104,7 @@ EG-ENERGY-008,Upper Egypt Electricity Production Company,EG,ENERGY,PUBLIC,ueepc.
 EG-OILGAS-008,Alexandria Mineral Oils Company (AMOC),EG,OIL_GAS,MIXED,amoceg.com,https://amoceg.com/,true,,AFRICA
 EG-GOVERNMENT-008,وزارة الاتصالات وتكنولوجيا المعلومات,EG,GOV,PUBLIC,mcit.gov.eg,https://mcit.gov.eg/,true,,AFRICA
 NG-ENERGY-008,Nigerian Bulk Electricity Trading Plc,NG,ENERGY,PUBLIC,nbet.com.ng,https://nbet.com.ng/,true,,AFRICA
+DZ-ENERGY-008,Shariket Kahraba Hadjret Ennous,DZ,ENERGY,MIXED,skh-dz.com,https://skh-dz.com/,true,,AFRICA
 MA-HEALTH-008,Caisse Nationale des Organismes de Prévoyance Sociale,MA,HEALTH,PUBLIC,cnops.org.ma,https://cnops.org.ma/,true,,AFRICA
 MA-ENERGY-008,Amendis,MA,ENERGY,PRIVATE,amendis.ma,https://amendis.ma/,true,,AFRICA
 KE-HEALTH-008,Gertrude's Garden Children's Hospital,KE,HEALTH,PRIVATE,gerties.org,https://gerties.org/,true,,AFRICA
@@ -7012,6 +7116,7 @@ UG-HEALTH-008,Mengo Hospital,UG,HEALTH,PRIVATE,mengohospital.org,https://mengoho
 CM-FINTECH-008,PayUnit,CM,FINTECH,PRIVATE,payunit.net,https://payunit.net/,true,PAYMENTS,AFRICA
 AU-ENERGY-008,Ergon Energy,AU,ENERGY,PUBLIC,ergon.com.au,https://ergon.com.au/,true,,OCEANIA
 NZ-HEALTH-008,Accident Compensation Corporation,NZ,HEALTH,PUBLIC,acc.co.nz,https://acc.co.nz/,true,,OCEANIA
+SE-TECH-009,Mycronic AB,SE,TECH,PRIVATE,mycronic.com,https://mycronic.com/,true,HARDWARE,Europa
 AU-OILGAS-009,Carnarvon Energy Limited,AU,OIL_GAS,PRIVATE,carnarvon.com.au,https://carnarvon.com.au/,true,,OCEANIA
 AU-TELECOM-009,Pentanet Limited,AU,TELECOM,PRIVATE,pentanet.com.au,https://pentanet.com.au/,true,,OCEANIA
 EG-ENERGY-009,Middle Delta Electricity Production Company,EG,ENERGY,PUBLIC,mdepc.gov.eg,https://mdepc.gov.eg/,true,,AFRICA
@@ -7242,10 +7347,15 @@ NG-OILGAS-001,Nigerian Upstream Petroleum Regulatory Commission,NG,OIL_GAS,PUBLI
 NG-GOVERNMENT-001,National Assembly of Nigeria,NG,GOV,PUBLIC,nass.gov.ng,https://nass.gov.ng/,true,,AFRICA
 NG-TELECOM-001,MTN Nigeria Communications Plc,NG,TELECOM,PRIVATE,mtnonline.com,https://mtnonline.com/,true,,AFRICA
 NG-TECH-001,CWG Plc,NG,TECH,PRIVATE,cwg-plc.com,https://cwg-plc.com/,true,IT_SERVICES,AFRICA
+CD-ENERGY-001,Société Nationale d'Électricité SA,CD,ENERGY,PUBLIC,snel.cd,https://snel.cd/,true,,AFRICA
 CD-OILGAS-001,Société Nationale des Hydrocarbures du Congo SA,CD,OIL_GAS,PUBLIC,sonahydroc.cd,https://sonahydroc.cd/,true,,AFRICA
 AU-TECH-001,WiseTech Global Limited,AU,TECH,PRIVATE,wisetechglobal.com,https://wisetechglobal.com/,true,SOFTWARE,OCEANIA
 NZ-OILGAS-001,Todd Energy Limited,NZ,OIL_GAS,PRIVATE,toddenergy.co.nz,https://toddenergy.co.nz/,true,,OCEANIA
+NZ-TELECOM-001,Spark New Zealand Limited,NZ,TELECOM,PRIVATE,spark.co.nz,https://spark.co.nz/,true,,OCEANIA
 NZ-TECH-001,Gentrack Group Limited,NZ,TECH,PRIVATE,gentrack.com,https://gentrack.com/,true,SOFTWARE,OCEANIA
+DZ-OILGAS-001,Sonatrach,DZ,OIL_GAS,PUBLIC,sonatrach.com,https://sonatrach.com/,true,,AFRICA
+DZ-GOVERNMENT-001,Présidence de la République,DZ,GOV,PUBLIC,el-mouradia.dz,https://el-mouradia.dz/,true,,AFRICA
+DZ-TELECOM-001,Algérie Télécom,DZ,TELECOM,PUBLIC,algerietelecom.dz,https://algerietelecom.dz/,true,,AFRICA
 MA-OILGAS-001,Office National des Hydrocarbures et des Mines,MA,OIL_GAS,PUBLIC,onhym.com,https://onhym.com/,true,,AFRICA
 MA-GOVERNMENT-001,Chambre des Représentants,MA,GOV,PUBLIC,chambredesrepresentants.ma,https://chambredesrepresentants.ma/,true,,AFRICA
 KE-OILGAS-001,National Oil Corporation of Kenya,KE,OIL_GAS,PUBLIC,nationaloil.co.ke,https://nationaloil.co.ke/,true,,AFRICA
@@ -7261,16 +7371,22 @@ CI-GOVERNMENT-001,Présidence de la République de Côte d'Ivoire,CI,GOV,PUBLIC,
 TZ-OILGAS-001,Petroleum Upstream Regulatory Authority,TZ,OIL_GAS,PUBLIC,pura.go.tz,https://pura.go.tz/,true,,AFRICA
 TZ-GOVERNMENT-001,Bunge la Tanzania,TZ,GOV,PUBLIC,parliament.go.tz,https://parliament.go.tz/,true,,AFRICA
 UG-ENERGY-001,Electricity Regulatory Authority,UG,ENERGY,PUBLIC,era.go.ug,https://era.go.ug/,true,,AFRICA
+UG-OILGAS-001,Petroleum Authority of Uganda,UG,OIL_GAS,PUBLIC,pau.go.ug,https://pau.go.ug/,true,,AFRICA
 CM-HEALTH-001,Ministere de la Sante Publique,CM,HEALTH,PUBLIC,minsante.cm,https://minsante.cm/,true,,AFRICA
 AU-GOVERNMENT-001,Parliament of Australia,AU,GOV,PUBLIC,aph.gov.au,https://aph.gov.au/,true,,OCEANIA
 NG-OILGAS-002,Nigerian Midstream and Downstream Petroleum Regulatory Authority,NG,OIL_GAS,PUBLIC,nmdpra.gov.ng,https://nmdpra.gov.ng/,true,,AFRICA
 NG-GOVERNMENT-002,Supreme Court of Nigeria,NG,GOV,PUBLIC,supremecourt.gov.ng,https://supremecourt.gov.ng/,true,,AFRICA
 NG-TELECOM-002,Globacom Limited,NG,TELECOM,PRIVATE,gloworld.com,https://gloworld.com/,true,,AFRICA
 NG-TECH-002,Omatek Ventures Plc,NG,TECH,PRIVATE,omatek.ng,https://omatek.ng/,true,HARDWARE,AFRICA
+CD-ENERGY-002,Nuru,CD,ENERGY,PRIVATE,nuru.cd,https://nuru.cd/,true,,AFRICA
 CD-OILGAS-002,Société Congolaise des Industries de Raffinage SA,CD,OIL_GAS,MIXED,socir.com,https://socir.com/,true,,AFRICA
 AU-TECH-002,TechnologyOne Limited,AU,TECH,PRIVATE,technologyonecorp.com,https://technologyonecorp.com/,true,SOFTWARE,OCEANIA
 NZ-OILGAS-002,Greymouth Petroleum Limited,NZ,OIL_GAS,PRIVATE,greymouthpetroleum.co.nz,https://greymouthpetroleum.co.nz/,true,,OCEANIA
+NZ-TELECOM-002,Chorus Limited,NZ,TELECOM,PRIVATE,chorus.co.nz,https://chorus.co.nz/,true,,OCEANIA
 NZ-TECH-002,Vista Group International Limited,NZ,TECH,PRIVATE,vista.co,https://vista.co/,true,SOFTWARE,OCEANIA
+DZ-OILGAS-002,Naftal,DZ,OIL_GAS,PUBLIC,www.naftal.dz,https://www.naftal.dz/,true,,AFRICA
+DZ-GOVERNMENT-002,Assemblée Populaire Nationale,DZ,GOV,PUBLIC,apn.dz,https://apn.dz/,true,,AFRICA
+DZ-TELECOM-002,ATM Mobilis,DZ,TELECOM,PUBLIC,mobilis.dz,https://mobilis.dz/,true,,AFRICA
 MA-OILGAS-002,Afriquia SMDC,MA,OIL_GAS,PRIVATE,afriquia.ma,https://afriquia.ma/,true,,AFRICA
 MA-GOVERNMENT-002,Chambre des Conseillers,MA,GOV,PUBLIC,chambredesconseillers.ma,https://chambredesconseillers.ma/,true,,AFRICA
 KE-OILGAS-002,Kenya Pipeline Company,KE,OIL_GAS,PUBLIC,kpc.co.ke,https://kpc.co.ke/,true,,AFRICA
@@ -7286,16 +7402,21 @@ CI-GOVERNMENT-002,Cabinet du Premier Ministre,CI,GOV,PUBLIC,primature.ci,https:/
 TZ-OILGAS-002,Tanzania Petroleum Development Corporation,TZ,OIL_GAS,PUBLIC,tpdc.co.tz,https://tpdc.co.tz/,true,,AFRICA
 TZ-GOVERNMENT-002,Mahakama ya Tanzania,TZ,GOV,PUBLIC,judiciary.go.tz,https://judiciary.go.tz/,true,,AFRICA
 UG-ENERGY-002,Uganda Electricity Generation Company Limited,UG,ENERGY,PUBLIC,uegcl.com,https://uegcl.com/,true,,AFRICA
+UG-OILGAS-002,Uganda National Oil Company Limited,UG,OIL_GAS,PUBLIC,unoc.co.ug,https://unoc.co.ug/,true,,AFRICA
 CM-HEALTH-002,Hopital Laquintinie de Douala,CM,HEALTH,PUBLIC,hopitallaquintinie.cm,https://hopitallaquintinie.cm/,true,,AFRICA
 AU-GOVERNMENT-002,High Court of Australia,AU,GOV,PUBLIC,hcourt.gov.au,https://hcourt.gov.au/,true,,OCEANIA
 NG-OILGAS-003,NNPC Limited,NG,OIL_GAS,PUBLIC,nnpcgroup.com,https://nnpcgroup.com/,true,,AFRICA
 NG-GOVERNMENT-003,The Presidency,NG,GOV,PUBLIC,statehouse.gov.ng,https://statehouse.gov.ng/,true,,AFRICA
 NG-TELECOM-003,Airtel Networks Limited,NG,TELECOM,PRIVATE,airtel.com.ng,https://airtel.com.ng/,true,,AFRICA
 NG-TECH-003,Zinox Technologies Limited,NG,TECH,PRIVATE,zinoxtechnologies.com,https://zinoxtechnologies.com/,true,HARDWARE,AFRICA
+CD-ENERGY-003,Virunga Energies SAU,CD,ENERGY,PRIVATE,energies.virunga.org,https://energies.virunga.org/,true,,AFRICA
 CD-OILGAS-003,Cobil SA,CD,OIL_GAS,PUBLIC,cobil.cd,https://cobil.cd/,true,,AFRICA
 AU-TECH-003,NEXTDC Limited,AU,TECH,PRIVATE,nextdc.com,https://nextdc.com/,true,CLOUD,OCEANIA
 NZ-OILGAS-003,OMV New Zealand Limited,NZ,OIL_GAS,PRIVATE,omv.nz,https://omv.nz/,true,,OCEANIA
 NZ-TECH-003,Serko Limited,NZ,TECH,PRIVATE,serko.com,https://serko.com/,true,SOFTWARE,OCEANIA
+DZ-OILGAS-003,Agence Nationale pour la Valorisation des Ressources en Hydrocarbures,DZ,OIL_GAS,PUBLIC,www.alnaft.gov.dz,https://www.alnaft.gov.dz/,true,,AFRICA
+DZ-GOVERNMENT-003,Conseil de la Nation,DZ,GOV,PUBLIC,majliselouma.dz,https://majliselouma.dz/,true,,AFRICA
+DZ-TELECOM-003,Optimum Telecom Algérie,DZ,TELECOM,PUBLIC,djezzy.dz,https://djezzy.dz/,true,,AFRICA
 MA-OILGAS-003,TotalEnergies Marketing Maroc,MA,OIL_GAS,PRIVATE,totalenergies.ma,https://totalenergies.ma/,true,,AFRICA
 MA-GOVERNMENT-003,Cour Constitutionnelle,MA,GOV,PUBLIC,cour-constitutionnelle.ma,https://cour-constitutionnelle.ma/,true,,AFRICA
 KE-OILGAS-003,TotalEnergies Marketing Kenya,KE,OIL_GAS,PRIVATE,totalenergies.ke,https://totalenergies.ke/,true,,AFRICA
@@ -7311,16 +7432,22 @@ CI-GOVERNMENT-003,Assemblée Nationale de Côte d'Ivoire,CI,GOV,PUBLIC,assnat.ci
 TZ-OILGAS-003,Pan African Energy Tanzania Limited,TZ,OIL_GAS,PRIVATE,panafricanenergy.com,https://panafricanenergy.com/,true,,AFRICA
 TZ-GOVERNMENT-003,Ikulu Ofisi ya Rais,TZ,GOV,PUBLIC,ikulu.go.tz,https://ikulu.go.tz/,true,,AFRICA
 UG-ENERGY-003,Uganda Electricity Transmission Company Limited,UG,ENERGY,PUBLIC,uetcl.go.ug,https://uetcl.go.ug/,true,,AFRICA
+UG-OILGAS-003,East African Crude Oil Pipeline Company,UG,OIL_GAS,MIXED,eacop.com,https://eacop.com/,true,,AFRICA
 CM-HEALTH-003,Hopital Central de Yaounde,CM,HEALTH,PUBLIC,hopitalcentralyaounde.cm,https://hopitalcentralyaounde.cm/,true,,AFRICA
 AU-GOVERNMENT-003,Federal Court of Australia,AU,GOV,PUBLIC,fedcourt.gov.au,https://fedcourt.gov.au/,true,,OCEANIA
 NG-OILGAS-004,Seplat Energy Plc,NG,OIL_GAS,PRIVATE,seplatenergy.com,https://seplatenergy.com/,true,,AFRICA
 NG-GOVERNMENT-004,Federal Ministry of Finance,NG,GOV,PUBLIC,finance.gov.ng,https://finance.gov.ng/,true,,AFRICA
 NG-TELECOM-004,Emerging Markets Telecommunication Services Limited,NG,TELECOM,PRIVATE,9mobile.com.ng,https://9mobile.com.ng/,true,,AFRICA
 NG-TECH-004,Galaxy Backbone Limited,NG,TECH,PUBLIC,galaxybackbone.com.ng,https://galaxybackbone.com.ng/,true,CLOUD,AFRICA
+CD-ENERGY-004,Sattel International,CD,ENERGY,PRIVATE,sattel.cd,https://sattel.cd/,true,,AFRICA
 CD-OILGAS-004,SEP Congo,CD,OIL_GAS,MIXED,sepcongo.com,https://sepcongo.com/,true,,AFRICA
 AU-TECH-004,REA Group Limited,AU,TECH,PRIVATE,rea-group.com,https://rea-group.com/,true,PLATFORM,OCEANIA
+AU-HEALTH-004,Sonic Healthcare Limited,AU,HEALTH,PRIVATE,sonichealthcare.com,https://sonichealthcare.com/,true,,OCEANIA
 NZ-OILGAS-004,First Gas Limited,NZ,OIL_GAS,PRIVATE,firstgas.co.nz,https://firstgas.co.nz/,true,,OCEANIA
 NZ-TECH-004,EROAD Limited,NZ,TECH,PRIVATE,eroad.co.nz,https://eroad.co.nz/,true,SOFTWARE,OCEANIA
+DZ-OILGAS-004,Autorité de Régulation des Hydrocarbures,DZ,OIL_GAS,PUBLIC,www.arh.gov.dz,https://www.arh.gov.dz/,true,,AFRICA
+DZ-GOVERNMENT-004,Cour Constitutionnelle,DZ,GOV,PUBLIC,cour-constitutionnelle.dz,https://cour-constitutionnelle.dz/,true,,AFRICA
+DZ-TELECOM-004,Wataniya Telecom Algérie,DZ,TELECOM,PRIVATE,ooredoo.dz,https://ooredoo.dz/,true,,AFRICA
 MA-OILGAS-004,Winxo,MA,OIL_GAS,PRIVATE,winxo.com,https://winxo.com/,true,,AFRICA
 MA-GOVERNMENT-004,Cour de Cassation,MA,GOV,PUBLIC,www.courdecassation.ma,https://www.courdecassation.ma/,true,,AFRICA
 KE-OILGAS-004,Rubis Energy Kenya,KE,OIL_GAS,PRIVATE,rubiskenya.com,https://rubiskenya.com/,true,,AFRICA
@@ -7336,6 +7463,7 @@ CI-GOVERNMENT-004,Sénat de Côte d'Ivoire,CI,GOV,PUBLIC,senat.ci,https://senat.
 TZ-OILGAS-004,Tanzania International Petroleum Reserves Limited,TZ,OIL_GAS,MIXED,tiper.co.tz,https://tiper.co.tz/,true,,AFRICA
 TZ-GOVERNMENT-004,Ofisi ya Waziri Mkuu,TZ,GOV,PUBLIC,pmo.go.tz,https://pmo.go.tz/,true,,AFRICA
 UG-ENERGY-004,Uganda Electricity Distribution Company Limited,UG,ENERGY,PUBLIC,uedcl.co.ug,https://uedcl.co.ug/,true,,AFRICA
+UG-OILGAS-004,TotalEnergies EP Uganda,UG,OIL_GAS,PRIVATE,totalenergies.ug,https://totalenergies.ug/,true,,AFRICA
 CM-HEALTH-004,Centre Pasteur du Cameroun,CM,HEALTH,PUBLIC,pasteur-yaounde.org,https://pasteur-yaounde.org/,true,,AFRICA
 AU-GOVERNMENT-004,Department of the Prime Minister and Cabinet,AU,GOV,PUBLIC,pmc.gov.au,https://pmc.gov.au/,true,,OCEANIA
 NG-OILGAS-005,Oando Plc,NG,OIL_GAS,PRIVATE,oandoplc.com,https://oandoplc.com/,true,,AFRICA
@@ -7346,6 +7474,9 @@ CD-OILGAS-005,Engen RDC SA,CD,OIL_GAS,PRIVATE,www.engendrc.cd,https://www.engend
 AU-TECH-005,CAR Group Limited,AU,TECH,PRIVATE,cargroup.com,https://cargroup.com/,true,PLATFORM,OCEANIA
 NZ-OILGAS-005,Powerco Limited,NZ,OIL_GAS,PRIVATE,powerco.co.nz,https://powerco.co.nz/,true,,OCEANIA
 NZ-TECH-005,Enprise Group Limited,NZ,TECH,PRIVATE,enprisegroup.com,https://enprisegroup.com/,true,SOFTWARE,OCEANIA
+DZ-OILGAS-005,Entreprise Nationale de Forage,DZ,OIL_GAS,MIXED,enafor.dz,https://enafor.dz/,true,,AFRICA
+DZ-GOVERNMENT-005,Cour Suprême,DZ,GOV,PUBLIC,coursupreme.dz,https://coursupreme.dz/,true,,AFRICA
+DZ-TELECOM-005,Autorité de Régulation de la Poste et des Communications Électroniques,DZ,TELECOM,PUBLIC,arpce.dz,https://arpce.dz/,true,,AFRICA
 MA-OILGAS-005,Petrom,MA,OIL_GAS,PRIVATE,petrom.ma,https://petrom.ma/,true,,AFRICA
 MA-GOVERNMENT-005,Cour des Comptes,MA,GOV,PUBLIC,courdescomptes.ma,https://courdescomptes.ma/,true,,AFRICA
 KE-OILGAS-005,Galana Oil Kenya,KE,OIL_GAS,PRIVATE,galanaoil.com,https://galanaoil.com/,true,,AFRICA
@@ -7370,6 +7501,9 @@ NG-TECH-006,Seamfix Nigeria Limited,NG,TECH,PRIVATE,seamfix.com,https://seamfix.
 AU-TECH-006,SEEK Limited,AU,TECH,PRIVATE,seek.com.au,https://seek.com.au/,true,PLATFORM,OCEANIA
 NZ-OILGAS-006,GasNet Limited,NZ,OIL_GAS,PUBLIC,gasnet.co.nz,https://gasnet.co.nz/,true,,OCEANIA
 NZ-TECH-006,ikeGPS Group Limited,NZ,TECH,PRIVATE,ikegps.com,https://ikegps.com/,true,HARDWARE,OCEANIA
+DZ-OILGAS-006,Hyproc Shipping Company,DZ,OIL_GAS,PUBLIC,www.hyproc.dz,https://www.hyproc.dz/,true,,AFRICA
+DZ-GOVERNMENT-006,Conseil d'État,DZ,GOV,PUBLIC,conseildetat.dz,https://conseildetat.dz/,true,,AFRICA
+DZ-TELECOM-006,Icosnet,DZ,TELECOM,PRIVATE,icosnet.com.dz,https://icosnet.com.dz/,true,,AFRICA
 MA-OILGAS-006,Atlas Sahara Trading,MA,OIL_GAS,PRIVATE,atlassahara.ma,https://atlassahara.ma/,true,,AFRICA
 MA-GOVERNMENT-006,Ministère de l'Économie et des Finances,MA,GOV,PUBLIC,finances.gov.ma,https://finances.gov.ma/,true,,AFRICA
 KE-OILGAS-006,Hass Petroleum Group,KE,OIL_GAS,PRIVATE,hasspetroleum.com,https://hasspetroleum.com/,true,,AFRICA
@@ -7394,6 +7528,7 @@ AU-TECH-007,Pro Medicus Limited,AU,TECH,PRIVATE,promed.com.au,https://promed.com
 AU-FINTECH-007,Iress Limited,AU,FINTECH,PRIVATE,iress.com,https://iress.com/,true,WEALTHTECH,OCEANIA
 NZ-OILGAS-007,Channel Infrastructure NZ Limited,NZ,OIL_GAS,PRIVATE,channelnz.com,https://channelnz.com/,true,,OCEANIA
 NZ-TECH-007,Black Pearl Group Limited,NZ,TECH,PRIVATE,blackpearl.com,https://blackpearl.com/,true,SOFTWARE,OCEANIA
+DZ-GOVERNMENT-007,Cour des Comptes,DZ,GOV,PUBLIC,ccomptes.dz,https://ccomptes.dz/,true,,AFRICA
 MA-GOVERNMENT-007,Ministère de la Santé et de la Protection Sociale,MA,GOV,PUBLIC,sante.gov.ma,https://sante.gov.ma/,true,,AFRICA
 KE-GOVERNMENT-007,Ministry of Foreign and Diaspora Affairs,KE,GOV,PUBLIC,mfa.go.ke,https://mfa.go.ke/,true,,AFRICA
 AO-GOVERNMENT-007,Ministério do Interior,AO,GOV,PUBLIC,minint.gov.ao,https://minint.gov.ao/,true,,AFRICA
@@ -7413,6 +7548,7 @@ AU-TECH-008,Megaport Limited,AU,TECH,PRIVATE,megaport.com,https://megaport.com/,
 AU-FINTECH-008,Pepper Money Limited,AU,FINTECH,PRIVATE,peppermoney.com.au,https://peppermoney.com.au/,true,LENDING,OCEANIA
 NZ-TECH-008,Trade Window Holdings Limited,NZ,TECH,PRIVATE,tradewindow.io,https://tradewindow.io/,true,SOFTWARE,OCEANIA
 NO-BANK-008,Sparebanken Møre,NO,BANKING,PRIVATE,sbm.no,https://sbm.no/,true,,Europa
+DZ-GOVERNMENT-008,Ministère de la Justice,DZ,GOV,PUBLIC,mjustice.dz,https://mjustice.dz/,true,,AFRICA
 MA-GOVERNMENT-008,Ministère de la Justice,MA,GOV,PUBLIC,justice.gov.ma,https://justice.gov.ma/,true,,AFRICA
 KE-GOVERNMENT-008,Ministry of Health,KE,GOV,PUBLIC,health.go.ke,https://health.go.ke/,true,,AFRICA
 AO-GOVERNMENT-008,Ministério do Planeamento,AO,GOV,PUBLIC,minplan.gov.ao,https://minplan.gov.ao/,true,,AFRICA
@@ -7430,6 +7566,7 @@ AU-TECH-009,Codan Limited,AU,TECH,PRIVATE,codan.com.au,https://codan.com.au/,tru
 AU-FINTECH-009,Liberty Financial Group Limited,AU,FINTECH,PRIVATE,liberty.com.au,https://liberty.com.au/,true,LENDING,OCEANIA
 NZ-TECH-009,Locate Technologies Limited,NZ,TECH,PRIVATE,locatetech.nz,https://locatetech.nz/,true,SOFTWARE,OCEANIA
 NO-BANK-009,Landkreditt Bank AS,NO,BANKING,PRIVATE,landkreditt.no,https://landkreditt.no/,true,,Europa
+DZ-GOVERNMENT-009,Ministère des Affaires Étrangères,DZ,GOV,PUBLIC,mfa.gov.dz,https://mfa.gov.dz/,true,,AFRICA
 MA-GOVERNMENT-009,Ministère des Affaires Étrangères de la Coopération Africaine et des Marocains Résidant à l'Étranger,MA,GOV,PUBLIC,diplomatie.ma,https://diplomatie.ma/,true,,AFRICA
 KE-GOVERNMENT-009,Kenya Revenue Authority,KE,GOV,PUBLIC,kra.go.ke,https://kra.go.ke/,true,,AFRICA
 AO-GOVERNMENT-009,Ministério dos Recursos Minerais Petróleo e Gás,AO,GOV,PUBLIC,mirempet.gov.ao,https://mirempet.gov.ao/,true,,AFRICA
@@ -7445,6 +7582,7 @@ NG-TELECOM-010,Phase3 Telecom Limited,NG,TELECOM,PRIVATE,phase3telecom.com,https
 AU-TECH-010,Appen Limited,AU,TECH,PRIVATE,appen.com,https://appen.com/,true,AI,OCEANIA
 AU-FINTECH-010,Latitude Group Holdings Limited,AU,FINTECH,PRIVATE,latitudefinancial.com.au,https://latitudefinancial.com.au/,true,LENDING,OCEANIA
 NO-BANK-010,Rogaland Sparebank,NO,BANKING,PRIVATE,rogalandsparebank.no,https://rogalandsparebank.no/,true,,Europa
+DZ-GOVERNMENT-010,Ministère des Finances,DZ,GOV,PUBLIC,www.mf.gov.dz,https://www.mf.gov.dz/,true,,AFRICA
 MA-GOVERNMENT-010,Ministère de l'Agriculture de la Pêche Maritime du Développement Rural et des Eaux et Forêts,MA,GOV,PUBLIC,www.agriculture.gov.ma,https://www.agriculture.gov.ma/,true,,AFRICA
 KE-GOVERNMENT-010,Independent Electoral and Boundaries Commission,KE,GOV,PUBLIC,iebc.or.ke,https://iebc.or.ke/,true,,AFRICA
 GH-OILGAS-010,Base Energy Ghana Limited,GH,OIL_GAS,PRIVATE,baseenergygh.com,https://baseenergygh.com/,true,,AFRICA
@@ -7458,6 +7596,7 @@ NG-TELECOM-011,NATCOM Development & Investment Limited,NG,TELECOM,PRIVATE,ntel.c
 AU-TECH-011,Audinate Group Limited,AU,TECH,PRIVATE,audinate.com,https://audinate.com/,true,HARDWARE,OCEANIA
 AU-FINTECH-011,Prospa Group Limited,AU,FINTECH,PRIVATE,prospa.com,https://prospa.com/,true,LENDING,OCEANIA
 NO-BANK-011,Morrow Bank ASA,NO,BANKING,PRIVATE,morrowbank.no,https://morrowbank.no/,true,,Europa
+DZ-GOVERNMENT-011,Ministère de l'Intérieur des Collectivités Locales et de l'Aménagement du Territoire,DZ,GOV,PUBLIC,interieur.gov.dz,https://interieur.gov.dz/,true,,AFRICA
 MA-GOVERNMENT-011,Ministère de l'Énergie des Mines et du Développement Durable,MA,GOV,PUBLIC,mem.gov.ma,https://mem.gov.ma/,true,,AFRICA
 GH-OILGAS-011,Planet One Energy,GH,OIL_GAS,PRIVATE,planetone-group.com,https://planetone-group.com/,true,,AFRICA
 GH-GOVERNMENT-011,Ministry of Health,GH,GOV,PUBLIC,moh.gov.gh,https://moh.gov.gh/,true,,AFRICA
@@ -7470,6 +7609,7 @@ NG-TELECOM-012,Swift Networks Limited,NG,TELECOM,PRIVATE,swiftng.com,https://swi
 AU-TECH-012,Data#3 Limited,AU,TECH,PRIVATE,data3.com,https://data3.com/,true,IT_SERVICES,OCEANIA
 AU-FINTECH-012,Plenti Group Limited,AU,FINTECH,PRIVATE,plenti.com.au,https://plenti.com.au/,true,LENDING,OCEANIA
 NO-BANK-012,Instabank ASA,NO,BANKING,PRIVATE,instabank.no,https://instabank.no/,true,,Europa
+DZ-GOVERNMENT-012,Ministère de l'Énergie et des Mines,DZ,GOV,PUBLIC,energy.gov.dz,https://energy.gov.dz/,true,,AFRICA
 MA-GOVERNMENT-012,Haute Autorité de la Communication Audiovisuelle,MA,GOV,PUBLIC,haca.ma,https://haca.ma/,true,,AFRICA
 GH-GOVERNMENT-012,Ministry of Education,GH,GOV,PUBLIC,moe.gov.gh,https://moe.gov.gh/,true,,AFRICA
 CI-GOVERNMENT-012,Ministère des Mines du Pétrole et de l'Énergie,CI,GOV,PUBLIC,energie.gouv.ci,https://energie.gouv.ci/,true,,AFRICA
@@ -7480,6 +7620,7 @@ NG-TELECOM-013,Legend Internet Plc,NG,TELECOM,PRIVATE,legend.ng,https://legend.n
 AU-TECH-013,Objective Corporation Limited,AU,TECH,PRIVATE,objective.com.au,https://objective.com.au/,true,SOFTWARE,OCEANIA
 AU-FINTECH-013,Praemium Limited,AU,FINTECH,PRIVATE,praemium.com,https://praemium.com/,true,WEALTHTECH,OCEANIA
 NO-BANK-013,Haugesund Sparebank,NO,BANKING,PRIVATE,haugesund-sparebank.no,https://haugesund-sparebank.no/,true,,Europa
+DZ-GOVERNMENT-013,Ministère de la Défense Nationale,DZ,GOV,PUBLIC,www.mdn.dz,https://www.mdn.dz/,true,,AFRICA
 MA-GOVERNMENT-013,Conseil de la Concurrence,MA,GOV,PUBLIC,conseil-concurrence.ma,https://conseil-concurrence.ma/,true,,AFRICA
 GH-GOVERNMENT-013,Ministry of Trade Agribusiness and Industry,GH,GOV,PUBLIC,moti.gov.gh,https://moti.gov.gh/,true,,AFRICA
 CI-GOVERNMENT-013,Ministère de la Santé de l'Hygiène Publique et de la Couverture Maladie Universelle,CI,GOV,PUBLIC,sante.gouv.ci,https://sante.gouv.ci/,true,,AFRICA
@@ -7489,6 +7630,7 @@ NG-GOVERNMENT-014,Independent National Electoral Commission,NG,GOV,PUBLIC,inecni
 AU-TECH-014,SiteMinder Limited,AU,TECH,PRIVATE,siteminder.com,https://siteminder.com/,true,CLOUD,OCEANIA
 AU-FINTECH-014,MoneyMe Limited,AU,FINTECH,PRIVATE,moneyme.com.au,https://moneyme.com.au/,true,LENDING,OCEANIA
 NO-BANK-014,Jæren Sparebank,NO,BANKING,PRIVATE,jaerensparebank.no,https://jaerensparebank.no/,true,,Europa
+DZ-GOVERNMENT-014,Ministère de l'Enseignement Supérieur et de la Recherche Scientifique,DZ,GOV,PUBLIC,www.mesrs.dz,https://www.mesrs.dz/,true,,AFRICA
 MA-GOVERNMENT-014,Autorité Marocaine du Marché des Capitaux,MA,GOV,PUBLIC,ammc.ma,https://ammc.ma/,true,,AFRICA
 GH-GOVERNMENT-014,Ghana Revenue Authority,GH,GOV,PUBLIC,gra.gov.gh,https://gra.gov.gh/,true,,AFRICA
 AU-GOVERNMENT-014,Department of Employment and Workplace Relations,AU,GOV,PUBLIC,dewr.gov.au,https://dewr.gov.au/,true,,OCEANIA
@@ -7497,6 +7639,7 @@ NG-GOVERNMENT-015,Economic and Financial Crimes Commission,NG,GOV,PUBLIC,efcc.go
 AU-TECH-015,Infomedia Ltd,AU,TECH,PRIVATE,infomedia.com.au,https://infomedia.com.au/,true,SOFTWARE,OCEANIA
 AU-FINTECH-015,humm group limited,AU,FINTECH,PRIVATE,humm-group.com,https://humm-group.com/,true,PAYMENTS,OCEANIA
 NO-BANK-015,Voss Sparebank,NO,BANKING,PRIVATE,vossabanken.no,https://vossabanken.no/,true,,Europa
+DZ-GOVERNMENT-015,Ministère du Commerce Intérieur et de la Régulation du Marché National,DZ,GOV,PUBLIC,commerce.gov.dz,https://commerce.gov.dz/,true,,AFRICA
 GH-GOVERNMENT-015,Ghana Statistical Service,GH,GOV,PUBLIC,statsghana.gov.gh,https://statsghana.gov.gh/,true,,AFRICA
 AU-GOVERNMENT-015,Department of Industry Science and Resources,AU,GOV,PUBLIC,industry.gov.au,https://industry.gov.au/,true,,OCEANIA
 CN-TECH-016,美团,CN,TECH,PRIVATE,meituan.com,https://meituan.com/,true,PLATFORM,Asia
@@ -7504,6 +7647,7 @@ NG-GOVERNMENT-016,Nigeria Revenue Service,NG,GOV,PUBLIC,nrs.gov.ng,https://nrs.g
 AU-TECH-016,Hansen Technologies Limited,AU,TECH,PRIVATE,hansencx.com,https://hansencx.com/,true,SOFTWARE,OCEANIA
 AU-FINTECH-016,Change Financial Limited,AU,FINTECH,PRIVATE,changefinancial.com,https://changefinancial.com/,true,PAYMENTS,OCEANIA
 NO-BANK-016,Eika Boligkreditt AS,NO,BANKING,PRIVATE,eikbol.no,https://eikbol.no/,true,,Europa
+DZ-GOVERNMENT-016,Ministère de l'Éducation Nationale,DZ,GOV,PUBLIC,education.gov.dz,https://education.gov.dz/,true,,AFRICA
 GH-GOVERNMENT-016,National Development Planning Commission,GH,GOV,PUBLIC,ndpc.gov.gh,https://ndpc.gov.gh/,true,,AFRICA
 AU-GOVERNMENT-016,Department of Agriculture Fisheries and Forestry,AU,GOV,PUBLIC,agriculture.gov.au,https://agriculture.gov.au/,true,,OCEANIA
 CN-TECH-017,快手科技,CN,TECH,PRIVATE,kuaishou.com,https://kuaishou.com/,true,PLATFORM,Asia
@@ -7513,6 +7657,7 @@ ZA-TELECOM-017,Huge Group Limited,ZA,TELECOM,PRIVATE,hugegroup.com,https://hugeg
 AU-TECH-017,Nuix Limited,AU,TECH,PRIVATE,nuix.com,https://nuix.com/,true,SOFTWARE,OCEANIA
 AU-FINTECH-017,Butn Limited,AU,FINTECH,PRIVATE,butn.co,https://butn.co/,true,LENDING,OCEANIA
 NO-BANK-017,MelhusBanken,NO,BANKING,PRIVATE,melhusbanken.no,https://melhusbanken.no/,true,,Europa
+DZ-GOVERNMENT-017,Office National des Statistiques,DZ,GOV,PUBLIC,www.ons.dz,https://www.ons.dz/,true,,AFRICA
 AU-GOVERNMENT-017,Department of Infrastructure Transport Regional Development Communications Sport and the Arts,AU,GOV,PUBLIC,infrastructure.gov.au,https://infrastructure.gov.au/,true,,OCEANIA
 CN-TECH-018,北方华创科技集团股份有限公司,CN,TECH,PRIVATE,naura.com,https://naura.com/,true,HARDWARE,Asia
 NG-GOVERNMENT-018,National Bureau of Statistics,NG,GOV,PUBLIC,nigerianstat.gov.ng,https://nigerianstat.gov.ng/,true,,AFRICA
@@ -7612,6 +7757,17 @@ US-OILGAS-058,Vital Energy Inc,US,OIL_GAS,PRIVATE,vitalenergy.com,https://vitale
 US-BANK-058,Renasant Corporation,US,BANKING,PRIVATE,renasant.com,https://renasant.com/,true,,NORTH_AMERICA
 US-BANK-059,Bank of Hawaii Corporation,US,BANKING,PRIVATE,boh.com,https://boh.com/,true,,NORTH_AMERICA
 US-BANK-060,Hope Bancorp Inc,US,BANKING,PRIVATE,bankofhope.com,https://bankofhope.com/,true,,NORTH_AMERICA
+GR-TELECOM-016,ΔΕΗ Οπτικές Τηλεπικοινωνίες Μ.Α.Ε. (FiberGrid),GR,TELECOM,MIXED,fibergrid.gr,https://fibergrid.gr/,true,,Europa
+GR-TELECOM-017,Digea Ψηφιακός Πάροχος Α.Ε.,GR,TELECOM,PRIVATE,digea.gr,https://digea.gr/,true,,Europa
+GR-TELECOM-018,Rural Connect Ευρυζωνικά Δίκτυα Α.Ε.,GR,TELECOM,PRIVATE,ruralconnect.gr,https://ruralconnect.gr/,true,,Europa
+GR-ENERGY-019,Enaon EDA,GR,ENERGY,PRIVATE,ena-on.com,https://ena-on.com/,true,,Europa
+GR-TELECOM-019,Modulus Α.Ε.,GR,TELECOM,PRIVATE,modulus.gr,https://modulus.gr/,true,,Europa
+GR-ENERGY-020,Φυσικό Αέριο Ελληνική Εταιρεία Ενέργειας,GR,ENERGY,MIXED,fysikoaerioellados.gr,https://fysikoaerioellados.gr/,true,,Europa
+GR-OILGAS-020,Coral Α.Ε.,GR,OIL_GAS,PRIVATE,coralenergy.gr,https://coralenergy.gr/,true,,Europa
+GR-ENERGY-021,Eunice Energy Group,GR,ENERGY,PRIVATE,eunice-group.com,https://eunice-group.com/,true,,Europa
+GR-OILGAS-021,Coral Gas Α.Ε.Β.Ε.Υ.,GR,OIL_GAS,PRIVATE,coralgas.gr,https://coralgas.gr/,true,,Europa
+GR-OILGAS-022,Σιλκ Οιλ Α.Ε.,GR,OIL_GAS,PRIVATE,silkoil.gr,https://silkoil.gr/,true,,Europa
+GR-OILGAS-023,ΣΕΚΑ Α.Ε.,GR,OIL_GAS,PRIVATE,seka.com.gr,https://seka.com.gr/,true,,Europa
 GR-FINTECH-027,BETA Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,betasecurities.com,https://betasecurities.com/,true,WEALTHTECH,Europa
 GR-FINTECH-028,EUROXX Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,euroxx.gr,https://euroxx.gr/,true,WEALTHTECH,Europa
 GR-FINTECH-029,AXON Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,axonsec.gr,https://axonsec.gr/,true,WEALTHTECH,Europa
@@ -7802,3 +7958,545 @@ GR-GOVERNMENT-577,Περιφερειακή Ένωση Δήμων Κεντρικ�
 GR-GOVERNMENT-578,Περιφερειακή Ένωση Δήμων Θεσσαλίας,GR,GOV,PUBLIC,pedthessalias.gr,https://pedthessalias.gr/,true,,Europa
 GR-GOVERNMENT-579,Περιφερειακή Ένωση Δήμων Στερεάς Ελλάδας,GR,GOV,PUBLIC,pedstereas.gr,https://pedstereas.gr/,true,,Europa
 GR-GOVERNMENT-580,Περιφερειακή Ένωση Δήμων Ηπείρου,GR,GOV,PUBLIC,pedepirus.gr,https://pedepirus.gr/,true,,Europa
+DZ-TECH-001,AYRADE SPA,DZ,TECH,PRIVATE,ayrade.com,https://ayrade.com/,true,CLOUD,AFRICA
+MA-TELECOM-001,Itissalat Al-Maghrib,MA,TELECOM,MIXED,iam.ma,https://iam.ma/,true,,AFRICA
+MA-TECH-001,Disway,MA,TECH,PRIVATE,disway.com,https://disway.com/,true,HARDWARE,AFRICA
+CD-GOVERNMENT-001,Présidence de la République,CD,GOV,PUBLIC,presidence.cd,https://presidence.cd/,true,,AFRICA
+CD-TELECOM-001,Autorité de Régulation de la Poste et des Télécommunications du Congo,CD,TELECOM,PUBLIC,arptc.gouv.cd,https://arptc.gouv.cd/,true,,AFRICA
+CD-TECH-001,G-Y,CD,TECH,PRIVATE,gy-drc.com,https://gy-drc.com/,true,SOFTWARE,AFRICA
+KE-TELECOM-001,Safaricom PLC,KE,TELECOM,MIXED,safaricom.co.ke,https://safaricom.co.ke/,true,,AFRICA
+KE-TECH-001,CompuLynx Limited,KE,TECH,PRIVATE,compulynx.com,https://compulynx.com/,true,SOFTWARE,AFRICA
+ET-TECH-001,IE Network Solutions PLC,ET,TECH,PRIVATE,ienetworksolutions.com,https://ienetworksolutions.com/,true,IT_SERVICES,AFRICA
+AO-TELECOM-001,Instituto Angolano das Comunicações,AO,TELECOM,PUBLIC,inacom.gov.ao,https://inacom.gov.ao/,true,,AFRICA
+AO-TECH-001,Sistec S.A.,AO,TECH,PRIVATE,sistec.co.ao,https://sistec.co.ao/,true,IT_SERVICES,AFRICA
+GH-TELECOM-001,National Communications Authority,GH,TELECOM,PUBLIC,nca.org.gh,https://nca.org.gh/,true,,AFRICA
+GH-TECH-001,Virtual Infosec Africa Limited,GH,TECH,PRIVATE,virtualinfosecafrica.com,https://virtualinfosecafrica.com/,true,CYBERSECURITY,AFRICA
+CI-TELECOM-001,VIPNET,CI,TELECOM,PRIVATE,vipnet.ci,https://vipnet.ci/,true,,AFRICA
+CI-TECH-001,Société Nationale de Développement Informatique,CI,TECH,PUBLIC,sndi.ci,https://sndi.ci/,true,IT_SERVICES,AFRICA
+TZ-TELECOM-001,Vodacom Tanzania PLC,TZ,TELECOM,PRIVATE,vodacom.co.tz,https://vodacom.co.tz/,true,,AFRICA
+TZ-TECH-001,SoftNet Technologies Limited,TZ,TECH,PRIVATE,softnet.co.tz,https://softnet.co.tz/,true,IT_SERVICES,AFRICA
+UG-GOVERNMENT-001,Parliament of the Republic of Uganda,UG,GOV,PUBLIC,parliament.go.ug,https://parliament.go.ug/,true,,AFRICA
+UG-TELECOM-001,MTN Uganda Limited,UG,TELECOM,PRIVATE,mtn.co.ug,https://mtn.co.ug/,true,,AFRICA
+UG-TECH-001,Computer Point Data Centre Limited,UG,TECH,PRIVATE,computerpointuganda.com,https://computerpointuganda.com/,true,CLOUD,AFRICA
+CM-OILGAS-001,Societe Nationale des Hydrocarbures,CM,OIL_GAS,PUBLIC,snh.cm,https://snh.cm/,true,,AFRICA
+CM-GOVERNMENT-001,Assemblée Nationale du Cameroun,CM,GOV,PUBLIC,assnat.cm,https://assnat.cm/,true,,AFRICA
+CM-TELECOM-001,Cameroon Telecommunications,CM,TELECOM,PUBLIC,camtel.cm,https://camtel.cm/,true,,AFRICA
+CM-TECH-001,ST Digital,CM,TECH,PRIVATE,st.digital,https://st.digital/,true,CLOUD,AFRICA
+NZ-GOVERNMENT-001,New Zealand Parliament,NZ,GOV,PUBLIC,www.parliament.nz,https://www.parliament.nz/,true,,OCEANIA
+DZ-TECH-002,Moustachir SPA,DZ,TECH,PRIVATE,moustachir.dz,https://moustachir.dz/,true,PLATFORM,AFRICA
+MA-TELECOM-002,Médi Telecom (Orange Maroc),MA,TELECOM,PRIVATE,orange.ma,https://orange.ma/,true,,AFRICA
+MA-TECH-002,Microdata,MA,TECH,PRIVATE,microdata.ma,https://microdata.ma/,true,IT_SERVICES,AFRICA
+CD-GOVERNMENT-002,Primature,CD,GOV,PUBLIC,primature.gouv.cd,https://primature.gouv.cd/,true,,AFRICA
+CD-HEALTH-002,Institut National de Santé Publique,CD,HEALTH,PUBLIC,insp.cd,https://insp.cd/,true,,AFRICA
+CD-TELECOM-002,Vodacom Congo,CD,TELECOM,PRIVATE,vodacom.cd,https://vodacom.cd/,true,,AFRICA
+CD-TECH-002,Kimia Soft,CD,TECH,PRIVATE,kimia-soft.com,https://kimia-soft.com/,true,IT_SERVICES,AFRICA
+KE-TELECOM-002,Airtel Networks Kenya Limited,KE,TELECOM,PRIVATE,airtelkenya.com,https://airtelkenya.com/,true,,AFRICA
+KE-TECH-002,Eclectics International Limited,KE,TECH,PRIVATE,eclectics.io,https://eclectics.io/,true,SOFTWARE,AFRICA
+ET-TECH-002,eTech S.C.,ET,TECH,PRIVATE,etechsc.com,https://etechsc.com/,true,IT_SERVICES,AFRICA
+AO-TELECOM-002,Unitel S.A.,AO,TELECOM,PUBLIC,unitel.ao,https://unitel.ao/,true,,AFRICA
+AO-TECH-002,Jupiter Systems & Solutions,AO,TECH,PRIVATE,jupiter.co.ao,https://jupiter.co.ao/,true,SOFTWARE,AFRICA
+GH-TELECOM-002,Comsys Ghana Limited,GH,TELECOM,PRIVATE,comsysghana.com,https://comsysghana.com/,true,,AFRICA
+GH-TECH-002,e-Crime Bureau Limited,GH,TECH,PRIVATE,e-crimebureau.com,https://e-crimebureau.com/,true,CYBERSECURITY,AFRICA
+CI-TELECOM-002,Groupe Vivendi Africa Côte d'Ivoire,CI,TELECOM,PRIVATE,canalbox.ci,https://canalbox.ci/,true,,AFRICA
+CI-TECH-002,VEONE,CI,TECH,PRIVATE,veone.net,https://veone.net/,true,IT_SERVICES,AFRICA
+TZ-TELECOM-002,Yas Tanzania,TZ,TELECOM,PRIVATE,yas.co.tz,https://yas.co.tz/,true,,AFRICA
+TZ-TECH-002,Powercomputers Telecommunication Ltd,TZ,TECH,PRIVATE,powercomputers.co.tz,https://powercomputers.co.tz/,true,IT_SERVICES,AFRICA
+UG-GOVERNMENT-002,Judiciary of the Republic of Uganda,UG,GOV,PUBLIC,judiciary.go.ug,https://judiciary.go.ug/,true,,AFRICA
+UG-TELECOM-002,Airtel Uganda Limited,UG,TELECOM,PRIVATE,airtel.co.ug,https://airtel.co.ug/,true,,AFRICA
+UG-TECH-002,Access I.T Limited,UG,TECH,PRIVATE,accessit.co.ug,https://accessit.co.ug/,true,IT_SERVICES,AFRICA
+CM-OILGAS-002,Societe Nationale de Raffinage,CM,OIL_GAS,PUBLIC,sonara-cm.cm,https://sonara-cm.cm/,true,,AFRICA
+CM-GOVERNMENT-002,Sénat du Cameroun,CM,GOV,PUBLIC,senat.cm,https://senat.cm/,true,,AFRICA
+CM-TELECOM-002,MTN Cameroon,CM,TELECOM,PRIVATE,mtn.cm,https://mtn.cm/,true,,AFRICA
+CM-TECH-002,Better Planning Ltd,CM,TECH,PRIVATE,betterplanning.io,https://betterplanning.io/,true,SOFTWARE,AFRICA
+NZ-GOVERNMENT-002,Courts of New Zealand,NZ,GOV,PUBLIC,courtsofnz.govt.nz,https://courtsofnz.govt.nz/,true,,OCEANIA
+DZ-TECH-003,Entreprise Nationale des Industries Électroniques,DZ,TECH,PUBLIC,enie.dz,https://enie.dz/,true,HARDWARE,AFRICA
+MA-TELECOM-003,Wana Corporate (inwi),MA,TELECOM,PRIVATE,inwi.ma,https://inwi.ma/,true,,AFRICA
+MA-TECH-003,Involys,MA,TECH,PRIVATE,involys.com,https://involys.com/,true,SOFTWARE,AFRICA
+CD-GOVERNMENT-003,Sénat,CD,GOV,PUBLIC,senat.cd,https://senat.cd/,true,,AFRICA
+CD-HEALTH-003,Institut National de Recherche Biomédicale,CD,HEALTH,PUBLIC,inrb.net,https://inrb.net/,true,,AFRICA
+CD-TELECOM-003,Orange RDC,CD,TELECOM,PRIVATE,orange.cd,https://orange.cd/,true,,AFRICA
+CD-TECH-003,SOLUTEL IT SARL,CD,TECH,PRIVATE,solutelit.com,https://solutelit.com/,true,IT_SERVICES,AFRICA
+KE-TELECOM-003,Telkom Kenya Limited,KE,TELECOM,PUBLIC,telkom.co.ke,https://telkom.co.ke/,true,,AFRICA
+KE-TECH-003,Africa's Talking Limited,KE,TECH,PRIVATE,africastalking.com,https://africastalking.com/,true,SOFTWARE,AFRICA
+ET-TECH-003,Ashewa Technology Solutions S.C.,ET,TECH,PRIVATE,ashewatechnology.com,https://ashewatechnology.com/,true,SOFTWARE,AFRICA
+AO-TELECOM-003,Africell Angola,AO,TELECOM,PRIVATE,africell.ao,https://africell.ao/,true,,AFRICA
+AO-TECH-003,Multipla,AO,TECH,PRIVATE,multipla.co.ao,https://multipla.co.ao/,true,IT_SERVICES,AFRICA
+GH-TELECOM-003,Telesol Ghana Ltd,GH,TELECOM,PRIVATE,telesol.com.gh,https://telesol.com.gh/,true,,AFRICA
+GH-TECH-003,Ostec Limited,GH,TECH,PRIVATE,ostecit.com,https://ostecit.com/,true,IT_SERVICES,AFRICA
+CI-TELECOM-003,Côte d'Ivoire Data,CI,TELECOM,PRIVATE,ci-data.net,https://ci-data.net/,true,,AFRICA
+CI-TECH-003,AGILLY,CI,TECH,PRIVATE,agilly.net,https://agilly.net/,true,CYBERSECURITY,AFRICA
+TZ-TELECOM-003,Airtel Tanzania PLC,TZ,TELECOM,MIXED,airtel.co.tz,https://airtel.co.tz/,true,,AFRICA
+TZ-TECH-003,Inventions Technologies Company Ltd,TZ,TECH,PRIVATE,it.co.tz,https://it.co.tz/,true,IT_SERVICES,AFRICA
+UG-GOVERNMENT-003,Ministry of Finance Planning and Economic Development,UG,GOV,PUBLIC,finance.go.ug,https://finance.go.ug/,true,,AFRICA
+UG-TELECOM-003,Tangerine Uganda (Lyca Mobile),UG,TELECOM,PRIVATE,lycamobile.ug,https://lycamobile.ug/,true,,AFRICA
+UG-TECH-003,Basic Prism ICT Solutions Uganda Limited,UG,TECH,PRIVATE,basicprismitug.com,https://basicprismitug.com/,true,IT_SERVICES,AFRICA
+GR-TELECOM-020,Orbyt Maritel,GR,TELECOM,PRIVATE,orbyt-maritel.com,https://orbyt-maritel.com/,true,,Europa
+GR-TELECOM-021,Hellasfone Α.Ε.,GR,TELECOM,PRIVATE,hellasfone.gr,https://hellasfone.gr/,true,,Europa
+GR-ENERGY-022,MORE Motor Oil Renewable Energy,GR,ENERGY,PRIVATE,more-energy.gr,https://more-energy.gr/,true,,Europa
+GR-TELECOM-022,FTN Τηλεπικοινωνίες Μ.Ε.Π.Ε.,GR,TELECOM,PRIVATE,ftn.gr,https://ftn.gr/,true,,Europa
+GR-ENERGY-023,Faria Renewables,GR,ENERGY,PRIVATE,fariarenewables.com,https://fariarenewables.com/,true,,Europa
+GR-TELECOM-023,GSnet,GR,TELECOM,PRIVATE,gsnet.gr,https://gsnet.gr/,true,,Europa
+GR-OILGAS-024,LPC Μονοπρόσωπη Α.Ε.,GR,OIL_GAS,PRIVATE,lpc.gr,https://lpc.gr/,true,,Europa
+GR-TELECOM-024,Euroaxes Group,GR,TELECOM,PRIVATE,euroaxes.gr,https://euroaxes.gr/,true,,Europa
+GR-OILGAS-025,Διώρυγα Gas Α.Ε.,GR,OIL_GAS,PRIVATE,dioriga.gr,https://dioriga.gr/,true,,Europa
+GR-TELECOM-025,Inter Telecom Ο.Ε.,GR,TELECOM,PRIVATE,intertelecom.gr,https://intertelecom.gr/,true,,Europa
+GR-OILGAS-026,FINECOR OIL BUNKERING Α.Ε.,GR,OIL_GAS,PRIVATE,finecoroil.com,https://finecoroil.com/,true,,Europa
+GR-OILGAS-027,KAOIL ΝΙΚ. ΚΟΥΤΛΑΣ Α.Β.Ε.Ε.Π.,GR,OIL_GAS,PRIVATE,kaoil.gr,https://kaoil.gr/,true,,Europa
+GR-FINTECH-046,Alpha Finance Ανώνυμη Εταιρεία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH,PRIVATE,alphafinance.gr,https://alphafinance.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-047,Eurobank Equities Ανώνυμη Εταιρεία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH,PRIVATE,www.eurobankequities.gr,https://www.eurobankequities.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-048,Πειραιώς Ανώνυμη Εταιρεία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH,PRIVATE,piraeus-sec.gr,https://piraeus-sec.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-049,Εθνική Χρηματιστηριακή Μονοπρόσωπη Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,www.nbgsecurities.com,https://www.nbgsecurities.com/,true,WEALTHTECH,Europa
+GR-FINTECH-050,CrediaPantelakis Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,crediapantelakis.com,https://crediapantelakis.com/,true,WEALTHTECH,Europa
+GR-TECH-054,Mellon Technologies,GR,TECH,PRIVATE,mellongroup.com,https://mellongroup.com/,true,IT_SERVICES,Europa
+GR-TECH-055,AdaptIT,GR,TECH,PRIVATE,adaptit.gr,https://adaptit.gr/,true,SOFTWARE,Europa
+GR-TECH-056,Office Line,GR,TECH,PRIVATE,officeline.gr,https://officeline.gr/,true,IT_SERVICES,Europa
+GR-TECH-057,iKnowHow Α.Ε.,GR,TECH,PRIVATE,iknowhow.com,https://iknowhow.com/,true,SOFTWARE,Europa
+GR-TECH-058,Onesys IT Solutions,GR,TECH,PRIVATE,onesys.gr,https://onesys.gr/,true,IT_SERVICES,Europa
+GR-TECH-059,Online Data Α.Ε.,GR,TECH,PRIVATE,onlinedata.gr,https://onlinedata.gr/,true,IT_SERVICES,Europa
+GR-TECH-060,Planet Α.Ε.,GR,TECH,PRIVATE,planet.gr,https://planet.gr/,true,IT_SERVICES,Europa
+GR-TECH-061,Next Com Α.Ε.,GR,TECH,PRIVATE,nextcomsa.com,https://nextcomsa.com/,true,IT_SERVICES,Europa
+GR-TECH-062,Datacon Α.Ε.,GR,TECH,PRIVATE,datacon.gr,https://datacon.gr/,true,IT_SERVICES,Europa
+GR-TECH-063,Digisec Α.Ε.,GR,TECH,PRIVATE,digisec.gr,https://digisec.gr/,true,CYBERSECURITY,Europa
+GR-TECH-064,Semantic Software,GR,TECH,PRIVATE,semantic.gr,https://semantic.gr/,true,SOFTWARE,Europa
+GR-TECH-065,Megasoft Α.Ε.,GR,TECH,PRIVATE,megasoft.gr,https://megasoft.gr/,true,SOFTWARE,Europa
+GR-TECH-066,SBZ Systems,GR,TECH,PRIVATE,sbzsystems.com,https://sbzsystems.com/,true,SOFTWARE,Europa
+GR-TECH-067,Enter Consulting and IT Services,GR,TECH,PRIVATE,enter.gr,https://enter.gr/,true,IT_SERVICES,Europa
+GR-TECH-068,e-systems Προηγμένα Συστήματα Πληροφορικής,GR,TECH,PRIVATE,e-systems.gr,https://e-systems.gr/,true,SOFTWARE,Europa
+GR-TECH-069,Elorus,GR,TECH,PRIVATE,elorus.com,https://elorus.com/,true,SOFTWARE,Europa
+GR-TECH-070,Logstail,GR,TECH,PRIVATE,logstail.com,https://logstail.com/,true,SOFTWARE,Europa
+GR-TECH-071,SiEBEN,GR,TECH,PRIVATE,sieben.gr,https://sieben.gr/,true,SOFTWARE,Europa
+GR-TECH-072,Χρυσή Ευκαιρία Μ.Α.Ε.,GR,TECH,PRIVATE,xe.gr,https://xe.gr/,true,PLATFORM,Europa
+GR-HEALTH-083,Γενικό Νοσοκομείο Κέρκυρας Αγία Ειρήνη,GR,HEALTH,PUBLIC,gnkerkyras.gr,https://gnkerkyras.gr/,true,,Europa
+GR-HEALTH-084,Γενικό Νοσοκομείο Καλαμάτας,GR,HEALTH,PUBLIC,nosokomeiokalamatas.gr,https://nosokomeiokalamatas.gr/,true,,Europa
+GR-HEALTH-085,Γενικό Νοσοκομείο Ρόδου Ανδρέας Παπανδρέου,GR,HEALTH,PUBLIC,rhodes-hospital.gr,https://rhodes-hospital.gr/,true,,Europa
+GR-HEALTH-086,Γενικό Νοσοκομείο Λαμίας,GR,HEALTH,PUBLIC,hosplam.gr,https://hosplam.gr/,true,,Europa
+GR-HEALTH-087,Γενικό Νοσοκομείο Τρικάλων,GR,HEALTH,PUBLIC,trikalahospital.gr,https://trikalahospital.gr/,true,,Europa
+GR-HEALTH-088,Γενικό Νοσοκομείο Χαλκίδας,GR,HEALTH,PUBLIC,chalkidahospital.gr,https://chalkidahospital.gr/,true,,Europa
+GR-HEALTH-089,Γενικό Νοσοκομείο Αιτωλοακαρνανίας Αγρινίου,GR,HEALTH,PUBLIC,hospital-agrinio.gr,https://hospital-agrinio.gr/,true,,Europa
+GR-HEALTH-090,Παναρκαδικό Γενικό Νοσοκομείο Τρίπολης Η Ευαγγελίστρια,GR,HEALTH,PUBLIC,panarkadiko.eu,https://panarkadiko.eu/,true,,Europa
+GR-HEALTH-091,Γενικό Νοσοκομείο Μυτιλήνης Βοστάνειο,GR,HEALTH,PUBLIC,vostanio.gov.gr,https://vostanio.gov.gr/,true,,Europa
+GR-HEALTH-092,Γενικό Νοσοκομείο Άρτας,GR,HEALTH,PUBLIC,gnartas.gov.gr,https://gnartas.gov.gr/,true,,Europa
+GR-HEALTH-093,Γενικό Νοσοκομείο Κορίνθου,GR,HEALTH,PUBLIC,hospkorinthos.gr,https://hospkorinthos.gr/,true,,Europa
+GR-HEALTH-094,Πολυδύναμη Νοσηλευτική Μονάδα Ψυχικής Υγείας Αττικής,GR,HEALTH,PUBLIC,psyhat.gr,https://psyhat.gr/,true,,Europa
+GR-HEALTH-095,Mediterraneo Hospital,GR,HEALTH,PRIVATE,mediterraneohospital.gr,https://mediterraneohospital.gr/,true,,Europa
+GR-HEALTH-096,Ολύμπιον Γενική Κλινική Πατρών,GR,HEALTH,PRIVATE,olympion-sa.gr,https://olympion-sa.gr/,true,,Europa
+GR-HEALTH-097,Γένεσις Γενική Κλινική Θεσσαλονίκης,GR,HEALTH,PRIVATE,genesishospital.gr,https://genesishospital.gr/,true,,Europa
+GR-HEALTH-098,Γενικό Νοσοκομείο Χίου Σκυλίτσειο,GR,HEALTH,PUBLIC,xioshosp.gr,https://xioshosp.gr/,true,,Europa
+GR-HEALTH-099,Γενικό Νοσοκομείο Σύρου Βαρδάκειο και Πρώιο,GR,HEALTH,PUBLIC,vardakeio.gov.gr,https://vardakeio.gov.gr/,true,,Europa
+GR-HEALTH-100,Γενικό Νοσοκομείο Γιαννιτσών,GR,HEALTH,PUBLIC,gng.gr,https://gng.gr/,true,,Europa
+GR-HEALTH-101,Εθνικό Κέντρο Αποκατάστασης,GR,HEALTH,PUBLIC,eka-hosp.gr,https://eka-hosp.gr/,true,,Europa
+GR-HEALTH-102,Γενικό Νοσοκομείο Φλώρινας,GR,HEALTH,PUBLIC,florinahospital.gr,https://florinahospital.gr/,true,,Europa
+GR-HEALTH-103,Γενικό Νοσοκομείο Διδυμοτείχου,GR,HEALTH,PUBLIC,did-hosp.gr,https://did-hosp.gr/,true,,Europa
+GR-HEALTH-104,Γενικό Νοσοκομείο Αγία Ελένη Σπηλιοπούλειο,GR,HEALTH,PUBLIC,spiliopoulio.gr,https://spiliopoulio.gr/,true,,Europa
+GR-HEALTH-105,Γενικό Νοσοκομείο Γρεβενών,GR,HEALTH,PUBLIC,nosgrevenon.gr,https://nosgrevenon.gr/,true,,Europa
+GR-HEALTH-106,Γενικό Νοσοκομείο - Κέντρο Υγείας Ιεράπετρας,GR,HEALTH,PUBLIC,ierapetrahospital.gr,https://ierapetrahospital.gr/,true,,Europa
+GR-GOVERNMENT-581,Υπουργείο Αθλητισμού,GR,GOV,PUBLIC,minsports.gov.gr,https://minsports.gov.gr/,true,,Europa
+GR-GOVERNMENT-582,Γενική Γραμματεία Υποδομών,GR,GOV,PUBLIC,www.ggde.gr,https://www.ggde.gr/,true,,Europa
+GR-GOVERNMENT-583,Γενική Γραμματεία Βιομηχανίας,GR,GOV,PUBLIC,ggb.gr,https://ggb.gr/,true,,Europa
+GR-GOVERNMENT-584,Οργανισμός Διαχείρισης και Ανάπτυξης Πολιτιστικών Πόρων,GR,GOV,PUBLIC,odap.gr,https://odap.gr/,true,,Europa
+GR-GOVERNMENT-585,Κέντρο Ερευνών για Θέματα Ισότητας,GR,GOV,PUBLIC,kethi.gr,https://kethi.gr/,true,,Europa
+GR-GOVERNMENT-586,Μετοχικό Ταμείο Ναυτικού,GR,GOV,PUBLIC,mtn.gr,https://mtn.gr/,true,,Europa
+GR-GOVERNMENT-587,Μετοχικό Ταμείο Αεροπορίας,GR,GOV,PUBLIC,mta.haf.gr,https://mta.haf.gr/,true,,Europa
+GR-GOVERNMENT-588,Αναθεωρητικό Δικαστήριο,GR,GOV,PUBLIC,anatheoritikodikastirio.mil.gr,https://anatheoritikodikastirio.mil.gr/,true,,Europa
+GR-GOVERNMENT-589,Εισαγγελία Εφετών Ιωαννίνων,GR,GOV,PUBLIC,eisaggeliaefeton-ioanninon.gov.gr,https://eisaggeliaefeton-ioanninon.gov.gr/,true,,Europa
+GR-GOVERNMENT-590,Εισαγγελία Εφετών Κέρκυρας,GR,GOV,PUBLIC,eisaggeliaefeton-kerkyras.gov.gr,https://eisaggeliaefeton-kerkyras.gov.gr/,true,,Europa
+GR-GOVERNMENT-591,Εισαγγελία Εφετών Κρήτης,GR,GOV,PUBLIC,eisaggeliaefeton-kritis.gov.gr,https://eisaggeliaefeton-kritis.gov.gr/,true,,Europa
+GR-GOVERNMENT-592,Εισαγγελία Πρωτοδικών Αχαΐας,GR,GOV,PUBLIC,eisaggeliaprotodikon-achaias.gov.gr,https://eisaggeliaprotodikon-achaias.gov.gr/,true,,Europa
+GR-GOVERNMENT-593,Εισαγγελία Πρωτοδικών Βέροιας,GR,GOV,PUBLIC,eisaggeliaprotodikon-veroias.gov.gr,https://eisaggeliaprotodikon-veroias.gov.gr/,true,,Europa
+GR-GOVERNMENT-594,Εισαγγελία Πρωτοδικών Κέρκυρας,GR,GOV,PUBLIC,ppocorfu.gr,https://ppocorfu.gr/,true,,Europa
+GR-GOVERNMENT-595,Εισαγγελία Πρωτοδικών Κω,GR,GOV,PUBLIC,epko.gr,https://epko.gr/,true,,Europa
+GR-GOVERNMENT-596,Δήμος Καρπάθου,GR,GOV,PUBLIC,karpathos.gr,https://karpathos.gr/,true,,Europa
+GR-GOVERNMENT-597,Δήμος Μήλου,GR,GOV,PUBLIC,milos.gr,https://milos.gr/,true,,Europa
+GR-GOVERNMENT-598,Δήμος Ικαρίας,GR,GOV,PUBLIC,ikaria.gov.gr,https://ikaria.gov.gr/,true,,Europa
+GR-GOVERNMENT-599,Δήμος Κέας,GR,GOV,PUBLIC,kea.gr,https://kea.gr/,true,,Europa
+GR-GOVERNMENT-600,Κέντρο Πολιτισμού Ίδρυμα Σταύρος Νιάρχος Α.Ε.,GR,GOV,PUBLIC,snfcc.org,https://snfcc.org/,true,,Europa
+GR-GOVERNMENT-601,Υπηρεσία Συντήρησης Μνημείων Ακρόπολης,GR,GOV,PUBLIC,ysma.gr,https://ysma.gr/,true,,Europa
+GR-GOVERNMENT-602,Ελληνικό Ινστιτούτο Βυζαντινών και Μεταβυζαντινών Σπουδών Βενετίας,GR,GOV,PUBLIC,istitutoellenico.org,https://istitutoellenico.org/,true,,Europa
+GR-GOVERNMENT-603,Εθνικό Ίδρυμα Ερευνών και Μελετών Ελευθέριος Κ. Βενιζέλος,GR,GOV,PUBLIC,venizelos-foundation.gr,https://venizelos-foundation.gr/,true,,Europa
+GR-GOVERNMENT-604,Δήμος Διρφύων Μεσσαπίων,GR,GOV,PUBLIC,ddm.gov.gr,https://ddm.gov.gr/,true,,Europa
+GR-GOVERNMENT-605,Δήμος Παλαμά,GR,GOV,PUBLIC,palamas.gr,https://palamas.gr/,true,,Europa
+GR-GOVERNMENT-606,Δήμος Καρύστου,GR,GOV,PUBLIC,dimoskarystou.gr,https://dimoskarystou.gr/,true,,Europa
+GR-GOVERNMENT-607,Δήμος Δοξάτου,GR,GOV,PUBLIC,doxato.gr,https://doxato.gr/,true,,Europa
+GR-GOVERNMENT-608,Δήμος Μύκης,GR,GOV,PUBLIC,dimosmykis.gr,https://dimosmykis.gr/,true,,Europa
+GR-GOVERNMENT-609,Δήμος Αγιάς,GR,GOV,PUBLIC,dimosagias.gr,https://dimosagias.gr/,true,,Europa
+GR-GOVERNMENT-610,Δήμος Νέας Ζίχνης,GR,GOV,PUBLIC,dimos-neaszixnis.gr,https://dimos-neaszixnis.gr/,true,,Europa
+GR-GOVERNMENT-611,Δήμος Βόρειας Κυνουρίας,GR,GOV,PUBLIC,voreiakynouria.gov.gr,https://voreiakynouria.gov.gr/,true,,Europa
+GR-GOVERNMENT-612,Δήμος Ρήγα Φεραίου,GR,GOV,PUBLIC,rigas-feraios.gr,https://rigas-feraios.gr/,true,,Europa
+GR-GOVERNMENT-613,Δήμος Αμφίκλειας Ελάτειας,GR,GOV,PUBLIC,dimos-amfiklias-elatias.gr,https://dimos-amfiklias-elatias.gr/,true,,Europa
+GR-GOVERNMENT-614,Δήμος Νότιας Κυνουρίας,GR,GOV,PUBLIC,notiakynouria.gov.gr,https://notiakynouria.gov.gr/,true,,Europa
+GR-GOVERNMENT-615,Δήμος Δωδώνης,GR,GOV,PUBLIC,dodoni.gr,https://dodoni.gr/,true,,Europa
+GR-GOVERNMENT-616,Δήμος Αμφίπολης,GR,GOV,PUBLIC,dimosamfipolis.gr,https://dimosamfipolis.gr/,true,,Europa
+GR-GOVERNMENT-617,Δήμος Λέρου,GR,GOV,PUBLIC,leros.gr,https://leros.gr/,true,,Europa
+GR-GOVERNMENT-618,Δήμος Διστόμου Αράχοβας Αντίκυρας,GR,GOV,PUBLIC,daa.gov.gr,https://daa.gov.gr/,true,,Europa
+GR-GOVERNMENT-619,Δήμος Επιδαύρου,GR,GOV,PUBLIC,epidavros.gr,https://epidavros.gr/,true,,Europa
+GR-GOVERNMENT-620,Δήμος Κάτω Νευροκοπίου,GR,GOV,PUBLIC,nevrokopi.gr,https://nevrokopi.gr/,true,,Europa
+GR-GOVERNMENT-621,Δήμος Νεμέας,GR,GOV,PUBLIC,nemea.gr,https://nemea.gr/,true,,Europa
+GR-GOVERNMENT-622,Δήμος Κόνιτσας,GR,GOV,PUBLIC,konitsa.gr,https://konitsa.gr/,true,,Europa
+GR-GOVERNMENT-623,Δήμος Γεωργίου Καραϊσκάκη,GR,GOV,PUBLIC,gkaraiskakis.gr,https://gkaraiskakis.gr/,true,,Europa
+GR-GOVERNMENT-624,Δήμος Αγράφων,GR,GOV,PUBLIC,agrafa.gr,https://agrafa.gr/,true,,Europa
+GR-GOVERNMENT-625,Δήμος Σκοπέλου,GR,GOV,PUBLIC,skopelos.gov.gr,https://skopelos.gov.gr/,true,,Europa
+GR-GOVERNMENT-626,Δήμος Καντάνου Σελίνου,GR,GOV,PUBLIC,kantanouselinou.gr,https://kantanouselinou.gr/,true,,Europa
+GR-GOVERNMENT-627,Δήμος Λίμνης Πλαστήρα,GR,GOV,PUBLIC,plastiras-ota.gr,https://plastiras-ota.gr/,true,,Europa
+GR-GOVERNMENT-628,Δήμος Μετσόβου,GR,GOV,PUBLIC,dimosmetsovou.gr,https://dimosmetsovou.gr/,true,,Europa
+GR-GOVERNMENT-629,Δήμος Βιάννου,GR,GOV,PUBLIC,viannos.gov.gr,https://viannos.gov.gr/,true,,Europa
+GR-GOVERNMENT-630,Δήμος Αμαρίου,GR,GOV,PUBLIC,amari.gov.gr,https://amari.gov.gr/,true,,Europa
+GR-GOVERNMENT-631,Δήμος Κυθήρων,GR,GOV,PUBLIC,kythira.gr,https://kythira.gr/,true,,Europa
+GR-GOVERNMENT-632,Δήμος Οροπεδίου Λασιθίου,GR,GOV,PUBLIC,lasithi.gov.gr,https://lasithi.gov.gr/,true,,Europa
+GR-GOVERNMENT-633,Δήμος Σκύρου,GR,GOV,PUBLIC,skyros.gr,https://skyros.gr/,true,,Europa
+GR-GOVERNMENT-634,Δήμος Βελβεντού,GR,GOV,PUBLIC,velventos.gr,https://velventos.gr/,true,,Europa
+GR-GOVERNMENT-635,Δήμος Πάτμου,GR,GOV,PUBLIC,patmos.gov.gr,https://patmos.gov.gr/,true,,Europa
+GR-GOVERNMENT-636,Δήμος Αλοννήσου,GR,GOV,PUBLIC,alonissos.gov.gr,https://alonissos.gov.gr/,true,,Europa
+GR-GOVERNMENT-637,Δήμος Σαμοθράκης,GR,GOV,PUBLIC,samothraki.gr,https://samothraki.gr/,true,,Europa
+GR-GOVERNMENT-638,Δήμος Ύδρας,GR,GOV,PUBLIC,ydra.gov.gr,https://ydra.gov.gr/,true,,Europa
+GR-GOVERNMENT-639,Δήμος Κύθνου,GR,GOV,PUBLIC,kythnos.gr,https://kythnos.gr/,true,,Europa
+GR-GOVERNMENT-640,Δήμος Αντιπάρου,GR,GOV,PUBLIC,antiparos.gr,https://antiparos.gr/,true,,Europa
+GR-GOVERNMENT-641,Ναυτικό Απομαχικό Ταμείο,GR,GOV,PUBLIC,www.nat.gr,https://www.nat.gr/,true,,Europa
+GR-GOVERNMENT-642,Οικονομική και Κοινωνική Επιτροπή της Ελλάδος,GR,GOV,PUBLIC,oke.gr,https://oke.gr/,true,,Europa
+GR-GOVERNMENT-643,Ευρωπαϊκό Πολιτιστικό Κέντρο Δελφών,GR,GOV,PUBLIC,eccd.gr,https://eccd.gr/,true,,Europa
+GR-GOVERNMENT-644,Ευρωπαϊκό Κέντρο Βυζαντινών και Μεταβυζαντινών Μνημείων,GR,GOV,PUBLIC,ekbmm.gr,https://ekbmm.gr/,true,,Europa
+GR-GOVERNMENT-645,Ινστιτούτο Υγείας του Παιδιού,GR,GOV,PUBLIC,ich.gr,https://ich.gr/,true,,Europa
+GR-GOVERNMENT-646,Πανηπειρωτικό Εθνικό Αθλητικό Κέντρο Ιωαννίνων,GR,GOV,PUBLIC,peaki.gr,https://peaki.gr/,true,,Europa
+GR-GOVERNMENT-647,Μουσείο Φυσικής Ιστορίας Απολιθωμένου Δάσους Λέσβου,GR,GOV,PUBLIC,lesvosmuseum.gr,https://lesvosmuseum.gr/,true,,Europa
+GR-GOVERNMENT-648,Ένωση Ελλήνων Χημικών,GR,GOV,PUBLIC,eex.gr,https://eex.gr/,true,,Europa
+GR-GOVERNMENT-649,Ένωση Νοσηλευτών Ελλάδος,GR,GOV,PUBLIC,enne.gr,https://enne.gr/,true,,Europa
+GR-GOVERNMENT-650,Πανελλήνιος Σύλλογος Φυσικοθεραπευτών,GR,GOV,PUBLIC,psf.org.gr,https://psf.org.gr/,true,,Europa
+GR-GOVERNMENT-651,Βιοτεχνικό Επιμελητήριο Πειραιά,GR,GOV,PUBLIC,bep.gr,https://bep.gr/,true,,Europa
+GR-GOVERNMENT-652,Βιοτεχνικό Επιμελητήριο Θεσσαλονίκης,GR,GOV,PUBLIC,veth.gov.gr,https://veth.gov.gr/,true,,Europa
+GR-GOVERNMENT-653,Επιμελητήριο Αχαΐας,GR,GOV,PUBLIC,e-a.gr,https://e-a.gr/,true,,Europa
+GR-GOVERNMENT-654,Δημόσια Κεντρική Βιβλιοθήκη Βέροιας,GR,GOV,PUBLIC,libver.gr,https://libver.gr/,true,,Europa
+GR-GOVERNMENT-655,Δημόσια Κεντρική Ιστορική Βιβλιοθήκη Χίου Κοραής,GR,GOV,PUBLIC,koraeslibrary.gr,https://koraeslibrary.gr/,true,,Europa
+GR-GOVERNMENT-656,Δημόσια Κεντρική Βιβλιοθήκη Σερρών,GR,GOV,PUBLIC,serrelib.gr,https://serrelib.gr/,true,,Europa
+GR-GOVERNMENT-657,Δημόσια Κεντρική Βιβλιοθήκη Λαμίας,GR,GOV,PUBLIC,vivlamias.gr,https://vivlamias.gr/,true,,Europa
+GR-GOVERNMENT-658,Δημόσια Κεντρική Βιβλιοθήκη Μυτιλήνης,GR,GOV,PUBLIC,cplm.gr,https://cplm.gr/,true,,Europa
+GR-GOVERNMENT-659,Δημόσια Κεντρική Βιβλιοθήκη Κέρκυρας,GR,GOV,PUBLIC,corfulibrary.gr,https://corfulibrary.gr/,true,,Europa
+GR-GOVERNMENT-660,Δημόσια Βιβλιοθήκη Ρόδου,GR,GOV,PUBLIC,rhodeslibrary.gr,https://rhodeslibrary.gr/,true,,Europa
+GR-GOVERNMENT-661,Αθηναϊκό Πρακτορείο Ειδήσεων Μακεδονικό Πρακτορείο Ειδήσεων,GR,GOV,PUBLIC,amna.gr,https://amna.gr/,true,,Europa
+GR-GOVERNMENT-662,Οργανισμός Λιμένων Νομού Ευβοίας ΑΕ,GR,GOV,PUBLIC,olne.gr,https://olne.gr/,true,,Europa
+GR-GOVERNMENT-663,ΛΑΡΚΟ Γενική Μεταλλευτική και Μεταλλουργική ΑΕ,GR,GOV,PUBLIC,larco.gr,https://larco.gr/,true,,Europa
+GR-GOVERNMENT-664,ΕΥΑΘ Παγίων,GR,GOV,PUBLIC,eyathpagion.gr,https://eyathpagion.gr/,true,,Europa
+GR-GOVERNMENT-665,Διαχείριση Απορριμμάτων Δυτικής Μακεδονίας ΔΙΑΔΥΜΑ ΑΕ,GR,GOV,PUBLIC,diadyma.gr,https://diadyma.gr/,true,,Europa
+GR-GOVERNMENT-666,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Πειραιά,GR,GOV,PUBLIC,dipe-peiraia.att.sch.gr,https://dipe-peiraia.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-667,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Πειραιά,GR,GOV,PUBLIC,dide-peiraia.att.sch.gr,https://dide-peiraia.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-668,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ανατολικής Θεσσαλονίκης,GR,GOV,PUBLIC,dipe-a.thess.sch.gr,https://dipe-a.thess.sch.gr/,true,,Europa
+GR-GOVERNMENT-669,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ανατολικής Θεσσαλονίκης,GR,GOV,PUBLIC,srv-dide-a.thess.sch.gr,https://srv-dide-a.thess.sch.gr/,true,,Europa
+GR-GOVERNMENT-670,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δυτικής Θεσσαλονίκης,GR,GOV,PUBLIC,dipe-v-thess.thess.sch.gr,https://dipe-v-thess.thess.sch.gr/,true,,Europa
+GR-GOVERNMENT-671,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δυτικής Θεσσαλονίκης,GR,GOV,PUBLIC,srv-dide-v.thess.sch.gr,https://srv-dide-v.thess.sch.gr/,true,,Europa
+GR-GOVERNMENT-672,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Αχαΐας,GR,GOV,PUBLIC,dipe.ach.sch.gr,https://dipe.ach.sch.gr/,true,,Europa
+GR-GOVERNMENT-673,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Αχαΐας,GR,GOV,PUBLIC,dide.ach.sch.gr,https://dide.ach.sch.gr/,true,,Europa
+GR-GOVERNMENT-674,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ηρακλείου,GR,GOV,PUBLIC,dipe.ira.sch.gr,https://dipe.ira.sch.gr/,true,,Europa
+GR-GOVERNMENT-675,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ηρακλείου,GR,GOV,PUBLIC,dide.ira.sch.gr,https://dide.ira.sch.gr/,true,,Europa
+GR-GOVERNMENT-676,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λάρισας,GR,GOV,PUBLIC,dipe.lar.sch.gr,https://dipe.lar.sch.gr/,true,,Europa
+GR-GOVERNMENT-677,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λάρισας,GR,GOV,PUBLIC,dide.lar.sch.gr,https://dide.lar.sch.gr/,true,,Europa
+GR-GOVERNMENT-678,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δωδεκανήσου,GR,GOV,PUBLIC,dipe.dod.sch.gr,https://dipe.dod.sch.gr/,true,,Europa
+GR-GOVERNMENT-679,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Μαγνησίας,GR,GOV,PUBLIC,dipe.mag.sch.gr,https://dipe.mag.sch.gr/,true,,Europa
+GR-GOVERNMENT-680,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Μαγνησίας,GR,GOV,PUBLIC,dide.mag.sch.gr,https://dide.mag.sch.gr/,true,,Europa
+GR-GOVERNMENT-681,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Εύβοιας,GR,GOV,PUBLIC,dipe.eyv.sch.gr,https://dipe.eyv.sch.gr/,true,,Europa
+GR-GOVERNMENT-682,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Σερρών,GR,GOV,PUBLIC,dipe.ser.sch.gr,https://dipe.ser.sch.gr/,true,,Europa
+GR-GOVERNMENT-683,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Σερρών,GR,GOV,PUBLIC,dide.ser.sch.gr,https://dide.ser.sch.gr/,true,,Europa
+GR-GOVERNMENT-684,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ιωαννίνων,GR,GOV,PUBLIC,dipe.ioa.sch.gr,https://dipe.ioa.sch.gr/,true,,Europa
+GR-GOVERNMENT-685,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ιωαννίνων,GR,GOV,PUBLIC,dide.ioa.sch.gr,https://dide.ioa.sch.gr/,true,,Europa
+GR-GOVERNMENT-686,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κυκλάδων,GR,GOV,PUBLIC,dipe.kyk.sch.gr,https://dipe.kyk.sch.gr/,true,,Europa
+GR-GOVERNMENT-687,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κυκλάδων,GR,GOV,PUBLIC,dide.kyk.sch.gr,https://dide.kyk.sch.gr/,true,,Europa
+GR-GOVERNMENT-688,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Φθιώτιδας,GR,GOV,PUBLIC,dipe.fth.sch.gr,https://dipe.fth.sch.gr/,true,,Europa
+GR-GOVERNMENT-689,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Φθιώτιδας,GR,GOV,PUBLIC,dide-new.fth.sch.gr,https://dide-new.fth.sch.gr/,true,,Europa
+GR-GOVERNMENT-690,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Χανίων,GR,GOV,PUBLIC,dipechan.gr,https://dipechan.gr/,true,,Europa
+GR-GOVERNMENT-691,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Χανίων,GR,GOV,PUBLIC,dide.chan.sch.gr,https://dide.chan.sch.gr/,true,,Europa
+GR-GOVERNMENT-692,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κορινθίας,GR,GOV,PUBLIC,dipe.kor.sch.gr,https://dipe.kor.sch.gr/,true,,Europa
+GR-GOVERNMENT-693,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κορινθίας,GR,GOV,PUBLIC,dide.kor.sch.gr,https://dide.kor.sch.gr/,true,,Europa
+GR-GOVERNMENT-694,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Μεσσηνίας,GR,GOV,PUBLIC,dipe.mes.sch.gr,https://dipe.mes.sch.gr/,true,,Europa
+GR-GOVERNMENT-695,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Μεσσηνίας,GR,GOV,PUBLIC,dide.mes.sch.gr,https://dide.mes.sch.gr/,true,,Europa
+GR-GOVERNMENT-696,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Πιερίας,GR,GOV,PUBLIC,dipe.pie.sch.gr,https://dipe.pie.sch.gr/,true,,Europa
+GR-GOVERNMENT-697,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Πιερίας,GR,GOV,PUBLIC,dide.pie.sch.gr,https://dide.pie.sch.gr/,true,,Europa
+GR-GOVERNMENT-698,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ημαθίας,GR,GOV,PUBLIC,dipe.ima.sch.gr,https://dipe.ima.sch.gr/,true,,Europa
+GR-GOVERNMENT-699,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ημαθίας,GR,GOV,PUBLIC,dideimathias.gr,https://dideimathias.gr/,true,,Europa
+GR-GOVERNMENT-700,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Πέλλας,GR,GOV,PUBLIC,didepellas.gr,https://didepellas.gr/,true,,Europa
+GR-GOVERNMENT-701,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Τρικάλων,GR,GOV,PUBLIC,dipe.tri.sch.gr,https://dipe.tri.sch.gr/,true,,Europa
+GR-GOVERNMENT-702,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Τρικάλων,GR,GOV,PUBLIC,ddetrikala.gr,https://ddetrikala.gr/,true,,Europa
+GR-GOVERNMENT-703,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Αργολίδας,GR,GOV,PUBLIC,dipe.arg.sch.gr,https://dipe.arg.sch.gr/,true,,Europa
+CM-OILGAS-003,Societe Camerounaise des Depots Petroliers,CM,OIL_GAS,MIXED,scdp.cm,https://scdp.cm/,true,,AFRICA
+CM-GOVERNMENT-003,Présidence de la République du Cameroun,CM,GOV,PUBLIC,prc.cm,https://prc.cm/,true,,AFRICA
+CM-TELECOM-003,Agence de Régulation des Télécommunications,CM,TELECOM,PUBLIC,art.cm,https://art.cm/,true,,AFRICA
+CM-TECH-003,Nexah SARL,CM,TECH,PRIVATE,nexah.net,https://nexah.net/,true,SOFTWARE,AFRICA
+NZ-GOVERNMENT-003,Ministry of Social Development,NZ,GOV,PUBLIC,msd.govt.nz,https://msd.govt.nz/,true,,OCEANIA
+DZ-HEALTH-003,Centre Hospitalo-Universitaire Mustapha,DZ,HEALTH,PUBLIC,chu-mustapha.dz,https://chu-mustapha.dz/,true,,AFRICA
+NZ-TELECOM-003,One New Zealand,NZ,TELECOM,PRIVATE,one.nz,https://one.nz/,true,,OCEANIA
+DZ-TECH-004,Yassir,DZ,TECH,PRIVATE,yassir.com,https://yassir.com/,true,PLATFORM,AFRICA
+MA-TELECOM-004,Agence Nationale de Réglementation des Télécommunications,MA,TELECOM,PUBLIC,anrt.ma,https://anrt.ma/,true,,AFRICA
+MA-TECH-004,Disty Technologies,MA,TECH,PRIVATE,disty.ma,https://disty.ma/,true,HARDWARE,AFRICA
+CD-GOVERNMENT-004,Cour constitutionnelle,CD,GOV,PUBLIC,cour-constitutionnelle.cd,https://cour-constitutionnelle.cd/,true,,AFRICA
+CD-HEALTH-004,Autorité Congolaise de Réglementation Pharmaceutique,CD,HEALTH,PUBLIC,acorep.gouv.cd,https://acorep.gouv.cd/,true,,AFRICA
+CD-TELECOM-004,Airtel Congo RDC,CD,TELECOM,PRIVATE,airtel.cd,https://airtel.cd/,true,,AFRICA
+CD-TECH-004,SENTECH RDC,CD,TECH,PRIVATE,sentechrdc.com,https://sentechrdc.com/,true,IT_SERVICES,AFRICA
+KE-TELECOM-004,Jamii Telecommunications Limited,KE,TELECOM,PRIVATE,jtl.co.ke,https://jtl.co.ke/,true,,AFRICA
+KE-TECH-004,Software Technologies Limited,KE,TECH,PRIVATE,stl-horizon.com,https://stl-horizon.com/,true,SOFTWARE,AFRICA
+ET-TECH-004,ZERGAW Cloud,ET,TECH,PRIVATE,zergaw.com,https://zergaw.com/,true,CLOUD,AFRICA
+AO-TELECOM-004,Movicel Telecomunicações,AO,TELECOM,MIXED,movicel.co.ao,https://movicel.co.ao/,true,,AFRICA
+AO-TECH-004,KiamiSoft,AO,TECH,PRIVATE,kiamisoft.ao,https://kiamisoft.ao/,true,SOFTWARE,AFRICA
+GH-TELECOM-004,Teledata ICT Ltd,GH,TELECOM,PRIVATE,teledataict.com,https://teledataict.com/,true,,AFRICA
+GH-TECH-004,Margins ID Group,GH,TECH,PRIVATE,marginsgroup.com,https://marginsgroup.com/,true,IT_SERVICES,AFRICA
+CI-TELECOM-004,Dataconnect Côte d'Ivoire,CI,TELECOM,PRIVATE,dataconnect.africa,https://dataconnect.africa/,true,,AFRICA
+CI-TECH-004,Kaydan Technology,CI,TECH,PRIVATE,kaydantechnology.com,https://kaydantechnology.com/,true,IT_SERVICES,AFRICA
+TZ-TELECOM-004,Viettel Tanzania PLC (Halotel),TZ,TELECOM,PRIVATE,halotel.co.tz,https://halotel.co.tz/,true,,AFRICA
+TZ-TECH-004,NikaNet,TZ,TECH,PRIVATE,nikanet.co.tz,https://nikanet.co.tz/,true,IT_SERVICES,AFRICA
+UG-GOVERNMENT-004,Ministry of Health,UG,GOV,PUBLIC,health.go.ug,https://health.go.ug/,true,,AFRICA
+UG-TELECOM-004,Uganda Communications Commission,UG,TELECOM,PUBLIC,ucc.co.ug,https://ucc.co.ug/,true,,AFRICA
+UG-TECH-004,Laboremus Uganda Limited,UG,TECH,PRIVATE,laboremus.ug,https://laboremus.ug/,true,SOFTWARE,AFRICA
+CM-OILGAS-004,Caisse de Stabilisation des Prix des Hydrocarbures,CM,OIL_GAS,PUBLIC,csph.cm,https://csph.cm/,true,,AFRICA
+CM-GOVERNMENT-004,Services du Premier Ministre,CM,GOV,PUBLIC,spm.gov.cm,https://spm.gov.cm/,true,,AFRICA
+CM-TELECOM-004,Matrix Telecoms SA,CM,TELECOM,PRIVATE,matrixtelecoms.com,https://matrixtelecoms.com/,true,,AFRICA
+CM-TECH-004,Bikus Group,CM,TECH,PRIVATE,bikusgroup.com,https://bikusgroup.com/,true,IT_SERVICES,AFRICA
+NZ-GOVERNMENT-004,Department of Corrections,NZ,GOV,PUBLIC,corrections.govt.nz,https://corrections.govt.nz/,true,,OCEANIA
+DZ-HEALTH-004,Etablissement Hospitalier Universitaire 1er Novembre 1954 d'Oran,DZ,HEALTH,PUBLIC,ehuoran.dz,https://ehuoran.dz/,true,,AFRICA
+NZ-TELECOM-004,Two Degrees Mobile Limited,NZ,TELECOM,PRIVATE,2degrees.nz,https://2degrees.nz/,true,,OCEANIA
+HK-ENERGY-005,电能实业有限公司,HK,ENERGY,PRIVATE,powerassets.com,https://powerassets.com/,true,,Asia
+AU-HEALTH-005,Healius Limited,AU,HEALTH,PRIVATE,healius.com.au,https://healius.com.au/,true,,OCEANIA
+DZ-TECH-005,Emploitic,DZ,TECH,PRIVATE,emploitic.com,https://emploitic.com/,true,PLATFORM,AFRICA
+MA-TELECOM-005,Cires Technologies,MA,TELECOM,PUBLIC,cirestechnologies.com,https://cirestechnologies.com/,true,,AFRICA
+MA-TECH-005,Medtech Group,MA,TECH,PRIVATE,medtech.ma,https://medtech.ma/,true,IT_SERVICES,AFRICA
+CD-GOVERNMENT-005,Conseil Supérieur de la Magistrature,CD,GOV,PUBLIC,csm-rdc.cd,https://csm-rdc.cd/,true,,AFRICA
+CD-HEALTH-005,Programme National Multisectoriel de Lutte contre le Sida,CD,HEALTH,PUBLIC,pnmls.cd,https://pnmls.cd/,true,,AFRICA
+CD-TELECOM-005,Africell RDC,CD,TELECOM,PRIVATE,africell.cd,https://africell.cd/,true,,AFRICA
+CD-TECH-005,Innov Tech Solutions,CD,TECH,PRIVATE,intechsolu.com,https://intechsolu.com/,true,IT_SERVICES,AFRICA
+RO-FINTECH-005,Smith & Smith,RO,FINTECH,PRIVATE,smith.com.ro,https://smith.com.ro/,true,PAYMENTS,Europa
+KE-TELECOM-005,Wananchi Group (Kenya) Limited,KE,TELECOM,PRIVATE,zuku.co.ke,https://zuku.co.ke/,true,,AFRICA
+KE-TECH-005,Angani Limited,KE,TECH,PRIVATE,angani.co,https://angani.co/,true,CLOUD,AFRICA
+ET-TECH-005,iCog Labs,ET,TECH,PRIVATE,icog-labs.com,https://icog-labs.com/,true,AI,AFRICA
+AO-TELECOM-005,Angola Telecom E.P.,AO,TELECOM,PUBLIC,www.angolatelecom.ao,https://www.angolatelecom.ao/,true,,AFRICA
+AO-TECH-005,Alien Group Lda,AO,TECH,PRIVATE,alien-group.com,https://alien-group.com/,true,IT_SERVICES,AFRICA
+GH-TELECOM-005,K-NET Limited,GH,TELECOM,PRIVATE,knetgh.com,https://knetgh.com/,true,,AFRICA
+GH-TECH-005,Databytes Limited,GH,TECH,PRIVATE,databytescloud.com,https://databytescloud.com/,true,CYBERSECURITY,AFRICA
+CI-TELECOM-005,Autorité de Régulation des Télécommunications/TIC de Côte d'Ivoire,CI,TELECOM,PUBLIC,artci.ci,https://artci.ci/,true,,AFRICA
+CI-TECH-005,NGSER,CI,TECH,PRIVATE,ngser.com,https://ngser.com/,true,IT_SERVICES,AFRICA
+TZ-TELECOM-005,Tanzania Telecommunications Corporation,TZ,TELECOM,PUBLIC,ttcl.co.tz,https://ttcl.co.tz/,true,,AFRICA
+TZ-TECH-005,Aakvatech Limited,TZ,TECH,PRIVATE,aakvatech.com,https://aakvatech.com/,true,IT_SERVICES,AFRICA
+UG-GOVERNMENT-005,Ministry of Education and Sports,UG,GOV,PUBLIC,education.go.ug,https://education.go.ug/,true,,AFRICA
+UG-TELECOM-005,Roke Telkom Limited,UG,TELECOM,PRIVATE,roketelkom.co.ug,https://roketelkom.co.ug/,true,,AFRICA
+UG-TECH-005,Nugsoft Technologies,UG,TECH,PRIVATE,nugsoft.com,https://nugsoft.com/,true,SOFTWARE,AFRICA
+CM-OILGAS-005,Cameroon Oil Transportation Company S.A.,CM,OIL_GAS,MIXED,cotco-sa.cm,https://cotco-sa.cm/,true,,AFRICA
+CM-GOVERNMENT-005,Cour Suprême du Cameroun,CM,GOV,PUBLIC,coursupreme.cm,https://coursupreme.cm/,true,,AFRICA
+CM-TELECOM-005,Creolink Communications,CM,TELECOM,PRIVATE,creolink.com,https://creolink.com/,true,,AFRICA
+CM-TECH-005,2IA Informatique,CM,TECH,PRIVATE,2ia-informatique.com,https://2ia-informatique.com/,true,IT_SERVICES,AFRICA
+NZ-GOVERNMENT-005,Inland Revenue Department,NZ,GOV,PUBLIC,ird.govt.nz,https://ird.govt.nz/,true,,OCEANIA
+DZ-HEALTH-005,Centre Hospitalo-Universitaire de Béjaïa,DZ,HEALTH,PUBLIC,chubejaia.dz,https://chubejaia.dz/,true,,AFRICA
+DZ-FINTECH-005,SlickPay,DZ,FINTECH,PRIVATE,slick-pay.com,https://slick-pay.com/,true,PAYMENTS,AFRICA
+NZ-TELECOM-005,Tuatahi First Fibre Limited,NZ,TELECOM,PRIVATE,tuatahifibre.co.nz,https://tuatahifibre.co.nz/,true,,OCEANIA
+PY-ENERGY-005,Compañía de Luz y Fuerza S.A.,PY,ENERGY,PRIVATE,clyfsa.com,https://clyfsa.com/,true,,LATAM
+TW-TELECOM-005,是方電訊股份有限公司,TW,TELECOM,PRIVATE,www.chief.com.tw,https://www.chief.com.tw/,true,,Asia
+EG-TECH-005,Raya Information Technology,EG,TECH,PRIVATE,raya-it.net,https://raya-it.net/,true,IT_SERVICES,AFRICA
+AO-HEALTH-005,Maternidade Lucrécia Paim,AO,HEALTH,PUBLIC,lucreciapaim.gov.ao,https://lucreciapaim.gov.ao/,true,,AFRICA
+AO-ENERGY-005,Companhia de Bioenergia de Angola,AO,ENERGY,MIXED,biocom-angola.com,https://biocom-angola.com/,true,,AFRICA
+CI-ENERGY-005,Azito Energie,CI,ENERGY,PRIVATE,azitoenergie.com,https://azitoenergie.com/,true,,AFRICA
+TZ-FINTECH-005,Sava-Tech Financial Services Limited,TZ,FINTECH,PRIVATE,sava.co.tz,https://sava.co.tz/,true,LENDING,AFRICA
+CD-ENERGY-005,Agence Nationale de l'Electrification et des Services Energétiques en milieux rural et périurbain,CD,ENERGY,PUBLIC,anser.gouv.cd,https://anser.gouv.cd/,true,,AFRICA
+UG-OILGAS-005,Stabex International Limited,UG,OIL_GAS,PRIVATE,stabexinternational.com,https://stabexinternational.com/,true,,AFRICA
+PE-TECH-005,Novatronic,PE,TECH,PRIVATE,novatronic.com,https://novatronic.com/,true,SOFTWARE,LATAM
+QA-TECH-005,malomatia,QA,TECH,MIXED,malomatia.com,https://malomatia.com/,true,IT_SERVICES,Asia
+UY-TECH-005,GeneXus,UY,TECH,PRIVATE,genexus.com,https://genexus.com/,true,SOFTWARE,LATAM
+AU-HEALTH-006,Integral Diagnostics Limited,AU,HEALTH,PRIVATE,integraldiagnostics.com.au,https://integraldiagnostics.com.au/,true,,OCEANIA
+DZ-TECH-006,Ouedkniss,DZ,TECH,PRIVATE,ouedkniss.com,https://ouedkniss.com/,true,PLATFORM,AFRICA
+MA-TELECOM-006,MTDS,MA,TELECOM,PRIVATE,mtds.com,https://mtds.com/,true,,AFRICA
+MA-TECH-006,Medasys,MA,TECH,PRIVATE,medasys.ma,https://medasys.ma/,true,IT_SERVICES,AFRICA
+CD-GOVERNMENT-006,Ministère des Finances,CD,GOV,PUBLIC,finances.gouv.cd,https://finances.gouv.cd/,true,,AFRICA
+CD-HEALTH-006,Hôpital Général de Référence de Kinshasa,CD,HEALTH,PUBLIC,hgrk-mamayemo.com,https://hgrk-mamayemo.com/,true,,AFRICA
+CD-TELECOM-006,Société Congolaise des Postes et Télécommunications,CD,TELECOM,PUBLIC,scpt.cd,https://scpt.cd/,true,,AFRICA
+CD-TECH-006,Intech RDC,CD,TECH,PRIVATE,intech-rdc.net,https://intech-rdc.net/,true,IT_SERVICES,AFRICA
+RO-FINTECH-006,Westaco,RO,FINTECH,PRIVATE,westaco.com,https://westaco.com/,true,PAYMENTS,Europa
+KE-TELECOM-006,Poa Internet Kenya Limited,KE,TELECOM,PRIVATE,poa.co.ke,https://poa.co.ke/,true,,AFRICA
+KE-TECH-006,iXAfrica Data Centres Limited,KE,TECH,PRIVATE,ixafrica.co.ke,https://ixafrica.co.ke/,true,CLOUD,AFRICA
+ET-TECH-006,Gebeya Inc.,ET,TECH,PRIVATE,gebeya.com,https://gebeya.com/,true,AI,AFRICA
+AO-TELECOM-006,Mercury (antiga MSTelcom),AO,TELECOM,PUBLIC,mercury.ao,https://mercury.ao/,true,,AFRICA
+AO-TECH-006,Halow Tecnology,AO,TECH,PRIVATE,halow-tecnology.com,https://halow-tecnology.com/,true,SOFTWARE,AFRICA
+GH-TELECOM-006,Ecoband Networks,GH,TELECOM,PRIVATE,ecoband.net,https://ecoband.net/,true,,AFRICA
+GH-TECH-006,Inveteck Global Limited,GH,TECH,PRIVATE,inveteckglobal.com,https://inveteckglobal.com/,true,CYBERSECURITY,AFRICA
+CI-TECH-006,Talentys,CI,TECH,PRIVATE,talentys.ci,https://talentys.ci/,true,CYBERSECURITY,AFRICA
+TZ-TELECOM-006,SimbaNET Tanzania Limited,TZ,TELECOM,PRIVATE,simbanet.net,https://simbanet.net/,true,,AFRICA
+TZ-TECH-006,iPF Softwares,TZ,TECH,PRIVATE,ipfsoftwares.com,https://ipfsoftwares.com/,true,SOFTWARE,AFRICA
+UG-GOVERNMENT-006,Ministry of Foreign Affairs,UG,GOV,PUBLIC,mofa.go.ug,https://mofa.go.ug/,true,,AFRICA
+UG-TELECOM-006,Savannah Fibre Limited,UG,TELECOM,PRIVATE,savannafibre.com,https://savannafibre.com/,true,,AFRICA
+UG-TECH-006,Sunbird AI,UG,TECH,PRIVATE,sunbird.ai,https://sunbird.ai/,true,AI,AFRICA
+CM-OILGAS-006,Tradex S.A.,CM,OIL_GAS,MIXED,tradexsa.com,https://tradexsa.com/,true,,AFRICA
+CM-GOVERNMENT-006,Conseil Constitutionnel du Cameroun,CM,GOV,PUBLIC,conseilconstitutionnel.cm,https://conseilconstitutionnel.cm/,true,,AFRICA
+CM-TELECOM-006,YooMee Cameroun,CM,TELECOM,PRIVATE,yoomee.cm,https://yoomee.cm/,true,,AFRICA
+CM-TECH-006,Data Engineering Consulting SARL,CM,TECH,PRIVATE,dataengineeringconsulting.com,https://dataengineeringconsulting.com/,true,IT_SERVICES,AFRICA
+NZ-GOVERNMENT-006,Ministry of Business Innovation and Employment,NZ,GOV,PUBLIC,mbie.govt.nz,https://mbie.govt.nz/,true,,OCEANIA
+NZ-ENERGY-006,Lodestone Energy Limited,NZ,ENERGY,PRIVATE,lodestone.co.nz,https://lodestone.co.nz/,true,,OCEANIA
+DZ-HEALTH-006,Centre Hospitalo-Universitaire Dr Tidjani Damerdji de Tlemcen,DZ,HEALTH,PUBLIC,chu-tlemcen.dz,https://chu-tlemcen.dz/,true,,AFRICA
+DZ-FINTECH-006,SofizPay,DZ,FINTECH,PRIVATE,sofizpay.com,https://sofizpay.com/,true,PAYMENTS,AFRICA
+NZ-TELECOM-006,Enable Networks Limited,NZ,TELECOM,PUBLIC,enable.net.nz,https://enable.net.nz/,true,,OCEANIA
+TW-TELECOM-006,台灣碩網網路娛樂股份有限公司,TW,TELECOM,PRIVATE,so-net.net.tw,https://so-net.net.tw/,true,,Asia
+EG-TECH-006,Pulse by Solutions (Giza Systems),EG,TECH,PRIVATE,pulsebysolutions.com,https://pulsebysolutions.com/,true,IT_SERVICES,AFRICA
+AO-HEALTH-006,Hospital Geral dos Cajueiros,AO,HEALTH,PUBLIC,hgc.gov.ao,https://hgc.gov.ao/,true,,AFRICA
+CI-ENERGY-006,Atinkou,CI,ENERGY,PRIVATE,atinkou.ci,https://atinkou.ci/,true,,AFRICA
+TZ-FINTECH-006,Kuza Capital Finance Tanzania Limited,TZ,FINTECH,PRIVATE,kuzacapital.co.tz,https://kuzacapital.co.tz/,true,LENDING,AFRICA
+CD-ENERGY-006,Kipay Energy,CD,ENERGY,PRIVATE,kipaydrc.com,https://kipaydrc.com/,true,,AFRICA
+PE-TECH-006,Grupo Electrodata,PE,TECH,PRIVATE,electrodata.com.pe,https://electrodata.com.pe/,true,CYBERSECURITY,LATAM
+QA-TECH-006,iHorizons,QA,TECH,PRIVATE,ihorizons.com,https://ihorizons.com/,true,SOFTWARE,Asia
+UY-TECH-006,Tryolabs,UY,TECH,PRIVATE,tryolabs.com,https://tryolabs.com/,true,AI,LATAM
+IE-FINTECH-006,NoFrixion Limited,IE,FINTECH,PRIVATE,nofrixion.com,https://nofrixion.com/,true,PAYMENTS,Europa
+PL-OILGAS-006,G.EN. Operator Sp. z o.o.,PL,OIL_GAS,PRIVATE,genoperator.pl,https://genoperator.pl/,true,,Europa
+LU-ENERGY-006,Encevo S.A.,LU,ENERGY,MIXED,encevo.eu,https://encevo.eu/,true,,Europa
+RO-TELECOM-006,NextGen Communications S.R.L.,RO,TELECOM,PRIVATE,next-gen.ro,https://next-gen.ro/,true,,Europa
+HU-TELECOM-006,ViDaNet Zrt.,HU,TELECOM,PRIVATE,vidanet.hu,https://vidanet.hu/,true,,Europa
+AU-HEALTH-007,Regis Healthcare Limited,AU,HEALTH,PRIVATE,regis.com.au,https://regis.com.au/,true,,OCEANIA
+DZ-TECH-007,Services Soft,DZ,TECH,PRIVATE,services-soft.com,https://services-soft.com/,true,CYBERSECURITY,AFRICA
+MA-TECH-007,Munisys,MA,TECH,PRIVATE,www.munisys.net.ma,https://www.munisys.net.ma/,true,IT_SERVICES,AFRICA
+CD-GOVERNMENT-007,Ministère du Budget,CD,GOV,PUBLIC,budget.gouv.cd,https://budget.gouv.cd/,true,,AFRICA
+CD-HEALTH-007,Centre Hospitalier Monkole,CD,HEALTH,PRIVATE,monkole.cd,https://monkole.cd/,true,,AFRICA
+CD-TELECOM-007,Société Congolaise de Fibre Optique,CD,TELECOM,PUBLIC,socof.cd,https://socof.cd/,true,,AFRICA
+CD-TECH-007,243 Technologies,CD,TECH,PRIVATE,243technologies.com,https://243technologies.com/,true,IT_SERVICES,AFRICA
+RO-FINTECH-007,Transfer Rapid Electronic,RO,FINTECH,PRIVATE,transferrapid.com,https://transferrapid.com/,true,PAYMENTS,Europa
+KE-TELECOM-007,Vilcom Networks Limited,KE,TELECOM,PRIVATE,vilcom.co.ke,https://vilcom.co.ke/,true,,AFRICA
+KE-TECH-007,Atlancis Technologies Limited,KE,TECH,PRIVATE,atlancis.com,https://atlancis.com/,true,CLOUD,AFRICA
+ET-TECH-007,ZalaTech PLC,ET,TECH,PRIVATE,zalatechs.com,https://zalatechs.com/,true,SOFTWARE,AFRICA
+AO-TELECOM-007,TV Cabo Angola,AO,TELECOM,MIXED,tvcabo.ao,https://tvcabo.ao/,true,,AFRICA
+AO-TECH-007,Gestor-Soft,AO,TECH,PRIVATE,gestor-soft.com,https://gestor-soft.com/,true,IT_SERVICES,AFRICA
+GH-TELECOM-007,OPIN Technologies,GH,TELECOM,PRIVATE,opintech.com,https://opintech.com/,true,,AFRICA
+GH-TECH-007,Dynamic Data Solutions Ltd,GH,TECH,PRIVATE,dds55.com,https://dds55.com/,true,IT_SERVICES,AFRICA
+CI-TECH-007,SaH Analytics International,CI,TECH,PRIVATE,sahanalytics.com,https://sahanalytics.com/,true,AI,AFRICA
+TZ-TELECOM-007,Habari Node PLC,TZ,TELECOM,PRIVATE,habari.co.tz,https://habari.co.tz/,true,,AFRICA
+UG-GOVERNMENT-007,Ministry of Justice and Constitutional Affairs,UG,GOV,PUBLIC,justice.go.ug,https://justice.go.ug/,true,,AFRICA
+UG-TELECOM-007,Blue Crane Communications (U) Limited,UG,TELECOM,PRIVATE,bcc.co.ug,https://bcc.co.ug/,true,,AFRICA
+CM-OILGAS-007,TotalEnergies Marketing Cameroun,CM,OIL_GAS,PRIVATE,totalenergies.cm,https://totalenergies.cm/,true,,AFRICA
+CM-GOVERNMENT-007,Ministère des Finances,CM,GOV,PUBLIC,minfi.gov.cm,https://minfi.gov.cm/,true,,AFRICA
+NZ-GOVERNMENT-007,New Zealand Police,NZ,GOV,PUBLIC,police.govt.nz,https://police.govt.nz/,true,,OCEANIA
+DZ-HEALTH-007,Institut Pasteur d'Algérie,DZ,HEALTH,PUBLIC,pasteur.dz,https://pasteur.dz/,true,,AFRICA
+DZ-FINTECH-007,ALPAY,DZ,FINTECH,PRIVATE,alpay.io,https://alpay.io/,true,PAYMENTS,AFRICA
+NZ-TELECOM-007,Kordia Limited,NZ,TELECOM,PUBLIC,kordia.co.nz,https://kordia.co.nz/,true,,OCEANIA
+TW-TELECOM-007,凱擘股份有限公司,TW,TELECOM,PRIVATE,www.kbro.com.tw,https://www.kbro.com.tw/,true,,Asia
+EG-TECH-007,Benya,EG,TECH,PRIVATE,benya.capital,https://benya.capital/,true,IT_SERVICES,AFRICA
+AO-HEALTH-007,Instituto Nacional de Investigação em Saúde,AO,HEALTH,PUBLIC,inis.gov.ao,https://inis.gov.ao/,true,,AFRICA
+CI-ENERGY-007,Biovéa Energie,CI,ENERGY,PRIVATE,biovea-energie.com,https://biovea-energie.com/,true,,AFRICA
+TZ-FINTECH-007,Y9 Microfinance Limited,TZ,FINTECH,PRIVATE,y9bank.com,https://y9bank.com/,true,LENDING,AFRICA
+PE-TECH-007,Corporación Sapia,PE,TECH,PRIVATE,www.sapia.com.pe,https://www.sapia.com.pe/,true,IT_SERVICES,LATAM
+QA-TECH-007,Aamal Information Technology,QA,TECH,PRIVATE,aamalit.com,https://aamalit.com/,true,IT_SERVICES,Asia
+UY-TECH-007,Qubika,UY,TECH,PRIVATE,qubika.com,https://qubika.com/,true,IT_SERVICES,LATAM
+IE-FINTECH-007,Circit Limited,IE,FINTECH,PRIVATE,circit.io,https://circit.io/,true,OPEN_FINANCE,Europa
+PL-OILGAS-007,DUON Polska Sp. z o.o.,PL,OIL_GAS,PRIVATE,duon.pl,https://duon.pl/,true,,Europa
+LU-ENERGY-007,SUDenergie S.A.,LU,ENERGY,PUBLIC,sudenergie.lu,https://sudenergie.lu/,true,,Europa
+RO-TELECOM-007,GTS Telecom S.R.L.,RO,TELECOM,PRIVATE,gts.ro,https://gts.ro/,true,,Europa
+HU-TELECOM-007,ZNET Telekom Zrt.,HU,TELECOM,PRIVATE,zt.hu,https://zt.hu/,true,,Europa
+AU-HEALTH-008,Australian Clinical Labs Limited,AU,HEALTH,PRIVATE,clinicallabs.com.au,https://clinicallabs.com.au/,true,,OCEANIA
+DZ-TECH-008,Intervalle Technologies,DZ,TECH,PRIVATE,intervalle-technologies.com,https://intervalle-technologies.com/,true,IT_SERVICES,AFRICA
+MA-TECH-008,Maroc Datacenter,MA,TECH,PRIVATE,mdc.ma,https://mdc.ma/,true,CLOUD,AFRICA
+CD-GOVERNMENT-008,Ministère de l'Intérieur Sécurité Décentralisation et Affaires Coutumières,CD,GOV,PUBLIC,interieur.gouv.cd,https://interieur.gouv.cd/,true,,AFRICA
+CD-HEALTH-008,HEAL Africa,CD,HEALTH,PRIVATE,healafrica.org,https://healafrica.org/,true,,AFRICA
+CD-TELECOM-008,Microcom,CD,TELECOM,PRIVATE,microcom-rdc.net,https://microcom-rdc.net/,true,,AFRICA
+CD-TECH-008,SIA RDC,CD,TECH,PRIVATE,sia-rdc.com,https://sia-rdc.com/,true,IT_SERVICES,AFRICA
+RO-FINTECH-008,Token Payment Services,RO,FINTECH,PRIVATE,odero.ro,https://odero.ro/,true,PAYMENTS,Europa
+IE-BANK-008,Bankinter Ireland Branch (Avant Money),IE,BANKING,PRIVATE,avantmoney.ie,https://avantmoney.ie/,true,,Europa
+KE-TELECOM-008,Mawingu Networks Limited,KE,TELECOM,PRIVATE,mawingu.co,https://mawingu.co/,true,,AFRICA
+KE-TECH-008,Truehost Cloud,KE,TECH,PRIVATE,truehost.co.ke,https://truehost.co.ke/,true,CLOUD,AFRICA
+ET-TECH-008,Abyssinia Software Technology PLC,ET,TECH,PRIVATE,abyssiniasoftware.com,https://abyssiniasoftware.com/,true,SOFTWARE,AFRICA
+AO-TELECOM-008,Multitel,AO,TELECOM,MIXED,multitel.co.ao,https://multitel.co.ao/,true,,AFRICA
+GH-TELECOM-008,INET Communication Limited,GH,TELECOM,PRIVATE,inet.com.gh,https://inet.com.gh/,true,,AFRICA
+GH-TECH-008,Apotica Company Limited,GH,TECH,PRIVATE,apotica.net,https://apotica.net/,true,IT_SERVICES,AFRICA
+CI-TECH-008,Ebenyx Technologies,CI,TECH,PRIVATE,ebenyx.com,https://ebenyx.com/,true,IT_SERVICES,AFRICA
+TZ-TELECOM-008,Aptus Solutions Ltd,TZ,TELECOM,PRIVATE,aptus.co.tz,https://aptus.co.tz/,true,,AFRICA
+UG-GOVERNMENT-008,Ministry of Internal Affairs,UG,GOV,PUBLIC,mia.go.ug,https://mia.go.ug/,true,,AFRICA
+CM-OILGAS-008,Neptune Oil,CM,OIL_GAS,PRIVATE,neptune-oil.com,https://neptune-oil.com/,true,,AFRICA
+CM-GOVERNMENT-008,Ministère des Postes et Télécommunications,CM,GOV,PUBLIC,minpostel.gov.cm,https://minpostel.gov.cm/,true,,AFRICA
+NZ-GOVERNMENT-008,New Zealand Defence Force,NZ,GOV,PUBLIC,nzdf.mil.nz,https://nzdf.mil.nz/,true,,OCEANIA
+DZ-HEALTH-008,Institut National de Santé Publique,DZ,HEALTH,PUBLIC,insp.dz,https://insp.dz/,true,,AFRICA
+DZ-FINTECH-008,Guiddini,DZ,FINTECH,PRIVATE,guiddini.com,https://guiddini.com/,true,PAYMENTS,AFRICA
+NZ-TELECOM-008,Northpower Fibre Limited,NZ,TELECOM,PUBLIC,northpower.nz,https://northpower.nz/,true,,OCEANIA
+TW-TELECOM-008,中嘉數位股份有限公司,TW,TELECOM,PRIVATE,homeplus.net.tw,https://homeplus.net.tw/,true,,Asia
+EG-TECH-008,Advanced Computer Technology (ACT),EG,TECH,PRIVATE,advancedcomputertechnology.com,https://advancedcomputertechnology.com/,true,IT_SERVICES,AFRICA
+AO-HEALTH-008,Agência Reguladora de Medicamentos e Tecnologias de Saúde,AO,HEALTH,PUBLIC,armed.gov.ao,https://armed.gov.ao/,true,,AFRICA
+TZ-FINTECH-008,Tembo,TZ,FINTECH,PRIVATE,temboplus.com,https://temboplus.com/,true,PAYMENTS,AFRICA
+PE-TECH-008,Royal Systems,PE,TECH,PRIVATE,royalsystems.net,https://royalsystems.net/,true,SOFTWARE,LATAM
+QA-TECH-008,Delta Business Systems WLL,QA,TECH,PRIVATE,dbsqatar.com,https://dbsqatar.com/,true,IT_SERVICES,Asia
+UY-TECH-008,Pyxis,UY,TECH,PRIVATE,pyxis.tech,https://pyxis.tech/,true,IT_SERVICES,LATAM
+IE-FINTECH-008,FEXCO,IE,FINTECH,PRIVATE,fexco.com,https://fexco.com/,true,PAYMENTS,Europa
+PL-OILGAS-008,Elenger Polska Sp. z o.o.,PL,OIL_GAS,PRIVATE,elenger.pl,https://elenger.pl/,true,,Europa
+LU-ENERGY-008,Sudstroum S.à r.l.,LU,ENERGY,PUBLIC,sudstroum.lu,https://sudstroum.lu/,true,,Europa
+RO-TELECOM-008,iNES Group S.R.L.,RO,TELECOM,PRIVATE,ines.ro,https://ines.ro/,true,,Europa
+HU-TELECOM-008,PARISAT Kft.,HU,TELECOM,PRIVATE,parisat.hu,https://parisat.hu/,true,,Europa
+AU-HEALTH-009,Monash IVF Group Limited,AU,HEALTH,PRIVATE,monashivfgroup.com.au,https://monashivfgroup.com.au/,true,,OCEANIA
+DZ-TECH-009,Cetelex Technology,DZ,TECH,PRIVATE,cetelex.com,https://cetelex.com/,true,IT_SERVICES,AFRICA
+MA-TECH-009,N+ONE Datacenters,MA,TECH,PRIVATE,nplusone.africa,https://nplusone.africa/,true,CLOUD,AFRICA
+CD-GOVERNMENT-009,Ministère des Affaires Étrangères Coopération Internationale Francophonie et Diaspora Congolaise,CD,GOV,PUBLIC,diplomatie.gouv.cd,https://diplomatie.gouv.cd/,true,,AFRICA
+CD-HEALTH-009,Centre Hospitalier Initiative Plus,CD,HEALTH,PRIVATE,chip.cd,https://chip.cd/,true,,AFRICA
+CD-TELECOM-009,Global Broadband Solution,CD,TELECOM,PRIVATE,gbs.cd,https://gbs.cd/,true,,AFRICA
+CD-TECH-009,PARAXYS SARLU,CD,TECH,PRIVATE,paraxys.com,https://paraxys.com/,true,IT_SERVICES,AFRICA
+RO-FINTECH-009,Credex IFN,RO,FINTECH,PRIVATE,credex.ro,https://credex.ro/,true,LENDING,Europa
+IE-BANK-009,U.S. Bank Europe DAC,IE,BANKING,PRIVATE,elavon.ie,https://elavon.ie/,true,,Europa
+KE-TELECOM-009,Frontier Optical Networks Limited,KE,TELECOM,PRIVATE,fon.co.ke,https://fon.co.ke/,true,,AFRICA
+KE-TECH-009,Serianu Limited,KE,TECH,PRIVATE,serianu.com,https://serianu.com/,true,CYBERSECURITY,AFRICA
+ET-TECH-009,ZayTech IT Solutions,ET,TECH,PRIVATE,zayride.com,https://zayride.com/,true,PLATFORM,AFRICA
+AO-TELECOM-009,Infrasat,AO,TELECOM,PUBLIC,infrasat.co.ao,https://infrasat.co.ao/,true,,AFRICA
+GH-TELECOM-009,Ozone Broadband,GH,TELECOM,PRIVATE,ozonebroadband.com,https://ozonebroadband.com/,true,,AFRICA
+GH-TECH-009,Persol Systems Limited,GH,TECH,PRIVATE,persol.net,https://persol.net/,true,SOFTWARE,AFRICA
+CI-TECH-009,SONEC Africa,CI,TECH,PRIVATE,sonecafrica.com,https://sonecafrica.com/,true,SOFTWARE,AFRICA
+TZ-TELECOM-009,Tanzania Communications Regulatory Authority,TZ,TELECOM,PUBLIC,tcra.go.tz,https://tcra.go.tz/,true,,AFRICA
+UG-GOVERNMENT-009,Ministry of Works and Transport,UG,GOV,PUBLIC,works.go.ug,https://works.go.ug/,true,,AFRICA
+CM-GOVERNMENT-009,Ministère de l'Administration Territoriale,CM,GOV,PUBLIC,minat.gov.cm,https://minat.gov.cm/,true,,AFRICA
+NZ-GOVERNMENT-009,Ministry of Justice,NZ,GOV,PUBLIC,justice.govt.nz,https://justice.govt.nz/,true,,OCEANIA
+DZ-HEALTH-009,Pharmacie Centrale des Hôpitaux,DZ,HEALTH,PUBLIC,pch.dz,https://pch.dz/,true,,AFRICA
+DZ-FINTECH-009,Gifty,DZ,FINTECH,PRIVATE,gifty.dz,https://gifty.dz/,true,WALLET,AFRICA
+NZ-TELECOM-009,Devoli,NZ,TELECOM,PRIVATE,devoli.com,https://devoli.com/,true,,OCEANIA
+TW-TELECOM-009,全國數位有線電視股份有限公司,TW,TELECOM,PRIVATE,dctv.net.tw,https://dctv.net.tw/,true,,Asia
+EG-TECH-009,Link Development,EG,TECH,PRIVATE,linkdevelopment.com,https://linkdevelopment.com/,true,SOFTWARE,AFRICA
+TZ-FINTECH-009,NALA,TZ,FINTECH,PRIVATE,nala.com,https://nala.com/,true,PAYMENTS,AFRICA
+PE-TECH-009,Crehana,PE,TECH,PRIVATE,crehana.com,https://crehana.com/,true,SOFTWARE,LATAM
+QA-TECH-009,Integrated Communications Systems,QA,TECH,PRIVATE,icsystems.co,https://icsystems.co/,true,IT_SERVICES,Asia
+UY-TECH-009,Abstracta,UY,TECH,PRIVATE,abstracta.us,https://abstracta.us/,true,IT_SERVICES,LATAM
+IE-FINTECH-009,Linked P2P Limited,IE,FINTECH,PRIVATE,linkedfinance.com,https://linkedfinance.com/,true,LENDING,Europa
+PL-OILGAS-009,Barter S.A.,PL,OIL_GAS,PRIVATE,bartergaz.pl,https://bartergaz.pl/,true,,Europa
+LU-ENERGY-009,Electris,LU,ENERGY,MIXED,electris.lu,https://electris.lu/,true,,Europa
+RO-TELECOM-009,Prime Telecom S.R.L.,RO,TELECOM,PRIVATE,primetelecom.ro,https://primetelecom.ro/,true,,Europa
+HU-TELECOM-009,Naracom Informatikai Kft.,HU,TELECOM,PRIVATE,naracom.hu,https://naracom.hu/,true,,Europa
+SE-TECH-010,Sectra AB,SE,TECH,PRIVATE,sectra.com,https://sectra.com/,true,SOFTWARE,Europa
+HK-FINTECH-010,PAX Global Technology Limited,HK,FINTECH,PRIVATE,paxglobal.com.hk,https://paxglobal.com.hk/,true,PAYMENTS,Asia
+AU-HEALTH-010,EMPAX Group Ltd,AU,HEALTH,PRIVATE,emyria.com,https://emyria.com/,true,,OCEANIA
+MA-TECH-010,Genious Communications,MA,TECH,PRIVATE,genious.net,https://genious.net/,true,CLOUD,AFRICA
+CD-GOVERNMENT-010,Ministère du Plan et de la Coordination de l'Aide au Développement,CD,GOV,PUBLIC,plan.gouv.cd,https://plan.gouv.cd/,true,,AFRICA
+CD-TELECOM-010,OrionCom,CD,TELECOM,PRIVATE,www.orion-rdc.com,https://www.orion-rdc.com/,true,,AFRICA
+CD-TECH-010,Zetoun Labs,CD,TECH,PRIVATE,zetounlabs.com,https://zetounlabs.com/,true,IT_SERVICES,AFRICA
+RO-FINTECH-010,EuroPayment Services,RO,FINTECH,PRIVATE,euplatesc.ro,https://euplatesc.ro/,true,PAYMENTS,Europa
+IE-BANK-010,BNP Paribas Dublin Branch,IE,BANKING,PRIVATE,bnpparibas.ie,https://bnpparibas.ie/,true,,Europa
+KE-TELECOM-010,Kenya Education Network Trust,KE,TELECOM,MIXED,kenet.or.ke,https://kenet.or.ke/,true,,AFRICA
+KE-TECH-010,Symphony Technologies Limited,KE,TECH,PRIVATE,symphony.co.ke,https://symphony.co.ke/,true,IT_SERVICES,AFRICA
+AO-TELECOM-010,ZAP,AO,TELECOM,PRIVATE,zap.co.ao,https://zap.co.ao/,true,,AFRICA
+GH-TELECOM-010,NRG Wireless,GH,TELECOM,PRIVATE,nrgwireless.com,https://nrgwireless.com/,true,,AFRICA
+GH-TECH-010,theSOFTtribe,GH,TECH,PRIVATE,softtribe.com,https://softtribe.com/,true,SOFTWARE,AFRICA
+CI-TECH-010,Djoli,CI,TECH,PRIVATE,djoli.africa,https://djoli.africa/,true,PLATFORM,AFRICA
+UG-GOVERNMENT-010,Ministry of Agriculture Animal Industry and Fisheries,UG,GOV,PUBLIC,agriculture.go.ug,https://agriculture.go.ug/,true,,AFRICA
+CM-GOVERNMENT-010,Ministère du Commerce,CM,GOV,PUBLIC,mincommerce.gov.cm,https://mincommerce.gov.cm/,true,,AFRICA
+NZ-GOVERNMENT-010,Department of Internal Affairs,NZ,GOV,PUBLIC,dia.govt.nz,https://dia.govt.nz/,true,,OCEANIA
+DZ-HEALTH-010,Agence Nationale des Produits Pharmaceutiques,DZ,HEALTH,PUBLIC,anpp.dz,https://anpp.dz/,true,,AFRICA
+DZ-FINTECH-010,SARL PayPart,DZ,FINTECH,PRIVATE,paypart.dz,https://paypart.dz/,true,PAYMENTS,AFRICA
+NZ-TELECOM-010,Voyager Internet Limited,NZ,TELECOM,PRIVATE,voyager.nz,https://voyager.nz/,true,,OCEANIA
+TW-TELECOM-010,大新店民主有線電視股份有限公司,TW,TELECOM,PRIVATE,www.cable-giant.com.tw,https://www.cable-giant.com.tw/,true,,Asia
+EG-TECH-010,BARQ Systems,EG,TECH,PRIVATE,barqsystems.com,https://barqsystems.com/,true,IT_SERVICES,AFRICA
+TZ-FINTECH-010,Swahilies,TZ,FINTECH,PRIVATE,swahilies.com,https://swahilies.com/,true,PAYMENTS,AFRICA
+PE-TECH-010,Keynua,PE,TECH,PRIVATE,keynua.com,https://keynua.com/,true,SOFTWARE,LATAM
+QA-TECH-010,Neuron Technologies,QA,TECH,PRIVATE,neuron.com.qa,https://neuron.com.qa/,true,IT_SERVICES,Asia
+UY-TECH-010,Infocorp,UY,TECH,PRIVATE,infocorpgroup.com,https://infocorpgroup.com/,true,SOFTWARE,LATAM
+IE-FINTECH-010,Green Crowd Limited,IE,FINTECH,PRIVATE,greencrowd.ie,https://greencrowd.ie/,true,WEALTHTECH,Europa
+PL-OILGAS-010,Anwim S.A.,PL,OIL_GAS,PRIVATE,anwim.pl,https://anwim.pl/,true,,Europa
+LU-ENERGY-010,Nordenergie S.A.,LU,ENERGY,MIXED,nordenergie.lu,https://nordenergie.lu/,true,,Europa
+RO-TELECOM-010,Euroweb România S.A.,RO,TELECOM,PRIVATE,euroweb.ro,https://euroweb.ro/,true,,Europa
+HU-TELECOM-010,Pro-M Professzionális Mobil és Hálózati Szolgáltató Zrt.,HU,TELECOM,PUBLIC,pro-m.hu,https://pro-m.hu/,true,,Europa
+HK-FINTECH-011,Hi Sun Technology (China) Limited,HK,FINTECH,PRIVATE,hisun.com.hk,https://hisun.com.hk/,true,PAYMENTS,Asia
+MA-TECH-011,Dataprotect,MA,TECH,PRIVATE,dataprotect.ma,https://dataprotect.ma/,true,CYBERSECURITY,AFRICA
+CD-GOVERNMENT-011,Ministère de la Santé Publique Hygiène et Prévoyance Sociale,CD,GOV,PUBLIC,sante.gouv.cd,https://sante.gouv.cd/,true,,AFRICA
+CD-TELECOM-011,Groupe Vivendi Africa RDC,CD,TELECOM,PRIVATE,canalbox.cd,https://canalbox.cd/,true,,AFRICA
+CD-TECH-011,Agootech,CD,TECH,PRIVATE,agootech.com,https://agootech.com/,true,SOFTWARE,AFRICA
+RO-FINTECH-011,C Solution,RO,FINTECH,PRIVATE,plati.online,https://plati.online/,true,PAYMENTS,Europa
+IE-BANK-011,Strategic Banking Corporation of Ireland,IE,BANKING,PUBLIC,sbci.gov.ie,https://sbci.gov.ie/,true,,Europa
+KE-TELECOM-011,Savanna Fibre (Kenya) Limited,KE,TELECOM,PRIVATE,savannafibre.co.ke,https://savannafibre.co.ke/,true,,AFRICA
+KE-TECH-011,Copy Cat Limited,KE,TECH,PRIVATE,copycatgroup.com,https://copycatgroup.com/,true,IT_SERVICES,AFRICA
+AO-TELECOM-011,Startel,AO,TELECOM,PRIVATE,startel.ao,https://startel.ao/,true,,AFRICA
+GH-TELECOM-011,CoLi Link Ghana Ltd,GH,TELECOM,PRIVATE,coli.com.gh,https://coli.com.gh/,true,,AFRICA
+GH-TECH-011,IPMC Ghana Limited,GH,TECH,PRIVATE,ipmcghana.com,https://ipmcghana.com/,true,IT_SERVICES,AFRICA
+CI-TECH-011,La Ruche Health,CI,TECH,PRIVATE,laruche.health,https://laruche.health/,true,PLATFORM,AFRICA
+UG-GOVERNMENT-011,Ministry of Water and Environment,UG,GOV,PUBLIC,mwe.go.ug,https://mwe.go.ug/,true,,AFRICA
+CM-GOVERNMENT-011,Ministère de la Fonction Publique et de la Réforme Administrative,CM,GOV,PUBLIC,minfopra.gov.cm,https://minfopra.gov.cm/,true,,AFRICA
+NZ-GOVERNMENT-011,Ministry for Primary Industries,NZ,GOV,PUBLIC,mpi.govt.nz,https://mpi.govt.nz/,true,,OCEANIA
+SE-TECH-011,Lagercrantz Group AB,SE,TECH,PRIVATE,lagercrantz.com,https://lagercrantz.com/,true,HARDWARE,Europa
+AU-HEALTH-011,Australian Unity Limited,AU,HEALTH,PRIVATE,australianunity.com.au,https://australianunity.com.au/,true,,OCEANIA
+DZ-HEALTH-011,Clinique Al Azhar,DZ,HEALTH,PRIVATE,cliniquealazhar.com,https://cliniquealazhar.com/,true,,AFRICA
+NZ-TELECOM-011,Vital Limited,NZ,TELECOM,PRIVATE,vital.co.nz,https://vital.co.nz/,true,,OCEANIA
+TW-TELECOM-011,台灣智慧光網股份有限公司,TW,TELECOM,PRIVATE,www.taifo.com.tw,https://www.taifo.com.tw/,true,,Asia
+EG-TECH-011,Mideast Communication Systems (MCS),EG,TECH,PRIVATE,mcsholding.com,https://mcsholding.com/,true,IT_SERVICES,AFRICA
+TZ-FINTECH-011,EvMak Tanzania Limited,TZ,FINTECH,PRIVATE,evmak.com,https://evmak.com/,true,PAYMENTS,AFRICA
