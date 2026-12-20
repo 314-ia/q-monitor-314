@@ -73,12 +73,21 @@ progress() {   # newest mtime among the engine's batches and this sector's run s
   done
   echo "$newest"
 }
-run_watched() {   # run_watched SECTOR WORK → the run's exit code, or 124 if it was stopped for making no progress
+run_watched() {   # run_watched SECTOR WORK → the run's exit code, 124 if stopped for making no progress, 125 at QMONITOR_HARD_END
   local start pid py last
   start=$(date +%s)
   bash scripts/sector_global.sh "$1" run "$2" & pid=$!
   while kill -0 "$pid" 2>/dev/null; do
     sleep 30
+    # Hard end of the night (QMONITOR_HARD_END, seconds since the epoch; 2026-12-20): the running sector is stopped the
+    # same way as a stalled one. What it recorded stays; the rest of the sector waits for the next night.
+    if [[ "${QMONITOR_HARD_END:-}" =~ ^[0-9]+$ ]] && (( $(date +%s) >= QMONITOR_HARD_END )); then
+      echo "Fin del horario de medición: se detiene la corrida de $1; lo que falta queda para la noche siguiente."
+      py=$(pgrep -P "$pid" -f 'qmonitor\.fintech_global run' | head -1)
+      if [[ -n "$py" ]]; then kill -ABRT "$py"; sleep 10; kill -KILL "$py" 2>/dev/null; else kill -TERM "$pid" 2>/dev/null; fi
+      wait "$pid" 2>/dev/null
+      return 125
+    fi
     last=$(progress "$1"); (( last > start )) || last=$start
     if (( $(date +%s) - last > STALL * 60 )); then
       echo "Sin avance en $STALL minutos: se registra dónde quedó el motor y se detiene la corrida."
@@ -92,6 +101,7 @@ run_watched() {   # run_watched SECTOR WORK → the run's exit code, or 124 if i
 }
 paused() { compgen -G "$ROOT/instance/public-tls-pilot/STOP" > /dev/null || compgen -G "$ROOT/instance/*-global/STOP" > /dev/null; }
 
+# QMONITOR_HARD_END (same unit) stops a sector still running at that time, which then counts as left for the next night.
 # Optional hour limit (QMONITOR_DEADLINE, seconds since the epoch; set by catalog-growth/cycle.sh since 2026-12-18 so the
 # night ends by 08:00): past it no new sector starts. A sector already running finishes; the rest wait for the next night
 # with nothing reserved, and the run ends with code 4 instead of 0.
@@ -131,6 +141,7 @@ for SECTOR in $SECTORS; do
     bash scripts/sector_global.sh "$SECTOR" review "$WORK" || { FAILED+=("$SECTOR: review"); break; }
     run_watched "$SECTOR" "$WORK"; RC=$?
     if [[ $RC == 0 ]]; then DONE+=("$SECTOR"); break; fi
+    if [[ $RC == 125 ]]; then LATE+=("$SECTOR"); break; fi
     if [[ $TRY == 1 ]] && ! paused; then
       echo "La corrida de $SECTOR terminó con código $RC sin marca de pausa: se reintenta una vez con lo que quedó sin medir."
       echo "Reintento de $SECTOR tras código $RC."   # línea que lee el ciclo para su resumen

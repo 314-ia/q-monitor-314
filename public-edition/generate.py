@@ -19,6 +19,7 @@ COUNTRY_ES={'BR':'Brasil','CA':'Canadá','US':'Estados Unidos',
             # Countries of the stock-exchange listings (2026-12-12): STOXX Europe 600, Nikkei 225, Hong Kong.
             'BE':'Bélgica','CH':'Suiza','HK':'Hong Kong','IE':'Irlanda','JP':'Japón','LU':'Luxemburgo','NL':'Países Bajos','NO':'Noruega','PL':'Polonia',
             'PY':'Paraguay',   # added 2026-12-13 at the operator's request
+            'BO':'Bolivia',    # added 2026-12-19 at the operator's request
             # Europe and Asia, added 2026-12-13 at the operator's request.
             'CZ':'República Checa','GR':'Grecia','HU':'Hungría','RO':'Rumania','TR':'Turquía',
             'ID':'Indonesia','IL':'Israel','PH':'Filipinas','SA':'Arabia Saudita','SG':'Singapur','TH':'Tailandia','TW':'Taiwán','VN':'Vietnam',
