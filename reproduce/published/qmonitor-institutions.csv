@@ -678,11 +678,22 @@ nib holdings limited,AU,HEALTH
 Ramsay Health Care Limited,AU,HEALTH
 Regis Healthcare Limited,AU,HEALTH
 Sonic Healthcare Limited,AU,HEALTH
+88 Energy Limited,AU,OIL_GAS
 Ampol Limited,AU,OIL_GAS
 APA Group,AU,OIL_GAS
 Beach Energy Limited,AU,OIL_GAS
+Beetaloo Energy Australia Limited,AU,OIL_GAS
+Buru Energy Limited,AU,OIL_GAS
 Carnarvon Energy Limited,AU,OIL_GAS
+Central Petroleum Limited,AU,OIL_GAS
+Comet Ridge Limited,AU,OIL_GAS
 Cooper Energy Limited,AU,OIL_GAS
+Cue Energy Resources Limited,AU,OIL_GAS
+Elixir Energy Limited,AU,OIL_GAS
+Horizon Oil Limited,AU,OIL_GAS
+Invictus Energy Ltd,AU,OIL_GAS
+Karoon Energy Ltd,AU,OIL_GAS
+Omega Oil & Gas Limited,AU,OIL_GAS
 Santos Limited,AU,OIL_GAS
 Strike Energy Limited,AU,OIL_GAS
 Viva Energy Group Limited,AU,OIL_GAS
@@ -785,6 +796,126 @@ Digi Communications Belgium,BE,TELECOM
 Orange Belgium,BE,TELECOM
 Proximus,BE,TELECOM
 Telenet,BE,TELECOM
+Banco BISA S.A.,BO,BANKING
+Banco Central de Bolivia,BO,BANKING
+Banco de Crédito de Bolivia S.A.,BO,BANKING
+Banco de Desarrollo Productivo S.A.M.,BO,BANKING
+Banco Económico S.A.,BO,BANKING
+Banco Fortaleza S.A.,BO,BANKING
+Banco Ganadero S.A.,BO,BANKING
+Banco Mercantil Santa Cruz S.A.,BO,BANKING
+Banco Nacional de Bolivia S.A.,BO,BANKING
+Banco para el Fomento a Iniciativas Económicas S.A.,BO,BANKING
+Banco Prodem S.A.,BO,BANKING
+Banco PyME de la Comunidad S.A.,BO,BANKING
+Banco PyME Ecofuturo S.A.,BO,BANKING
+Banco Solidario S.A.,BO,BANKING
+Banco Unión S.A.,BO,BANKING
+Autoridad de Fiscalización de Electricidad y Tecnología Nuclear,BO,ENERGY
+Comité Nacional de Despacho de Carga,BO,ENERGY
+Compañía Boliviana de Energía Eléctrica S.A.,BO,ENERGY
+Compañía Eléctrica Sucre S.A.,BO,ENERGY
+Cooperativa Rural de Electrificación R.L.,BO,ENERGY
+Distribuidora de Electricidad La Paz S.A. DELAPAZ,BO,ENERGY
+Empresa de Luz y Fuerza Eléctrica Cochabamba S.A.,BO,ENERGY
+Empresa Eléctrica ENDE Corani S.A.,BO,ENERGY
+Empresa Eléctrica ENDE Guaracachi S.A.,BO,ENERGY
+Empresa Nacional de Electricidad,BO,ENERGY
+ENDE Andina S.A.M.,BO,ENERGY
+ENDE Delbeni S.A.M.,BO,ENERGY
+ENDE Deoruro S.A.,BO,ENERGY
+ENDE Transmisión S.A.,BO,ENERGY
+ENDE Valle Hermoso S.A.,BO,ENERGY
+Gas & Electricidad S.A.,BO,ENERGY
+Hidroeléctrica Boliviana S.A.,BO,ENERGY
+ISA Energía Bolivia S.A.,BO,ENERGY
+Servicios Eléctricos de Tarija,BO,ENERGY
+Servicios Eléctricos Potosí S.A.,BO,ENERGY
+DB1 Empresa de Tecnología Financiera S.A.,BO,FINTECH
+El Dorado Bolivia S.R.L.,BO,FINTECH
+Koywe S.R.L.,BO,FINTECH
+Libélula S.R.L.,BO,FINTECH
+Linkser S.A.,BO,FINTECH
+PayLink Solutions S.R.L.,BO,FINTECH
+Red Enlace ATC S.A.,BO,FINTECH
+Salteños Bolivia S.R.L.,BO,FINTECH
+Smartfastpay Company Bolivia S.R.L.,BO,FINTECH
+Stable Value S.R.L.,BO,FINTECH
+Tu Cuate S.R.L.,BO,FINTECH
+Vita Solution SpA Sucursal Bolivia,BO,FINTECH
+Contraloría General del Estado,BO,GOV
+Cámara de Diputados,BO,GOV
+Cámara de Senadores,BO,GOV
+Ministerio de Defensa,BO,GOV
+Ministerio de Desarrollo Productivo Rural y Agua,BO,GOV
+Ministerio de Economía y Finanzas Públicas,BO,GOV
+Ministerio de Educación,BO,GOV
+Ministerio de Gobierno,BO,GOV
+Ministerio de Hidrocarburos y Energías,BO,GOV
+Ministerio de la Presidencia,BO,GOV
+Ministerio de Minería y Metalurgia,BO,GOV
+Ministerio de Obras Públicas Servicios y Vivienda,BO,GOV
+Ministerio de Relaciones Exteriores,BO,GOV
+Ministerio de Salud y Deportes,BO,GOV
+Ministerio de Trabajo Empleo y Previsión Social,BO,GOV
+Procuraduría General del Estado,BO,GOV
+Tribunal Agroambiental,BO,GOV
+Tribunal Constitucional Plurinacional,BO,GOV
+Tribunal Supremo de Justicia,BO,GOV
+Órgano Electoral Plurinacional,BO,GOV
+Agencia Estatal de Medicamentos y Tecnologías en Salud,BO,HEALTH
+Caja Bancaria Estatal de Salud,BO,HEALTH
+Caja de Salud CORDES,BO,HEALTH
+Caja de Salud de Caminos y R.A.,BO,HEALTH
+Caja de Salud de la Banca Privada,BO,HEALTH
+Caja Nacional de Salud,BO,HEALTH
+Caja Petrolera de Salud,BO,HEALTH
+Central de Abastecimiento y Suministros de Salud,BO,HEALTH
+Clínica Foianini,BO,HEALTH
+Clínica Metropolitana de las Américas S.A.,BO,HEALTH
+Corporación del Seguro Social Militar,BO,HEALTH
+Hospital Arco Iris,BO,HEALTH
+Instituto Nacional de Laboratorios de Salud,BO,HEALTH
+Seguro Integral de Salud SINEC,BO,HEALTH
+Seguro Social Universitario Cochabamba,BO,HEALTH
+Seguro Social Universitario de Oruro,BO,HEALTH
+Seguro Social Universitario de Santa Cruz,BO,HEALTH
+Seguro Social Universitario La Paz,BO,HEALTH
+Agencia Nacional de Hidrocarburos,BO,OIL_GAS
+Empresa Boliviana de Industrialización de Hidrocarburos,BO,OIL_GAS
+Empresa Tarijeña del Gas,BO,OIL_GAS
+Gas TransBoliviano S.A.,BO,OIL_GAS
+Yacimientos Petrolíferos Fiscales Bolivianos,BO,OIL_GAS
+YPFB Andina S.A.,BO,OIL_GAS
+YPFB Aviación S.A.,BO,OIL_GAS
+YPFB Chaco S.A.,BO,OIL_GAS
+YPFB Logística S.A.,BO,OIL_GAS
+YPFB Refinación S.A.,BO,OIL_GAS
+YPFB Transierra S.A.,BO,OIL_GAS
+YPFB Transporte S.A.,BO,OIL_GAS
+BIPNET S.R.L.,BO,TECH
+Datec,BO,TECH
+Dualbiz S.R.L.,BO,TECH
+ENORS S.R.L.,BO,TECH
+GeneraCenter,BO,TECH
+Jalasoft S.R.L.,BO,TECH
+KallpaTech Solutions,BO,TECH
+Agencia Boliviana Espacial,BO,TELECOM
+Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes,BO,TELECOM
+AXS Bolivia S.A.,BO,TELECOM
+Cooperativa de Telecomunicaciones Cochabamba R.L.,BO,TELECOM
+Cooperativa de Telecomunicaciones La Paz R.L.,BO,TELECOM
+Cooperativa de Telecomunicaciones Oruro R.L.,BO,TELECOM
+Cooperativa de Telecomunicaciones Potosí R.L.,BO,TELECOM
+Cooperativa de Telecomunicaciones Santa Cruz R.L.,BO,TELECOM
+Cooperativa de Telecomunicaciones Sucre R.L.,BO,TELECOM
+Cooperativa de Telecomunicaciones Tarija R.L.,BO,TELECOM
+Cooperativa de Telecomunicaciones Trinidad R.L.,BO,TELECOM
+Empresa Nacional de Telecomunicaciones S.A.,BO,TELECOM
+Maplenet,BO,TELECOM
+MegaLink S.R.L.,BO,TELECOM
+Nuevatel PCS de Bolivia S.A.,BO,TELECOM
+Telefónica Celular de Bolivia S.A.,BO,TELECOM
 Banco ABC Brasil S.A.,BR,BANKING
 Banco Andbank (Brasil) S.A.,BR,BANKING
 Banco BMG S.A.,BR,BANKING
@@ -1105,12 +1236,19 @@ Multipay Congo SA,CD,FINTECH
 Okapi RDC,CD,FINTECH
 PayWay Congo SARL,CD,FINTECH
 Vodacash SA,CD,FINTECH
+Autorité de Régulation de la Sous-Traitance dans le Secteur Privé,CD,GOV
+Autorité de Régulation du secteur de l'Électricité,CD,GOV
+Autorité de Régulation et de Contrôle des Assurances,CD,GOV
 Conseil Supérieur de la Magistrature,CD,GOV
 Cour constitutionnelle,CD,GOV
+Direction Générale des Douanes et Accises,CD,GOV
+Direction Générale des Impôts,CD,GOV
 Ministère de l'Intérieur Sécurité Décentralisation et Affaires Coutumières,CD,GOV
+Ministère de la Fonction Publique Modernisation de l'Administration et Innovation du Service Public,CD,GOV
 Ministère de la Santé Publique Hygiène et Prévoyance Sociale,CD,GOV
 Ministère des Affaires Étrangères Coopération Internationale Francophonie et Diaspora Congolaise,CD,GOV
 Ministère des Finances,CD,GOV
+Ministère des Mines,CD,GOV
 Ministère du Budget,CD,GOV
 Ministère du Plan et de la Coordination de l'Aide au Développement,CD,GOV
 Primature,CD,GOV
@@ -1468,13 +1606,21 @@ Maviance PLC,CM,FINTECH
 NOKASH,CM,FINTECH
 Orange Money Cameroun,CM,FINTECH
 PayUnit,CM,FINTECH
+Agence Nationale des Technologies de l'Information et de la Communication,CM,GOV
 Assemblée Nationale du Cameroun,CM,GOV
 Conseil Constitutionnel du Cameroun,CM,GOV
 Cour Suprême du Cameroun,CM,GOV
+Elections Cameroon,CM,GOV
 Ministère de l'Administration Territoriale,CM,GOV
+Ministère de l'Eau et de l'Energie,CM,GOV
+Ministère de l'Economie de la Planification et de l'Aménagement du Territoire,CM,GOV
+Ministère de l'Enseignement Supérieur,CM,GOV
 Ministère de la Fonction Publique et de la Réforme Administrative,CM,GOV
+Ministère des Enseignements Secondaires,CM,GOV
 Ministère des Finances,CM,GOV
 Ministère des Postes et Télécommunications,CM,GOV
+Ministère des Relations Extérieures,CM,GOV
+Ministère des Travaux Publics,CM,GOV
 Ministère du Commerce,CM,GOV
 Présidence de la République du Cameroun,CM,GOV
 Services du Premier Ministre,CM,GOV
@@ -2493,13 +2639,20 @@ Sidi Kerir Petrochemicals Company (Sidpec),EG,OIL_GAS
 Advanced Computer Technology (ACT),EG,TECH
 BARQ Systems,EG,TECH
 Benya,EG,TECH
+Brightskies,EG,TECH
 CyShield,EG,TECH
 DIGITIZE for Investment and Technology,EG,TECH
+egabi Solutions,EG,TECH
+Egypt Trust,EG,TECH
+eSpace,EG,TECH
+Informatique For Information Technology,EG,TECH
 ITWorx,EG,TECH
+Link Datacenter,EG,TECH
 Link Development,EG,TECH
 Mideast Communication Systems (MCS),EG,TECH
 Pulse by Solutions (Giza Systems),EG,TECH
 Raya Information Technology,EG,TECH
+The Engineering Company for the Development of Digital Systems (RDI),EG,TECH
 Xpress Integration,EG,TECH
 أورنج مصر,EG,TELECOM
 اتصالات مصر,EG,TELECOM
@@ -2842,6 +2995,11 @@ IE Network Solutions PLC,ET,TECH
 ZalaTech PLC,ET,TECH
 ZayTech IT Solutions,ET,TECH
 ZERGAW Cloud,ET,TECH
+Ethio telecom,ET,TELECOM
+Ethiopian Communications Authority,ET,TELECOM
+Safaricom Telecommunications Ethiopia PLC,ET,TELECOM
+Uplink Technologies Limited,ET,TELECOM
+WebSprix IT Solution PLC,ET,TELECOM
 Aktia,FI,BANKING
 Alisa Bank,FI,BANKING
 Danske Bank Finland,FI,BANKING
@@ -3393,14 +3551,21 @@ Springfield Exploration and Production Limited,GH,OIL_GAS
 Tema Oil Refinery,GH,OIL_GAS
 TotalEnergies Marketing Ghana PLC,GH,OIL_GAS
 Apotica Company Limited,GH,TECH
+Bsystems Limited,GH,TECH
 Databytes Limited,GH,TECH
 Dynamic Data Solutions Ltd,GH,TECH
 e-Crime Bureau Limited,GH,TECH
+Farmerline,GH,TECH
+Ghana Dot Com Limited,GH,TECH
 Inveteck Global Limited,GH,TECH
 IPMC Ghana Limited,GH,TECH
 Margins ID Group,GH,TECH
+Npontu Technologies,GH,TECH
+ONIX Data Centres (Ghana) Limited,GH,TECH
 Ostec Limited,GH,TECH
 Persol Systems Limited,GH,TECH
+Rancard Solutions Ltd,GH,TECH
+Super Tech Limited,GH,TECH
 theSOFTtribe,GH,TECH
 Virtual Infosec Africa Limited,GH,TECH
 CoLi Link Ghana Ltd,GH,TELECOM
@@ -3435,15 +3600,19 @@ Enaon EDA,GR,ENERGY
 Enerwave Ανώνυμη Εταιρεία,GR,ENERGY
 Eunice Energy Group,GR,ENERGY
 Faria Renewables,GR,ENERGY
+Hellenic Hydrogen,GR,ENERGY
 Metlen Energy & Metals,GR,ENERGY
 MORE Motor Oil Renewable Energy,GR,ENERGY
 NRG Supply and Trading Α.Ε.,GR,ENERGY
+Optimus Energy Α.Ε.,GR,ENERGY
+Solar Energy Θωμάς Σουμπάσης ΜΕΠΕ,GR,ENERGY
 Terna Energy,GR,ENERGY
 Volton Hellenic Energy Α.Ε.,GR,ENERGY
 Watt+Volt Α.Ε.,GR,ENERGY
 ΑΔΜΗΕ Συμμετοχών ΑΕ,GR,ENERGY
 Ανεξάρτητος Διαχειριστής Μεταφοράς Ηλεκτρικής Ενέργειας,GR,ENERGY
 ΔΕΗ Ανανεώσιμες,GR,ENERGY
+ΔΕΠΑ Διεθνών Έργων Α.Ε.,GR,ENERGY
 Δημόσια Επιχείρηση Ηλεκτρισμού,GR,ENERGY
 Διαχειριστής ΑΠΕ και Εγγυήσεων Προέλευσης,GR,ENERGY
 Διαχειριστής Ελληνικού Δικτύου Διανομής Ηλεκτρικής Ενέργειας,GR,ENERGY
@@ -3453,10 +3622,13 @@ Watt+Volt Α.Ε.,GR,ENERGY
 Κορινθος Power,GR,ENERGY
 Ρυθμιστική Αρχή Αποβλήτων Ενέργειας και Υδάτων,GR,ENERGY
 Φυσικό Αέριο Ελληνική Εταιρεία Ενέργειας,GR,ENERGY
+Όμιλος Κοπελούζου,GR,ENERGY
 AFI Microfinance Ανώνυμη Εταιρεία,GR,FINTECH
 Agreed Payments Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
 Alpha Finance Ανώνυμη Εταιρεία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH
 ALPHA TRUST Ανώνυμη Εταιρεία Συμμετοχών,GR,FINTECH
+Ambrosia Capital Hellas Α.Ε.Π.Ε.Υ.,GR,FINTECH
+AssetWise Capital Management Α.Ε.Π.Ε.Υ.,GR,FINTECH
 AXON Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Bcash Ανώνυμη Εταιρεία,GR,FINTECH
 BETA Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
@@ -3465,12 +3637,15 @@ Capital Wallet Greece Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,
 Cardlink Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
 CrediaPantelakis Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Direct Pay Ανώνυμη Εταιρεία Ίδρυμα Πληρωμών,GR,FINTECH
+DXA Capital Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Epic Ανώνυμη Εταιρία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH
 Eurobank Equities Ανώνυμη Εταιρεία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH
 EUROCORP Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Euronet Merchant Services Payment Institution Single Member S.A.,GR,FINTECH
 EUROTRUST Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 EUROXX Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 EveryPay Α.Ε.,GR,FINTECH
+Fast Finance Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Intel Express Α.Ε.,GR,FINTECH
 ITBS Finance Μονοπρόσωπη Ι.Κ.Ε.,GR,FINTECH
 MERIT Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
@@ -3481,16 +3656,23 @@ One Three Capital Ανώνυμη Εταιρεία,GR,FINTECH
 Otro Pay Μονοπρόσωπη Α.Ε.,GR,FINTECH
 Plag N' Pay Payment Institution S.A.,GR,FINTECH
 Printec Payments Payment Institution Single Member S.A.,GR,FINTECH
+Reset Finance Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Safe Advisors Α.Ε.Π.Ε.Υ.,GR,FINTECH
 SOLIDUS SECURITIES Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Telekom Payments Υπηρεσίες Ηλεκτρονικού Χρήματος Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,FINTECH
+Thetis Capital Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Tora Wallet Μονοπρόσωπη Α.Ε.,GR,FINTECH
+Value Bridge Μονοπρόσωπη Α.Ε.Π.Ε.Υ.,GR,FINTECH
 VIGOR FINANCE Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Viva Payment Services,GR,FINTECH
+Wealthyhood Europe Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Worldbridge Ίδρυμα Πληρωμών Ανώνυμη Εταιρεία,GR,FINTECH
 Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 Έξυπνες Μικροπιστώσεις Ανώνυμη Εταιρεία,GR,FINTECH
 Α. Σαρρής Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Γ. Α. Περβανάς Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
+Δυναμική Ανώνυμη Εταιρεία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH
+ΕΔΕΚΤ Ανώνυμη Εταιρεία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH
 Εθνική Χρηματιστηριακή Μονοπρόσωπη Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Ελληνοαμερικανική Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
 Ι. Χ. Μαυρίκης Χρηματιστηριακή Α.Ε.Π.Ε.Υ.,GR,FINTECH
@@ -3512,6 +3694,7 @@ Xenios Blockchain Group Ανώνυμη Εταιρεία,GR,FINTECH
 6η Υγειονομική Περιφέρεια Πελοποννήσου Ηπείρου και Δυτικής Ελλάδας,GR,GOV
 7η Υγειονομική Περιφέρεια Κρήτης,GR,GOV
 Export Credit Greece,GR,GOV
+Pharos Α.Ε.,GR,GOV
 Άρειος Πάγος,GR,GOV
 Ένωση Ελλήνων Χημικών,GR,GOV
 Ένωση Νοσηλευτών Ελλάδος,GR,GOV
@@ -3519,15 +3702,22 @@ Export Credit Greece,GR,GOV
 Ήπειρος Αναπτυξιακή,GR,GOV
 Ίδρυμα Ιατροβιολογικών Ερευνών Ακαδημίας Αθηνών,GR,GOV
 Ίδρυμα Κρατικών Υποτροφιών,GR,GOV
+Ίδρυμα Μελετών Χερσονήσου του Αίμου,GR,GOV
 Ίδρυμα Νεολαίας και Δια Βίου Μάθησης,GR,GOV
 Ίδρυμα Τεχνολογίας και Έρευνας,GR,GOV
+Ίδρυμα της Βουλής των Ελλήνων για τον Κοινοβουλευτισμό και τη Δημοκρατία,GR,GOV
 Αθηναϊκό Πρακτορείο Ειδήσεων Μακεδονικό Πρακτορείο Ειδήσεων,GR,GOV
+Αιάντειος Δημόσια Βιβλιοθήκη Αταλάντης,GR,GOV
 Ακαδημία Αθηνών,GR,GOV
+Ανάπλαση Αθήνας,GR,GOV
 Αναθεωρητικό Δικαστήριο,GR,GOV
 Αναπτυξιακή Βορείου Πελοποννήσου,GR,GOV
+Αναπτυξιακή Καρδίτσας ΑΝΚΑ,GR,GOV
 Αναπτυξιακή Κρήτης,GR,GOV
+Αναπτυξιακή Πάρνωνα,GR,GOV
 Αναπτυξιακή Χαλκιδικής,GR,GOV
 Ανεξάρτητη Αρχή Δημοσίων Εσόδων,GR,GOV
+Ανεξάρτητη Αρχή Ελέγχου της Αγοράς και Προστασίας του Καταναλωτή,GR,GOV
 ΑΝΚΟ Δυτικής Μακεδονίας,GR,GOV
 Ανώνυμη Εταιρεία Διώρυγας Κορίνθου,GR,GOV
 Ανώνυμη Εταιρεία Μονάδων Υγείας,GR,GOV
@@ -3546,7 +3736,12 @@ Export Credit Greece,GR,GOV
 Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα,GR,GOV
 Αρχαιολογικό Μουσείο Ηρακλείου,GR,GOV
 Αρχαιολογικό Μουσείο Θεσσαλονίκης,GR,GOV
+Αρχαιολογικό Μουσείο Θηβών,GR,GOV
+Αρχαιολογικό Μουσείο Ιωαννίνων,GR,GOV
+Αρχαιολογικό Μουσείο Πατρών,GR,GOV
+Αρχαιολογικό Μουσείο Χανίων,GR,GOV
 Αττικό Μετρό,GR,GOV
+Βιοτεχνικό Επιμελητήριο Αθηνών,GR,GOV
 Βιοτεχνικό Επιμελητήριο Θεσσαλονίκης,GR,GOV
 Βιοτεχνικό Επιμελητήριο Πειραιά,GR,GOV
 Βουλή των Ελλήνων,GR,GOV
@@ -3554,6 +3749,7 @@ Export Credit Greece,GR,GOV
 Γαιαόσε Ανώνυμη Εταιρεία Διαχείρισης Σιδηροδρομικής Περιουσίας,GR,GOV
 Γενικά Αρχεία του Κράτους,GR,GOV
 Γενική Γραμματεία Έρευνας και Καινοτομίας,GR,GOV
+Γενική Γραμματεία Αιγαίου και Νησιωτικής Πολιτικής,GR,GOV
 Γενική Γραμματεία Αντεγκληματικής Πολιτικής,GR,GOV
 Γενική Γραμματεία Βιομηχανίας,GR,GOV
 Γενική Γραμματεία Επικοινωνίας και Ενημέρωσης,GR,GOV
@@ -3568,6 +3764,7 @@ Export Credit Greece,GR,GOV
 Γενικός Επιθεωρητής Δημόσιας Διοίκησης,GR,GOV
 Γεωγραφική Υπηρεσία Στρατού,GR,GOV
 Γεωτεχνικό Επιμελητήριο Ελλάδας,GR,GOV
+Γραφείο Προϋπολογισμού του Κράτους στη Βουλή,GR,GOV
 Δήμος Άνδρου,GR,GOV
 Δήμος Άργους Μυκηνών,GR,GOV
 Δήμος Άργους Ορεστικού,GR,GOV
@@ -3577,10 +3774,14 @@ Export Credit Greece,GR,GOV
 Δήμος Αβδήρων,GR,GOV
 Δήμος Αγίας Βαρβάρας,GR,GOV
 Δήμος Αγίας Παρασκευής,GR,GOV
+Δήμος Αγίου Βασιλείου,GR,GOV
 Δήμος Αγίου Δημητρίου,GR,GOV
+Δήμος Αγίου Ευστρατίου,GR,GOV
 Δήμος Αγίου Νικολάου,GR,GOV
 Δήμος Αγίων Αναργύρων Καματερού,GR,GOV
+Δήμος Αγαθονησίου,GR,GOV
 Δήμος Αγιάς,GR,GOV
+Δήμος Αγκιστρίου,GR,GOV
 Δήμος Αγράφων,GR,GOV
 Δήμος Αγρινίου,GR,GOV
 Δήμος Αθηναίων,GR,GOV
@@ -3596,23 +3797,30 @@ Export Credit Greece,GR,GOV
 Δήμος Αλοννήσου,GR,GOV
 Δήμος Αμαρίου,GR,GOV
 Δήμος Αμαρουσίου,GR,GOV
+Δήμος Αμοργού,GR,GOV
 Δήμος Αμπελοκήπων Μενεμένης,GR,GOV
 Δήμος Αμυνταίου,GR,GOV
 Δήμος Αμφίκλειας Ελάτειας,GR,GOV
 Δήμος Αμφίπολης,GR,GOV
 Δήμος Αμφιλοχίας,GR,GOV
+Δήμος Ανάφης,GR,GOV
 Δήμος Ανατολικής Μάνης,GR,GOV
 Δήμος Ανατολικής Σάμου,GR,GOV
 Δήμος Ανδρίτσαινας Κρεστένων,GR,GOV
 Δήμος Ανδραβίδας Κυλλήνης,GR,GOV
 Δήμος Αντιπάρου,GR,GOV
+Δήμος Ανωγείων,GR,GOV
 Δήμος Αποκορώνου,GR,GOV
+Δήμος Αργιθέας,GR,GOV
 Δήμος Αργοστολίου,GR,GOV
 Δήμος Αριστοτέλη,GR,GOV
 Δήμος Αρριανών,GR,GOV
 Δήμος Αρταίων,GR,GOV
+Δήμος Αρχαίας Ζαχάρως,GR,GOV
 Δήμος Αρχαίας Ολυμπίας,GR,GOV
+Δήμος Αρχανών Αστερουσίων,GR,GOV
 Δήμος Ασπροπύργου,GR,GOV
+Δήμος Αστυπάλαιας,GR,GOV
 Δήμος Αχαρνών,GR,GOV
 Δήμος Βάρης Βούλας Βουλιαγμένης,GR,GOV
 Δήμος Βέλου Βόχας,GR,GOV
@@ -3621,6 +3829,7 @@ Export Credit Greece,GR,GOV
 Δήμος Βιάννου,GR,GOV
 Δήμος Βισαλτίας,GR,GOV
 Δήμος Βοΐου,GR,GOV
+Δήμος Βορείων Τζουμέρκων,GR,GOV
 Δήμος Βριλησσίων,GR,GOV
 Δήμος Βόλβης,GR,GOV
 Δήμος Βόλου,GR,GOV
@@ -3628,6 +3837,7 @@ Export Credit Greece,GR,GOV
 Δήμος Βόρειας Κυνουρίας,GR,GOV
 Δήμος Βύρωνα,GR,GOV
 Δήμος Γαλατσίου,GR,GOV
+Δήμος Γαύδου,GR,GOV
 Δήμος Γεωργίου Καραϊσκάκη,GR,GOV
 Δήμος Γλυφάδας,GR,GOV
 Δήμος Γορτυνίας,GR,GOV
@@ -3637,6 +3847,7 @@ Export Credit Greece,GR,GOV
 Δήμος Δέλτα,GR,GOV
 Δήμος Δίου Ολύμπου,GR,GOV
 Δήμος Δελφών,GR,GOV
+Δήμος Δεσκάτης,GR,GOV
 Δήμος Διδυμοτείχου,GR,GOV
 Δήμος Διονύσου,GR,GOV
 Δήμος Διρφύων Μεσσαπίων,GR,GOV
@@ -3646,10 +3857,12 @@ Export Credit Greece,GR,GOV
 Δήμος Δράμας,GR,GOV
 Δήμος Δυτικής Αχαΐας,GR,GOV
 Δήμος Δυτικής Λέσβου,GR,GOV
+Δήμος Δυτικής Μάνης,GR,GOV
 Δήμος Δυτικής Σάμου,GR,GOV
 Δήμος Δωδώνης,GR,GOV
 Δήμος Δωρίδος,GR,GOV
 Δήμος Ελασσόνας,GR,GOV
+Δήμος Ελαφονήσου,GR,GOV
 Δήμος Ελευσίνας,GR,GOV
 Δήμος Ελληνικού Αργυρούπολης,GR,GOV
 Δήμος Εμμανουήλ Παππά,GR,GOV
@@ -3660,6 +3873,8 @@ Export Credit Greece,GR,GOV
 Δήμος Ερυμάνθου,GR,GOV
 Δήμος Ευρώτα,GR,GOV
 Δήμος Ζίτσας,GR,GOV
+Δήμος Ζαγοράς-Μουρεσίου,GR,GOV
+Δήμος Ζαγορίου,GR,GOV
 Δήμος Ζακύνθου,GR,GOV
 Δήμος Ζωγράφου,GR,GOV
 Δήμος Ηγουμενίτσας,GR,GOV
@@ -3667,9 +3882,11 @@ Export Credit Greece,GR,GOV
 Δήμος Ηράκλειας,GR,GOV
 Δήμος Ηρακλείου,GR,GOV
 Δήμος Ηρακλείου Αττικής,GR,GOV
+Δήμος Ηρωικής Νήσου Κάσου,GR,GOV
 Δήμος Ηρωικής Πόλης Νάουσας,GR,GOV
 Δήμος Θάσου,GR,GOV
 Δήμος Θέρμης,GR,GOV
+Δήμος Θέρμου,GR,GOV
 Δήμος Θήρας,GR,GOV
 Δήμος Θερμαϊκού,GR,GOV
 Δήμος Θεσσαλονίκης,GR,GOV
@@ -3677,6 +3894,7 @@ Export Credit Greece,GR,GOV
 Δήμος Ιάσμου,GR,GOV
 Δήμος Ιεράπετρας,GR,GOV
 Δήμος Ιεράς Πόλεως Μεσολογγίου,GR,GOV
+Δήμος Ιητών,GR,GOV
 Δήμος Ιθάκης,GR,GOV
 Δήμος Ικαρίας,GR,GOV
 Δήμος Ιλίου,GR,GOV
@@ -3691,6 +3909,7 @@ Export Credit Greece,GR,GOV
 Δήμος Καλαμαριάς,GR,GOV
 Δήμος Καλλιθέας,GR,GOV
 Δήμος Καλυμνίων,GR,GOV
+Δήμος Καμένων Βούρλων,GR,GOV
 Δήμος Καντάνου Σελίνου,GR,GOV
 Δήμος Καρδίτσας,GR,GOV
 Δήμος Καρπάθου,GR,GOV
@@ -3700,10 +3919,12 @@ Export Credit Greece,GR,GOV
 Δήμος Καστοριάς,GR,GOV
 Δήμος Κατερίνης,GR,GOV
 Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων,GR,GOV
+Δήμος Κεντρικών Τζουμέρκων,GR,GOV
 Δήμος Κερατσινίου Δραπετσώνας,GR,GOV
 Δήμος Κηφισιάς,GR,GOV
 Δήμος Κιλελέρ,GR,GOV
 Δήμος Κιλκίς,GR,GOV
+Δήμος Κιμώλου,GR,GOV
 Δήμος Κισσάμου,GR,GOV
 Δήμος Κοζάνης,GR,GOV
 Δήμος Κομοτηνής,GR,GOV
@@ -3724,7 +3945,9 @@ Export Credit Greece,GR,GOV
 Δήμος Λαρισαίων,GR,GOV
 Δήμος Λαυρεωτικής,GR,GOV
 Δήμος Λεβαδέων,GR,GOV
+Δήμος Λειψών,GR,GOV
 Δήμος Λευκάδας,GR,GOV
+Δήμος Ληξουρίου,GR,GOV
 Δήμος Λοκρών,GR,GOV
 Δήμος Λουτρακίου Περαχώρας Αγίων Θεοδώρων,GR,GOV
 Δήμος Λυκόβρυσης Πεύκης,GR,GOV
@@ -3735,7 +3958,10 @@ Export Credit Greece,GR,GOV
 Δήμος Μαντουδίου Λίμνης Αγίας Άννας,GR,GOV
 Δήμος Μαραθώνος,GR,GOV
 Δήμος Μαρκοπούλου Μεσογαίας,GR,GOV
+Δήμος Μαρωνείας Σαπών,GR,GOV
+Δήμος Μεγίστης,GR,GOV
 Δήμος Μεγαλόπολης,GR,GOV
+Δήμος Μεγανησίου,GR,GOV
 Δήμος Μεγαρέων,GR,GOV
 Δήμος Μεσσήνης,GR,GOV
 Δήμος Μεταμόρφωσης,GR,GOV
@@ -3761,12 +3987,17 @@ Export Credit Greece,GR,GOV
 Δήμος Ναυπλιέων,GR,GOV
 Δήμος Νεάπολης Συκεών,GR,GOV
 Δήμος Νεμέας,GR,GOV
+Δήμος Νεστορίου,GR,GOV
 Δήμος Νικολάου Σκουφά,GR,GOV
+Δήμος Νισύρου,GR,GOV
+Δήμος Νοτίου Πηλίου,GR,GOV
 Δήμος Νότιας Κέρκυρας,GR,GOV
 Δήμος Νότιας Κυνουρίας,GR,GOV
 Δήμος Ξάνθης,GR,GOV
 Δήμος Ξηρομέρου,GR,GOV
 Δήμος Ξυλοκάστρου Ευρωστίνης,GR,GOV
+Δήμος Οινουσσών,GR,GOV
+Δήμος Οιχαλίας,GR,GOV
 Δήμος Ορεστιάδας,GR,GOV
 Δήμος Οροπεδίου Λασιθίου,GR,GOV
 Δήμος Ορχομενού,GR,GOV
@@ -3780,7 +4011,9 @@ Export Credit Greece,GR,GOV
 Δήμος Παλαιού Φαλήρου,GR,GOV
 Δήμος Παλαμά,GR,GOV
 Δήμος Παλλήνης,GR,GOV
+Δήμος Παξών,GR,GOV
 Δήμος Παπάγου Χολαργού,GR,GOV
+Δήμος Παρανεστίου,GR,GOV
 Δήμος Πατρέων,GR,GOV
 Δήμος Παύλου Μελά,GR,GOV
 Δήμος Πειραιώς,GR,GOV
@@ -3794,6 +4027,8 @@ Export Credit Greece,GR,GOV
 Δήμος Πρέβεζας,GR,GOV
 Δήμος Προσοτσάνης,GR,GOV
 Δήμος Πυλαίας Χορτιάτη,GR,GOV
+Δήμος Πωγωνίου,GR,GOV
+Δήμος Πόρου,GR,GOV
 Δήμος Πύδνας Κολινδρού,GR,GOV
 Δήμος Πύλης,GR,GOV
 Δήμος Πύλου Νέστορος,GR,GOV
@@ -3802,12 +4037,17 @@ Export Credit Greece,GR,GOV
 Δήμος Ραφήνας Πικερμίου,GR,GOV
 Δήμος Ρεθύμνης,GR,GOV
 Δήμος Ρόδου,GR,GOV
+Δήμος Σάμης,GR,GOV
+Δήμος Σίφνου,GR,GOV
 Δήμος Σαλαμίνας,GR,GOV
 Δήμος Σαμοθράκης,GR,GOV
 Δήμος Σαρωνικού,GR,GOV
+Δήμος Σερίφου,GR,GOV
+Δήμος Σερβίων,GR,GOV
 Δήμος Σερρών,GR,GOV
 Δήμος Σητείας,GR,GOV
 Δήμος Σιθωνίας,GR,GOV
+Δήμος Σικίνου,GR,GOV
 Δήμος Σικυωνίων,GR,GOV
 Δήμος Σιντικής,GR,GOV
 Δήμος Σκιάθου,GR,GOV
@@ -3819,8 +4059,12 @@ Export Credit Greece,GR,GOV
 Δήμος Σοφάδων,GR,GOV
 Δήμος Σπάρτης,GR,GOV
 Δήμος Σπάτων Αρτέμιδος,GR,GOV
+Δήμος Σπετσών,GR,GOV
 Δήμος Στυλίδας,GR,GOV
+Δήμος Σφακίων,GR,GOV
+Δήμος Σύμης,GR,GOV
 Δήμος Σύρου Ερμούπολης,GR,GOV
+Δήμος Τήλου,GR,GOV
 Δήμος Τήνου,GR,GOV
 Δήμος Τανάγρας,GR,GOV
 Δήμος Τεμπών,GR,GOV
@@ -3828,13 +4072,18 @@ Export Credit Greece,GR,GOV
 Δήμος Τρίπολης,GR,GOV
 Δήμος Τρικκαίων,GR,GOV
 Δήμος Τριφυλίας,GR,GOV
+Δήμος Τροιζηνίας-Μεθάνων,GR,GOV
 Δήμος Τυρνάβου,GR,GOV
 Δήμος Φαιστού,GR,GOV
 Δήμος Φαρκαδόνας,GR,GOV
 Δήμος Φαρσάλων,GR,GOV
+Δήμος Φιλιατών,GR,GOV
 Δήμος Φιλοθέης Ψυχικού,GR,GOV
 Δήμος Φλώρινας,GR,GOV
+Δήμος Φολεγάνδρου,GR,GOV
+Δήμος Φούρνων Κορσεών,GR,GOV
 Δήμος Φυλής,GR,GOV
+Δήμος Χάλκης,GR,GOV
 Δήμος Χίου,GR,GOV
 Δήμος Χαλανδρίου,GR,GOV
 Δήμος Χαλκηδόνος,GR,GOV
@@ -3842,16 +4091,39 @@ Export Credit Greece,GR,GOV
 Δήμος Χανίων,GR,GOV
 Δήμος Χαϊδαρίου,GR,GOV
 Δήμος Χερσονήσου,GR,GOV
+Δήμος Ψαρών,GR,GOV
 Δήμος Ωραιοκάστρου,GR,GOV
 Δήμος Ωρωπού,GR,GOV
 Δήμος Ύδρας,GR,GOV
 ΔΕΔΙΣΑ,GR,GOV
+Δημόσια Βιβλιοθήκη Αμφίκλειας,GR,GOV
+Δημόσια Βιβλιοθήκη Λευκάδας,GR,GOV
+Δημόσια Βιβλιοθήκη Μουζακίου,GR,GOV
 Δημόσια Βιβλιοθήκη Ρόδου,GR,GOV
+Δημόσια Ιστορική Βιβλιοθήκη Ανδρίτσαινας,GR,GOV
+Δημόσια Ιστορική Βιβλιοθήκη Ζαγοράς,GR,GOV
+Δημόσια Ιστορική Βιβλιοθήκη Ζακύνθου,GR,GOV
+Δημόσια Καποδιστριακή Βιβλιοθήκη Αίγινας,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Έδεσσας,GR,GOV
 Δημόσια Κεντρική Βιβλιοθήκη Βέροιας,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Γρεβενών,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Δράμας,GR,GOV
 Δημόσια Κεντρική Βιβλιοθήκη Κέρκυρας,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Καλαμάτας,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Καρπενησίου,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Κιλκίς,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Κόνιτσας,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Λάρισας Κωνσταντίνος Κούμας,GR,GOV
 Δημόσια Κεντρική Βιβλιοθήκη Λαμίας,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Λεβαδείας,GR,GOV
 Δημόσια Κεντρική Βιβλιοθήκη Μυτιλήνης,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Πύργου,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Ρεθύμνου,GR,GOV
 Δημόσια Κεντρική Βιβλιοθήκη Σερρών,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Σπάρτης,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Τρίπολης,GR,GOV
+Δημόσια Κεντρική Βιβλιοθήκη Χαλκίδας,GR,GOV
+Δημόσια Κεντρική Ιστορική Βιβλιοθήκη Σιάτιστας Μανούσεια,GR,GOV
 Δημόσια Κεντρική Ιστορική Βιβλιοθήκη Χίου Κοραής,GR,GOV
 Δημόσια Υπηρεσία Απασχόλησης,GR,GOV
 ΔΙΑΑΜΑΘ Αναπτυξιακή Ανώνυμη Εταιρεία,GR,GOV
@@ -3859,50 +4131,126 @@ Export Credit Greece,GR,GOV
 Διεθνής Έκθεση Θεσσαλονίκης Helexpo,GR,GOV
 Διεθνής Αερολιμένας Αθηνών,GR,GOV
 Διεπιστημονικός Οργανισμός Αναγνώρισης Τίτλων Ακαδημαϊκών και Πληροφόρησης,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Άρτας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Έβρου,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Α Αθήνας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Αιτωλοακαρνανίας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ανατολικής Αττικής,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ανατολικής Θεσσαλονίκης,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Αρκαδίας,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Αχαΐας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Β Αθήνας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Βοιωτίας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Γ Αθήνας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Γρεβενών,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δ Αθήνας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δράμας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δυτικής Αττικής,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δυτικής Θεσσαλονίκης,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δωδεκανήσου,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ευρυτανίας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ζακύνθου,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ηλείας,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ημαθίας,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ηρακλείου,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Θεσπρωτίας,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ιωαννίνων,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Καβάλας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Καρδίτσας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Καστοριάς,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κεφαλληνίας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κιλκίς,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κοζάνης,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κορινθίας,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κυκλάδων,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λάρισας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λέσβου,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λακωνίας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λασιθίου,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λευκάδας,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Μαγνησίας,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Μεσσηνίας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ξάνθης,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Πέλλας,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Πειραιά,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Πιερίας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Πρέβεζας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ρεθύμνου,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Σάμου,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Σερρών,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Τρικάλων,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Φθιώτιδας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Φλώρινας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Φωκίδας,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Χίου,GR,GOV
+Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Χαλκιδικής,GR,GOV
 Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Χανίων,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Άρτας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Έβρου,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Α Αθήνας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Αιτωλοακαρνανίας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ανατολικής Αττικής,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ανατολικής Θεσσαλονίκης,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Αργολίδας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Αρκαδίας,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Αχαΐας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Β Αθήνας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Γ Αθήνας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Γρεβενών,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δ Αθήνας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δράμας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δυτικής Αττικής,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δυτικής Θεσσαλονίκης,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δωδεκανήσου,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Εύβοιας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ζακύνθου,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ημαθίας,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ηρακλείου,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Θεσπρωτίας,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ιωαννίνων,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κέρκυρας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Καβάλας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Καρδίτσας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Καστοριάς,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κεφαλληνίας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κιλκίς,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κοζάνης,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κορινθίας,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κυκλάδων,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λάρισας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λέσβου,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λακωνίας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λασιθίου,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λευκάδας,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Μαγνησίας,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Μεσσηνίας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ξάνθης,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Πέλλας,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Πειραιά,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Πιερίας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ρεθύμνου,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ροδόπης,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Σάμου,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Σερρών,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Τρικάλων,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Φθιώτιδας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Φλώρινας,GR,GOV
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Χαλκιδικής,GR,GOV
 Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Χανίων,GR,GOV
 Δικηγορικός Σύλλογος Αθηνών,GR,GOV
+Δικηγορικός Σύλλογος Ηρακλείου,GR,GOV
+Δικηγορικός Σύλλογος Θεσσαλονίκης,GR,GOV
+Δικηγορικός Σύλλογος Λάρισας,GR,GOV
+Δικηγορικός Σύλλογος Πατρών,GR,GOV
+Δικηγορικός Σύλλογος Πειραιά,GR,GOV
+ΕΒΕΤΑΜ,GR,GOV
 Εγνατία Οδός,GR,GOV
+Εθνική Αναλογιστική Αρχή,GR,GOV
 Εθνική Αρχή Ανώτατης Εκπαίδευσης,GR,GOV
 Εθνική Αρχή Διαφάνειας,GR,GOV
 Εθνική Αρχή Ιατρικώς Υποβοηθούμενης Αναπαραγωγής,GR,GOV
 Εθνική Αρχή Κυβερνοασφάλειας,GR,GOV
+Εθνική Αρχή Συντονισμού Πτήσεων,GR,GOV
 Εθνική Βιβλιοθήκη της Ελλάδος,GR,GOV
 Εθνική Επιτροπή Βιοηθικής και Τεχνοηθικής,GR,GOV
 Εθνική Επιτροπή για τα Δικαιώματα του Ανθρώπου,GR,GOV
@@ -3914,6 +4262,7 @@ Export Credit Greece,GR,GOV
 Εθνική Υπηρεσία Πληροφοριών,GR,GOV
 Εθνικό Ίδρυμα Ερευνών,GR,GOV
 Εθνικό Ίδρυμα Ερευνών και Μελετών Ελευθέριος Κ. Βενιζέλος,GR,GOV
+Εθνικό Ίδρυμα Κωφών,GR,GOV
 Εθνικό Αρχαιολογικό Μουσείο,GR,GOV
 Εθνικό Αστεροσκοπείο Αθηνών,GR,GOV
 Εθνικό Δίκτυο Υποδομών Τεχνολογίας και Έρευνας,GR,GOV
@@ -3938,6 +4287,7 @@ Export Credit Greece,GR,GOV
 Εθνικό Σύστημα Υποδομών Ποιότητας,GR,GOV
 Εθνικό Τυπογραφείο,GR,GOV
 Εθνικός Οργανισμός Διερεύνησης Αεροπορικών και Σιδηροδρομικών Ατυχημάτων και Ασφάλειας Μεταφορών,GR,GOV
+Εθνικός Οργανισμός Καταπολέμησης Ντόπινγκ,GR,GOV
 Εθνικός Οργανισμός Μεταμοσχεύσεων,GR,GOV
 Εθνικός Οργανισμός Πιστοποίησης Προσόντων και Επαγγελματικού Προσανατολισμού,GR,GOV
 Εθνικός Οργανισμός Πρόληψης και Αντιμετώπισης Εξαρτήσεων,GR,GOV
@@ -3945,10 +4295,14 @@ Export Credit Greece,GR,GOV
 Ειδικός Διαβαθμιδικός Σύνδεσμος Νομού Αττικής,GR,GOV
 Εισαγγελία Αρείου Πάγου,GR,GOV
 Εισαγγελία Εφετών Αθηνών,GR,GOV
+Εισαγγελία Εφετών Δυτικής Μακεδονίας,GR,GOV
 Εισαγγελία Εφετών Θεσσαλονίκης,GR,GOV
 Εισαγγελία Εφετών Ιωαννίνων,GR,GOV
 Εισαγγελία Εφετών Κέρκυρας,GR,GOV
 Εισαγγελία Εφετών Κρήτης,GR,GOV
+Εισαγγελία Εφετών Λάρισας,GR,GOV
+Εισαγγελία Εφετών Ναυπλίου,GR,GOV
+Εισαγγελία Εφετών Πατρών,GR,GOV
 Εισαγγελία Εφετών Πειραιώς,GR,GOV
 Εισαγγελία Πρωτοδικών Αθηνών,GR,GOV
 Εισαγγελία Πρωτοδικών Αχαΐας,GR,GOV
@@ -3972,7 +4326,9 @@ Export Credit Greece,GR,GOV
 Ελληνική Οδοντιατρική Ομοσπονδία,GR,GOV
 Ελληνική Ραδιοφωνία Τηλεόραση,GR,GOV
 Ελληνική Στατιστική Αρχή,GR,GOV
+Ελληνική Υπηρεσία Διερεύνησης Ναυτικών Ατυχημάτων και Συμβάντων (ΕΛΥΔΝΑ),GR,GOV
 Ελληνικό Ίδρυμα Έρευνας και Καινοτομίας,GR,GOV
+Ελληνικό Ίδρυμα Βιβλίου και Πολιτισμού,GR,GOV
 Ελληνικό Ίδρυμα Πολιτισμού,GR,GOV
 Ελληνικό Δημοσιονομικό Συμβούλιο,GR,GOV
 Ελληνικό Ινστιτούτο Βυζαντινών και Μεταβυζαντινών Σπουδών Βενετίας,GR,GOV
@@ -3991,17 +4347,69 @@ Export Credit Greece,GR,GOV
 Ελληνικός Οργανισμός Τυποποίησης,GR,GOV
 Εμπορικό και Βιομηχανικό Επιμελητήριο Αθηνών,GR,GOV
 Εμπορικό και Βιομηχανικό Επιμελητήριο Θεσσαλονίκης,GR,GOV
+Εμπορικό και Βιομηχανικό Επιμελητήριο Πειραιώς,GR,GOV
+Εμπορικό και Βιομηχανικό Επιμελητήριο Χανίων,GR,GOV
 Ενιαία Ανεξάρτητη Αρχή Δημοσίων Συμβάσεων,GR,GOV
 Ενιαίος Σύνδεσμος Διαχείρισης Απορριμμάτων Κρήτης,GR,GOV
 Ενιαίος Φορέας Ελέγχου Τροφίμων,GR,GOV
 Επαγγελματικό Επιμελητήριο Αθηνών,GR,GOV
+Επαγγελματικό Επιμελητήριο Θεσσαλονίκης,GR,GOV
+Επαγγελματικό και Βιοτεχνικό Επιμελητήριο Ροδόπης,GR,GOV
+ΕΠΑΝΟΔΟΣ,GR,GOV
+Επιγραφικό Μουσείο,GR,GOV
 Επιθεώρηση Εργασίας,GR,GOV
+Επιμελητήριο Άρτας,GR,GOV
+Επιμελητήριο Έβρου,GR,GOV
+Επιμελητήριο Αιτωλοακαρνανίας,GR,GOV
+Επιμελητήριο Αργολίδας,GR,GOV
+Επιμελητήριο Αρκαδίας,GR,GOV
 Επιμελητήριο Αχαΐας,GR,GOV
+Επιμελητήριο Βοιωτίας,GR,GOV
+Επιμελητήριο Γρεβενών,GR,GOV
+Επιμελητήριο Δωδεκανήσου,GR,GOV
+Επιμελητήριο Ευρυτανίας,GR,GOV
+Επιμελητήριο Εύβοιας,GR,GOV
+Επιμελητήριο Ζακύνθου,GR,GOV
+Επιμελητήριο Ηλείας,GR,GOV
+Επιμελητήριο Ημαθίας,GR,GOV
 Επιμελητήριο Ηρακλείου,GR,GOV
+Επιμελητήριο Θεσπρωτίας,GR,GOV
+Επιμελητήριο Ιωαννίνων,GR,GOV
+Επιμελητήριο Κέρκυρας,GR,GOV
+Επιμελητήριο Καβάλας,GR,GOV
+Επιμελητήριο Καρδίτσας,GR,GOV
+Επιμελητήριο Καστοριάς,GR,GOV
+Επιμελητήριο Κεφαλληνίας και Ιθάκης,GR,GOV
+Επιμελητήριο Κιλκίς,GR,GOV
+Επιμελητήριο Κοζάνης,GR,GOV
+Επιμελητήριο Κορινθίας,GR,GOV
+Επιμελητήριο Κυκλάδων,GR,GOV
+Επιμελητήριο Λάρισας,GR,GOV
+Επιμελητήριο Λέσβου,GR,GOV
+Επιμελητήριο Λακωνίας,GR,GOV
+Επιμελητήριο Λασιθίου,GR,GOV
+Επιμελητήριο Λευκάδας,GR,GOV
+Επιμελητήριο Μαγνησίας,GR,GOV
+Επιμελητήριο Μεσσηνίας,GR,GOV
+Επιμελητήριο Ξάνθης,GR,GOV
+Επιμελητήριο Πέλλας,GR,GOV
+Επιμελητήριο Πιερίας,GR,GOV
+Επιμελητήριο Πρέβεζας,GR,GOV
+Επιμελητήριο Ρεθύμνης,GR,GOV
+Επιμελητήριο Σάμου,GR,GOV
+Επιμελητήριο Σερρών,GR,GOV
+Επιμελητήριο Τρικάλων,GR,GOV
+Επιμελητήριο Φθιώτιδας,GR,GOV
+Επιμελητήριο Φλώρινας,GR,GOV
+Επιμελητήριο Φωκίδας,GR,GOV
+Επιμελητήριο Χίου,GR,GOV
+Επιμελητήριο Χαλκιδικής,GR,GOV
+Επιστημονικό Πάρκο Πατρών,GR,GOV
 Επιτροπή Ανταγωνισμού,GR,GOV
 Επιτροπή Εποπτείας και Ελέγχου Παιγνίων,GR,GOV
 Επιτροπή Κεφαλαιαγοράς,GR,GOV
 Επιτροπή Λογιστικής Τυποποίησης και Ελέγχων,GR,GOV
+ΕΡΓΟΣΕ Α.Ε.,GR,GOV
 Ερευνητικό Κέντρο Βιοϊατρικών Επιστημών Αλέξανδρος Φλέμιγκ,GR,GOV
 Ερευνητικό Κέντρο Καινοτομίας στις Τεχνολογίες της Πληροφορίας των Επικοινωνιών και της Γνώσης Αθηνά,GR,GOV
 Ερευνητικό Πανεπιστημιακό Ινστιτούτο Συστημάτων Επικοινωνιών και Υπολογιστών,GR,GOV
@@ -4024,18 +4432,26 @@ Export Credit Greece,GR,GOV
 Εφετείο Πειραιώς,GR,GOV
 Ηλεκτρονική Διακυβέρνηση Υγείας και Κοινωνικής Ασφάλισης,GR,GOV
 Ηλεκτρονικός Εθνικός Φορέας Κοινωνικής Ασφάλισης,GR,GOV
+Ιατρικός Σύλλογος Αθηνών,GR,GOV
+Ιατρικός Σύλλογος Θεσσαλονίκης,GR,GOV
 Ινστιτούτο Εκπαιδευτικής Πολιτικής,GR,GOV
 Ινστιτούτο Τεχνολογίας Υπολογιστών και Εκδόσεων Διόφαντος,GR,GOV
 Ινστιτούτο Υγείας του Παιδιού,GR,GOV
 Ινστιτούτο Φαρμακευτικής Έρευνας και Τεχνολογίας,GR,GOV
 Κέντρο Ανανεώσιμων Πηγών και Εξοικονόμησης Ενέργειας,GR,GOV
 Κέντρο Διάδοσης Επιστημών και Μουσείο Τεχνολογίας Νόησις,GR,GOV
+Κέντρο Διαφύλαξης Αγιορειτικής Κληρονομιάς,GR,GOV
+Κέντρο Εκπαίδευσης και Αποκατάστασης Τυφλών,GR,GOV
 Κέντρο Ελληνικής Γλώσσας,GR,GOV
 Κέντρο Ερευνών για Θέματα Ισότητας,GR,GOV
 Κέντρο Θεραπείας Εξαρτημένων Ατόμων,GR,GOV
+Κέντρο Κοινωνικής Πρόνοιας Περιφέρειας Αττικής,GR,GOV
+Κέντρο Κοινωνικής Πρόνοιας Περιφέρειας Θεσσαλίας,GR,GOV
+Κέντρο Κοινωνικής Πρόνοιας Περιφέρειας Κεντρικής Μακεδονίας,GR,GOV
 Κέντρο Μελετών Ασφάλειας,GR,GOV
 Κέντρο Πολιτισμού Ίδρυμα Σταύρος Νιάρχος Α.Ε.,GR,GOV
 Κέντρο Προγραμματισμού και Οικονομικών Ερευνών,GR,GOV
+Καυτανζόγλειο Εθνικό Στάδιο,GR,GOV
 Κεντρική Ένωση Δήμων Ελλάδας,GR,GOV
 Κεντρική Ένωση Επιμελητηρίων Ελλάδος,GR,GOV
 Κεντρική Αγορά Θεσσαλονίκης,GR,GOV
@@ -4067,6 +4483,7 @@ Export Credit Greece,GR,GOV
 Οικονομική και Κοινωνική Επιτροπή της Ελλάδος,GR,GOV
 Οικονομικό Επιμελητήριο Ελλάδος,GR,GOV
 Ολυμπιακό Αθλητικό Κέντρο Αθηνών Σπύρος Λούης,GR,GOV
+Οργανισμός Ανάπτυξης Κρήτης Α.Ε.,GR,GOV
 Οργανισμός Αντισεισμικού Σχεδιασμού και Προστασίας,GR,GOV
 Οργανισμός Αστικών Συγκοινωνιών Αθηνών,GR,GOV
 Οργανισμός Αστικών Συγκοινωνιών Θεσσαλονίκης,GR,GOV
@@ -4074,6 +4491,7 @@ Export Credit Greece,GR,GOV
 Οργανισμός Διασφάλισης της Ποιότητας στην Υγεία,GR,GOV
 Οργανισμός Διαχείρισης Δημοσίου Χρέους,GR,GOV
 Οργανισμός Διαχείρισης και Ανάπτυξης Πολιτιστικών Πόρων,GR,GOV
+Οργανισμός Διαχείρισης Υδάτων Θεσσαλίας Α.Ε.,GR,GOV
 Οργανισμός Ελληνικών Γεωργικών Ασφαλίσεων,GR,GOV
 Οργανισμός Κεντρικών Αγορών και Αλιείας,GR,GOV
 Οργανισμός Λιμένος Αλεξανδρούπολης,GR,GOV
@@ -4087,17 +4505,23 @@ Export Credit Greece,GR,GOV
 Οργανισμός Λιμένος Λαυρίου,GR,GOV
 Οργανισμός Λιμένος Πατρών,GR,GOV
 Οργανισμός Λιμένος Πειραιώς,GR,GOV
+Οργανισμός Λιμένος Ραφήνας,GR,GOV
 Οργανισμός Λιμένων Νομού Ευβοίας ΑΕ,GR,GOV
 Οργανισμός Μεγάρου Μουσικής Αθηνών,GR,GOV
+Οργανισμός Μεγάρου Μουσικής Θεσσαλονίκης,GR,GOV
+Οργανισμός Μεσολάβησης και Διαιτησίας,GR,GOV
 Οργανισμός Πληρωμών και Ελέγχου Κοινοτικών Ενισχύσεων Προσανατολισμού και Εγγυήσεων,GR,GOV
 Οργανισμός Πνευματικής Ιδιοκτησίας,GR,GOV
 Οργανισμός Προνοιακών Επιδομάτων και Κοινωνικής Αλληλεγγύης,GR,GOV
 Οργανισμός Σιδηροδρόμων Ελλάδος,GR,GOV
+Οργανισμός Συγκοινωνιακού Έργου Θεσσαλονίκης,GR,GOV
 Οργανισμός Φυσικού Περιβάλλοντος και Κλιματικής Αλλαγής,GR,GOV
 Πανελλήνιος Ιατρικός Σύλλογος,GR,GOV
+Πανελλήνιος Κτηνιατρικός Σύλλογος,GR,GOV
 Πανελλήνιος Σύλλογος Φυσικοθεραπευτών,GR,GOV
 Πανελλήνιος Φαρμακευτικός Σύλλογος,GR,GOV
 Πανηπειρωτικό Εθνικό Αθλητικό Κέντρο Ιωαννίνων,GR,GOV
+Παπαχαραλάμπειος Δημόσια Κεντρική Βιβλιοθήκη Ναυπάκτου,GR,GOV
 Περιφέρεια Ανατολικής Μακεδονίας και Θράκης,GR,GOV
 Περιφέρεια Αττικής,GR,GOV
 Περιφέρεια Βορείου Αιγαίου,GR,GOV
@@ -4118,7 +4542,9 @@ Export Credit Greece,GR,GOV
 Περιφερειακή Ένωση Δήμων Στερεάς Ελλάδας,GR,GOV
 Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Ανατολικής Μακεδονίας Θράκης,GR,GOV
 Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Αττικής,GR,GOV
+Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Βορείου Αιγαίου,GR,GOV
 Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Δυτικής Ελλάδας,GR,GOV
+Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Δυτικής Μακεδονίας,GR,GOV
 Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Ηπείρου,GR,GOV
 Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Θεσσαλίας,GR,GOV
 Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Ιονίων Νήσων,GR,GOV
@@ -4170,6 +4596,7 @@ Export Credit Greece,GR,GOV
 Σιβιτανίδειος Δημόσια Σχολή Τεχνών και Επαγγελμάτων,GR,GOV
 Στάδιο Ειρήνης και Φιλίας,GR,GOV
 Σταθερές Συγκοινωνίες,GR,GOV
+Συμβολαιογραφικός Σύλλογος Εφετείων Αθηνών Πειραιώς Αιγαίου και Δωδεκανήσου,GR,GOV
 Συμβούλιο της Επικρατείας,GR,GOV
 Συνήγορος του Καταναλωτή,GR,GOV
 Συνήγορος του Πολίτη,GR,GOV
@@ -4179,7 +4606,9 @@ Export Credit Greece,GR,GOV
 Ταμείο Χρηματοδοτήσεως Δικαστικών Κτιρίων,GR,GOV
 Τεχνικό Επιμελητήριο Ελλάδος,GR,GOV
 Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού,GR,GOV
+Υπηρεσία Πολιτικής Αεροπορίας,GR,GOV
 Υπηρεσία Συντήρησης Μνημείων Ακρόπολης,GR,GOV
+Υπηρεσία Συντονισμού Ταμείου Ανάκαμψης,GR,GOV
 Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων,GR,GOV
 Υπουργείο Αθλητισμού,GR,GOV
 Υπουργείο Ανάπτυξης,GR,GOV
@@ -4339,47 +4768,64 @@ Motor Oil Hellas Διυλιστήρια Κορίνθου,GR,OIL_GAS
 Ρεβόιλ,GR,OIL_GAS
 ΣΕΚΑ Α.Ε.,GR,OIL_GAS
 Σιλκ Οιλ Α.Ε.,GR,OIL_GAS
+01 Solutions Hellas,GR,TECH
+ABK Solutions,GR,TECH
 Active Computer Systems A.E.,GR,TECH
 ADACOM A.E.,GR,TECH
 AdaptIT,GR,TECH
+Advanced Consulting,GR,TECH
+Aegean Solutions,GR,TECH
 Agile Actors,GR,TECH
 Atcom,GR,TECH
 Athens Technology Center A.E.,GR,TECH
 Aventurine,GR,TECH
 Bally's Intralot A.E.,GR,TECH
+BE Business Exchanges,GR,TECH
 BestPrice,GR,TECH
 Byte Computer Α.Β.Ε.Ε.,GR,TECH
+Cactus Digital,GR,TECH
+Car.gr,GR,TECH
 Census,GR,TECH
+Certus Online,GR,TECH
 Cognity,GR,TECH
 Convert Group,GR,TECH
 Cosmos Business Systems Α.Ε.Β.Ε.,GR,TECH
 CPI Computer Peripherals International,GR,TECH
 Datacon Α.Ε.,GR,TECH
+Dataverse,GR,TECH
 Digisec Α.Ε.,GR,TECH
 Dotsoft,GR,TECH
+Dynacomp,GR,TECH
 e-systems Προηγμένα Συστήματα Πληροφορικής,GR,TECH
 Elorus,GR,TECH
 Enter Consulting and IT Services,GR,TECH
 Entersoft,GR,TECH
 Epsilon Net,GR,TECH
+European Dynamics,GR,TECH
 Gnomon Informatics Α.Ε.,GR,TECH
+Heuristic Data,GR,TECH
+IANIC,GR,TECH
 Ideal Holdings Α.Ε.,GR,TECH
 iKnowHow Α.Ε.,GR,TECH
 Ilyda Α.Ε.,GR,TECH
 Intertech A.E. Διεθνείς Τεχνολογίες,GR,TECH
 Intracom Holdings Α.Ε. Συμμετοχών,GR,TECH
 Intracom Telecom,GR,TECH
+InTTrust,GR,TECH
+Knowledge Broadband Services,GR,TECH
 Lamda Hellix,GR,TECH
 Lancom Α.Ε.,GR,TECH
 Logismos Συστήματα Πληροφορικής Α.Ε.,GR,TECH
 Logstail,GR,TECH
 MarineTraffic,GR,TECH
+MAT Advanced Technology,GR,TECH
 Megasoft Α.Ε.,GR,TECH
 Mellon Technologies,GR,TECH
 Natech,GR,TECH
 Neuropublic,GR,TECH
 Neurosoft Α.Ε.,GR,TECH
 Next Com Α.Ε.,GR,TECH
+nvisionist,GR,TECH
 Obrela Security Industries Μονοπρόσωπη Α.Ε.,GR,TECH
 Office Line,GR,TECH
 Onesys IT Solutions,GR,TECH
@@ -4391,10 +4837,13 @@ Performance Technologies,GR,TECH
 Planet Α.Ε.,GR,TECH
 Prisma Electronics A.E.,GR,TECH
 Profile Systems and Software,GR,TECH
+Pylones Hellas,GR,TECH
 Qualco Group Α.Ε.,GR,TECH
 Quality & Reliability Α.Β.Ε.Ε.,GR,TECH
 Quest Holdings,GR,TECH
+RayCom,GR,TECH
 Real Consulting Παροχή Επιχειρησιακών Λύσεων Πληροφορικής,GR,TECH
+Satways,GR,TECH
 SBZ Systems,GR,TECH
 Scytalys,GR,TECH
 Semantic Software,GR,TECH
@@ -4403,14 +4852,24 @@ SingularLogic,GR,TECH
 Skroutz Α.Ε.,GR,TECH
 Softweb Adaptive I.T. Solutions Α.Ε.,GR,TECH
 Space Hellas,GR,TECH
+Spitogatos,GR,TECH
 Synapsecom Telecoms Α.Ε.,GR,TECH
+SYNPAN Software,GR,TECH
 Theon International,GR,TECH
+TwelveSec,GR,TECH
 UBITECH,GR,TECH
 Uni Systems,GR,TECH
+Union Programming Group,GR,TECH
 Unixfor A.E.,GR,TECH
 Upstream Systems,GR,TECH
+UTELIT,GR,TECH
 Vidavo S.A.,GR,TECH
+W.I.TEC,GR,TECH
+Wizcom,GR,TECH
+Wrapp,GR,TECH
 Χρυσή Ευκαιρία Μ.Α.Ε.,GR,TECH
+Boxibit,GR,TELECOM
+Citiwave Systems Τηλεπικοινωνίες και Πληροφορική Ε.Π.Ε.,GR,TELECOM
 Digea Ψηφιακός Πάροχος Α.Ε.,GR,TELECOM
 Euroaxes Group,GR,TELECOM
 FTN Τηλεπικοινωνίες Μ.Ε.Π.Ε.,GR,TELECOM
@@ -4422,6 +4881,8 @@ Hellasfone Α.Ε.,GR,TELECOM
 Inalan,GR,TELECOM
 Inter Telecom Ο.Ε.,GR,TELECOM
 iWiFi,GR,TELECOM
+KnetPro,GR,TELECOM
+Megabyte Ι.Κ.Ε.,GR,TELECOM
 Metadosis,GR,TELECOM
 Modulus Α.Ε.,GR,TELECOM
 Nova Τηλεπικοινωνίες Μονοπρόσωπη Ανώνυμη Εταιρεία,GR,TELECOM
@@ -4431,7 +4892,9 @@ Rural Connect Ευρυζωνικά Δίκτυα Α.Ε.,GR,TELECOM
 Skylink,GR,TELECOM
 Skytelecom και Σια Ε.Ε.,GR,TELECOM
 Vodafone-Πάναφον Ανώνυμη Ελληνική Εταιρεία Τηλεπικοινωνιών,GR,TELECOM
+Voiceland,GR,TELECOM
 WestBroadband,GR,TELECOM
+Yuboto,GR,TELECOM
 ΔΕΗ Οπτικές Τηλεπικοινωνίες Μ.Α.Ε. (FiberGrid),GR,TELECOM
 Εθνική Επιτροπή Τηλεπικοινωνιών και Ταχυδρομείων,GR,TELECOM
 Ειδησεοφωνική Ελλάς Α.Ε.Ε.,GR,TELECOM
@@ -4530,6 +4993,14 @@ OPUS TIGÁZ Zrt,HU,OIL_GAS
 Prímaenergia Zrt,HU,OIL_GAS
 Rotary Fúrási Zrt,HU,OIL_GAS
 Shell Hungary Zrt,HU,OIL_GAS
+4iG Nyrt,HU,TECH
+Gloster Digital Group Nyrt.,HU,TECH
+Graphisoft SE,HU,TECH
+Grepton Zrt.,HU,TECH
+IdomSoft Informatikai Zrt.,HU,TECH
+NETLOCK Informatikai és Hálózatbiztonsági Szolgáltató Kft,HU,TECH
+NNG Szoftverfejlesztő és Kereskedelmi Kft,HU,TECH
+R&R Software Fejlesztő és Tanácsadó Zrt,HU,TECH
 Magyar Telekom Távközlési Nyrt,HU,TELECOM
 Naracom Informatikai Kft.,HU,TELECOM
 Nemzeti Média- és Hírközlési Hatóság,HU,TELECOM
@@ -4619,13 +5090,21 @@ SSE Airtricity Limited,IE,ENERGY
 Circit Limited,IE,FINTECH
 Conexim Advisors Limited,IE,FINTECH
 CurrencyFair Limited,IE,FINTECH
+Fenergo,IE,FINTECH
 FEXCO,IE,FINTECH
 Fire Financial Services Limited,IE,FINTECH
+Flender Ireland Limited,IE,FINTECH
 Green Crowd Limited,IE,FINTECH
 InterPay Limited trading as TransferMate,IE,FINTECH
+Kota,IE,FINTECH
 Linked P2P Limited,IE,FINTECH
 NoFrixion Limited,IE,FINTECH
+Prommt,IE,FINTECH
+Spark Venture Funding,IE,FINTECH
 Stripe Technology Europe Limited,IE,FINTECH
+Swoop Funding,IE,FINTECH
+Trustap Limited,IE,FINTECH
+Wayflyer,IE,FINTECH
 An Garda Siochana,IE,GOV
 Central Statistics Office,IE,GOV
 Competition and Consumer Protection Commission,IE,GOV
@@ -4675,17 +5154,42 @@ Doral Group Renewable Energy Resources Ltd.,IL,ENERGY
 Enlight Renewable Energy Ltd.,IL,ENERGY
 O.P.C. Energy Ltd.,IL,ENERGY
 Shikun & Binui Energy Ltd.,IL,ENERGY
+אלומיי קפיטל בעמ,IL,ENERGY
 אנלייט אנרגיה מתחדשת בעמ,IL,ENERGY
+אנרגיקס אנרגיות מתחדשות בעמ,IL,ENERGY
+אקונרג'י אנרגיה מתחדשת בעמ,IL,ENERGY
 דוראד אנרגיה בעמ,IL,ENERGY
 דליה אנרגיות בעמ,IL,ENERGY
+זפירוס ווינג אנרג'יס בעמ,IL,ENERGY
 חברת החשמל לישראל בעמ,IL,ENERGY
+טראלייט בעמ,IL,ENERGY
+משק אנרגיה - אנרגיות מתחדשות בעמ,IL,ENERGY
 נגה החברה לניהול מערכת החשמל בעמ,IL,ENERGY
+סאנפלאואר השקעות מתחדשות בעמ,IL,ENERGY
+סולאיר אנרגיות מתחדשות בעמ,IL,ENERGY
+ע.י. נופר אנרג'י בעמ,IL,ENERGY
+פריים אנרג'י פי אי בעמ,IL,ENERGY
 קבוצת אדלטק,IL,ENERGY
+Blender Financial Technologies Ltd,IL,FINTECH
+eToro Group Ltd,IL,FINTECH
 Isracard Ltd.,IL,FINTECH
 Nayax Ltd.,IL,FINTECH
 Rapyd Payments Israel Ltd,IL,FINTECH
+א.נ. שוהם ביזנס בעמ,IL,FINTECH
+אס.אר. אקורד בעמ,IL,FINTECH
+ביטוסי בעמ,IL,FINTECH
+ביטס אוף גולד בעמ,IL,FINTECH
+טריא פיטופי בעמ,IL,FINTECH
+יעקב פיננסים והשקעות בעמ,IL,FINTECH
 כאל בעמ,IL,FINTECH
+ליברה חברה לביטוח בעמ,IL,FINTECH
+מימון ישיר מקבוצת ישיר (2006) בעמ,IL,FINTECH
+מכלול מימון בעמ,IL,FINTECH
+מניף שירותים פיננסיים בעמ,IL,FINTECH
 מקס איט פיננס בעמ,IL,FINTECH
+נאוי גרופ בעמ,IL,FINTECH
+קבוצת פנינסולה בעמ,IL,FINTECH
+שירותי בנק אוטומטיים בעמ (שבא),IL,FINTECH
 בית המשפט העליון,IL,GOV
 הכנסת,IL,GOV
 משרד האוצר,IL,GOV
@@ -4710,7 +5214,13 @@ Oil Refineries Ltd.,IL,OIL_GAS
 Paz Oil Company Ltd.,IL,OIL_GAS
 Ratio Energies - Limited Partnership,IL,OIL_GAS
 Tamar Petroleum Ltd,IL,OIL_GAS
+בית זיקוק אשדוד בעמ,IL,OIL_GAS
+דור אלון אנרגיה בישראל (1988) בעמ,IL,OIL_GAS
+הזדמנות ישראלית - משאבי אנרגיה שותפות מוגבלת,IL,OIL_GAS
 נתיבי הגז הטבעי לישראל,IL,OIL_GAS
+סופרגז פאוור (2019) בעמ,IL,OIL_GAS
+רציו פטרוליום אנרגיה - שותפות מוגבלת,IL,OIL_GAS
+תומר אנרגיה תמלוגים (2012) בעמ,IL,OIL_GAS
 Allot Ltd,IL,TECH
 AudioCodes Ltd,IL,TECH
 Camtek Ltd,IL,TECH
@@ -5904,6 +6414,13 @@ TenarisTamsa,MX,OIL_GAS
 TotalEnergies México,MX,OIL_GAS
 Vista Energy México,MX,OIL_GAS
 Weatherford México,MX,OIL_GAS
+Axity,MX,TECH
+Grupo KIO,MX,TECH
+Kavak,MX,TECH
+Praxis,MX,TECH
+Runa,MX,TECH
+Softtek,MX,TECH
+Yalo,MX,TECH
 AT&T México,MX,TELECOM
 Axtel,MX,TELECOM
 BAIT,MX,TELECOM
@@ -6325,16 +6842,25 @@ Mercury NZ Limited,NZ,ENERGY
 Meridian Energy Limited,NZ,ENERGY
 Vector Limited,NZ,ENERGY
 Courts of New Zealand,NZ,GOV
+Department of Conservation,NZ,GOV
 Department of Corrections,NZ,GOV
 Department of Internal Affairs,NZ,GOV
+Department of the Prime Minister and Cabinet,NZ,GOV
 Inland Revenue Department,NZ,GOV
+Ministry for Cities Environment Regions and Transport,NZ,GOV
 Ministry for Primary Industries,NZ,GOV
 Ministry of Business Innovation and Employment,NZ,GOV
+Ministry of Education,NZ,GOV
+Ministry of Foreign Affairs and Trade,NZ,GOV
 Ministry of Justice,NZ,GOV
 Ministry of Social Development,NZ,GOV
+New Zealand Customs Service,NZ,GOV
 New Zealand Defence Force,NZ,GOV
 New Zealand Parliament,NZ,GOV
 New Zealand Police,NZ,GOV
+Oranga Tamariki Ministry for Children,NZ,GOV
+Stats NZ,NZ,GOV
+The Treasury,NZ,GOV
 Accident Compensation Corporation,NZ,HEALTH
 Arvida Group Limited,NZ,HEALTH
 Evolution Healthcare,NZ,HEALTH
@@ -6646,16 +7172,25 @@ Grupa LUX MED,PL,HEALTH
 Medicover Polska,PL,HEALTH
 Narodowy Fundusz Zdrowia,PL,HEALTH
 Scanmed S.A.,PL,HEALTH
+AMIC Polska Sp. z o.o.,PL,OIL_GAS
 Anwim S.A.,PL,OIL_GAS
 Barter S.A.,PL,OIL_GAS
+Circle K Polska Sp. z o.o.,PL,OIL_GAS
 DUON Polska Sp. z o.o.,PL,OIL_GAS
 Elenger Polska Sp. z o.o.,PL,OIL_GAS
+Flogas Polska Sp. z o.o.,PL,OIL_GAS
 G.EN. Operator Sp. z o.o.,PL,OIL_GAS
+Gaspol S.A.,PL,OIL_GAS
+MOL Polska Sp. z o.o.,PL,OIL_GAS
 Naftoport Sp. z o.o.,PL,OIL_GAS
+Omne Energia S.A.,PL,OIL_GAS
 Operator Gazociągów Przesyłowych GAZ-SYSTEM S.A.,PL,OIL_GAS
 ORLEN,PL,OIL_GAS
 PERN S.A.,PL,OIL_GAS
 Polska Spółka Gazownictwa sp. z o.o.,PL,OIL_GAS
+Shell Polska Sp. z o.o.,PL,OIL_GAS
+System Gazociągów Tranzytowych EuRoPol GAZ S.A.,PL,OIL_GAS
+Unimot S.A.,PL,OIL_GAS
 Asseco Poland S.A.,PL,TECH
 Comarch S.A.,PL,TECH
 Comp S.A.,PL,TECH
@@ -6965,10 +7500,16 @@ C Solution,RO,FINTECH
 Credex IFN,RO,FINTECH
 EuroPayment Services,RO,FINTECH
 Finqware S.R.L.,RO,FINTECH
+Instant Factoring IFN,RO,FINTECH
+Mobile Distribution,RO,FINTECH
 NETOPIA Financial Services S.A.,RO,FINTECH
+Pago,RO,FINTECH
+PayPoint Services,RO,FINTECH
+SeedBlink,RO,FINTECH
 SelfPay S.A.,RO,FINTECH
 Smart Fintech S.R.L.,RO,FINTECH
 Smith & Smith,RO,FINTECH
+SymphoPay,RO,FINTECH
 Token Payment Services,RO,FINTECH
 Transfer Rapid Electronic,RO,FINTECH
 Westaco,RO,FINTECH
@@ -7455,11 +7996,17 @@ StarHub Ltd,SG,TELECOM
 โกลบอล เพาเวอร์ ซินเนอร์ยี่,TH,ENERGY
 กัลฟ์ ไบแนนซ์,TH,FINTECH
 ซันเดย์ อินส์,TH,FINTECH
+บริษัท ซิงเกอร์ประเทศไทย จำกัด (มหาชน),TH,FINTECH
+บริษัท ฐิติกร จำกัด (มหาชน),TH,FINTECH
 บริษัท ติดล้อ โฮลดิ้งส์ จำกัด (มหาชน),TH,FINTECH
 บริษัท บัตรกรุงไทย จำกัด (มหาชน),TH,FINTECH
+บริษัท ราชธานีลิสซิ่ง จำกัด (มหาชน),TH,FINTECH
 บริษัท ศรีสวัสดิ์ คอร์ปอเรชั่น จำกัด (มหาชน),TH,FINTECH
+บริษัท ศักดิ์สยามลิสซิ่ง จำกัด (มหาชน),TH,FINTECH
 บริษัท อิออน ธนสินทรัพย์ (ไทยแลนด์) จำกัด (มหาชน),TH,FINTECH
+บริษัท เงินเทอร์โบ จำกัด (มหาชน),TH,FINTECH
 บริษัท เมืองไทย แคปปิตอล จำกัด (มหาชน),TH,FINTECH
+บริษัท เอเซียเสริมกิจลีสซิ่ง จำกัด (มหาชน),TH,FINTECH
 บิทคับ ออนไลน์,TH,FINTECH
 บิทาซ่า,TH,FINTECH
 ฟินโนมีนา,TH,FINTECH
@@ -7774,14 +8321,23 @@ Xente Tech Limited,UG,FINTECH
 Yo Uganda Limited,UG,FINTECH
 Judiciary of the Republic of Uganda,UG,GOV
 Ministry of Agriculture Animal Industry and Fisheries,UG,GOV
+Ministry of Defence and Veteran Affairs,UG,GOV
 Ministry of Education and Sports,UG,GOV
+Ministry of Energy and Mineral Development,UG,GOV
 Ministry of Finance Planning and Economic Development,UG,GOV
 Ministry of Foreign Affairs,UG,GOV
 Ministry of Health,UG,GOV
+Ministry of ICT and National Guidance,UG,GOV
 Ministry of Internal Affairs,UG,GOV
 Ministry of Justice and Constitutional Affairs,UG,GOV
+Ministry of Lands Housing and Urban Development,UG,GOV
+Ministry of Local Government,UG,GOV
+Ministry of Public Service,UG,GOV
+Ministry of Tourism Wildlife and Antiquities,UG,GOV
+Ministry of Trade Industry and Cooperatives,UG,GOV
 Ministry of Water and Environment,UG,GOV
 Ministry of Works and Transport,UG,GOV
+Office of the Prime Minister,UG,GOV
 Parliament of the Republic of Uganda,UG,GOV
 AAR General Insurance Uganda Limited,UG,HEALTH
 Butabika National Referral Hospital,UG,HEALTH
@@ -8277,13 +8833,23 @@ Riogas,UY,OIL_GAS
 Abstracta,UY,TECH
 Arnaldo C. Castro S.A.,UY,TECH
 Bantotal,UY,TECH
+CodigoDelSur,UY,TECH
+Datamatic,UY,TECH
+Datasec,UY,TECH
 GeneXus,UY,TECH
+Geocom Uruguay,UY,TECH
+ICA,UY,TECH
 Infocorp,UY,TECH
+Marvik,UY,TECH
 MercadoLibre,UY,TECH
 Pyxis,UY,TECH
 Quanam,UY,TECH
 Qubika,UY,TECH
+Sofis Solutions,UY,TECH
+Tilsor,UY,TECH
 Tryolabs,UY,TECH
+Urudata Software,UY,TECH
+Uruware,UY,TECH
 Antel,UY,TELECOM
 Cableplus,UY,TELECOM
 Cirion Technologies Uruguay,UY,TELECOM

@@ -4067,6 +4067,7 @@ GB-TECH-001,The Sage Group plc,GB,TECH,PRIVATE,sage.com,https://sage.com/,true,S
 IN-TECH-001,Tata Consultancy Services Limited,IN,TECH,PRIVATE,tcs.com,https://tcs.com/,true,IT_SERVICES,Asia
 IT-TECH-001,Reply S.p.A.,IT,TECH,PRIVATE,reply.com,https://reply.com/,true,IT_SERVICES,Europa
 KR-TECH-001,Samsung Electronics,KR,TECH,PRIVATE,samsung.com,https://samsung.com/,true,HARDWARE,Asia
+MX-TECH-001,Softtek,MX,TECH,PRIVATE,softtek.com,https://softtek.com/,true,IT_SERVICES,LATAM
 MY-TECH-001,Inari Amertron Berhad,MY,TECH,PRIVATE,inari-amertron.com,https://inari-amertron.com/,true,HARDWARE,Asia
 PE-TECH-001,Canvia,PE,TECH,PRIVATE,canvia.com,https://canvia.com/,true,CLOUD,LATAM
 BR-TECH-002,Locaweb Serviços de Internet S.A.,BR,TECH,PRIVATE,locaweb.com.br,https://locaweb.com.br/,true,CLOUD,LATAM
@@ -4086,6 +4087,7 @@ GB-TECH-002,Arm Holdings plc,GB,TECH,PRIVATE,arm.com,https://arm.com/,true,HARDW
 IN-TECH-002,Infosys Limited,IN,TECH,PRIVATE,infosys.com,https://infosys.com/,true,IT_SERVICES,Asia
 IT-TECH-002,Sesa S.p.A.,IT,TECH,PRIVATE,sesa.it,https://sesa.it/,true,IT_SERVICES,Europa
 KR-TECH-002,SK hynix,KR,TECH,PRIVATE,skhynix.com,https://skhynix.com/,true,HARDWARE,Asia
+MX-TECH-002,Kavak,MX,TECH,PRIVATE,kavak.com,https://kavak.com/,true,PLATFORM,LATAM
 MY-TECH-002,ViTrox Corporation Berhad,MY,TECH,PRIVATE,vitrox.com,https://vitrox.com/,true,HARDWARE,Asia
 PE-TECH-002,Cosapi Data,PE,TECH,PRIVATE,cosapidata.com.pe,https://cosapidata.com.pe/,true,IT_SERVICES,LATAM
 BR-TECH-003,Positivo Tecnologia S.A.,BR,TECH,PRIVATE,positivotecnologia.com.br,https://positivotecnologia.com.br/,true,HARDWARE,LATAM
@@ -4105,6 +4107,7 @@ GB-TECH-003,Bytes Technology Group plc,GB,TECH,PRIVATE,bytes.co.uk,https://bytes
 IN-TECH-003,HCL Technologies Limited,IN,TECH,PRIVATE,hcltech.com,https://hcltech.com/,true,IT_SERVICES,Asia
 IT-TECH-003,Esprinet S.p.A.,IT,TECH,PRIVATE,esprinet.com,https://esprinet.com/,true,IT_SERVICES,Europa
 KR-TECH-003,NAVER Corporation,KR,TECH,PRIVATE,navercorp.com,https://navercorp.com/,true,PLATFORM,Asia
+MX-TECH-003,Grupo KIO,MX,TECH,PRIVATE,kio.tech,https://kio.tech/,true,CLOUD,LATAM
 MY-TECH-003,Malaysian Pacific Industries Berhad,MY,TECH,PRIVATE,mpind.my,https://mpind.my/,true,HARDWARE,Asia
 PE-TECH-003,Tumi Robotics,PE,TECH,PRIVATE,tumirobotics.com,https://tumirobotics.com/,true,AI,LATAM
 BR-TECH-004,Intelbras S.A.,BR,TECH,PRIVATE,intelbras.com,https://intelbras.com/,true,HARDWARE,LATAM
@@ -4123,6 +4126,7 @@ GB-TECH-004,Kainos Group plc,GB,TECH,PRIVATE,kainos.com,https://kainos.com/,true
 IN-TECH-004,Wipro Limited,IN,TECH,PRIVATE,wipro.com,https://wipro.com/,true,IT_SERVICES,Asia
 IT-TECH-004,Datalogic S.p.A.,IT,TECH,PRIVATE,datalogic.com,https://datalogic.com/,true,HARDWARE,Europa
 KR-TECH-004,Kakao Corp,KR,TECH,PRIVATE,kakaocorp.com,https://kakaocorp.com/,true,PLATFORM,Asia
+MX-TECH-004,Yalo,MX,TECH,PRIVATE,yalo.ai,https://yalo.ai/,true,AI,LATAM
 MY-TECH-004,Zetrix AI Berhad,MY,TECH,PRIVATE,myeg.com.my,https://myeg.com.my/,true,PLATFORM,Asia
 PE-TECH-004,Chazki,PE,TECH,PRIVATE,chazki.com,https://chazki.com/,true,PLATFORM,LATAM
 BR-TECH-005,CI&T Software S.A.,BR,TECH,PRIVATE,ciandt.com,https://ciandt.com/,true,IT_SERVICES,LATAM
@@ -4139,6 +4143,7 @@ GB-TECH-005,NCC Group plc,GB,TECH,PRIVATE,nccgroup.com,https://nccgroup.com/,tru
 IN-TECH-005,Tech Mahindra Limited,IN,TECH,PRIVATE,techmahindra.com,https://techmahindra.com/,true,IT_SERVICES,Asia
 IT-TECH-005,TXT e-solutions S.p.A.,IT,TECH,PRIVATE,txtgroup.com,https://txtgroup.com/,true,SOFTWARE,Europa
 KR-TECH-005,Samsung SDS,KR,TECH,PRIVATE,samsungsds.com,https://samsungsds.com/,true,IT_SERVICES,Asia
+MX-TECH-005,Runa,MX,TECH,PRIVATE,runahr.com,https://runahr.com/,true,SOFTWARE,LATAM
 MY-TECH-005,IFCA MSC Berhad,MY,TECH,PRIVATE,ifca.asia,https://ifca.asia/,true,SOFTWARE,Asia
 BR-TECH-006,Sinqia S.A.,BR,TECH,PRIVATE,sinqia.com.br,https://sinqia.com.br/,true,SOFTWARE,LATAM
 CA-TECH-006,The Descartes Systems Group Inc.,CA,TECH,PRIVATE,descartes.com,https://descartes.com/,true,SOFTWARE,NORTH_AMERICA
@@ -4332,6 +4337,7 @@ GR-TECH-001,Epsilon Net,GR,TECH,PRIVATE,epsilonnet.gr,https://epsilonnet.gr/,tru
 HU-OILGAS-001,MOL Magyar Olaj- és Gázipari Nyrt,HU,OIL_GAS,MIXED,mol.hu,https://mol.hu/,true,,Europa
 HU-TELECOM-001,Magyar Telekom Távközlési Nyrt,HU,TELECOM,PRIVATE,telekom.hu,https://telekom.hu/,true,,Europa
 HU-GOVERNMENT-001,Országgyűlés,HU,GOV,PUBLIC,parlament.hu,https://parlament.hu/,true,,Europa
+HU-TECH-001,4iG Nyrt,HU,TECH,PRIVATE,4ig.hu,https://4ig.hu/,true,IT_SERVICES,Europa
 JP-GOVERNMENT-001,衆議院,JP,GOV,PUBLIC,www.shugiin.go.jp,https://www.shugiin.go.jp/,true,,Asia
 JP-HEALTH-001,独立行政法人国立病院機構,JP,HEALTH,PUBLIC,nho.hosp.go.jp,https://nho.hosp.go.jp/,true,,Asia
 HK-BANK-001,The Hongkong and Shanghai Banking Corporation Limited,HK,BANKING,PRIVATE,hsbc.com.hk,https://hsbc.com.hk/,true,,Asia
@@ -4507,6 +4513,7 @@ GR-TECH-002,Entersoft,GR,TECH,PRIVATE,entersoft.gr,https://entersoft.gr/,true,SO
 HU-OILGAS-002,Magyar Földgáztároló Zrt,HU,OIL_GAS,PUBLIC,mfgt.hu,https://mfgt.hu/,true,,Europa
 HU-TELECOM-002,Yettel Magyarország Zrt,HU,TELECOM,PRIVATE,yettel.hu,https://yettel.hu/,true,,Europa
 HU-GOVERNMENT-002,Alkotmánybíróság,HU,GOV,PUBLIC,alkotmanybirosag.hu,https://alkotmanybirosag.hu/,true,,Europa
+HU-TECH-002,NNG Szoftverfejlesztő és Kereskedelmi Kft,HU,TECH,PRIVATE,nng.com,https://nng.com/,true,SOFTWARE,Europa
 JP-GOVERNMENT-002,参議院,JP,GOV,PUBLIC,www.sangiin.go.jp,https://www.sangiin.go.jp/,true,,Asia
 JP-FINTECH-002,PayPay株式会社,JP,FINTECH,PRIVATE,paypay.ne.jp,https://paypay.ne.jp/,true,PAYMENTS,Asia
 JP-HEALTH-002,日本赤十字社,JP,HEALTH,MIXED,jrc.or.jp,https://jrc.or.jp/,true,,Asia
@@ -4685,6 +4692,7 @@ GR-TECH-003,Space Hellas,GR,TECH,PRIVATE,space.gr,https://space.gr/,true,IT_SERV
 HU-OILGAS-003,Prímaenergia Zrt,HU,OIL_GAS,PRIVATE,primaenergia.hu,https://primaenergia.hu/,true,,Europa
 HU-TELECOM-003,One Magyarország Zrt,HU,TELECOM,PRIVATE,one.hu,https://one.hu/,true,,Europa
 HU-GOVERNMENT-003,Nemzeti Adó- és Vámhivatal,HU,GOV,PUBLIC,nav.gov.hu,https://nav.gov.hu/,true,,Europa
+HU-TECH-003,Graphisoft SE,HU,TECH,PRIVATE,graphisoft.com,https://graphisoft.com/,true,SOFTWARE,Europa
 JP-GOVERNMENT-003,最高裁判所,JP,GOV,PUBLIC,www.courts.go.jp,https://www.courts.go.jp/,true,,Asia
 JP-FINTECH-003,株式会社bitFlyer,JP,FINTECH,PRIVATE,bitflyer.com,https://bitflyer.com/,true,CRYPTO_EXCHANGE,Asia
 JP-HEALTH-003,社会福祉法人恩賜財団済生会,JP,HEALTH,MIXED,saiseikai.or.jp,https://saiseikai.or.jp/,true,,Asia
@@ -4856,6 +4864,7 @@ GR-OILGAS-004,ΔΕΣΦΑ,GR,OIL_GAS,MIXED,desfa.gr,https://desfa.gr/,true,,Europ
 GR-TECH-004,Performance Technologies,GR,TECH,PRIVATE,performance.gr,https://performance.gr/,true,CYBERSECURITY,Europa
 HU-TELECOM-004,TARR Építő Szolgáltató és Kereskedelmi Kft,HU,TELECOM,PRIVATE,tarr.hu,https://tarr.hu/,true,,Europa
 HU-GOVERNMENT-004,Központi Statisztikai Hivatal,HU,GOV,PUBLIC,ksh.hu,https://ksh.hu/,true,,Europa
+HU-TECH-004,R&R Software Fejlesztő és Tanácsadó Zrt,HU,TECH,PRIVATE,rrsoftware.hu,https://rrsoftware.hu/,true,SOFTWARE,Europa
 JP-GOVERNMENT-004,内閣府,JP,GOV,PUBLIC,www.cao.go.jp,https://www.cao.go.jp/,true,,Asia
 JP-TELECOM-004,NTTドコモ,JP,TELECOM,PRIVATE,www.nttdocomo.co.jp,https://www.nttdocomo.co.jp/,true,,Asia
 JP-FINTECH-004,GMOコイン株式会社,JP,FINTECH,PRIVATE,coin.z.com,https://coin.z.com/,true,CRYPTO_EXCHANGE,Asia
@@ -5232,6 +5241,7 @@ GR-OILGAS-005,Εταιρεία Διανομής Αερίου Αττικής,GR,O
 GR-TECH-005,Profile Systems and Software,GR,TECH,PRIVATE,profilesw.com,https://profilesw.com/,true,SOFTWARE,Europa
 HU-TELECOM-005,Nemzeti Média- és Hírközlési Hatóság,HU,TELECOM,PUBLIC,nmhh.hu,https://nmhh.hu/,true,,Europa
 HU-GOVERNMENT-005,Gazdasági Versenyhivatal,HU,GOV,PUBLIC,gvh.hu,https://gvh.hu/,true,,Europa
+HU-TECH-005,NETLOCK Informatikai és Hálózatbiztonsági Szolgáltató Kft,HU,TECH,PRIVATE,netlock.hu,https://netlock.hu/,true,CYBERSECURITY,Europa
 HK-BANK-005,Industrial and Commercial Bank of China (Asia) Limited,HK,BANKING,MIXED,www.icbcasia.com,https://www.icbcasia.com/,true,,Asia
 HK-FINTECH-005,Magnum Research Limited,HK,FINTECH,PRIVATE,aqumon.com,https://aqumon.com/,true,WEALTHTECH,Asia
 HK-HEALTH-005,Union Hospital,HK,HEALTH,PRIVATE,www.union.org,https://www.union.org/,true,,Asia
@@ -5555,6 +5565,7 @@ SA-OILGAS-006,الشركة الوطنية للغازات الصناعية,SA,OIL
 SA-GOVERNMENT-006,وزارة الدفاع,SA,GOV,PUBLIC,mod.gov.sa,https://mod.gov.sa/,true,,Asia
 SA-TELECOM-006,شركة الاتصالات المتكاملة (سلام),SA,TELECOM,PRIVATE,salam.sa,https://salam.sa/,true,,Asia
 SA-TECH-006,شركة جاهز الدولية لتقنية نظم المعلومات,SA,TECH,PRIVATE,jahez.net,https://jahez.net/,true,PLATFORM,Asia
+IL-FINTECH-006,ביטס אוף גולד בעמ,IL,FINTECH,PRIVATE,bitsofgold.co.il,https://bitsofgold.co.il/,true,CRYPTO_EXCHANGE,Asia
 IL-HEALTH-006,המרכז הרפואי שיבא תל השומר,IL,HEALTH,PUBLIC,sheba.co.il,https://sheba.co.il/,true,,Asia
 IL-ENERGY-006,נגה החברה לניהול מערכת החשמל בעמ,IL,ENERGY,PUBLIC,noga-iso.co.il,https://noga-iso.co.il/,true,,Asia
 IL-TECH-006,פלייטיקה הולדינג,IL,TECH,PRIVATE,playtika.com,https://playtika.com/,true,SOFTWARE,Asia
@@ -5622,6 +5633,7 @@ SA-OILGAS-007,شركة الدريس للخدمات البترولية والنق
 SA-GOVERNMENT-007,وزارة العدل,SA,GOV,PUBLIC,moj.gov.sa,https://moj.gov.sa/,true,,Asia
 SA-TELECOM-007,فيرجن موبايل السعودية,SA,TELECOM,PRIVATE,virginmobile.sa,https://virginmobile.sa/,true,,Asia
 IL-BANK-007,בנק ישראל,IL,BANKING,PUBLIC,boi.org.il,https://boi.org.il/,true,,Asia
+IL-FINTECH-007,ביטוסי בעמ,IL,FINTECH,PRIVATE,bit2c.co.il,https://bit2c.co.il/,true,CRYPTO_EXCHANGE,Asia
 IL-HEALTH-007,מרכז רפואי רמבם,IL,HEALTH,PUBLIC,rambam.org.il,https://rambam.org.il/,true,,Asia
 IL-ENERGY-007,דוראד אנרגיה בעמ,IL,ENERGY,PRIVATE,dorad.co.il,https://dorad.co.il/,true,,Asia
 IL-OILGAS-007,נתיבי הגז הטבעי לישראל,IL,OIL_GAS,PUBLIC,ingl.co.il,https://ingl.co.il/,true,,Asia
@@ -5847,6 +5859,7 @@ SA-BANK-008,Arab National Bank,SA,BANKING,PRIVATE,anb.com.sa,https://anb.com.sa/
 SA-HEALTH-008,Bupa Arabia for Cooperative Insurance,SA,HEALTH,PRIVATE,bupa.com.sa,https://bupa.com.sa/,true,,Asia
 SA-GOVERNMENT-008,وزارة التجارة,SA,GOV,PUBLIC,mc.gov.sa,https://mc.gov.sa/,true,,Asia
 IL-BANK-008,בנק מרכנתיל דיסקונט בעמ,IL,BANKING,PRIVATE,mercantile.co.il,https://mercantile.co.il/,true,,Asia
+IL-FINTECH-008,טריא פיטופי בעמ,IL,FINTECH,PRIVATE,tarya.co.il,https://tarya.co.il/,true,LENDING,Asia
 IL-HEALTH-008,המרכז הרפואי תל אביב עש סוראסקי,IL,HEALTH,PUBLIC,tasmc.org.il,https://tasmc.org.il/,true,,Asia
 IL-ENERGY-008,דליה אנרגיות בעמ,IL,ENERGY,PRIVATE,dalia-power.co.il,https://dalia-power.co.il/,true,,Asia
 IL-TECH-008,מטריקס אי.טי,IL,TECH,PRIVATE,matrix-globalservices.com,https://matrix-globalservices.com/,true,IT_SERVICES,Asia
@@ -5904,6 +5917,7 @@ SA-BANK-009,Bank AlBilad,SA,BANKING,PRIVATE,bankalbilad.com,https://bankalbilad.
 SA-HEALTH-009,The Company for Cooperative Insurance Tawuniya,SA,HEALTH,MIXED,tawuniya.com,https://tawuniya.com/,true,,Asia
 SA-GOVERNMENT-009,وزارة الموارد البشرية والتنمية الاجتماعية,SA,GOV,PUBLIC,hrsd.gov.sa,https://hrsd.gov.sa/,true,,Asia
 IL-BANK-009,וואן זירו הבנק הדיגיטלי בעמ,IL,BANKING,PRIVATE,onezerobank.com,https://onezerobank.com/,true,,Asia
+IL-FINTECH-009,eToro Group Ltd,IL,FINTECH,PRIVATE,etoro.com,https://etoro.com/,true,WEALTHTECH,Asia
 IL-HEALTH-009,המרכז הרפואי הדסה,IL,HEALTH,PRIVATE,hadassah.org.il,https://hadassah.org.il/,true,,Asia
 IL-ENERGY-009,קבוצת אדלטק,IL,ENERGY,PRIVATE,edeltech.co.il,https://edeltech.co.il/,true,,Asia
 IL-TECH-009,גלובל-אי אונליין,IL,TECH,PRIVATE,global-e.com,https://global-e.com/,true,PLATFORM,Asia
@@ -5965,6 +5979,7 @@ PH-HEALTH-010,The Medical City,PH,HEALTH,PRIVATE,themedicalcity.com,https://them
 PH-ENERGY-010,Philippine Electricity Market Corporation,PH,ENERGY,PRIVATE,wesm.ph,https://wesm.ph/,true,,Asia
 RU-TECH-010,ПАО ИВА,RU,TECH,PRIVATE,iva.ru,https://iva.ru/,true,SOFTWARE,Europa
 CH-TECH-010,STMicroelectronics N.V.,CH,TECH,MIXED,st.com,https://st.com/,true,HARDWARE,Europa
+IL-FINTECH-010,מימון ישיר מקבוצת ישיר (2006) בעמ,IL,FINTECH,PRIVATE,5555.co.il,https://5555.co.il/,true,LENDING,Asia
 HK-TELECOM-010,PCCW Limited,HK,TELECOM,PRIVATE,pccw.com,https://pccw.com/,true,,Asia
 PY-FINTECH-010,Financiera FIC S.A.E.C.A.,PY,FINTECH,PRIVATE,fic.com.py,https://fic.com.py/,true,LENDING,LATAM
 US-TECH-011,Broadcom Inc.,US,TECH,PRIVATE,broadcom.com,https://broadcom.com/,true,HARDWARE,NORTH_AMERICA
@@ -6367,7 +6382,9 @@ UG-BANK-010,Finance Trust Bank Limited,UG,BANKING,PRIVATE,financetrust.co.ug,htt
 CM-BANK-010,BANGE Bank Cameroun,CM,BANKING,PRIVATE,bangecmr.com,https://bangecmr.com/,true,,AFRICA
 AU-BANK-010,Macquarie Bank,AU,BANKING,PRIVATE,macquarie.com.au,https://macquarie.com.au/,true,,OCEANIA
 CN-TECH-011,科大讯飞股份有限公司,CN,TECH,MIXED,iflytek.com,https://iflytek.com/,true,AI,Asia
+IL-ENERGY-011,אנרגיקס אנרגיות מתחדשות בעמ,IL,ENERGY,PRIVATE,energix-group.com,https://energix-group.com/,true,,Asia
 IL-TECH-011,Nova Ltd,IL,TECH,PRIVATE,novami.com,https://novami.com/,true,HARDWARE,Asia
+IL-FINTECH-011,נאוי גרופ בעמ,IL,FINTECH,PRIVATE,nawigroup.com,https://nawigroup.com/,true,LENDING,Asia
 TH-HEALTH-011,Nonthavej Hospital Public Company Limited,TH,HEALTH,PRIVATE,nonthavej.co.th,https://nonthavej.co.th/,true,,Asia
 PY-BANK-011,Banco Atlas S.A.,PY,BANKING,PRIVATE,bancoatlas.com.py,https://bancoatlas.com.py/,true,,LATAM
 ZA-BANK-011,Sasfin Bank Limited,ZA,BANKING,PRIVATE,sasfin.com,https://sasfin.com/,true,,AFRICA
@@ -6396,8 +6413,10 @@ US-TELECOM-012,Globalstar Inc.,US,TELECOM,PRIVATE,globalstar.com,https://globals
 BR-TECH-012,GetNinjas S.A.,BR,TECH,PRIVATE,getninjas.com.br,https://getninjas.com.br/,true,PLATFORM,LATAM
 CN-TECH-012,中科寒武纪科技股份有限公司,CN,TECH,PRIVATE,cambricon.com,https://cambricon.com/,true,AI,Asia
 IL-TECH-012,Camtek Ltd,IL,TECH,PRIVATE,www.camtek.com,https://www.camtek.com/,true,HARDWARE,Asia
+IL-FINTECH-012,מניף שירותים פיננסיים בעמ,IL,FINTECH,PRIVATE,menif.co.il,https://menif.co.il/,true,LENDING,Asia
 TH-HEALTH-012,Vibhavadi Medical Center Public Company Limited,TH,HEALTH,PRIVATE,vibhavadi.com,https://vibhavadi.com/,true,,Asia
 PY-BANK-012,Solar Banco S.A.E.,PY,BANKING,PRIVATE,solar.com.py,https://solar.com.py/,true,,LATAM
+IL-ENERGY-012,ע.י. נופר אנרג'י בעמ,IL,ENERGY,PRIVATE,nofar-energy.com,https://nofar-energy.com/,true,,Asia
 ZA-BANK-012,Access Bank South Africa Limited,ZA,BANKING,PRIVATE,southafrica.accessbankplc.com,https://southafrica.accessbankplc.com/,true,,AFRICA
 ZA-FINTECH-012,Nomanini,ZA,FINTECH,PRIVATE,nomanini.com,https://nomanini.com/,true,PAYMENTS,AFRICA
 ZA-HEALTH-012,Momentum Medical Scheme,ZA,HEALTH,PRIVATE,momentummedicalscheme.co.za,https://momentummedicalscheme.co.za/,true,,AFRICA
@@ -6423,8 +6442,10 @@ US-TELECOM-013,Viasat Inc.,US,TELECOM,PRIVATE,viasat.com,https://viasat.com/,tru
 BR-TECH-013,Infracommerce CXaaS S.A.,BR,TECH,PRIVATE,infracommerce.lat,https://infracommerce.lat/,true,IT_SERVICES,LATAM
 CN-TECH-013,海光信息技术股份有限公司,CN,TECH,MIXED,www.hygon.cn,https://www.hygon.cn/,true,HARDWARE,Asia
 IL-TECH-013,Hilan Ltd,IL,TECH,PRIVATE,hilan.co.il,https://hilan.co.il/,true,IT_SERVICES,Asia
+IL-FINTECH-013,יעקב פיננסים והשקעות בעמ,IL,FINTECH,PRIVATE,jacob-finance.com,https://jacob-finance.com/,true,LENDING,Asia
 TH-HEALTH-013,Sikarin Public Company Limited,TH,HEALTH,PRIVATE,sikarin.com,https://sikarin.com/,true,,Asia
 PY-BANK-013,Zeta Banco S.A.E.C.A.,PY,BANKING,PRIVATE,zbanco.com.py,https://zbanco.com.py/,true,,LATAM
+IL-ENERGY-013,פריים אנרג'י פי אי בעמ,IL,ENERGY,PRIVATE,prime-nergy.com,https://prime-nergy.com/,true,,Asia
 ZA-BANK-013,Albaraka Bank Limited,ZA,BANKING,PRIVATE,albaraka.co.za,https://albaraka.co.za/,true,,AFRICA
 ZA-FINTECH-013,Floatpays,ZA,FINTECH,PRIVATE,floatpays.co.za,https://floatpays.co.za/,true,LENDING,AFRICA
 ZA-HEALTH-013,POLMED Medical Scheme,ZA,HEALTH,PRIVATE,polmed.co.za,https://polmed.co.za/,true,,AFRICA
@@ -6449,7 +6470,9 @@ US-TECH-014,Cisco Systems Inc.,US,TECH,PRIVATE,cisco.com,https://cisco.com/,true
 US-TELECOM-014,EchoStar Corporation,US,TELECOM,PRIVATE,echostar.com,https://echostar.com/,true,,NORTH_AMERICA
 IL-TECH-014,Formula Systems (1985) Ltd,IL,TECH,PRIVATE,formulasystems.com,https://formulasystems.com/,true,IT_SERVICES,Asia
 BR-TECH-014,Padtec Holding S.A.,BR,TECH,PRIVATE,padtec.com.br,https://padtec.com.br/,true,HARDWARE,LATAM
+IL-FINTECH-014,מכלול מימון בעמ,IL,FINTECH,PRIVATE,michlol-fin.co.il,https://michlol-fin.co.il/,true,LENDING,Asia
 TH-HEALTH-014,Rajthanee Hospital Public Company Limited,TH,HEALTH,PRIVATE,rajthanee.com,https://rajthanee.com/,true,,Asia
+IL-ENERGY-014,אלומיי קפיטל בעמ,IL,ENERGY,PRIVATE,ellomay.com,https://ellomay.com/,true,,Asia
 PY-BANK-014,Agencia Financiera de Desarrollo,PY,BANKING,PUBLIC,afd.gov.py,https://afd.gov.py/,true,,LATAM
 ZA-BANK-014,HBZ Bank Limited,ZA,BANKING,PRIVATE,hbzbank.co.za,https://hbzbank.co.za/,true,,AFRICA
 ZA-FINTECH-014,Paymenow,ZA,FINTECH,PRIVATE,paymenow.co.za,https://paymenow.co.za/,true,LENDING,AFRICA
@@ -7175,6 +7198,7 @@ NG-ENERGY-014,Ikeja Electric Plc,NG,ENERGY,PRIVATE,ikejaelectric.com,https://ike
 MA-ENERGY-014,Agence Marocaine pour l'Efficacité Energétique,MA,ENERGY,PUBLIC,amee.ma,https://amee.ma/,true,,AFRICA
 GH-HEALTH-014,Apex Health Insurance Limited,GH,HEALTH,PRIVATE,apexhealthghana.com,https://apexhealthghana.com/,true,,AFRICA
 AU-ENERGY-014,Stanwell Corporation Limited,AU,ENERGY,PUBLIC,stanwell.com,https://stanwell.com/,true,,OCEANIA
+IL-FINTECH-015,ליברה חברה לביטוח בעמ,IL,FINTECH,PRIVATE,lbr.co.il,https://lbr.co.il/,true,INSURTECH,Asia
 EG-ENERGY-015,South Delta Electricity Distribution Company,EG,ENERGY,PUBLIC,sdedc.net,https://sdedc.net/,true,,AFRICA
 EG-GOVERNMENT-015,الجهاز المركزي للتعبئة العامة والإحصاء,EG,GOV,PUBLIC,capmas.gov.eg,https://capmas.gov.eg/,true,,AFRICA
 NG-ENERGY-015,Jos Electricity Distribution Plc,NG,ENERGY,PRIVATE,jedplc.com,https://jedplc.com/,true,,AFRICA
@@ -7644,6 +7668,8 @@ GH-GOVERNMENT-015,Ghana Statistical Service,GH,GOV,PUBLIC,statsghana.gov.gh,http
 AU-GOVERNMENT-015,Department of Industry Science and Resources,AU,GOV,PUBLIC,industry.gov.au,https://industry.gov.au/,true,,OCEANIA
 CN-TECH-016,美团,CN,TECH,PRIVATE,meituan.com,https://meituan.com/,true,PLATFORM,Asia
 NG-GOVERNMENT-016,Nigeria Revenue Service,NG,GOV,PUBLIC,nrs.gov.ng,https://nrs.gov.ng/,true,,AFRICA
+IL-FINTECH-016,Blender Financial Technologies Ltd,IL,FINTECH,PRIVATE,blender.co.il,https://blender.co.il/,true,LENDING,Asia
+TH-FINTECH-016,บริษัท ซิงเกอร์ประเทศไทย จำกัด (มหาชน),TH,FINTECH,PRIVATE,singerthai.co.th,https://singerthai.co.th/,true,LENDING,Asia
 AU-TECH-016,Hansen Technologies Limited,AU,TECH,PRIVATE,hansencx.com,https://hansencx.com/,true,SOFTWARE,OCEANIA
 AU-FINTECH-016,Change Financial Limited,AU,FINTECH,PRIVATE,changefinancial.com,https://changefinancial.com/,true,PAYMENTS,OCEANIA
 NO-BANK-016,Eika Boligkreditt AS,NO,BANKING,PRIVATE,eikbol.no,https://eikbol.no/,true,,Europa
@@ -7653,6 +7679,7 @@ AU-GOVERNMENT-016,Department of Agriculture Fisheries and Forestry,AU,GOV,PUBLIC
 CN-TECH-017,快手科技,CN,TECH,PRIVATE,kuaishou.com,https://kuaishou.com/,true,PLATFORM,Asia
 PY-BANK-017,Cooperativa Multiactiva de Ahorro Credito y Servicios de Funcionarios de la Entidad Binacional Yacyreta Ltda (Coofy),PY,BANKING,PRIVATE,coofy.coop.py,https://coofy.coop.py/,true,,LATAM
 NG-GOVERNMENT-017,Securities and Exchange Commission,NG,GOV,PUBLIC,sec.gov.ng,https://sec.gov.ng/,true,,AFRICA
+TH-FINTECH-017,บริษัท เอเซียเสริมกิจลีสซิ่ง จำกัด (มหาชน),TH,FINTECH,PRIVATE,ask.co.th,https://ask.co.th/,true,LENDING,Asia
 ZA-TELECOM-017,Huge Group Limited,ZA,TELECOM,PRIVATE,hugegroup.com,https://hugegroup.com/,true,,AFRICA
 AU-TECH-017,Nuix Limited,AU,TECH,PRIVATE,nuix.com,https://nuix.com/,true,SOFTWARE,OCEANIA
 AU-FINTECH-017,Butn Limited,AU,FINTECH,PRIVATE,butn.co,https://butn.co/,true,LENDING,OCEANIA
@@ -7966,6 +7993,7 @@ CD-TELECOM-001,Autorité de Régulation de la Poste et des Télécommunications 
 CD-TECH-001,G-Y,CD,TECH,PRIVATE,gy-drc.com,https://gy-drc.com/,true,SOFTWARE,AFRICA
 KE-TELECOM-001,Safaricom PLC,KE,TELECOM,MIXED,safaricom.co.ke,https://safaricom.co.ke/,true,,AFRICA
 KE-TECH-001,CompuLynx Limited,KE,TECH,PRIVATE,compulynx.com,https://compulynx.com/,true,SOFTWARE,AFRICA
+ET-TELECOM-001,Ethio telecom,ET,TELECOM,PUBLIC,ethiotelecom.et,https://ethiotelecom.et/,true,,AFRICA
 ET-TECH-001,IE Network Solutions PLC,ET,TECH,PRIVATE,ienetworksolutions.com,https://ienetworksolutions.com/,true,IT_SERVICES,AFRICA
 AO-TELECOM-001,Instituto Angolano das Comunicações,AO,TELECOM,PUBLIC,inacom.gov.ao,https://inacom.gov.ao/,true,,AFRICA
 AO-TECH-001,Sistec S.A.,AO,TECH,PRIVATE,sistec.co.ao,https://sistec.co.ao/,true,IT_SERVICES,AFRICA
@@ -7992,6 +8020,7 @@ CD-TELECOM-002,Vodacom Congo,CD,TELECOM,PRIVATE,vodacom.cd,https://vodacom.cd/,t
 CD-TECH-002,Kimia Soft,CD,TECH,PRIVATE,kimia-soft.com,https://kimia-soft.com/,true,IT_SERVICES,AFRICA
 KE-TELECOM-002,Airtel Networks Kenya Limited,KE,TELECOM,PRIVATE,airtelkenya.com,https://airtelkenya.com/,true,,AFRICA
 KE-TECH-002,Eclectics International Limited,KE,TECH,PRIVATE,eclectics.io,https://eclectics.io/,true,SOFTWARE,AFRICA
+ET-TELECOM-002,Safaricom Telecommunications Ethiopia PLC,ET,TELECOM,PRIVATE,safaricom.et,https://safaricom.et/,true,,AFRICA
 ET-TECH-002,eTech S.C.,ET,TECH,PRIVATE,etechsc.com,https://etechsc.com/,true,IT_SERVICES,AFRICA
 AO-TELECOM-002,Unitel S.A.,AO,TELECOM,PUBLIC,unitel.ao,https://unitel.ao/,true,,AFRICA
 AO-TECH-002,Jupiter Systems & Solutions,AO,TECH,PRIVATE,jupiter.co.ao,https://jupiter.co.ao/,true,SOFTWARE,AFRICA
@@ -8018,6 +8047,7 @@ CD-TELECOM-003,Orange RDC,CD,TELECOM,PRIVATE,orange.cd,https://orange.cd/,true,,
 CD-TECH-003,SOLUTEL IT SARL,CD,TECH,PRIVATE,solutelit.com,https://solutelit.com/,true,IT_SERVICES,AFRICA
 KE-TELECOM-003,Telkom Kenya Limited,KE,TELECOM,PUBLIC,telkom.co.ke,https://telkom.co.ke/,true,,AFRICA
 KE-TECH-003,Africa's Talking Limited,KE,TECH,PRIVATE,africastalking.com,https://africastalking.com/,true,SOFTWARE,AFRICA
+ET-TELECOM-003,WebSprix IT Solution PLC,ET,TELECOM,PRIVATE,websprix.com,https://websprix.com/,true,,AFRICA
 ET-TECH-003,Ashewa Technology Solutions S.C.,ET,TECH,PRIVATE,ashewatechnology.com,https://ashewatechnology.com/,true,SOFTWARE,AFRICA
 AO-TELECOM-003,Africell Angola,AO,TELECOM,PRIVATE,africell.ao,https://africell.ao/,true,,AFRICA
 AO-TECH-003,Multipla,AO,TECH,PRIVATE,multipla.co.ao,https://multipla.co.ao/,true,IT_SERVICES,AFRICA
@@ -8213,11 +8243,35 @@ GR-GOVERNMENT-700,Διεύθυνση Δευτεροβάθμιας Εκπαίδε
 GR-GOVERNMENT-701,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Τρικάλων,GR,GOV,PUBLIC,dipe.tri.sch.gr,https://dipe.tri.sch.gr/,true,,Europa
 GR-GOVERNMENT-702,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Τρικάλων,GR,GOV,PUBLIC,ddetrikala.gr,https://ddetrikala.gr/,true,,Europa
 GR-GOVERNMENT-703,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Αργολίδας,GR,GOV,PUBLIC,dipe.arg.sch.gr,https://dipe.arg.sch.gr/,true,,Europa
+BO-BANK-001,Banco Mercantil Santa Cruz S.A.,BO,BANKING,PRIVATE,bmsc.com.bo,https://bmsc.com.bo/,true,,LATAM
+BO-HEALTH-001,Clínica Metropolitana de las Américas S.A.,BO,HEALTH,PRIVATE,clinicadelasamericas.com.bo,https://clinicadelasamericas.com.bo/,true,,LATAM
+BO-ENERGY-001,ENDE Transmisión S.A.,BO,ENERGY,PUBLIC,www.endetransmision.bo,https://www.endetransmision.bo/,true,,LATAM
+BO-FINTECH-001,Linkser S.A.,BO,FINTECH,PRIVATE,linkser.com.bo,https://linkser.com.bo/,true,PAYMENTS,LATAM
+BO-OILGAS-001,Yacimientos Petrolíferos Fiscales Bolivianos,BO,OIL_GAS,PUBLIC,ypfb.gob.bo,https://ypfb.gob.bo/,true,,LATAM
+BO-GOVERNMENT-001,Cámara de Diputados,BO,GOV,PUBLIC,diputados.gob.bo,https://diputados.gob.bo/,true,,LATAM
+BO-TELECOM-001,Empresa Nacional de Telecomunicaciones S.A.,BO,TELECOM,PUBLIC,www.entel.bo,https://www.entel.bo/,true,,LATAM
+BO-TECH-001,Jalasoft S.R.L.,BO,TECH,PRIVATE,jalasoft.com,https://jalasoft.com/,true,SOFTWARE,LATAM
+BO-BANK-002,Banco Nacional de Bolivia S.A.,BO,BANKING,PRIVATE,www.bnb.com.bo,https://www.bnb.com.bo/,true,,LATAM
+BO-ENERGY-002,Empresa Eléctrica ENDE Corani S.A.,BO,ENERGY,PUBLIC,endecorani.bo,https://endecorani.bo/,true,,LATAM
+BO-FINTECH-002,Red Enlace ATC S.A.,BO,FINTECH,PRIVATE,www.redenlace.com.bo,https://www.redenlace.com.bo/,true,PAYMENTS,LATAM
+BO-HEALTH-002,Caja Nacional de Salud,BO,HEALTH,PUBLIC,cns.gob.bo,https://cns.gob.bo/,true,,LATAM
+BO-OILGAS-002,Agencia Nacional de Hidrocarburos,BO,OIL_GAS,PUBLIC,anh.gob.bo,https://anh.gob.bo/,true,,LATAM
+BO-GOVERNMENT-002,Cámara de Senadores,BO,GOV,PUBLIC,senado.gob.bo,https://senado.gob.bo/,true,,LATAM
+BO-TELECOM-002,Telefónica Celular de Bolivia S.A.,BO,TELECOM,PRIVATE,tigo.com.bo,https://tigo.com.bo/,true,,LATAM
+BO-TECH-002,Datec,BO,TECH,PRIVATE,datec.com.bo,https://datec.com.bo/,true,IT_SERVICES,LATAM
 CM-OILGAS-003,Societe Camerounaise des Depots Petroliers,CM,OIL_GAS,MIXED,scdp.cm,https://scdp.cm/,true,,AFRICA
 CM-GOVERNMENT-003,Présidence de la République du Cameroun,CM,GOV,PUBLIC,prc.cm,https://prc.cm/,true,,AFRICA
 CM-TELECOM-003,Agence de Régulation des Télécommunications,CM,TELECOM,PUBLIC,art.cm,https://art.cm/,true,,AFRICA
 CM-TECH-003,Nexah SARL,CM,TECH,PRIVATE,nexah.net,https://nexah.net/,true,SOFTWARE,AFRICA
 NZ-GOVERNMENT-003,Ministry of Social Development,NZ,GOV,PUBLIC,msd.govt.nz,https://msd.govt.nz/,true,,OCEANIA
+BO-BANK-003,Banco Unión S.A.,BO,BANKING,PUBLIC,bancounion.com.bo,https://bancounion.com.bo/,true,,LATAM
+BO-ENERGY-003,Empresa Eléctrica ENDE Guaracachi S.A.,BO,ENERGY,PUBLIC,egsa.bo,https://egsa.bo/,true,,LATAM
+BO-FINTECH-003,Libélula S.R.L.,BO,FINTECH,PRIVATE,libelula.bo,https://libelula.bo/,true,PAYMENTS,LATAM
+BO-HEALTH-003,Caja Petrolera de Salud,BO,HEALTH,PUBLIC,cps.org.bo,https://cps.org.bo/,true,,LATAM
+BO-OILGAS-003,YPFB Andina S.A.,BO,OIL_GAS,MIXED,ypfb-andina.com.bo,https://ypfb-andina.com.bo/,true,,LATAM
+BO-GOVERNMENT-003,Tribunal Supremo de Justicia,BO,GOV,PUBLIC,tsj.bo,https://tsj.bo/,true,,LATAM
+BO-TELECOM-003,Nuevatel PCS de Bolivia S.A.,BO,TELECOM,PRIVATE,viva.com.bo,https://viva.com.bo/,true,,LATAM
+BO-TECH-003,GeneraCenter,BO,TECH,PRIVATE,generacenter.com,https://generacenter.com/,true,IT_SERVICES,LATAM
 DZ-HEALTH-003,Centre Hospitalo-Universitaire Mustapha,DZ,HEALTH,PUBLIC,chu-mustapha.dz,https://chu-mustapha.dz/,true,,AFRICA
 NZ-TELECOM-003,One New Zealand,NZ,TELECOM,PRIVATE,one.nz,https://one.nz/,true,,OCEANIA
 DZ-TECH-004,Yassir,DZ,TECH,PRIVATE,yassir.com,https://yassir.com/,true,PLATFORM,AFRICA
@@ -8229,6 +8283,7 @@ CD-TELECOM-004,Airtel Congo RDC,CD,TELECOM,PRIVATE,airtel.cd,https://airtel.cd/,
 CD-TECH-004,SENTECH RDC,CD,TECH,PRIVATE,sentechrdc.com,https://sentechrdc.com/,true,IT_SERVICES,AFRICA
 KE-TELECOM-004,Jamii Telecommunications Limited,KE,TELECOM,PRIVATE,jtl.co.ke,https://jtl.co.ke/,true,,AFRICA
 KE-TECH-004,Software Technologies Limited,KE,TECH,PRIVATE,stl-horizon.com,https://stl-horizon.com/,true,SOFTWARE,AFRICA
+ET-TELECOM-004,Ethiopian Communications Authority,ET,TELECOM,PUBLIC,eca.et,https://eca.et/,true,,AFRICA
 ET-TECH-004,ZERGAW Cloud,ET,TECH,PRIVATE,zergaw.com,https://zergaw.com/,true,CLOUD,AFRICA
 AO-TELECOM-004,Movicel Telecomunicações,AO,TELECOM,MIXED,movicel.co.ao,https://movicel.co.ao/,true,,AFRICA
 AO-TECH-004,KiamiSoft,AO,TECH,PRIVATE,kiamisoft.ao,https://kiamisoft.ao/,true,SOFTWARE,AFRICA
@@ -8246,6 +8301,14 @@ CM-GOVERNMENT-004,Services du Premier Ministre,CM,GOV,PUBLIC,spm.gov.cm,https://
 CM-TELECOM-004,Matrix Telecoms SA,CM,TELECOM,PRIVATE,matrixtelecoms.com,https://matrixtelecoms.com/,true,,AFRICA
 CM-TECH-004,Bikus Group,CM,TECH,PRIVATE,bikusgroup.com,https://bikusgroup.com/,true,IT_SERVICES,AFRICA
 NZ-GOVERNMENT-004,Department of Corrections,NZ,GOV,PUBLIC,corrections.govt.nz,https://corrections.govt.nz/,true,,OCEANIA
+BO-BANK-004,Banco BISA S.A.,BO,BANKING,PRIVATE,bisa.com,https://bisa.com/,true,,LATAM
+BO-ENERGY-004,Empresa de Luz y Fuerza Eléctrica Cochabamba S.A.,BO,ENERGY,PUBLIC,elfec.bo,https://elfec.bo/,true,,LATAM
+BO-FINTECH-004,PayLink Solutions S.R.L.,BO,FINTECH,PRIVATE,prismapay.net,https://prismapay.net/,true,PAYMENTS,LATAM
+BO-HEALTH-004,Caja de Salud de la Banca Privada,BO,HEALTH,PRIVATE,portal.csbp.com.bo,https://portal.csbp.com.bo/,true,,LATAM
+BO-OILGAS-004,YPFB Chaco S.A.,BO,OIL_GAS,PUBLIC,ypfbchaco.com.bo,https://ypfbchaco.com.bo/,true,,LATAM
+BO-GOVERNMENT-004,Tribunal Constitucional Plurinacional,BO,GOV,PUBLIC,tcpbolivia.bo,https://tcpbolivia.bo/,true,,LATAM
+BO-TELECOM-004,Cooperativa de Telecomunicaciones Santa Cruz R.L.,BO,TELECOM,PRIVATE,cotas.com,https://cotas.com/,true,,LATAM
+BO-TECH-004,ENORS S.R.L.,BO,TECH,PRIVATE,enors.com.bo,https://enors.com.bo/,true,SOFTWARE,LATAM
 DZ-HEALTH-004,Etablissement Hospitalier Universitaire 1er Novembre 1954 d'Oran,DZ,HEALTH,PUBLIC,ehuoran.dz,https://ehuoran.dz/,true,,AFRICA
 NZ-TELECOM-004,Two Degrees Mobile Limited,NZ,TELECOM,PRIVATE,2degrees.nz,https://2degrees.nz/,true,,OCEANIA
 HK-ENERGY-005,电能实业有限公司,HK,ENERGY,PRIVATE,powerassets.com,https://powerassets.com/,true,,Asia
@@ -8277,6 +8340,14 @@ CM-GOVERNMENT-005,Cour Suprême du Cameroun,CM,GOV,PUBLIC,coursupreme.cm,https:/
 CM-TELECOM-005,Creolink Communications,CM,TELECOM,PRIVATE,creolink.com,https://creolink.com/,true,,AFRICA
 CM-TECH-005,2IA Informatique,CM,TECH,PRIVATE,2ia-informatique.com,https://2ia-informatique.com/,true,IT_SERVICES,AFRICA
 NZ-GOVERNMENT-005,Inland Revenue Department,NZ,GOV,PUBLIC,ird.govt.nz,https://ird.govt.nz/,true,,OCEANIA
+BO-BANK-005,Banco de Crédito de Bolivia S.A.,BO,BANKING,PRIVATE,bcp.com.bo,https://bcp.com.bo/,true,,LATAM
+BO-ENERGY-005,Distribuidora de Electricidad La Paz S.A. DELAPAZ,BO,ENERGY,PUBLIC,www.delapaz.bo,https://www.delapaz.bo/,true,,LATAM
+BO-FINTECH-005,Smartfastpay Company Bolivia S.R.L.,BO,FINTECH,PRIVATE,smartfastpay.com,https://smartfastpay.com/,true,PAYMENTS,LATAM
+BO-HEALTH-005,Caja Bancaria Estatal de Salud,BO,HEALTH,PUBLIC,cbes.org.bo,https://cbes.org.bo/,true,,LATAM
+BO-OILGAS-005,YPFB Transporte S.A.,BO,OIL_GAS,PUBLIC,ypfbtransporte.com.bo,https://ypfbtransporte.com.bo/,true,,LATAM
+BO-GOVERNMENT-005,Tribunal Agroambiental,BO,GOV,PUBLIC,tribunalagroambiental.bo,https://tribunalagroambiental.bo/,true,,LATAM
+BO-TELECOM-005,Cooperativa de Telecomunicaciones Cochabamba R.L.,BO,TELECOM,PRIVATE,comteco.com.bo,https://comteco.com.bo/,true,,LATAM
+BO-TECH-005,KallpaTech Solutions,BO,TECH,PRIVATE,kallpatech-solutions.com,https://kallpatech-solutions.com/,true,SOFTWARE,LATAM
 DZ-HEALTH-005,Centre Hospitalo-Universitaire de Béjaïa,DZ,HEALTH,PUBLIC,chubejaia.dz,https://chubejaia.dz/,true,,AFRICA
 DZ-FINTECH-005,SlickPay,DZ,FINTECH,PRIVATE,slick-pay.com,https://slick-pay.com/,true,PAYMENTS,AFRICA
 NZ-TELECOM-005,Tuatahi First Fibre Limited,NZ,TELECOM,PRIVATE,tuatahifibre.co.nz,https://tuatahifibre.co.nz/,true,,OCEANIA
@@ -8319,7 +8390,14 @@ CM-GOVERNMENT-006,Conseil Constitutionnel du Cameroun,CM,GOV,PUBLIC,conseilconst
 CM-TELECOM-006,YooMee Cameroun,CM,TELECOM,PRIVATE,yoomee.cm,https://yoomee.cm/,true,,AFRICA
 CM-TECH-006,Data Engineering Consulting SARL,CM,TECH,PRIVATE,dataengineeringconsulting.com,https://dataengineeringconsulting.com/,true,IT_SERVICES,AFRICA
 NZ-GOVERNMENT-006,Ministry of Business Innovation and Employment,NZ,GOV,PUBLIC,mbie.govt.nz,https://mbie.govt.nz/,true,,OCEANIA
+BO-BANK-006,Banco Solidario S.A.,BO,BANKING,PRIVATE,bancosol.com.bo,https://bancosol.com.bo/,true,,LATAM
+BO-ENERGY-006,Compañía Boliviana de Energía Eléctrica S.A.,BO,ENERGY,PRIVATE,cobee.com,https://cobee.com/,true,,LATAM
+BO-FINTECH-006,DB1 Empresa de Tecnología Financiera S.A.,BO,FINTECH,PRIVATE,digione.io,https://digione.io/,true,PAYMENTS,LATAM
 NZ-ENERGY-006,Lodestone Energy Limited,NZ,ENERGY,PRIVATE,lodestone.co.nz,https://lodestone.co.nz/,true,,OCEANIA
+BO-HEALTH-006,Caja de Salud CORDES,BO,HEALTH,PUBLIC,cajacordes.org.bo,https://cajacordes.org.bo/,true,,LATAM
+BO-OILGAS-006,YPFB Refinación S.A.,BO,OIL_GAS,PUBLIC,ypfbrefinacion.com.bo,https://ypfbrefinacion.com.bo/,true,,LATAM
+BO-GOVERNMENT-006,Órgano Electoral Plurinacional,BO,GOV,PUBLIC,www.oep.org.bo,https://www.oep.org.bo/,true,,LATAM
+BO-TELECOM-006,Cooperativa de Telecomunicaciones La Paz R.L.,BO,TELECOM,PRIVATE,cotel.bo,https://cotel.bo/,true,,LATAM
 DZ-HEALTH-006,Centre Hospitalo-Universitaire Dr Tidjani Damerdji de Tlemcen,DZ,HEALTH,PUBLIC,chu-tlemcen.dz,https://chu-tlemcen.dz/,true,,AFRICA
 DZ-FINTECH-006,SofizPay,DZ,FINTECH,PRIVATE,sofizpay.com,https://sofizpay.com/,true,PAYMENTS,AFRICA
 NZ-TELECOM-006,Enable Networks Limited,NZ,TELECOM,PUBLIC,enable.net.nz,https://enable.net.nz/,true,,OCEANIA
@@ -8359,6 +8437,13 @@ UG-TELECOM-007,Blue Crane Communications (U) Limited,UG,TELECOM,PRIVATE,bcc.co.u
 CM-OILGAS-007,TotalEnergies Marketing Cameroun,CM,OIL_GAS,PRIVATE,totalenergies.cm,https://totalenergies.cm/,true,,AFRICA
 CM-GOVERNMENT-007,Ministère des Finances,CM,GOV,PUBLIC,minfi.gov.cm,https://minfi.gov.cm/,true,,AFRICA
 NZ-GOVERNMENT-007,New Zealand Police,NZ,GOV,PUBLIC,police.govt.nz,https://police.govt.nz/,true,,OCEANIA
+BO-BANK-007,Banco Ganadero S.A.,BO,BANKING,PRIVATE,bg.com.bo,https://bg.com.bo/,true,,LATAM
+BO-ENERGY-007,Gas & Electricidad S.A.,BO,ENERGY,PRIVATE,gasyelectricidad.com,https://gasyelectricidad.com/,true,,LATAM
+BO-FINTECH-007,Tu Cuate S.R.L.,BO,FINTECH,PRIVATE,tucuate.com,https://tucuate.com/,true,PAYMENTS,LATAM
+BO-HEALTH-007,Caja de Salud de Caminos y R.A.,BO,HEALTH,PUBLIC,cajasaludcaminos.gob.bo,https://cajasaludcaminos.gob.bo/,true,,LATAM
+BO-OILGAS-007,YPFB Logística S.A.,BO,OIL_GAS,PUBLIC,ypfblogistica.com.bo,https://ypfblogistica.com.bo/,true,,LATAM
+BO-GOVERNMENT-007,Ministerio de la Presidencia,BO,GOV,PUBLIC,presidencia.gob.bo,https://presidencia.gob.bo/,true,,LATAM
+BO-TELECOM-007,AXS Bolivia S.A.,BO,TELECOM,PRIVATE,axsbolivia.com,https://axsbolivia.com/,true,,LATAM
 DZ-HEALTH-007,Institut Pasteur d'Algérie,DZ,HEALTH,PUBLIC,pasteur.dz,https://pasteur.dz/,true,,AFRICA
 DZ-FINTECH-007,ALPAY,DZ,FINTECH,PRIVATE,alpay.io,https://alpay.io/,true,PAYMENTS,AFRICA
 NZ-TELECOM-007,Kordia Limited,NZ,TELECOM,PUBLIC,kordia.co.nz,https://kordia.co.nz/,true,,OCEANIA
@@ -8396,6 +8481,13 @@ UG-GOVERNMENT-008,Ministry of Internal Affairs,UG,GOV,PUBLIC,mia.go.ug,https://m
 CM-OILGAS-008,Neptune Oil,CM,OIL_GAS,PRIVATE,neptune-oil.com,https://neptune-oil.com/,true,,AFRICA
 CM-GOVERNMENT-008,Ministère des Postes et Télécommunications,CM,GOV,PUBLIC,minpostel.gov.cm,https://minpostel.gov.cm/,true,,AFRICA
 NZ-GOVERNMENT-008,New Zealand Defence Force,NZ,GOV,PUBLIC,nzdf.mil.nz,https://nzdf.mil.nz/,true,,OCEANIA
+BO-BANK-008,Banco Económico S.A.,BO,BANKING,PRIVATE,baneco.com.bo,https://baneco.com.bo/,true,,LATAM
+BO-FINTECH-008,Stable Value S.R.L.,BO,FINTECH,PRIVATE,zensyglobal.com,https://zensyglobal.com/,true,PAYMENTS,LATAM
+BO-HEALTH-008,Corporación del Seguro Social Militar,BO,HEALTH,PUBLIC,www.cossmil.mil.bo,https://www.cossmil.mil.bo/,true,,LATAM
+BO-ENERGY-008,Empresa Nacional de Electricidad,BO,ENERGY,PUBLIC,ende.bo,https://ende.bo/,true,,LATAM
+BO-OILGAS-008,YPFB Aviación S.A.,BO,OIL_GAS,PUBLIC,www.ypfbaviacion.com.bo,https://www.ypfbaviacion.com.bo/,true,,LATAM
+BO-GOVERNMENT-008,Ministerio de Relaciones Exteriores,BO,GOV,PUBLIC,cancilleria.gob.bo,https://cancilleria.gob.bo/,true,,LATAM
+BO-TELECOM-008,Cooperativa de Telecomunicaciones Sucre R.L.,BO,TELECOM,PRIVATE,cotes.net.bo,https://cotes.net.bo/,true,,LATAM
 DZ-HEALTH-008,Institut National de Santé Publique,DZ,HEALTH,PUBLIC,insp.dz,https://insp.dz/,true,,AFRICA
 DZ-FINTECH-008,Guiddini,DZ,FINTECH,PRIVATE,guiddini.com,https://guiddini.com/,true,PAYMENTS,AFRICA
 NZ-TELECOM-008,Northpower Fibre Limited,NZ,TELECOM,PUBLIC,northpower.nz,https://northpower.nz/,true,,OCEANIA
@@ -8431,6 +8523,13 @@ TZ-TELECOM-009,Tanzania Communications Regulatory Authority,TZ,TELECOM,PUBLIC,tc
 UG-GOVERNMENT-009,Ministry of Works and Transport,UG,GOV,PUBLIC,works.go.ug,https://works.go.ug/,true,,AFRICA
 CM-GOVERNMENT-009,Ministère de l'Administration Territoriale,CM,GOV,PUBLIC,minat.gov.cm,https://minat.gov.cm/,true,,AFRICA
 NZ-GOVERNMENT-009,Ministry of Justice,NZ,GOV,PUBLIC,justice.govt.nz,https://justice.govt.nz/,true,,OCEANIA
+BO-BANK-009,Banco para el Fomento a Iniciativas Económicas S.A.,BO,BANKING,PRIVATE,bancofie.com.bo,https://bancofie.com.bo/,true,,LATAM
+BO-FINTECH-009,Vita Solution SpA Sucursal Bolivia,BO,FINTECH,PRIVATE,vitawallet.io,https://vitawallet.io/,true,WALLET,LATAM
+BO-HEALTH-009,Seguro Integral de Salud SINEC,BO,HEALTH,PUBLIC,sinec.org.bo,https://sinec.org.bo/,true,,LATAM
+BO-ENERGY-009,Comité Nacional de Despacho de Carga,BO,ENERGY,MIXED,cndc.bo,https://cndc.bo/,true,,LATAM
+BO-OILGAS-009,YPFB Transierra S.A.,BO,OIL_GAS,PUBLIC,ypfbtransierra.com.bo,https://ypfbtransierra.com.bo/,true,,LATAM
+BO-GOVERNMENT-009,Ministerio de Gobierno,BO,GOV,PUBLIC,mingobierno.gob.bo,https://mingobierno.gob.bo/,true,,LATAM
+BO-TELECOM-009,Cooperativa de Telecomunicaciones Oruro R.L.,BO,TELECOM,PRIVATE,coteor.com.bo,https://coteor.com.bo/,true,,LATAM
 DZ-HEALTH-009,Pharmacie Centrale des Hôpitaux,DZ,HEALTH,PUBLIC,pch.dz,https://pch.dz/,true,,AFRICA
 DZ-FINTECH-009,Gifty,DZ,FINTECH,PRIVATE,gifty.dz,https://gifty.dz/,true,WALLET,AFRICA
 NZ-TELECOM-009,Devoli,NZ,TELECOM,PRIVATE,devoli.com,https://devoli.com/,true,,OCEANIA
@@ -8448,6 +8547,7 @@ HU-TELECOM-009,Naracom Informatikai Kft.,HU,TELECOM,PRIVATE,naracom.hu,https://n
 SE-TECH-010,Sectra AB,SE,TECH,PRIVATE,sectra.com,https://sectra.com/,true,SOFTWARE,Europa
 HK-FINTECH-010,PAX Global Technology Limited,HK,FINTECH,PRIVATE,paxglobal.com.hk,https://paxglobal.com.hk/,true,PAYMENTS,Asia
 AU-HEALTH-010,EMPAX Group Ltd,AU,HEALTH,PRIVATE,emyria.com,https://emyria.com/,true,,OCEANIA
+AU-OILGAS-010,Karoon Energy Ltd,AU,OIL_GAS,PRIVATE,karoonenergy.com.au,https://karoonenergy.com.au/,true,,OCEANIA
 MA-TECH-010,Genious Communications,MA,TECH,PRIVATE,genious.net,https://genious.net/,true,CLOUD,AFRICA
 CD-GOVERNMENT-010,Ministère du Plan et de la Coordination de l'Aide au Développement,CD,GOV,PUBLIC,plan.gouv.cd,https://plan.gouv.cd/,true,,AFRICA
 CD-TELECOM-010,OrionCom,CD,TELECOM,PRIVATE,www.orion-rdc.com,https://www.orion-rdc.com/,true,,AFRICA
@@ -8463,6 +8563,13 @@ CI-TECH-010,Djoli,CI,TECH,PRIVATE,djoli.africa,https://djoli.africa/,true,PLATFO
 UG-GOVERNMENT-010,Ministry of Agriculture Animal Industry and Fisheries,UG,GOV,PUBLIC,agriculture.go.ug,https://agriculture.go.ug/,true,,AFRICA
 CM-GOVERNMENT-010,Ministère du Commerce,CM,GOV,PUBLIC,mincommerce.gov.cm,https://mincommerce.gov.cm/,true,,AFRICA
 NZ-GOVERNMENT-010,Department of Internal Affairs,NZ,GOV,PUBLIC,dia.govt.nz,https://dia.govt.nz/,true,,OCEANIA
+BO-BANK-010,Banco Fortaleza S.A.,BO,BANKING,PRIVATE,bancofortaleza.com.bo,https://bancofortaleza.com.bo/,true,,LATAM
+BO-FINTECH-010,Salteños Bolivia S.R.L.,BO,FINTECH,PRIVATE,takenos.com,https://takenos.com/,true,WALLET,LATAM
+BO-HEALTH-010,Seguro Social Universitario La Paz,BO,HEALTH,PUBLIC,ssulapaz.org,https://ssulapaz.org/,true,,LATAM
+BO-ENERGY-010,Autoridad de Fiscalización de Electricidad y Tecnología Nuclear,BO,ENERGY,PUBLIC,aetn.gob.bo,https://aetn.gob.bo/,true,,LATAM
+BO-OILGAS-010,Gas TransBoliviano S.A.,BO,OIL_GAS,MIXED,gastransboliviano.com,https://gastransboliviano.com/,true,,LATAM
+BO-GOVERNMENT-010,Ministerio de Defensa,BO,GOV,PUBLIC,mindef.gob.bo,https://mindef.gob.bo/,true,,LATAM
+BO-TELECOM-010,Cooperativa de Telecomunicaciones Potosí R.L.,BO,TELECOM,PRIVATE,cotapnet.com.bo,https://cotapnet.com.bo/,true,,LATAM
 DZ-HEALTH-010,Agence Nationale des Produits Pharmaceutiques,DZ,HEALTH,PUBLIC,anpp.dz,https://anpp.dz/,true,,AFRICA
 DZ-FINTECH-010,SARL PayPart,DZ,FINTECH,PRIVATE,paypart.dz,https://paypart.dz/,true,PAYMENTS,AFRICA
 NZ-TELECOM-010,Voyager Internet Limited,NZ,TELECOM,PRIVATE,voyager.nz,https://voyager.nz/,true,,OCEANIA
@@ -8478,6 +8585,8 @@ LU-ENERGY-010,Nordenergie S.A.,LU,ENERGY,MIXED,nordenergie.lu,https://nordenergi
 RO-TELECOM-010,Euroweb România S.A.,RO,TELECOM,PRIVATE,euroweb.ro,https://euroweb.ro/,true,,Europa
 HU-TELECOM-010,Pro-M Professzionális Mobil és Hálózati Szolgáltató Zrt.,HU,TELECOM,PUBLIC,pro-m.hu,https://pro-m.hu/,true,,Europa
 HK-FINTECH-011,Hi Sun Technology (China) Limited,HK,FINTECH,PRIVATE,hisun.com.hk,https://hisun.com.hk/,true,PAYMENTS,Asia
+IL-OILGAS-011,רציו פטרוליום אנרגיה - שותפות מוגבלת,IL,OIL_GAS,PRIVATE,ratiopetroleum.com,https://ratiopetroleum.com/,true,,Asia
+AU-OILGAS-011,Beetaloo Energy Australia Limited,AU,OIL_GAS,PRIVATE,beetalooenergy.com,https://beetalooenergy.com/,true,,OCEANIA
 MA-TECH-011,Dataprotect,MA,TECH,PRIVATE,dataprotect.ma,https://dataprotect.ma/,true,CYBERSECURITY,AFRICA
 CD-GOVERNMENT-011,Ministère de la Santé Publique Hygiène et Prévoyance Sociale,CD,GOV,PUBLIC,sante.gouv.cd,https://sante.gouv.cd/,true,,AFRICA
 CD-TELECOM-011,Groupe Vivendi Africa RDC,CD,TELECOM,PRIVATE,canalbox.cd,https://canalbox.cd/,true,,AFRICA
@@ -8494,9 +8603,466 @@ UG-GOVERNMENT-011,Ministry of Water and Environment,UG,GOV,PUBLIC,mwe.go.ug,http
 CM-GOVERNMENT-011,Ministère de la Fonction Publique et de la Réforme Administrative,CM,GOV,PUBLIC,minfopra.gov.cm,https://minfopra.gov.cm/,true,,AFRICA
 NZ-GOVERNMENT-011,Ministry for Primary Industries,NZ,GOV,PUBLIC,mpi.govt.nz,https://mpi.govt.nz/,true,,OCEANIA
 SE-TECH-011,Lagercrantz Group AB,SE,TECH,PRIVATE,lagercrantz.com,https://lagercrantz.com/,true,HARDWARE,Europa
+BO-BANK-011,Banco de Desarrollo Productivo S.A.M.,BO,BANKING,MIXED,bdp.com.bo,https://bdp.com.bo/,true,,LATAM
 AU-HEALTH-011,Australian Unity Limited,AU,HEALTH,PRIVATE,australianunity.com.au,https://australianunity.com.au/,true,,OCEANIA
+BO-FINTECH-011,Koywe S.R.L.,BO,FINTECH,PRIVATE,koywe.com,https://koywe.com/,true,PAYMENTS,LATAM
+BO-HEALTH-011,Seguro Social Universitario de Santa Cruz,BO,HEALTH,PUBLIC,ssusrz.org,https://ssusrz.org/,true,,LATAM
+BO-ENERGY-011,ENDE Valle Hermoso S.A.,BO,ENERGY,PUBLIC,evh.bo,https://evh.bo/,true,,LATAM
+BO-OILGAS-011,Empresa Boliviana de Industrialización de Hidrocarburos,BO,OIL_GAS,PUBLIC,ebih.gob.bo,https://ebih.gob.bo/,true,,LATAM
+BO-GOVERNMENT-011,Ministerio de Economía y Finanzas Públicas,BO,GOV,PUBLIC,economiayfinanzas.gob.bo,https://economiayfinanzas.gob.bo/,true,,LATAM
+BO-TELECOM-011,Cooperativa de Telecomunicaciones Tarija R.L.,BO,TELECOM,PRIVATE,cosett.bo,https://cosett.bo/,true,,LATAM
 DZ-HEALTH-011,Clinique Al Azhar,DZ,HEALTH,PRIVATE,cliniquealazhar.com,https://cliniquealazhar.com/,true,,AFRICA
 NZ-TELECOM-011,Vital Limited,NZ,TELECOM,PRIVATE,vital.co.nz,https://vital.co.nz/,true,,OCEANIA
 TW-TELECOM-011,台灣智慧光網股份有限公司,TW,TELECOM,PRIVATE,www.taifo.com.tw,https://www.taifo.com.tw/,true,,Asia
 EG-TECH-011,Mideast Communication Systems (MCS),EG,TECH,PRIVATE,mcsholding.com,https://mcsholding.com/,true,IT_SERVICES,AFRICA
 TZ-FINTECH-011,EvMak Tanzania Limited,TZ,FINTECH,PRIVATE,evmak.com,https://evmak.com/,true,PAYMENTS,AFRICA
+GR-ENERGY-024,ΔΕΠΑ Διεθνών Έργων Α.Ε.,GR,ENERGY,MIXED,depa-int.gr,https://depa-int.gr/,true,,Europa
+GR-ENERGY-025,Optimus Energy Α.Ε.,GR,ENERGY,PRIVATE,optimusenergy.gr,https://optimusenergy.gr/,true,,Europa
+GR-ENERGY-026,Solar Energy Θωμάς Σουμπάσης ΜΕΠΕ,GR,ENERGY,PRIVATE,senergy.gr,https://senergy.gr/,true,,Europa
+GR-TELECOM-026,Yuboto,GR,TELECOM,PRIVATE,yuboto.com,https://yuboto.com/,true,,Europa
+GR-ENERGY-027,Όμιλος Κοπελούζου,GR,ENERGY,PRIVATE,copelouzos.gr,https://copelouzos.gr/,true,,Europa
+GR-TELECOM-027,Voiceland,GR,TELECOM,PRIVATE,voiceland.gr,https://voiceland.gr/,true,,Europa
+GR-TELECOM-028,KnetPro,GR,TELECOM,PRIVATE,knetpro.gr,https://knetpro.gr/,true,,Europa
+GR-TELECOM-029,Boxibit,GR,TELECOM,PRIVATE,boxibit.gr,https://boxibit.gr/,true,,Europa
+GR-TELECOM-030,Citiwave Systems Τηλεπικοινωνίες και Πληροφορική Ε.Π.Ε.,GR,TELECOM,PRIVATE,fibair.gr,https://fibair.gr/,true,,Europa
+GR-TELECOM-031,Megabyte Ι.Κ.Ε.,GR,TELECOM,PRIVATE,megabytenet.gr,https://megabytenet.gr/,true,,Europa
+GR-FINTECH-051,Wealthyhood Europe Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,wealthyhood.com,https://wealthyhood.com/,true,WEALTHTECH,Europa
+GR-FINTECH-052,AssetWise Capital Management Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,assetwise.gr,https://assetwise.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-053,Ambrosia Capital Hellas Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,ambrosiacapital.gr,https://ambrosiacapital.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-054,Fast Finance Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,fastfinance.gr,https://fastfinance.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-055,Thetis Capital Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,thetisgroup.gr,https://thetisgroup.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-056,Reset Finance Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,resetfinance.gr,https://resetfinance.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-057,Value Bridge Μονοπρόσωπη Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,valuebridge.gr,https://valuebridge.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-058,Safe Advisors Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,safe-gr.com,https://safe-gr.com/,true,WEALTHTECH,Europa
+GR-FINTECH-059,DXA Capital Α.Ε.Π.Ε.Υ.,GR,FINTECH,PRIVATE,finnso.com,https://finnso.com/,true,WEALTHTECH,Europa
+GR-TECH-073,Satways,GR,TECH,PRIVATE,satways.net,https://satways.net/,true,SOFTWARE,Europa
+GR-TECH-074,nvisionist,GR,TECH,PRIVATE,nvisionist.com,https://nvisionist.com/,true,AI,Europa
+GR-TECH-075,Dataverse,GR,TECH,PRIVATE,dataverse.gr,https://dataverse.gr/,true,SOFTWARE,Europa
+GR-TECH-076,TwelveSec,GR,TECH,PRIVATE,twelvesec.com,https://twelvesec.com/,true,CYBERSECURITY,Europa
+GR-TECH-077,Car.gr,GR,TECH,PRIVATE,car.gr,https://car.gr/,true,PLATFORM,Europa
+GR-TECH-078,Spitogatos,GR,TECH,PRIVATE,spitogatos.gr,https://spitogatos.gr/,true,PLATFORM,Europa
+GR-GOVERNMENT-704,Γενική Γραμματεία Αιγαίου και Νησιωτικής Πολιτικής,GR,GOV,PUBLIC,ypai.gr,https://ypai.gr/,true,,Europa
+GR-GOVERNMENT-705,Ανεξάρτητη Αρχή Ελέγχου της Αγοράς και Προστασίας του Καταναλωτή,GR,GOV,PUBLIC,aaeapk.gr,https://aaeapk.gr/,true,,Europa
+GR-GOVERNMENT-706,Εθνική Αρχή Συντονισμού Πτήσεων,GR,GOV,PUBLIC,hsca.gr,https://hsca.gr/,true,,Europa
+GR-GOVERNMENT-707,Υπηρεσία Συντονισμού Ταμείου Ανάκαμψης,GR,GOV,PUBLIC,greece20.gov.gr,https://greece20.gov.gr/,true,,Europa
+GR-GOVERNMENT-708,Οργανισμός Διαχείρισης Υδάτων Θεσσαλίας Α.Ε.,GR,GOV,PUBLIC,odyth.gr,https://odyth.gr/,true,,Europa
+GR-GOVERNMENT-709,Οργανισμός Ανάπτυξης Κρήτης Α.Ε.,GR,GOV,PUBLIC,oakae.gr,https://oakae.gr/,true,,Europa
+GR-GOVERNMENT-710,Κέντρο Εκπαίδευσης και Αποκατάστασης Τυφλών,GR,GOV,PUBLIC,keat.gr,https://keat.gr/,true,,Europa
+GR-GOVERNMENT-711,Εθνικό Ίδρυμα Κωφών,GR,GOV,PUBLIC,idrimakofon.gr,https://idrimakofon.gr/,true,,Europa
+GR-GOVERNMENT-712,Εισαγγελία Εφετών Λάρισας,GR,GOV,PUBLIC,eisaggeliaefeton-larisas.gov.gr,https://eisaggeliaefeton-larisas.gov.gr/,true,,Europa
+GR-GOVERNMENT-713,Εισαγγελία Εφετών Πατρών,GR,GOV,PUBLIC,eisaggeliaefeton-patron.gov.gr,https://eisaggeliaefeton-patron.gov.gr/,true,,Europa
+GR-GOVERNMENT-714,Εισαγγελία Εφετών Ναυπλίου,GR,GOV,PUBLIC,eisaggeliaefeton-nafpliou.gov.gr,https://eisaggeliaefeton-nafpliou.gov.gr/,true,,Europa
+GR-GOVERNMENT-715,Εισαγγελία Εφετών Δυτικής Μακεδονίας,GR,GOV,PUBLIC,eisaggeliaefeton-dytikismakedonias.gov.gr,https://eisaggeliaefeton-dytikismakedonias.gov.gr/,true,,Europa
+GR-GOVERNMENT-716,Ίδρυμα της Βουλής των Ελλήνων για τον Κοινοβουλευτισμό και τη Δημοκρατία,GR,GOV,PUBLIC,foundation.parliament.gr,https://foundation.parliament.gr/,true,,Europa
+GR-GOVERNMENT-717,Ίδρυμα Μελετών Χερσονήσου του Αίμου,GR,GOV,PUBLIC,imxa.gr,https://imxa.gr/,true,,Europa
+GR-GOVERNMENT-718,Κέντρο Διαφύλαξης Αγιορειτικής Κληρονομιάς,GR,GOV,PUBLIC,kedak.gr,https://kedak.gr/,true,,Europa
+GR-GOVERNMENT-719,Δημόσια Ιστορική Βιβλιοθήκη Ζακύνθου,GR,GOV,PUBLIC,vivliothiki-zakynthou.gr,https://vivliothiki-zakynthou.gr/,true,,Europa
+GR-GOVERNMENT-720,Δημόσια Κεντρική Βιβλιοθήκη Χαλκίδας,GR,GOV,PUBLIC,vivlchalkida.gr,https://vivlchalkida.gr/,true,,Europa
+GR-GOVERNMENT-721,Δημόσια Κεντρική Βιβλιοθήκη Ρεθύμνου,GR,GOV,PUBLIC,libreth.gr,https://libreth.gr/,true,,Europa
+GR-GOVERNMENT-722,Δημόσια Κεντρική Βιβλιοθήκη Σπάρτης,GR,GOV,PUBLIC,nikiforos.edu.gr,https://nikiforos.edu.gr/,true,,Europa
+GR-GOVERNMENT-723,Δημόσια Κεντρική Βιβλιοθήκη Κόνιτσας,GR,GOV,PUBLIC,libkon.gr,https://libkon.gr/,true,,Europa
+GR-GOVERNMENT-724,Δημόσια Κεντρική Βιβλιοθήκη Έδεσσας,GR,GOV,PUBLIC,vivl-edess.pel.sch.gr,https://vivl-edess.pel.sch.gr/,true,,Europa
+GR-GOVERNMENT-725,Δημόσια Βιβλιοθήκη Λευκάδας,GR,GOV,PUBLIC,lefkaslibrary.gr,https://lefkaslibrary.gr/,true,,Europa
+GR-GOVERNMENT-726,Δημόσια Καποδιστριακή Βιβλιοθήκη Αίγινας,GR,GOV,PUBLIC,aeginalibrary.gr,https://aeginalibrary.gr/,true,,Europa
+GR-GOVERNMENT-727,Δημόσια Κεντρική Βιβλιοθήκη Γρεβενών,GR,GOV,PUBLIC,grevlibr.gr,https://grevlibr.gr/,true,,Europa
+GR-GOVERNMENT-728,Δημόσια Κεντρική Ιστορική Βιβλιοθήκη Σιάτιστας Μανούσεια,GR,GOV,PUBLIC,siatistabibl.gr,https://siatistabibl.gr/,true,,Europa
+GR-GOVERNMENT-729,Δημόσια Ιστορική Βιβλιοθήκη Ανδρίτσαινας,GR,GOV,PUBLIC,andritsainalibrary.gr,https://andritsainalibrary.gr/,true,,Europa
+GR-GOVERNMENT-730,Δημόσια Κεντρική Βιβλιοθήκη Πύργου,GR,GOV,PUBLIC,vivliothiki-pirgou.gr,https://vivliothiki-pirgou.gr/,true,,Europa
+GR-GOVERNMENT-731,Δημόσια Κεντρική Βιβλιοθήκη Λεβαδείας,GR,GOV,PUBLIC,liblivadia.gr,https://liblivadia.gr/,true,,Europa
+GR-GOVERNMENT-732,Δημόσια Κεντρική Βιβλιοθήκη Τρίπολης,GR,GOV,PUBLIC,vivltri.gr,https://vivltri.gr/,true,,Europa
+GR-GOVERNMENT-733,Παπαχαραλάμπειος Δημόσια Κεντρική Βιβλιοθήκη Ναυπάκτου,GR,GOV,PUBLIC,vivl-nafpakt.ait.sch.gr,https://vivl-nafpakt.ait.sch.gr/,true,,Europa
+GR-GOVERNMENT-734,Δημόσια Κεντρική Βιβλιοθήκη Καλαμάτας,GR,GOV,PUBLIC,vivlkkal.mes.sch.gr,https://vivlkkal.mes.sch.gr/,true,,Europa
+GR-GOVERNMENT-735,Δημόσια Κεντρική Βιβλιοθήκη Λάρισας Κωνσταντίνος Κούμας,GR,GOV,PUBLIC,vivl-laris.lar.sch.gr,https://vivl-laris.lar.sch.gr/,true,,Europa
+GR-GOVERNMENT-736,Δημόσια Κεντρική Βιβλιοθήκη Κιλκίς,GR,GOV,PUBLIC,vivl-kilkis.kil.sch.gr,https://vivl-kilkis.kil.sch.gr/,true,,Europa
+GR-GOVERNMENT-737,Δημόσια Κεντρική Βιβλιοθήκη Δράμας,GR,GOV,PUBLIC,vivl-dramas.dra.sch.gr,https://vivl-dramas.dra.sch.gr/,true,,Europa
+GR-GOVERNMENT-738,Δημόσια Κεντρική Βιβλιοθήκη Καρπενησίου,GR,GOV,PUBLIC,vivl-karpen.eyr.sch.gr,https://vivl-karpen.eyr.sch.gr/,true,,Europa
+GR-GOVERNMENT-739,Αιάντειος Δημόσια Βιβλιοθήκη Αταλάντης,GR,GOV,PUBLIC,vivl-atalant.fth.sch.gr,https://vivl-atalant.fth.sch.gr/,true,,Europa
+GR-GOVERNMENT-740,Δημόσια Βιβλιοθήκη Αμφίκλειας,GR,GOV,PUBLIC,vivl-amfikl.fth.sch.gr,https://vivl-amfikl.fth.sch.gr/,true,,Europa
+GR-GOVERNMENT-741,Δημόσια Βιβλιοθήκη Μουζακίου,GR,GOV,PUBLIC,vivl-mouzak.kar.sch.gr,https://vivl-mouzak.kar.sch.gr/,true,,Europa
+GR-GOVERNMENT-742,Δημόσια Ιστορική Βιβλιοθήκη Ζαγοράς,GR,GOV,PUBLIC,library-zagora.gr,https://library-zagora.gr/,true,,Europa
+GR-GOVERNMENT-743,Δήμος Αρχαίας Ζαχάρως,GR,GOV,PUBLIC,zacharo.gr,https://zacharo.gr/,true,,Europa
+GR-GOVERNMENT-744,Δήμος Οιχαλίας,GR,GOV,PUBLIC,oichalia.gov.gr,https://oichalia.gov.gr/,true,,Europa
+GR-GOVERNMENT-745,Δήμος Καμένων Βούρλων,GR,GOV,PUBLIC,dimos-kamenon-vourlon.gr,https://dimos-kamenon-vourlon.gr/,true,,Europa
+GR-GOVERNMENT-746,Δήμος Αγίου Βασιλείου,GR,GOV,PUBLIC,agios-vasilios.gr,https://agios-vasilios.gr/,true,,Europa
+GR-GOVERNMENT-747,Δήμος Πωγωνίου,GR,GOV,PUBLIC,pogoni.gr,https://pogoni.gr/,true,,Europa
+GR-GOVERNMENT-748,Δήμος Φιλιατών,GR,GOV,PUBLIC,filiates.gr,https://filiates.gr/,true,,Europa
+GR-GOVERNMENT-749,Δήμος Τροιζηνίας-Μεθάνων,GR,GOV,PUBLIC,dimostroizinias-methanon.gr,https://dimostroizinias-methanon.gr/,true,,Europa
+GR-GOVERNMENT-750,Δήμος Δυτικής Μάνης,GR,GOV,PUBLIC,dimosdytikismanis.gr,https://dimosdytikismanis.gr/,true,,Europa
+GR-GOVERNMENT-751,Δήμος Σάμης,GR,GOV,PUBLIC,sami.gov.gr,https://sami.gov.gr/,true,,Europa
+GR-GOVERNMENT-752,Δήμος Κεντρικών Τζουμέρκων,GR,GOV,PUBLIC,dhmosktzoumerkwn.gr,https://dhmosktzoumerkwn.gr/,true,,Europa
+GR-GOVERNMENT-753,Δήμος Δεσκάτης,GR,GOV,PUBLIC,dimos-deskatis.gr,https://dimos-deskatis.gr/,true,,Europa
+GR-GOVERNMENT-754,Δήμος Βορείων Τζουμέρκων,GR,GOV,PUBLIC,voreiatzoumerka.gr,https://voreiatzoumerka.gr/,true,,Europa
+GR-GOVERNMENT-755,Δήμος Ζαγοράς-Μουρεσίου,GR,GOV,PUBLIC,dimos-zagoras-mouresiou.gr,https://dimos-zagoras-mouresiou.gr/,true,,Europa
+GR-GOVERNMENT-756,Δήμος Σπετσών,GR,GOV,PUBLIC,spetses.gov.gr,https://spetses.gov.gr/,true,,Europa
+GR-GOVERNMENT-757,Δήμος Αργιθέας,GR,GOV,PUBLIC,argithea.gov.gr,https://argithea.gov.gr/,true,,Europa
+GR-GOVERNMENT-758,Δήμος Ζαγορίου,GR,GOV,PUBLIC,zagori.gov.gr,https://zagori.gov.gr/,true,,Europa
+GR-GOVERNMENT-759,Δήμος Πόρου,GR,GOV,PUBLIC,poros.gr,https://poros.gr/,true,,Europa
+GR-GOVERNMENT-760,Δήμος Παρανεστίου,GR,GOV,PUBLIC,paranesti.gr,https://paranesti.gr/,true,,Europa
+GR-GOVERNMENT-761,Δήμος Σίφνου,GR,GOV,PUBLIC,dimos.sifnos.gr,https://dimos.sifnos.gr/,true,,Europa
+GR-GOVERNMENT-762,Δήμος Παξών,GR,GOV,PUBLIC,paxi.gr,https://paxi.gr/,true,,Europa
+GR-GOVERNMENT-763,Δήμος Ιητών,GR,GOV,PUBLIC,ios.gr,https://ios.gr/,true,,Europa
+GR-GOVERNMENT-764,Δήμος Ανωγείων,GR,GOV,PUBLIC,anogeia.gr,https://anogeia.gr/,true,,Europa
+GR-GOVERNMENT-765,Δήμος Νεστορίου,GR,GOV,PUBLIC,nestorio.gr,https://nestorio.gr/,true,,Europa
+GR-GOVERNMENT-766,Δήμος Σφακίων,GR,GOV,PUBLIC,sfakia.gov.gr,https://sfakia.gov.gr/,true,,Europa
+GR-GOVERNMENT-767,Δήμος Αστυπάλαιας,GR,GOV,PUBLIC,astypalaia.gr,https://astypalaia.gr/,true,,Europa
+GR-GOVERNMENT-768,Δήμος Σερίφου,GR,GOV,PUBLIC,serifos.gr,https://serifos.gr/,true,,Europa
+GR-GOVERNMENT-769,Δήμος Ηρωικής Νήσου Κάσου,GR,GOV,PUBLIC,kasos-heroicisland.gr,https://kasos-heroicisland.gr/,true,,Europa
+GR-GOVERNMENT-770,Δήμος Νισύρου,GR,GOV,PUBLIC,nisyros.gr,https://nisyros.gr/,true,,Europa
+GR-GOVERNMENT-771,Δήμος Μεγανησίου,GR,GOV,PUBLIC,meganisi.gov.gr,https://meganisi.gov.gr/,true,,Europa
+GR-GOVERNMENT-772,Δήμος Ελαφονήσου,GR,GOV,PUBLIC,elafonisos.gov.gr,https://elafonisos.gov.gr/,true,,Europa
+GR-GOVERNMENT-773,Δήμος Κιμώλου,GR,GOV,PUBLIC,kimolos.gr,https://kimolos.gr/,true,,Europa
+GR-GOVERNMENT-774,Δήμος Λειψών,GR,GOV,PUBLIC,lipsi.gov.gr,https://lipsi.gov.gr/,true,,Europa
+GR-GOVERNMENT-775,Δήμος Τήλου,GR,GOV,PUBLIC,tilos.gr,https://tilos.gr/,true,,Europa
+GR-GOVERNMENT-776,Δήμος Φολεγάνδρου,GR,GOV,PUBLIC,folegandros.gr,https://folegandros.gr/,true,,Europa
+GR-GOVERNMENT-777,Δήμος Ανάφης,GR,GOV,PUBLIC,anafi.gr,https://anafi.gr/,true,,Europa
+GR-GOVERNMENT-778,Δήμος Σικίνου,GR,GOV,PUBLIC,sikinos.gr,https://sikinos.gr/,true,,Europa
+GR-GOVERNMENT-779,Δήμος Γαύδου,GR,GOV,PUBLIC,gavdos.gr,https://gavdos.gr/,true,,Europa
+GR-GOVERNMENT-780,Εμπορικό και Βιομηχανικό Επιμελητήριο Πειραιώς,GR,GOV,PUBLIC,pcci.gr,https://pcci.gr/,true,,Europa
+GR-GOVERNMENT-781,Επαγγελματικό Επιμελητήριο Θεσσαλονίκης,GR,GOV,PUBLIC,eeth.gr,https://eeth.gr/,true,,Europa
+GR-GOVERNMENT-782,Βιοτεχνικό Επιμελητήριο Αθηνών,GR,GOV,PUBLIC,acsmi.gr,https://acsmi.gr/,true,,Europa
+GR-GOVERNMENT-783,Επιμελητήριο Λάρισας,GR,GOV,PUBLIC,larcci.gr,https://larcci.gr/,true,,Europa
+GR-GOVERNMENT-784,Επιμελητήριο Μαγνησίας,GR,GOV,PUBLIC,cci-magnesia.gr,https://cci-magnesia.gr/,true,,Europa
+GR-GOVERNMENT-785,Επιμελητήριο Ιωαννίνων,GR,GOV,PUBLIC,cci-ioannina.gr,https://cci-ioannina.gr/,true,,Europa
+GR-GOVERNMENT-786,Εμπορικό και Βιομηχανικό Επιμελητήριο Χανίων,GR,GOV,PUBLIC,chania-cci.gr,https://chania-cci.gr/,true,,Europa
+GR-GOVERNMENT-787,Επιμελητήριο Δωδεκανήσου,GR,GOV,PUBLIC,ebed.gr,https://ebed.gr/,true,,Europa
+GR-GOVERNMENT-788,Επιμελητήριο Εύβοιας,GR,GOV,PUBLIC,eviachamber.gr,https://eviachamber.gr/,true,,Europa
+GR-GOVERNMENT-789,Επιμελητήριο Φθιώτιδας,GR,GOV,PUBLIC,www.fthiotidoscc.gr,https://www.fthiotidoscc.gr/,true,,Europa
+GR-GOVERNMENT-790,Επιμελητήριο Κορινθίας,GR,GOV,PUBLIC,korinthiacc.gr,https://korinthiacc.gr/,true,,Europa
+GR-GOVERNMENT-791,Επιμελητήριο Καβάλας,GR,GOV,PUBLIC,kcci.gr,https://kcci.gr/,true,,Europa
+GR-GOVERNMENT-792,Επιμελητήριο Σερρών,GR,GOV,PUBLIC,eves.gr,https://eves.gr/,true,,Europa
+GR-GOVERNMENT-793,Επιμελητήριο Πιερίας,GR,GOV,PUBLIC,champier.gr,https://champier.gr/,true,,Europa
+GR-GOVERNMENT-794,Επιμελητήριο Πέλλας,GR,GOV,PUBLIC,www.pellachamber.gr,https://www.pellachamber.gr/,true,,Europa
+GR-GOVERNMENT-795,Επιμελητήριο Κυκλάδων,GR,GOV,PUBLIC,e-kyklades.gr,https://e-kyklades.gr/,true,,Europa
+GR-GOVERNMENT-796,Επιμελητήριο Τρικάλων,GR,GOV,PUBLIC,trikala-chamber.gr,https://trikala-chamber.gr/,true,,Europa
+GR-GOVERNMENT-797,Επιμελητήριο Καρδίτσας,GR,GOV,PUBLIC,karditsacci.gr,https://karditsacci.gr/,true,,Europa
+GR-GOVERNMENT-798,Επιμελητήριο Αργολίδας,GR,GOV,PUBLIC,arcci.gr,https://arcci.gr/,true,,Europa
+GR-GOVERNMENT-799,Επιμελητήριο Αρκαδίας,GR,GOV,PUBLIC,arcadianet.gr,https://arcadianet.gr/,true,,Europa
+GR-GOVERNMENT-800,Επιμελητήριο Βοιωτίας,GR,GOV,PUBLIC,viotiachamber.gr,https://viotiachamber.gr/,true,,Europa
+GR-GOVERNMENT-801,Επιμελητήριο Έβρου,GR,GOV,PUBLIC,evroschamber.gr,https://evroschamber.gr/,true,,Europa
+GR-GOVERNMENT-802,Επιμελητήριο Κέρκυρας,GR,GOV,PUBLIC,corfucci.gr,https://corfucci.gr/,true,,Europa
+GR-GOVERNMENT-803,Επιμελητήριο Ξάνθης,GR,GOV,PUBLIC,ebex.gr,https://ebex.gr/,true,,Europa
+GR-GOVERNMENT-804,Επιμελητήριο Σάμου,GR,GOV,PUBLIC,samoscci.gr,https://samoscci.gr/,true,,Europa
+GR-GOVERNMENT-805,Επιμελητήριο Πρέβεζας,GR,GOV,PUBLIC,prevezachamber.gr,https://prevezachamber.gr/,true,,Europa
+GR-GOVERNMENT-806,Επιμελητήριο Φλώρινας,GR,GOV,PUBLIC,ebef.gr,https://ebef.gr/,true,,Europa
+GR-GOVERNMENT-807,Επιμελητήριο Άρτας,GR,GOV,PUBLIC,e-artas.gr,https://e-artas.gr/,true,,Europa
+GR-GOVERNMENT-808,Επιμελητήριο Κιλκίς,GR,GOV,PUBLIC,ccikilkis.gr,https://ccikilkis.gr/,true,,Europa
+GR-GOVERNMENT-809,Επαγγελματικό και Βιοτεχνικό Επιμελητήριο Ροδόπης,GR,GOV,PUBLIC,everodopi.gr,https://everodopi.gr/,true,,Europa
+GR-GOVERNMENT-810,Επιμελητήριο Φωκίδας,GR,GOV,PUBLIC,epimelitiriofokidas.gr,https://epimelitiriofokidas.gr/,true,,Europa
+GR-GOVERNMENT-811,Επιμελητήριο Λακωνίας,GR,GOV,PUBLIC,lakoniacci.gr,https://lakoniacci.gr/,true,,Europa
+GR-GOVERNMENT-812,Επιμελητήριο Λασιθίου,GR,GOV,PUBLIC,lcci.gov.gr,https://lcci.gov.gr/,true,,Europa
+GR-GOVERNMENT-813,Επιμελητήριο Αιτωλοακαρνανίας,GR,GOV,PUBLIC,www.etakcci.gr,https://www.etakcci.gr/,true,,Europa
+GR-GOVERNMENT-814,Επιμελητήριο Χαλκιδικής,GR,GOV,PUBLIC,epichal.gr,https://epichal.gr/,true,,Europa
+GR-GOVERNMENT-815,Επιμελητήριο Ρεθύμνης,GR,GOV,PUBLIC,eber.gr,https://eber.gr/,true,,Europa
+GR-GOVERNMENT-816,Οργανισμός Μεσολάβησης και Διαιτησίας,GR,GOV,PUBLIC,omed.gr,https://omed.gr/,true,,Europa
+GR-GOVERNMENT-817,Εθνικός Οργανισμός Καταπολέμησης Ντόπινγκ,GR,GOV,PUBLIC,eokan.gr,https://eokan.gr/,true,,Europa
+GR-GOVERNMENT-818,ΕΡΓΟΣΕ Α.Ε.,GR,GOV,PUBLIC,ergose.gr,https://ergose.gr/,true,,Europa
+GR-GOVERNMENT-819,Οργανισμός Συγκοινωνιακού Έργου Θεσσαλονίκης,GR,GOV,PUBLIC,oseth.com.gr,https://oseth.com.gr/,true,,Europa
+GR-GOVERNMENT-820,Pharos Α.Ε.,GR,GOV,PUBLIC,pharosfactory.ai,https://pharosfactory.ai/,true,,Europa
+GR-GOVERNMENT-821,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Α Αθήνας,GR,GOV,PUBLIC,dipe-a-athin.att.sch.gr,https://dipe-a-athin.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-822,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Β Αθήνας,GR,GOV,PUBLIC,dipe-v-ath.att.sch.gr,https://dipe-v-ath.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-823,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δ Αθήνας,GR,GOV,PUBLIC,dipe-d-athin.att.sch.gr,https://dipe-d-athin.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-824,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ανατολικής Αττικής,GR,GOV,PUBLIC,dipe-anatol.att.sch.gr,https://dipe-anatol.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-825,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Α Αθήνας,GR,GOV,PUBLIC,dide-a-ath.att.sch.gr,https://dide-a-ath.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-826,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δ Αθήνας,GR,GOV,PUBLIC,dide-d-ath.att.sch.gr,https://dide-d-ath.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-827,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ανατολικής Αττικής,GR,GOV,PUBLIC,dide-anatol.att.sch.gr,https://dide-anatol.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-828,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δυτικής Αττικής,GR,GOV,PUBLIC,dide-dytik.att.sch.gr,https://dide-dytik.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-829,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Αιτωλοακαρνανίας,GR,GOV,PUBLIC,dipe.ait.sch.gr,https://dipe.ait.sch.gr/,true,,Europa
+GR-GOVERNMENT-830,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ηλείας,GR,GOV,PUBLIC,dide.ilei.sch.gr,https://dide.ilei.sch.gr/,true,,Europa
+GR-GOVERNMENT-831,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δωδεκανήσου,GR,GOV,PUBLIC,dide.dod.sch.gr,https://dide.dod.sch.gr/,true,,Europa
+GR-GOVERNMENT-832,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Βοιωτίας,GR,GOV,PUBLIC,dide.voi.sch.gr,https://dide.voi.sch.gr/,true,,Europa
+GR-GOVERNMENT-833,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Αρκαδίας,GR,GOV,PUBLIC,dipe.ark.sch.gr,https://dipe.ark.sch.gr/,true,,Europa
+GR-GOVERNMENT-834,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Αρκαδίας,GR,GOV,PUBLIC,dide.ark.sch.gr,https://dide.ark.sch.gr/,true,,Europa
+GR-GOVERNMENT-835,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λακωνίας,GR,GOV,PUBLIC,dipe.lak.sch.gr,https://dipe.lak.sch.gr/,true,,Europa
+GR-GOVERNMENT-836,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λακωνίας,GR,GOV,PUBLIC,dide.lak.sch.gr,https://dide.lak.sch.gr/,true,,Europa
+GR-GOVERNMENT-837,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λασιθίου,GR,GOV,PUBLIC,dipe.las.sch.gr,https://dipe.las.sch.gr/,true,,Europa
+GR-GOVERNMENT-838,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ρεθύμνου,GR,GOV,PUBLIC,dipe.reth.sch.gr,https://dipe.reth.sch.gr/,true,,Europa
+GR-GOVERNMENT-839,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λασιθίου,GR,GOV,PUBLIC,dide.las.sch.gr,https://dide.las.sch.gr/,true,,Europa
+GR-GOVERNMENT-840,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ρεθύμνου,GR,GOV,PUBLIC,dide.reth.sch.gr,https://dide.reth.sch.gr/,true,,Europa
+GR-GOVERNMENT-841,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κέρκυρας,GR,GOV,PUBLIC,dipe.ker.sch.gr,https://dipe.ker.sch.gr/,true,,Europa
+GR-GOVERNMENT-842,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λευκάδας,GR,GOV,PUBLIC,dipe.lef.sch.gr,https://dipe.lef.sch.gr/,true,,Europa
+GR-GOVERNMENT-843,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κεφαλληνίας,GR,GOV,PUBLIC,dipe.kef.sch.gr,https://dipe.kef.sch.gr/,true,,Europa
+GR-GOVERNMENT-844,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ζακύνθου,GR,GOV,PUBLIC,dipe.zak.sch.gr,https://dipe.zak.sch.gr/,true,,Europa
+GR-GOVERNMENT-845,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λευκάδας,GR,GOV,PUBLIC,dide.lef.sch.gr,https://dide.lef.sch.gr/,true,,Europa
+GR-GOVERNMENT-846,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κεφαλληνίας,GR,GOV,PUBLIC,dide.kef.sch.gr,https://dide.kef.sch.gr/,true,,Europa
+GR-GOVERNMENT-847,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ζακύνθου,GR,GOV,PUBLIC,dide.zak.sch.gr,https://dide.zak.sch.gr/,true,,Europa
+GR-GOVERNMENT-848,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κιλκίς,GR,GOV,PUBLIC,dipe-new.kil.sch.gr,https://dipe-new.kil.sch.gr/,true,,Europa
+GR-GOVERNMENT-849,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Πέλλας,GR,GOV,PUBLIC,dipe-new.pel.sch.gr,https://dipe-new.pel.sch.gr/,true,,Europa
+GR-GOVERNMENT-850,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Χαλκιδικής,GR,GOV,PUBLIC,dipe.chal.sch.gr,https://dipe.chal.sch.gr/,true,,Europa
+GR-GOVERNMENT-851,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κιλκίς,GR,GOV,PUBLIC,new-dide.kil.sch.gr,https://new-dide.kil.sch.gr/,true,,Europa
+GR-GOVERNMENT-852,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Χαλκιδικής,GR,GOV,PUBLIC,dide.chal.sch.gr,https://dide.chal.sch.gr/,true,,Europa
+GR-ENERGY-028,Hellenic Hydrogen,GR,ENERGY,MIXED,hellenic-hydrogen.gr,https://hellenic-hydrogen.gr/,true,,Europa
+GR-FINTECH-060,Δυναμική Ανώνυμη Εταιρεία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH,PRIVATE,dynamicsec.gr,https://dynamicsec.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-061,Epic Ανώνυμη Εταιρία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH,PRIVATE,epic.gr,https://epic.gr/,true,WEALTHTECH,Europa
+GR-FINTECH-062,ΕΔΕΚΤ Ανώνυμη Εταιρεία Παροχής Επενδυτικών Υπηρεσιών,GR,FINTECH,PUBLIC,edekt.gr,https://edekt.gr/,true,WEALTHTECH,Europa
+GR-TECH-079,European Dynamics,GR,TECH,PRIVATE,eurodyn.com,https://eurodyn.com/,true,IT_SERVICES,Europa
+GR-TECH-080,InTTrust,GR,TECH,PRIVATE,inttrust.gr,https://inttrust.gr/,true,IT_SERVICES,Europa
+GR-TECH-081,Pylones Hellas,GR,TECH,PRIVATE,pylones.gr,https://pylones.gr/,true,IT_SERVICES,Europa
+GR-TECH-082,Dynacomp,GR,TECH,PRIVATE,dynacomp.eu,https://dynacomp.eu/,true,IT_SERVICES,Europa
+GR-TECH-083,Knowledge Broadband Services,GR,TECH,PRIVATE,knowledge.gr,https://knowledge.gr/,true,SOFTWARE,Europa
+GR-TECH-084,IANIC,GR,TECH,PRIVATE,ianic.eu,https://ianic.eu/,true,SOFTWARE,Europa
+GR-TECH-085,MAT Advanced Technology,GR,TECH,PRIVATE,mat.com.gr,https://mat.com.gr/,true,SOFTWARE,Europa
+GR-TECH-086,RayCom,GR,TECH,PRIVATE,raycom.gr,https://raycom.gr/,true,IT_SERVICES,Europa
+GR-TECH-087,ABK Solutions,GR,TECH,PRIVATE,abk.gr,https://abk.gr/,true,IT_SERVICES,Europa
+GR-TECH-088,SYNPAN Software,GR,TECH,PRIVATE,synpan.gr,https://synpan.gr/,true,SOFTWARE,Europa
+GR-TECH-089,01 Solutions Hellas,GR,TECH,PRIVATE,www.01solutions.gr,https://www.01solutions.gr/,true,SOFTWARE,Europa
+GR-TECH-090,Advanced Consulting,GR,TECH,PRIVATE,adcon.gr,https://adcon.gr/,true,IT_SERVICES,Europa
+GR-TECH-091,UTELIT,GR,TECH,PRIVATE,utelit.com,https://utelit.com/,true,IT_SERVICES,Europa
+GR-TECH-092,Certus Online,GR,TECH,PRIVATE,certusonline.com,https://certusonline.com/,true,SOFTWARE,Europa
+GR-TECH-093,BE Business Exchanges,GR,TECH,PRIVATE,be24.gr,https://be24.gr/,true,PLATFORM,Europa
+GR-TECH-094,Heuristic Data,GR,TECH,PRIVATE,heuristicdata.gr,https://heuristicdata.gr/,true,AI,Europa
+GR-TECH-095,Wrapp,GR,TECH,PRIVATE,wrapp.ai,https://wrapp.ai/,true,SOFTWARE,Europa
+GR-TECH-096,Wizcom,GR,TECH,PRIVATE,wizcom.gr,https://wizcom.gr/,true,SOFTWARE,Europa
+GR-TECH-097,W.I.TEC,GR,TECH,PRIVATE,witec.gr,https://witec.gr/,true,SOFTWARE,Europa
+GR-TECH-098,Cactus Digital,GR,TECH,PRIVATE,cactusweb.gr,https://cactusweb.gr/,true,IT_SERVICES,Europa
+GR-TECH-099,Aegean Solutions,GR,TECH,PRIVATE,aegeansolutions.com,https://aegeansolutions.com/,true,SOFTWARE,Europa
+GR-TECH-100,Union Programming Group,GR,TECH,PRIVATE,union.gr,https://union.gr/,true,SOFTWARE,Europa
+GR-GOVERNMENT-853,Γραφείο Προϋπολογισμού του Κράτους στη Βουλή,GR,GOV,PUBLIC,pbo.gr,https://pbo.gr/,true,,Europa
+GR-GOVERNMENT-854,Εθνική Αναλογιστική Αρχή,GR,GOV,PUBLIC,eaa.gr,https://eaa.gr/,true,,Europa
+GR-GOVERNMENT-855,Ελληνική Υπηρεσία Διερεύνησης Ναυτικών Ατυχημάτων και Συμβάντων (ΕΛΥΔΝΑ),GR,GOV,PUBLIC,hbmci.gov.gr,https://hbmci.gov.gr/,true,,Europa
+GR-GOVERNMENT-856,Υπηρεσία Πολιτικής Αεροπορίας,GR,GOV,PUBLIC,www.ypa.gr,https://www.ypa.gr/,true,,Europa
+GR-GOVERNMENT-857,Ελληνικό Ίδρυμα Βιβλίου και Πολιτισμού,GR,GOV,PUBLIC,elivip.gr,https://elivip.gr/,true,,Europa
+GR-GOVERNMENT-858,ΕΠΑΝΟΔΟΣ,GR,GOV,PUBLIC,epanodos.org.gr,https://epanodos.org.gr/,true,,Europa
+GR-GOVERNMENT-859,Οργανισμός Μεγάρου Μουσικής Θεσσαλονίκης,GR,GOV,PUBLIC,tch.gr,https://tch.gr/,true,,Europa
+GR-GOVERNMENT-860,Επιγραφικό Μουσείο,GR,GOV,PUBLIC,epigraphicmuseum.gr,https://epigraphicmuseum.gr/,true,,Europa
+GR-GOVERNMENT-861,Αρχαιολογικό Μουσείο Πατρών,GR,GOV,PUBLIC,ampatron.gr,https://ampatron.gr/,true,,Europa
+GR-GOVERNMENT-862,Αρχαιολογικό Μουσείο Ιωαννίνων,GR,GOV,PUBLIC,amio.gr,https://amio.gr/,true,,Europa
+GR-GOVERNMENT-863,Αρχαιολογικό Μουσείο Θηβών,GR,GOV,PUBLIC,mthv.gr,https://mthv.gr/,true,,Europa
+GR-GOVERNMENT-864,Αρχαιολογικό Μουσείο Χανίων,GR,GOV,PUBLIC,amch.gr,https://amch.gr/,true,,Europa
+GR-GOVERNMENT-865,Δήμος Αγκιστρίου,GR,GOV,PUBLIC,dimosagistriou.gr,https://dimosagistriou.gr/,true,,Europa
+GR-GOVERNMENT-866,Δήμος Νοτίου Πηλίου,GR,GOV,PUBLIC,dnpiliou.gov.gr,https://dnpiliou.gov.gr/,true,,Europa
+GR-GOVERNMENT-867,Δήμος Σερβίων,GR,GOV,PUBLIC,servia.gov.gr,https://servia.gov.gr/,true,,Europa
+GR-GOVERNMENT-868,Δήμος Μαρωνείας Σαπών,GR,GOV,PUBLIC,maroneiasapes.gov.gr,https://maroneiasapes.gov.gr/,true,,Europa
+GR-GOVERNMENT-869,Δήμος Ληξουρίου,GR,GOV,PUBLIC,lixouricity.gr,https://lixouricity.gr/,true,,Europa
+GR-GOVERNMENT-870,Δήμος Θέρμου,GR,GOV,PUBLIC,dimos-thermou.gr,https://dimos-thermou.gr/,true,,Europa
+GR-GOVERNMENT-871,Δήμος Αρχανών Αστερουσίων,GR,GOV,PUBLIC,archanonasterousion.gr,https://archanonasterousion.gr/,true,,Europa
+GR-GOVERNMENT-872,Δήμος Αμοργού,GR,GOV,PUBLIC,dimos.amorgos.gr,https://dimos.amorgos.gr/,true,,Europa
+GR-GOVERNMENT-873,Δήμος Σύμης,GR,GOV,PUBLIC,symi.gr,https://symi.gr/,true,,Europa
+GR-GOVERNMENT-874,Δήμος Χάλκης,GR,GOV,PUBLIC,dimoshalkis.gr,https://dimoshalkis.gr/,true,,Europa
+GR-GOVERNMENT-875,Δήμος Μεγίστης,GR,GOV,PUBLIC,kastellorizo.gov.gr,https://kastellorizo.gov.gr/,true,,Europa
+GR-GOVERNMENT-876,Δήμος Αγαθονησίου,GR,GOV,PUBLIC,agathonisi.gr,https://agathonisi.gr/,true,,Europa
+GR-GOVERNMENT-877,Δήμος Αγίου Ευστρατίου,GR,GOV,PUBLIC,agios-efstratios.gov.gr,https://agios-efstratios.gov.gr/,true,,Europa
+GR-GOVERNMENT-878,Δήμος Οινουσσών,GR,GOV,PUBLIC,oinousses-municipality.gr,https://oinousses-municipality.gr/,true,,Europa
+GR-GOVERNMENT-879,Δήμος Ψαρών,GR,GOV,PUBLIC,dimospsaron.gr,https://dimospsaron.gr/,true,,Europa
+GR-GOVERNMENT-880,Δήμος Φούρνων Κορσεών,GR,GOV,PUBLIC,fourni.gov.gr,https://fourni.gov.gr/,true,,Europa
+GR-GOVERNMENT-881,Επιμελητήριο Γρεβενών,GR,GOV,PUBLIC,epimelitiriogrevenon.gr,https://epimelitiriogrevenon.gr/,true,,Europa
+GR-GOVERNMENT-882,Επιμελητήριο Ζακύνθου,GR,GOV,PUBLIC,zantecci.org,https://zantecci.org/,true,,Europa
+GR-GOVERNMENT-883,Επιμελητήριο Ευρυτανίας,GR,GOV,PUBLIC,epimelitirio-evrytania.gr,https://epimelitirio-evrytania.gr/,true,,Europa
+GR-GOVERNMENT-884,Επιμελητήριο Ημαθίας,GR,GOV,PUBLIC,icci.gr,https://icci.gr/,true,,Europa
+GR-GOVERNMENT-885,Επιμελητήριο Θεσπρωτίας,GR,GOV,PUBLIC,e-thesprotias.gr,https://e-thesprotias.gr/,true,,Europa
+GR-GOVERNMENT-886,Επιμελητήριο Καστοριάς,GR,GOV,PUBLIC,kastoriachamber.gr,https://kastoriachamber.gr/,true,,Europa
+GR-GOVERNMENT-887,Επιμελητήριο Κεφαλληνίας και Ιθάκης,GR,GOV,PUBLIC,eeki.gr,https://eeki.gr/,true,,Europa
+GR-GOVERNMENT-888,Επιμελητήριο Κοζάνης,GR,GOV,PUBLIC,evekozani.gr,https://evekozani.gr/,true,,Europa
+GR-GOVERNMENT-889,Επιμελητήριο Λευκάδας,GR,GOV,PUBLIC,lefkadachamber.gr,https://lefkadachamber.gr/,true,,Europa
+GR-GOVERNMENT-890,Επιμελητήριο Μεσσηνίας,GR,GOV,PUBLIC,mcci.gr,https://mcci.gr/,true,,Europa
+GR-GOVERNMENT-891,Επιμελητήριο Λέσβου,GR,GOV,PUBLIC,lesvos-chamber.com,https://lesvos-chamber.com/,true,,Europa
+GR-GOVERNMENT-892,Επιμελητήριο Χίου,GR,GOV,PUBLIC,chioschamber.gr,https://chioschamber.gr/,true,,Europa
+GR-GOVERNMENT-893,Επιμελητήριο Ηλείας,GR,GOV,PUBLIC,iliachamber.gr,https://iliachamber.gr/,true,,Europa
+GR-GOVERNMENT-894,Επιστημονικό Πάρκο Πατρών,GR,GOV,PUBLIC,psp.org.gr,https://psp.org.gr/,true,,Europa
+GR-GOVERNMENT-895,ΕΒΕΤΑΜ,GR,GOV,PUBLIC,ebetam.gr,https://ebetam.gr/,true,,Europa
+GR-GOVERNMENT-896,Καυτανζόγλειο Εθνικό Στάδιο,GR,GOV,PUBLIC,kaftanzoglio.gr,https://kaftanzoglio.gr/,true,,Europa
+GR-GOVERNMENT-897,Κέντρο Κοινωνικής Πρόνοιας Περιφέρειας Αττικής,GR,GOV,PUBLIC,kkppa.gr,https://kkppa.gr/,true,,Europa
+GR-GOVERNMENT-898,Κέντρο Κοινωνικής Πρόνοιας Περιφέρειας Κεντρικής Μακεδονίας,GR,GOV,PUBLIC,kkp-km.gr,https://kkp-km.gr/,true,,Europa
+GR-GOVERNMENT-899,Κέντρο Κοινωνικής Πρόνοιας Περιφέρειας Θεσσαλίας,GR,GOV,PUBLIC,kkpthessaly.gr,https://kkpthessaly.gr/,true,,Europa
+GR-GOVERNMENT-900,Δικηγορικός Σύλλογος Θεσσαλονίκης,GR,GOV,PUBLIC,dsth.gr,https://dsth.gr/,true,,Europa
+GR-GOVERNMENT-901,Δικηγορικός Σύλλογος Πειραιά,GR,GOV,PUBLIC,dspeiraia.gr,https://dspeiraia.gr/,true,,Europa
+GR-GOVERNMENT-902,Δικηγορικός Σύλλογος Πατρών,GR,GOV,PUBLIC,dspatras.gr,https://dspatras.gr/,true,,Europa
+GR-GOVERNMENT-903,Δικηγορικός Σύλλογος Ηρακλείου,GR,GOV,PUBLIC,dsh.gr,https://dsh.gr/,true,,Europa
+GR-GOVERNMENT-904,Δικηγορικός Σύλλογος Λάρισας,GR,GOV,PUBLIC,dslar.gr,https://dslar.gr/,true,,Europa
+GR-GOVERNMENT-905,Ιατρικός Σύλλογος Αθηνών,GR,GOV,PUBLIC,isathens.gr,https://isathens.gr/,true,,Europa
+GR-GOVERNMENT-906,Ιατρικός Σύλλογος Θεσσαλονίκης,GR,GOV,PUBLIC,isth.gr,https://isth.gr/,true,,Europa
+GR-GOVERNMENT-907,Πανελλήνιος Κτηνιατρικός Σύλλογος,GR,GOV,PUBLIC,hva.gr,https://hva.gr/,true,,Europa
+GR-GOVERNMENT-908,Συμβολαιογραφικός Σύλλογος Εφετείων Αθηνών Πειραιώς Αιγαίου και Δωδεκανήσου,GR,GOV,PUBLIC,enotariat.gr,https://enotariat.gr/,true,,Europa
+GR-GOVERNMENT-909,Οργανισμός Λιμένος Ραφήνας,GR,GOV,PUBLIC,rafinaport.gr,https://rafinaport.gr/,true,,Europa
+GR-GOVERNMENT-910,Ανάπλαση Αθήνας,GR,GOV,PUBLIC,athensanaplasis.gr,https://athensanaplasis.gr/,true,,Europa
+GR-GOVERNMENT-911,Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Βορείου Αιγαίου,GR,GOV,PUBLIC,vaigaiou.pde.sch.gr,https://vaigaiou.pde.sch.gr/,true,,Europa
+GR-GOVERNMENT-912,Περιφερειακή Διεύθυνση Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης Δυτικής Μακεδονίας,GR,GOV,PUBLIC,dmaked.pde.sch.gr,https://dmaked.pde.sch.gr/,true,,Europa
+GR-GOVERNMENT-913,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Άρτας,GR,GOV,PUBLIC,dipe.art.sch.gr,https://dipe.art.sch.gr/,true,,Europa
+GR-GOVERNMENT-914,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Γ Αθήνας,GR,GOV,PUBLIC,dipe-g-athin.att.sch.gr,https://dipe-g-athin.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-915,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Γρεβενών,GR,GOV,PUBLIC,dipe.gre.sch.gr,https://dipe.gre.sch.gr/,true,,Europa
+GR-GOVERNMENT-916,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δράμας,GR,GOV,PUBLIC,dipe.dra.sch.gr,https://dipe.dra.sch.gr/,true,,Europa
+GR-GOVERNMENT-917,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Δυτικής Αττικής,GR,GOV,PUBLIC,dipe-dytik.att.sch.gr,https://dipe-dytik.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-918,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Έβρου,GR,GOV,PUBLIC,dipe.evr.sch.gr,https://dipe.evr.sch.gr/,true,,Europa
+GR-GOVERNMENT-919,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Θεσπρωτίας,GR,GOV,PUBLIC,dipe.thesp.sch.gr,https://dipe.thesp.sch.gr/,true,,Europa
+GR-GOVERNMENT-920,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Καβάλας,GR,GOV,PUBLIC,dipe.kav.sch.gr,https://dipe.kav.sch.gr/,true,,Europa
+GR-GOVERNMENT-921,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Καρδίτσας,GR,GOV,PUBLIC,dipe.kar.sch.gr,https://dipe.kar.sch.gr/,true,,Europa
+GR-GOVERNMENT-922,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Καστοριάς,GR,GOV,PUBLIC,dipe.kas.sch.gr,https://dipe.kas.sch.gr/,true,,Europa
+GR-GOVERNMENT-923,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Κοζάνης,GR,GOV,PUBLIC,dipe.koz.sch.gr,https://dipe.koz.sch.gr/,true,,Europa
+GR-GOVERNMENT-924,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Λέσβου,GR,GOV,PUBLIC,dipe-lesvou.gr,https://dipe-lesvou.gr/,true,,Europa
+GR-GOVERNMENT-925,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ξάνθης,GR,GOV,PUBLIC,dipe.xan.sch.gr,https://dipe.xan.sch.gr/,true,,Europa
+GR-GOVERNMENT-926,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ροδόπης,GR,GOV,PUBLIC,dipe-new.rod.sch.gr,https://dipe-new.rod.sch.gr/,true,,Europa
+GR-GOVERNMENT-927,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Σάμου,GR,GOV,PUBLIC,dipe.sam.sch.gr,https://dipe.sam.sch.gr/,true,,Europa
+GR-GOVERNMENT-928,Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Φλώρινας,GR,GOV,PUBLIC,dipe.flo.sch.gr,https://dipe.flo.sch.gr/,true,,Europa
+GR-GOVERNMENT-929,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Αιτωλοακαρνανίας,GR,GOV,PUBLIC,dide.ait.sch.gr,https://dide.ait.sch.gr/,true,,Europa
+GR-GOVERNMENT-930,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Άρτας,GR,GOV,PUBLIC,dide.art.sch.gr,https://dide.art.sch.gr/,true,,Europa
+GR-GOVERNMENT-931,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Β Αθήνας,GR,GOV,PUBLIC,dide-v-ath.att.sch.gr,https://dide-v-ath.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-932,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Γ Αθήνας,GR,GOV,PUBLIC,cdseda.att.sch.gr,https://cdseda.att.sch.gr/,true,,Europa
+GR-GOVERNMENT-933,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Γρεβενών,GR,GOV,PUBLIC,dide.gre.sch.gr,https://dide.gre.sch.gr/,true,,Europa
+GR-GOVERNMENT-934,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Δράμας,GR,GOV,PUBLIC,dide.dra.sch.gr,https://dide.dra.sch.gr/,true,,Europa
+GR-GOVERNMENT-935,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Έβρου,GR,GOV,PUBLIC,dide.evr.sch.gr,https://dide.evr.sch.gr/,true,,Europa
+GR-GOVERNMENT-936,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ευρυτανίας,GR,GOV,PUBLIC,dide.eyr.sch.gr,https://dide.eyr.sch.gr/,true,,Europa
+GR-GOVERNMENT-937,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Θεσπρωτίας,GR,GOV,PUBLIC,dide.thesp.sch.gr,https://dide.thesp.sch.gr/,true,,Europa
+GR-GOVERNMENT-938,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Καβάλας,GR,GOV,PUBLIC,dide-new.kav.sch.gr,https://dide-new.kav.sch.gr/,true,,Europa
+GR-GOVERNMENT-939,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Καρδίτσας,GR,GOV,PUBLIC,dide.kar.sch.gr,https://dide.kar.sch.gr/,true,,Europa
+GR-GOVERNMENT-940,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Καστοριάς,GR,GOV,PUBLIC,dide.kas.sch.gr,https://dide.kas.sch.gr/,true,,Europa
+GR-GOVERNMENT-941,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Κοζάνης,GR,GOV,PUBLIC,dide.koz.sch.gr,https://dide.koz.sch.gr/,true,,Europa
+GR-GOVERNMENT-942,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Λέσβου,GR,GOV,PUBLIC,ddelesvou.gr,https://ddelesvou.gr/,true,,Europa
+GR-GOVERNMENT-943,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Ξάνθης,GR,GOV,PUBLIC,dide.xan.sch.gr,https://dide.xan.sch.gr/,true,,Europa
+GR-GOVERNMENT-944,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Πρέβεζας,GR,GOV,PUBLIC,dide-new.pre.sch.gr,https://dide-new.pre.sch.gr/,true,,Europa
+GR-GOVERNMENT-945,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Σάμου,GR,GOV,PUBLIC,dide.sam.sch.gr,https://dide.sam.sch.gr/,true,,Europa
+GR-GOVERNMENT-946,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Φλώρινας,GR,GOV,PUBLIC,dide-new.flo.sch.gr,https://dide-new.flo.sch.gr/,true,,Europa
+GR-GOVERNMENT-947,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Φωκίδας,GR,GOV,PUBLIC,dide.fok.sch.gr,https://dide.fok.sch.gr/,true,,Europa
+GR-GOVERNMENT-948,Διεύθυνση Δευτεροβάθμιας Εκπαίδευσης Χίου,GR,GOV,PUBLIC,dide.chi.sch.gr,https://dide.chi.sch.gr/,true,,Europa
+GR-GOVERNMENT-949,Αναπτυξιακή Καρδίτσας ΑΝΚΑ,GR,GOV,PUBLIC,anka.gr,https://anka.gr/,true,,Europa
+GR-GOVERNMENT-950,Αναπτυξιακή Πάρνωνα,GR,GOV,PUBLIC,parnonas.gr,https://parnonas.gr/,true,,Europa
+UY-TECH-011,Urudata Software,UY,TECH,PRIVATE,urudata.com,https://urudata.com/,true,IT_SERVICES,LATAM
+IE-FINTECH-011,Spark Venture Funding,IE,FINTECH,PRIVATE,sparkventurefunding.com,https://sparkventurefunding.com/,true,WEALTHTECH,Europa
+PL-OILGAS-011,Unimot S.A.,PL,OIL_GAS,PRIVATE,unimot.pl,https://unimot.pl/,true,,Europa
+IL-OILGAS-012,בית זיקוק אשדוד בעמ,IL,OIL_GAS,PRIVATE,arf.co.il,https://arf.co.il/,true,,Asia
+AU-OILGAS-012,Horizon Oil Limited,AU,OIL_GAS,PRIVATE,horizonoil.com.au,https://horizonoil.com.au/,true,,OCEANIA
+CD-GOVERNMENT-012,Ministère de la Fonction Publique Modernisation de l'Administration et Innovation du Service Public,CD,GOV,PUBLIC,fonctionpublique.gouv.cd,https://fonctionpublique.gouv.cd/,true,,AFRICA
+RO-FINTECH-012,Mobile Distribution,RO,FINTECH,PRIVATE,un-doi.ro,https://un-doi.ro/,true,PAYMENTS,Europa
+GH-TECH-012,Rancard Solutions Ltd,GH,TECH,PRIVATE,rancard.com,https://rancard.com/,true,SOFTWARE,AFRICA
+UG-GOVERNMENT-012,Ministry of Local Government,UG,GOV,PUBLIC,molg.go.ug,https://molg.go.ug/,true,,AFRICA
+CM-GOVERNMENT-012,Ministère de l'Eau et de l'Energie,CM,GOV,PUBLIC,minee.cm,https://minee.cm/,true,,AFRICA
+NZ-GOVERNMENT-012,Oranga Tamariki Ministry for Children,NZ,GOV,PUBLIC,orangatamariki.govt.nz,https://orangatamariki.govt.nz/,true,,OCEANIA
+BO-BANK-012,Banco Prodem S.A.,BO,BANKING,PUBLIC,prodem.bo,https://prodem.bo/,true,,LATAM
+BO-FINTECH-012,El Dorado Bolivia S.R.L.,BO,FINTECH,PRIVATE,eldorado.io,https://eldorado.io/,true,CRYPTO_EXCHANGE,LATAM
+BO-HEALTH-012,Seguro Social Universitario de Oruro,BO,HEALTH,PUBLIC,ssuoruro.gob.bo,https://ssuoruro.gob.bo/,true,,LATAM
+BO-ENERGY-012,ENDE Andina S.A.M.,BO,ENERGY,PUBLIC,endeandina.bo,https://endeandina.bo/,true,,LATAM
+BO-OILGAS-012,Empresa Tarijeña del Gas,BO,OIL_GAS,PUBLIC,emtagas.gob.bo,https://emtagas.gob.bo/,true,,LATAM
+BO-GOVERNMENT-012,Ministerio de Hidrocarburos y Energías,BO,GOV,PUBLIC,mhe.gob.bo,https://mhe.gob.bo/,true,,LATAM
+BO-TELECOM-012,Cooperativa de Telecomunicaciones Trinidad R.L.,BO,TELECOM,PRIVATE,coteautri.bo,https://coteautri.bo/,true,,LATAM
+EG-TECH-012,Link Datacenter,EG,TECH,PRIVATE,linkdatacenter.net,https://linkdatacenter.net/,true,CLOUD,AFRICA
+UY-TECH-012,Geocom Uruguay,UY,TECH,PRIVATE,geocom.com.uy,https://geocom.com.uy/,true,SOFTWARE,LATAM
+IE-FINTECH-012,Trustap Limited,IE,FINTECH,PRIVATE,trustap.com,https://trustap.com/,true,PAYMENTS,Europa
+PL-OILGAS-012,Shell Polska Sp. z o.o.,PL,OIL_GAS,PRIVATE,shell.pl,https://shell.pl/,true,,Europa
+IL-OILGAS-013,הזדמנות ישראלית - משאבי אנרגיה שותפות מוגבלת,IL,OIL_GAS,PRIVATE,oilandgas.co.il,https://oilandgas.co.il/,true,,Asia
+AU-OILGAS-013,Omega Oil & Gas Limited,AU,OIL_GAS,PRIVATE,omegaoilandgas.com.au,https://omegaoilandgas.com.au/,true,,OCEANIA
+CD-GOVERNMENT-013,Ministère des Mines,CD,GOV,PUBLIC,mines.gouv.cd,https://mines.gouv.cd/,true,,AFRICA
+RO-FINTECH-013,PayPoint Services,RO,FINTECH,PRIVATE,paypoint.ro,https://paypoint.ro/,true,PAYMENTS,Europa
+GH-TECH-013,Npontu Technologies,GH,TECH,PRIVATE,npontu.com,https://npontu.com/,true,SOFTWARE,AFRICA
+UG-GOVERNMENT-013,Ministry of Lands Housing and Urban Development,UG,GOV,PUBLIC,mlhud.go.ug,https://mlhud.go.ug/,true,,AFRICA
+CM-GOVERNMENT-013,Ministère des Travaux Publics,CM,GOV,PUBLIC,mintp.cm,https://mintp.cm/,true,,AFRICA
+NZ-GOVERNMENT-013,Department of Conservation,NZ,GOV,PUBLIC,doc.govt.nz,https://doc.govt.nz/,true,,OCEANIA
+BO-BANK-013,Banco PyME Ecofuturo S.A.,BO,BANKING,PRIVATE,bancoecofuturo.com.bo,https://bancoecofuturo.com.bo/,true,,LATAM
+BO-HEALTH-013,Seguro Social Universitario Cochabamba,BO,HEALTH,PUBLIC,ssucbba.org,https://ssucbba.org/,true,,LATAM
+BO-ENERGY-013,ENDE Delbeni S.A.M.,BO,ENERGY,PUBLIC,www.endedelbeni.bo,https://www.endedelbeni.bo/,true,,LATAM
+BO-GOVERNMENT-013,Ministerio de Educación,BO,GOV,PUBLIC,minedu.gob.bo,https://minedu.gob.bo/,true,,LATAM
+BO-TELECOM-013,Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes,BO,TELECOM,PUBLIC,att.gob.bo,https://att.gob.bo/,true,,LATAM
+EG-TECH-013,Egypt Trust,EG,TECH,PRIVATE,egypttrust.com,https://egypttrust.com/,true,CYBERSECURITY,AFRICA
+UY-TECH-013,Tilsor,UY,TECH,PRIVATE,tilsor.com.uy,https://tilsor.com.uy/,true,IT_SERVICES,LATAM
+IE-FINTECH-013,Prommt,IE,FINTECH,PRIVATE,prommt.com,https://prommt.com/,true,PAYMENTS,Europa
+PL-OILGAS-013,Circle K Polska Sp. z o.o.,PL,OIL_GAS,PRIVATE,circlek.pl,https://circlek.pl/,true,,Europa
+IL-OILGAS-014,תומר אנרגיה תמלוגים (2012) בעמ,IL,OIL_GAS,PRIVATE,tomerenergy.co.il,https://tomerenergy.co.il/,true,,Asia
+AU-OILGAS-014,Comet Ridge Limited,AU,OIL_GAS,PRIVATE,cometridge.com.au,https://cometridge.com.au/,true,,OCEANIA
+CD-GOVERNMENT-014,Direction Générale des Impôts,CD,GOV,PUBLIC,dgi.gouv.cd,https://dgi.gouv.cd/,true,,AFRICA
+RO-FINTECH-014,Pago,RO,FINTECH,PRIVATE,pago.ro,https://pago.ro/,true,PAYMENTS,Europa
+GH-TECH-014,Bsystems Limited,GH,TECH,PRIVATE,bsystemslimited.com,https://bsystemslimited.com/,true,SOFTWARE,AFRICA
+UG-GOVERNMENT-014,Ministry of Energy and Mineral Development,UG,GOV,PUBLIC,memd.go.ug,https://memd.go.ug/,true,,AFRICA
+CM-GOVERNMENT-014,Ministère des Enseignements Secondaires,CM,GOV,PUBLIC,minesec.gov.cm,https://minesec.gov.cm/,true,,AFRICA
+NZ-GOVERNMENT-014,Ministry of Education,NZ,GOV,PUBLIC,education.govt.nz,https://education.govt.nz/,true,,OCEANIA
+BO-BANK-014,Banco PyME de la Comunidad S.A.,BO,BANKING,PRIVATE,bco.com.bo,https://bco.com.bo/,true,,LATAM
+BO-HEALTH-014,Clínica Foianini,BO,HEALTH,PRIVATE,clinicafoianini.com,https://clinicafoianini.com/,true,,LATAM
+BO-ENERGY-014,ENDE Deoruro S.A.,BO,ENERGY,PUBLIC,deoruro.bo,https://deoruro.bo/,true,,LATAM
+BO-GOVERNMENT-014,Ministerio de Desarrollo Productivo Rural y Agua,BO,GOV,PUBLIC,produccion.gob.bo,https://produccion.gob.bo/,true,,LATAM
+BO-TELECOM-014,Agencia Boliviana Espacial,BO,TELECOM,PUBLIC,abe.bo,https://abe.bo/,true,,LATAM
+EG-TECH-014,The Engineering Company for the Development of Digital Systems (RDI),EG,TECH,PRIVATE,rdi-eg.ai,https://rdi-eg.ai/,true,AI,AFRICA
+UY-TECH-014,ICA,UY,TECH,PRIVATE,ica.com.uy,https://ica.com.uy/,true,IT_SERVICES,LATAM
+IE-FINTECH-014,Flender Ireland Limited,IE,FINTECH,PRIVATE,flender.ie,https://flender.ie/,true,LENDING,Europa
+PL-OILGAS-014,MOL Polska Sp. z o.o.,PL,OIL_GAS,PRIVATE,molpolska.pl,https://molpolska.pl/,true,,Europa
+IL-ENERGY-015,משק אנרגיה - אנרגיות מתחדשות בעמ,IL,ENERGY,PRIVATE,mske.co.il,https://mske.co.il/,true,,Asia
+AU-OILGAS-015,Central Petroleum Limited,AU,OIL_GAS,PRIVATE,centralpetroleum.com.au,https://centralpetroleum.com.au/,true,,OCEANIA
+CD-GOVERNMENT-015,Direction Générale des Douanes et Accises,CD,GOV,PUBLIC,douane.gouv.cd,https://douane.gouv.cd/,true,,AFRICA
+RO-FINTECH-015,Instant Factoring IFN,RO,FINTECH,PRIVATE,instantfactoring.com,https://instantfactoring.com/,true,LENDING,Europa
+GH-TECH-015,Super Tech Limited,GH,TECH,PRIVATE,stlghana.com,https://stlghana.com/,true,IT_SERVICES,AFRICA
+UG-GOVERNMENT-015,Ministry of Trade Industry and Cooperatives,UG,GOV,PUBLIC,mtic.go.ug,https://mtic.go.ug/,true,,AFRICA
+CM-GOVERNMENT-015,Ministère de l'Enseignement Supérieur,CM,GOV,PUBLIC,minesup.gov.cm,https://minesup.gov.cm/,true,,AFRICA
+NZ-GOVERNMENT-015,New Zealand Customs Service,NZ,GOV,PUBLIC,customs.govt.nz,https://customs.govt.nz/,true,,OCEANIA
+IL-OILGAS-015,סופרגז פאוור (2019) בעמ,IL,OIL_GAS,PRIVATE,supergas-power.co.il,https://supergas-power.co.il/,true,,Asia
+BO-BANK-015,Banco Central de Bolivia,BO,BANKING,PUBLIC,bcb.gob.bo,https://bcb.gob.bo/,true,,LATAM
+BO-HEALTH-015,Hospital Arco Iris,BO,HEALTH,PRIVATE,arcoiris.org.bo,https://arcoiris.org.bo/,true,,LATAM
+BO-ENERGY-015,Cooperativa Rural de Electrificación R.L.,BO,ENERGY,PRIVATE,cre.com.bo,https://cre.com.bo/,true,,LATAM
+BO-GOVERNMENT-015,Ministerio de Trabajo Empleo y Previsión Social,BO,GOV,PUBLIC,mintrabajo.gob.bo,https://mintrabajo.gob.bo/,true,,LATAM
+BO-TELECOM-015,MegaLink S.R.L.,BO,TELECOM,PRIVATE,megalink.com,https://megalink.com/,true,,LATAM
+EG-TECH-015,Informatique For Information Technology,EG,TECH,PRIVATE,informatique-eg.com,https://informatique-eg.com/,true,IT_SERVICES,AFRICA
+UY-TECH-015,Datamatic,UY,TECH,PRIVATE,www.datamatic.com.uy,https://www.datamatic.com.uy/,true,IT_SERVICES,LATAM
+IE-FINTECH-015,Wayflyer,IE,FINTECH,PRIVATE,wayflyer.com,https://wayflyer.com/,true,LENDING,Europa
+PL-OILGAS-015,AMIC Polska Sp. z o.o.,PL,OIL_GAS,PRIVATE,amicenergy.pl,https://amicenergy.pl/,true,,Europa
+IL-ENERGY-016,אקונרג'י אנרגיה מתחדשת בעמ,IL,ENERGY,PRIVATE,econergytech.com,https://econergytech.com/,true,,Asia
+AU-OILGAS-016,Buru Energy Limited,AU,OIL_GAS,PRIVATE,buruenergy.com,https://buruenergy.com/,true,,OCEANIA
+CD-GOVERNMENT-016,Autorité de Régulation de la Sous-Traitance dans le Secteur Privé,CD,GOV,PUBLIC,arsp.cd,https://arsp.cd/,true,,AFRICA
+RO-FINTECH-016,SeedBlink,RO,FINTECH,PRIVATE,seedblink.com,https://seedblink.com/,true,WEALTHTECH,Europa
+GH-TECH-016,Farmerline,GH,TECH,PRIVATE,farmerline.co,https://farmerline.co/,true,PLATFORM,AFRICA
+UG-GOVERNMENT-016,Office of the Prime Minister,UG,GOV,PUBLIC,opm.go.ug,https://opm.go.ug/,true,,AFRICA
+CM-GOVERNMENT-016,Ministère des Relations Extérieures,CM,GOV,PUBLIC,diplocam.cm,https://diplocam.cm/,true,,AFRICA
+NZ-GOVERNMENT-016,Stats NZ,NZ,GOV,PUBLIC,stats.govt.nz,https://stats.govt.nz/,true,,OCEANIA
+IL-OILGAS-016,דור אלון אנרגיה בישראל (1988) בעמ,IL,OIL_GAS,PRIVATE,doralon.co.il,https://doralon.co.il/,true,,Asia
+BO-HEALTH-016,Instituto Nacional de Laboratorios de Salud,BO,HEALTH,PUBLIC,inlasa.gob.bo,https://inlasa.gob.bo/,true,,LATAM
+BO-ENERGY-016,Compañía Eléctrica Sucre S.A.,BO,ENERGY,MIXED,cessa.com.bo,https://cessa.com.bo/,true,,LATAM
+BO-GOVERNMENT-016,Ministerio de Salud y Deportes,BO,GOV,PUBLIC,minsalud.gob.bo,https://minsalud.gob.bo/,true,,LATAM
+BO-TELECOM-016,Maplenet,BO,TELECOM,PRIVATE,maplenet.com.bo,https://maplenet.com.bo/,true,,LATAM
+EG-TECH-016,egabi Solutions,EG,TECH,PRIVATE,egabi.com,https://egabi.com/,true,IT_SERVICES,AFRICA
+UY-TECH-016,Sofis Solutions,UY,TECH,PRIVATE,sofis-solutions.com,https://sofis-solutions.com/,true,SOFTWARE,LATAM
+IE-FINTECH-016,Swoop Funding,IE,FINTECH,PRIVATE,swoopfunding.com,https://swoopfunding.com/,true,LENDING,Europa
+PL-OILGAS-016,Gaspol S.A.,PL,OIL_GAS,PRIVATE,gaspol.pl,https://gaspol.pl/,true,,Europa
+IL-ENERGY-017,סולאיר אנרגיות מתחדשות בעמ,IL,ENERGY,PRIVATE,solaer.co.il,https://solaer.co.il/,true,,Asia
+IL-FINTECH-017,שירותי בנק אוטומטיים בעמ (שבא),IL,FINTECH,PRIVATE,shva.co.il,https://shva.co.il/,true,PAYMENTS,Asia
+AU-OILGAS-017,Cue Energy Resources Limited,AU,OIL_GAS,PRIVATE,cuenrg.com.au,https://cuenrg.com.au/,true,,OCEANIA
+CD-GOVERNMENT-017,Autorité de Régulation du secteur de l'Électricité,CD,GOV,PUBLIC,are.gouv.cd,https://are.gouv.cd/,true,,AFRICA
+RO-FINTECH-017,SymphoPay,RO,FINTECH,PRIVATE,symphopay.com,https://symphopay.com/,true,PAYMENTS,Europa
+GH-TECH-017,Ghana Dot Com Limited,GH,TECH,PRIVATE,ghana.com,https://ghana.com/,true,IT_SERVICES,AFRICA
+UG-GOVERNMENT-017,Ministry of ICT and National Guidance,UG,GOV,PUBLIC,ict.go.ug,https://ict.go.ug/,true,,AFRICA
+CM-GOVERNMENT-017,Ministère de l'Economie de la Planification et de l'Aménagement du Territoire,CM,GOV,PUBLIC,minepat.gov.cm,https://minepat.gov.cm/,true,,AFRICA
+NZ-GOVERNMENT-017,Ministry of Foreign Affairs and Trade,NZ,GOV,PUBLIC,mfat.govt.nz,https://mfat.govt.nz/,true,,OCEANIA
+BO-HEALTH-017,Central de Abastecimiento y Suministros de Salud,BO,HEALTH,PUBLIC,ceass.gob.bo,https://ceass.gob.bo/,true,,LATAM
+BO-ENERGY-017,Servicios Eléctricos Potosí S.A.,BO,ENERGY,MIXED,sepsa.com.bo,https://sepsa.com.bo/,true,,LATAM
+BO-GOVERNMENT-017,Ministerio de Obras Públicas Servicios y Vivienda,BO,GOV,PUBLIC,oopp.gob.bo,https://oopp.gob.bo/,true,,LATAM
+EG-TECH-017,eSpace,EG,TECH,PRIVATE,espace.com.eg,https://espace.com.eg/,true,IT_SERVICES,AFRICA
+UY-TECH-017,CodigoDelSur,UY,TECH,PRIVATE,codigodelsur.com,https://codigodelsur.com/,true,IT_SERVICES,LATAM
+IE-FINTECH-017,Kota,IE,FINTECH,PRIVATE,kota.io,https://kota.io/,true,INSURTECH,Europa
+PL-OILGAS-017,Flogas Polska Sp. z o.o.,PL,OIL_GAS,PRIVATE,flogas.pl,https://flogas.pl/,true,,Europa
+IL-ENERGY-018,סאנפלאואר השקעות מתחדשות בעמ,IL,ENERGY,PRIVATE,sunflower-sit.com,https://sunflower-sit.com/,true,,Asia
+IL-FINTECH-018,אס.אר. אקורד בעמ,IL,FINTECH,PRIVATE,sr-accord.com,https://sr-accord.com/,true,LENDING,Asia
+TH-FINTECH-018,บริษัท ราชธานีลิสซิ่ง จำกัด (มหาชน),TH,FINTECH,PRIVATE,ratchthani.com,https://ratchthani.com/,true,LENDING,Asia
+AU-OILGAS-018,Elixir Energy Limited,AU,OIL_GAS,PRIVATE,elixirenergy.com.au,https://elixirenergy.com.au/,true,,OCEANIA
+CD-GOVERNMENT-018,Autorité de Régulation et de Contrôle des Assurances,CD,GOV,PUBLIC,arca.cd,https://arca.cd/,true,,AFRICA
+GH-TECH-018,ONIX Data Centres (Ghana) Limited,GH,TECH,PRIVATE,onixdatacentres.com,https://onixdatacentres.com/,true,CLOUD,AFRICA
+UG-GOVERNMENT-018,Ministry of Defence and Veteran Affairs,UG,GOV,PUBLIC,defence.go.ug,https://defence.go.ug/,true,,AFRICA
+CM-GOVERNMENT-018,Agence Nationale des Technologies de l'Information et de la Communication,CM,GOV,PUBLIC,antic.cm,https://antic.cm/,true,,AFRICA
+NZ-GOVERNMENT-018,The Treasury,NZ,GOV,PUBLIC,treasury.govt.nz,https://treasury.govt.nz/,true,,OCEANIA
+BO-HEALTH-018,Agencia Estatal de Medicamentos y Tecnologías en Salud,BO,HEALTH,PUBLIC,agemed.gob.bo,https://agemed.gob.bo/,true,,LATAM
+BO-ENERGY-018,Servicios Eléctricos de Tarija,BO,ENERGY,PUBLIC,setar.com.bo,https://setar.com.bo/,true,,LATAM
+BO-GOVERNMENT-018,Ministerio de Minería y Metalurgia,BO,GOV,PUBLIC,mineria.gob.bo,https://mineria.gob.bo/,true,,LATAM
+EG-TECH-018,Brightskies,EG,TECH,PRIVATE,brightskiesinc.com,https://brightskiesinc.com/,true,SOFTWARE,AFRICA
+UY-TECH-018,Marvik,UY,TECH,PRIVATE,marvik.ai,https://marvik.ai/,true,AI,LATAM
+IE-FINTECH-018,Fenergo,IE,FINTECH,PRIVATE,fenergo.com,https://fenergo.com/,true,OPEN_FINANCE,Europa
+PL-OILGAS-018,Omne Energia S.A.,PL,OIL_GAS,PRIVATE,omneenergia.pl,https://omneenergia.pl/,true,,Europa
+IL-ENERGY-019,זפירוס ווינג אנרג'יס בעמ,IL,ENERGY,PRIVATE,zephyrus.co.il,https://zephyrus.co.il/,true,,Asia
+IL-FINTECH-019,א.נ. שוהם ביזנס בעמ,IL,FINTECH,PRIVATE,shohambiz.com,https://shohambiz.com/,true,LENDING,Asia
+TH-FINTECH-019,บริษัท ฐิติกร จำกัด (มหาชน),TH,FINTECH,PRIVATE,tk.co.th,https://tk.co.th/,true,LENDING,Asia
+AU-OILGAS-019,Invictus Energy Ltd,AU,OIL_GAS,PRIVATE,invictusenergy.com,https://invictusenergy.com/,true,,OCEANIA
+UG-GOVERNMENT-019,Ministry of Tourism Wildlife and Antiquities,UG,GOV,PUBLIC,tourism.go.ug,https://tourism.go.ug/,true,,AFRICA
+CM-GOVERNMENT-019,Elections Cameroon,CM,GOV,PUBLIC,elecam.cm,https://elecam.cm/,true,,AFRICA
+NZ-GOVERNMENT-019,Department of the Prime Minister and Cabinet,NZ,GOV,PUBLIC,dpmc.govt.nz,https://dpmc.govt.nz/,true,,OCEANIA
+BO-ENERGY-019,Hidroeléctrica Boliviana S.A.,BO,ENERGY,PRIVATE,hidrobol.com,https://hidrobol.com/,true,,LATAM
+BO-GOVERNMENT-019,Contraloría General del Estado,BO,GOV,PUBLIC,www.contraloria.gob.bo,https://www.contraloria.gob.bo/,true,,LATAM
+UY-TECH-019,Uruware,UY,TECH,PRIVATE,uruware.com,https://uruware.com/,true,SOFTWARE,LATAM
+PL-OILGAS-019,System Gazociągów Tranzytowych EuRoPol GAZ S.A.,PL,OIL_GAS,MIXED,europolgaz.com.pl,https://europolgaz.com.pl/,true,,Europa
+TH-FINTECH-020,บริษัท เงินเทอร์โบ จำกัด (มหาชน),TH,FINTECH,PRIVATE,turbo.co.th,https://turbo.co.th/,true,LENDING,Asia
+AU-OILGAS-020,88 Energy Limited,AU,OIL_GAS,PRIVATE,88energy.com,https://88energy.com/,true,,OCEANIA
+UG-GOVERNMENT-020,Ministry of Public Service,UG,GOV,PUBLIC,publicservice.go.ug,https://publicservice.go.ug/,true,,AFRICA
+NZ-GOVERNMENT-020,Ministry for Cities Environment Regions and Transport,NZ,GOV,PUBLIC,mcert.govt.nz,https://mcert.govt.nz/,true,,OCEANIA
+IL-ENERGY-020,טראלייט בעמ,IL,ENERGY,PRIVATE,teralight.co.il,https://teralight.co.il/,true,,Asia
+IL-FINTECH-020,קבוצת פנינסולה בעמ,IL,FINTECH,PRIVATE,peninsula.co.il,https://peninsula.co.il/,true,LENDING,Asia
+BO-ENERGY-020,ISA Energía Bolivia S.A.,BO,ENERGY,PRIVATE,bolivia.isaenergia.com,https://bolivia.isaenergia.com/,true,,LATAM
+BO-GOVERNMENT-020,Procuraduría General del Estado,BO,GOV,PUBLIC,procuraduria.gob.bo,https://procuraduria.gob.bo/,true,,LATAM
+UY-TECH-020,Datasec,UY,TECH,PRIVATE,datasec-soft.com,https://datasec-soft.com/,true,CYBERSECURITY,LATAM
+TH-FINTECH-021,บริษัท ศักดิ์สยามลิสซิ่ง จำกัด (มหาชน),TH,FINTECH,PRIVATE,saksiam.com,https://saksiam.com/,true,LENDING,Asia
+ET-TELECOM-005,Uplink Technologies Limited,ET,TELECOM,PRIVATE,uplink.et,https://uplink.et/,true,,AFRICA
+HU-TECH-006,Gloster Digital Group Nyrt.,HU,TECH,PRIVATE,glosterdigital.com,https://glosterdigital.com/,true,IT_SERVICES,Europa
+BO-TECH-006,Dualbiz S.R.L.,BO,TECH,PRIVATE,dualbiz.net,https://dualbiz.net/,true,SOFTWARE,LATAM
+MX-TECH-006,Axity,MX,TECH,PRIVATE,axity.com,https://axity.com/,true,IT_SERVICES,LATAM
+HU-TECH-007,IdomSoft Informatikai Zrt.,HU,TECH,PUBLIC,idomsoft.hu,https://idomsoft.hu/,true,IT_SERVICES,Europa
+BO-TECH-007,BIPNET S.R.L.,BO,TECH,PRIVATE,bipnet.com.bo,https://bipnet.com.bo/,true,IT_SERVICES,LATAM
+MX-TECH-007,Praxis,MX,TECH,PRIVATE,praxisglobe.com,https://praxisglobe.com/,true,IT_SERVICES,LATAM
+HU-TECH-008,Grepton Zrt.,HU,TECH,PRIVATE,grepton.hu,https://grepton.hu/,true,IT_SERVICES,Europa
