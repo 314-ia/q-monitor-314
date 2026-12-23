@@ -30,6 +30,16 @@ PLAN="${QMONITOR_RENEWAL_PLAN:-}"
 [[ "$LABEL" =~ ^[A-Za-z0-9_-]{1,40}$ ]] || { echo 'Etiqueta inválida.' >&2; exit 2; }
 SECTORS="$("$PY" -c 'from qmonitor import campaign; from qmonitor.native_campaign import GLOBAL_SECTORS; have={r["sector"] for r in campaign.catalogue(open("examples/institutions.csv","rb").read())["enabled"]}; print(" ".join(s for s in GLOBAL_SECTORS if s in have))')" || exit 1
 [[ -n "$SECTORS" ]] || { echo 'El catálogo no tiene instituciones en ningún sector habilitado.' >&2; exit 1; }
+# Rotation (2026-12-23): QMONITOR_SECTOR_ORDER_FILE names a file with the sectors an earlier run left unmeasured. They go
+# first, so a fixed order cannot starve the last sectors when a night ends at its hour limit. At the end the file is
+# rewritten: sectors that never started first, then any sector stopped half-way at the hard end.
+ORDER_FILE="${QMONITOR_SECTOR_ORDER_FILE:-}"
+if [[ -n "$ORDER_FILE" && -s "$ORDER_FILE" ]]; then
+  FIRST=''; for S in $(head -1 "$ORDER_FILE"); do [[ " $SECTORS " == *" $S "* && " $FIRST " != *" $S "* ]] && FIRST="$FIRST $S"; done
+  REST=''; for S in $SECTORS; do [[ " $FIRST " == *" $S "* ]] || REST="$REST $S"; done
+  SECTORS="$(echo $FIRST $REST)"
+  echo "Orden de esta corrida (primero lo que quedó pendiente): $SECTORS"
+fi
 
 # A sector is measured when a campaign under the policy reviewed for this label finished its whole scope.
 measured() {
@@ -105,7 +115,7 @@ paused() { compgen -G "$ROOT/instance/public-tls-pilot/STOP" > /dev/null || comp
 # Optional hour limit (QMONITOR_DEADLINE, seconds since the epoch; set by catalog-growth/cycle.sh since 2026-12-18 so the
 # night ends by 08:00): past it no new sector starts. A sector already running finishes; the rest wait for the next night
 # with nothing reserved, and the run ends with code 4 instead of 0.
-DONE=(); SKIPPED=(); FAILED=(); LATE=()
+DONE=(); SKIPPED=(); FAILED=(); LATE=(); CUT=()
 for SECTOR in $SECTORS; do
   echo; echo "=== $SECTOR ==="
   if measured "$SECTOR"; then echo "Ya medido bajo esta etiqueta: no se vuelve a preguntar."; DONE+=("$SECTOR"); continue; fi
@@ -141,7 +151,7 @@ for SECTOR in $SECTORS; do
     bash scripts/sector_global.sh "$SECTOR" review "$WORK" || { FAILED+=("$SECTOR: review"); break; }
     run_watched "$SECTOR" "$WORK"; RC=$?
     if [[ $RC == 0 ]]; then DONE+=("$SECTOR"); break; fi
-    if [[ $RC == 125 ]]; then LATE+=("$SECTOR"); break; fi
+    if [[ $RC == 125 ]]; then LATE+=("$SECTOR"); CUT+=("$SECTOR"); break; fi
     if [[ $TRY == 1 ]] && ! paused; then
       echo "La corrida de $SECTOR terminó con código $RC sin marca de pausa: se reintenta una vez con lo que quedó sin medir."
       echo "Reintento de $SECTOR tras código $RC."   # línea que lee el ciclo para su resumen
@@ -151,5 +161,11 @@ for SECTOR in $SECTORS; do
   done
 done
 echo; echo "Completos: ${DONE[*]:-ninguno}"; echo "Sin nada por medir: ${SKIPPED[*]:-ninguno}"
+if [[ -n "$ORDER_FILE" ]]; then
+  NEXT=''; for S in $SECTORS; do [[ " ${DONE[*]} ${SKIPPED[*]} ${CUT[*]} " == *" $S "* ]] || NEXT="$NEXT $S"; done
+  NEXT="$(echo $NEXT ${CUT[*]})"
+  echo "$NEXT" > "$ORDER_FILE.tmp" && mv "$ORDER_FILE.tmp" "$ORDER_FILE"
+  [[ -z "$NEXT" ]] || echo "Primero en la corrida siguiente: $NEXT"
+fi
 if (( ${#FAILED[@]} )); then printf 'Para revisar: %s\n' "${FAILED[@]}"; exit 2; fi
 if (( ${#LATE[@]} )); then echo "Para la noche siguiente (hora límite): ${LATE[*]}"; exit 4; fi
