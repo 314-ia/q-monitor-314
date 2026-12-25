@@ -79,6 +79,7 @@ class RenderTests(unittest.TestCase):
     def test_correct_page(self):
         self.assertEqual(c.render(self.dom(), 'es', 0, data()), [])
         self.assertEqual(c.render(self.dom(total='2,419'), 'en', 0, data()), [])
+        self.assertEqual(c.render(self.dom(), 'pt', 0, data()), [])   # el portugués separa los miles como el español
 
     def test_console_messages_missing_rows_or_stale_total_are_reported(self):
         self.assertIn('3 mensajes en la consola', c.render(self.dom(), 'es', 3, data()))

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Private builder. Only the six static files in a release may be deployed."""
+"""Private builder. Only the static files of a release (FILES) may be deployed."""
 import argparse, collections, csv, hashlib, io, ipaddress, json, os, pathlib, re, shutil, sys, tempfile, datetime, unicodedata, zipfile
 from urllib.parse import urlsplit
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 HERE=pathlib.Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
+import segment_pages   # adoption by country and by industry, each at an address of its own (2026-12-25)
 # Disclosure thresholds, in conclusive domains.
 MIN=5           # a segment (cell, country, industry or region) below this is withheld
 MIN_GROUP=10    # global breakdowns (algorithm categories, reason classes, edge networks) pool or drop groups below this
@@ -66,7 +67,7 @@ LIST_FILE='qmonitor-institutions.csv'
 # Research section (2026-12-18): papers published as they were handed in, from the project's research/ folder. Each one is
 # pinned by its SHA-256, so a different file under the same name is refused until this list is changed on purpose.
 RESEARCH={'litterio-2026-pqc-white-paper.pdf':('research/Q-MONITOR-314_White_Paper_final.pdf','68a00468ae6bf546020efc578c13782449ff7659c05a4d86f31f1cb1a7e6cde6')}
-FILES=('index.html','style.css','app.js','map.js','data.js',DATA_JSON,DATA_CSV,LIST_FILE,*RESEARCH,'MANIFEST.sha256')
+FILES=('index.html','style.css','app.js','map.js','data.js',DATA_JSON,DATA_CSV,LIST_FILE,*RESEARCH,*segment_pages.PAGES,'MANIFEST.sha256')
 LIST_MIN=5      # new names of a country × industry join the list in groups of at least this many
 LIST_SAME=0.8   # a group is not named while this share of its sites, or more, was measured without PQC, nor while all of them have it
 LIST_STATE=HERE/'listing-state'                          # private: per cell, the figures published when its names were last added
@@ -208,9 +209,15 @@ def previous_listing():
     except (OSError,ValueError,KeyError,TypeError): cells=None
     return listed,cells
 
+def segments(data,style='style.css'):
+    """The pages by country and by industry, from the same aggregates, names and icon as the dashboard."""
+    icon=re.search(r'<link rel="icon"[^>]*>',(HERE/'assets/index.html').read_text(encoding='utf-8'))
+    if not icon: raise ValueError('index.html: falta el icono')
+    return segment_pages.render(data,(HERE/'assets/app.js').read_text(encoding='utf-8'),icon.group(0),style)
+
 def public_texts(data):
     """Everything a reader can receive except map geometry and the list of institutions, which is made of their names."""
-    return {**{f:(HERE/'assets'/f).read_text() for f in ('index.html','style.css','app.js')},'data.js':encode(data),DATA_CSV:dataset_csv(data)}
+    return {**{f:(HERE/'assets'/f).read_text() for f in ('index.html','style.css','app.js')},'data.js':encode(data),DATA_CSV:dataset_csv(data),**segments(data)}
 
 def require_clean(texts):
     # The link to the observatory's own code repository (asked for by the operator with the host's name and mark) is the
@@ -565,6 +572,7 @@ def release(data, base, names=(), state=None):
         # the edge tells browsers to keep scripts and styles for hours: without the version a returning visitor could
         # mix the new page with the previous edition's data or code. Only index.html must be revalidated, and it is.
         static_values(dest,data); versioned(dest)
+        for f,text in segments(data,'style.css?v='+hashlib.sha256((dest/'style.css').read_bytes()).hexdigest()[:12]).items(): (dest/f).write_text(text,encoding='utf-8')
         for name,(src,digest) in RESEARCH.items():
             raw=(ROOT/src).read_bytes()
             if hashlib.sha256(raw).hexdigest()!=digest: raise ValueError('El trabajo de Research cambió: '+src+' (revisarlo y actualizar RESEARCH en generate.py)')
@@ -599,6 +607,6 @@ def main():
         data,names,state,count=build(True); require_clean(public_texts(data)); dest=release(data,base,names,state);print('Vista local:',dest);print('Lista de instituciones:',count['named'],'nombradas ·',count['waiting'],'en espera de un grupo suficiente ·',count['withheld'],'sin nombrar porque las cifras de su segmento son uniformes');print('Dominios concluyentes:',data['overall']['valid']);print('Matriz:',data['science']['matrix_visible'],'/',data['science']['matrix_total'],'celdas publicables; supresión primaria:',data['science']['matrix_primary'],'complementaria:',data['science']['matrix_complementary']);print('Redes de borde:',', '.join(f"red {chr(65+i)} {n['pqc']}/{n['valid']}" for i,n in enumerate(data['edge']['networks']))+f" · resto {data['edge']['rest']['pqc']}/{data['edge']['rest']['valid']}" if data['edge'] else 'sin análisis (lista ausente o muestra insuficiente)');print('Infraestructura compartida (PQC/medidos):',f"compartida {data['infra']['shared']['pqc']}/{data['infra']['shared']['valid']} · no compartida {data['infra']['other']['pqc']}/{data['infra']['other']['valid']}" if data['infra'] else 'sin separación');print('Sensibilidad (PQC/base acumulada):',', '.join(f"+{s['adds']} {s['pqc']}/{s['base']}" for s in data['science']['sensitivity']) or 'sin escenarios');print('SHA256 manifiesto para revisión:',hashlib.sha256((dest/'MANIFEST.sha256').read_bytes()).hexdigest())
     else:
         if not a.output or not a.approve_sha256:p.error('Requiere --output y --approve-sha256 tras revisión efectiva')
-        require_clean({f:(base/'current'/f).read_text() for f in ('index.html','style.css','app.js','data.js',DATA_JSON,DATA_CSV)})
+        require_clean({f:(base/'current'/f).read_text() for f in ('index.html','style.css','app.js','data.js',DATA_JSON,DATA_CSV,*segment_pages.PAGES)})
         export(base,a.output,a.approve_sha256);print('Paquete público:',a.output)
 if __name__=='__main__':main()

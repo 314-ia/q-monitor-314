@@ -93,7 +93,7 @@ def render(dom, lang, console, data):
     if rows != len(data['country']):
         found.append('%d filas de países, se esperaban %d' % (rows, len(data['country'])))
     text = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', dom)))
-    total = format(data['overall']['valid'], ',d').replace(',', '.' if lang == 'es' else ',')
+    total = format(data['overall']['valid'], ',d').replace(',', '.' if lang in ('es', 'pt') else ',')
     if total not in text:
         found.append('no aparece el total de sitios medidos (%s)' % total)
     return found

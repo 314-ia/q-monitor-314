@@ -839,7 +839,7 @@ def page_check(state):
     published = state / 'publicado.txt'
     release = Path(published.read_text(encoding='utf-8').splitlines()[0]) if published.is_file() else None
     if release and release.is_dir():
-        for f in ('data.js', 'qmonitor-tls-aggregates.csv', 'qmonitor-tls-aggregates.json'):
+        for f in ('data.js', 'qmonitor-tls-aggregates.csv', 'qmonitor-tls-aggregates.json', *generate.segment_pages.PAGES):
             if (release / f).is_file():
                 texts[f] = (release / f).read_text(encoding='utf-8')
     texts = {k: generate.CODE_LINK.sub('', v) for k, v in texts.items()}
