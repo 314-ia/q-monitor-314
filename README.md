@@ -164,3 +164,9 @@ MIT: see [LICENSE](LICENSE). The world map geometry in `qmonitor/static/` comes 
 ## Authors
 
 [I-314 S.A.](https://i-314.com) · Research Division
+
+## Related
+
+- [What is post-quantum cryptography?](https://i-314.com/post-quantum-cryptography.html): a practical guide to the threat, the NIST standards and the timelines.
+- [Q-MONITOR-314 is now citable](https://i-314.com/article-qmonitor-citable-en.html): open data, open code and a DOI.
+- I-314 services for organizations that want to act on these figures: [post-quantum migration](https://i-314.com/pqc-migration.html) and [CBOM & cryptographic pentesting](https://i-314.com/cryptographic-security-testing.html).
