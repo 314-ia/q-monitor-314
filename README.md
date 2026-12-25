@@ -157,6 +157,8 @@ The software and the open data:
 }
 ```
 
+The open data, as a dated copy of the published aggregates under CC BY 4.0: [doi:10.5281/zenodo.25640305](https://doi.org/10.5281/zenodo.25640305) (all versions; the cut-off of 25 December 2026 is [10.5281/zenodo.25640306](https://doi.org/10.5281/zenodo.25640306)).
+
 ## License
 
 MIT: see [LICENSE](LICENSE). The world map geometry in `qmonitor/static/` comes from Natural Earth (public domain). The target list and the published aggregates are provided as they are, with no warranty; they are not a rating of any institution.

@@ -157,6 +157,8 @@ El software y los datos abiertos:
 }
 ```
 
+Los datos abiertos, como copia fechada de los agregados publicados bajo CC BY 4.0: [doi:10.5281/zenodo.25640305](https://doi.org/10.5281/zenodo.25640305) (todas las versiones; el corte del 25 de diciembre de 2026 es [10.5281/zenodo.25640306](https://doi.org/10.5281/zenodo.25640306)).
+
 ## Licencia
 
 MIT: ver [LICENSE](LICENSE). La geometría del mapa en `qmonitor/static/` proviene de Natural Earth (dominio público). La lista de objetivos y los agregados publicados se ofrecen tal como están, sin garantía; no son una calificación de ninguna institución.
