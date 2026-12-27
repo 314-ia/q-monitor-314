@@ -15,7 +15,8 @@ def snapshot(instance, now):
     root = instance / 'public-tls-pilot'
     if root.exists():
         a.private_dir(root, False)
-    rows, rejected, _ = pilot.verified_history(instance)
+    # Per-batch coverage: the verification cache of public_tls_pilot (2026-12-26).
+    rows, rejected, _ = pilot.verified_history(instance, cache=True)
     batches = root / 'batches'
     recent, reserved, last = [], set(), {}
     if batches.exists():

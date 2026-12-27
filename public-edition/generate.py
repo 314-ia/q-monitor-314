@@ -27,7 +27,19 @@ COUNTRY_ES={'BR':'Brasil','CA':'Canadá','US':'Estados Unidos',
             # Africa and Oceania, added 2026-12-16 at the operator's request.
             'AO':'Angola','CD':'República Democrática del Congo','CI':'Costa de Marfil','CM':'Camerún','DZ':'Argelia','EG':'Egipto','ET':'Etiopía',
             'GH':'Ghana','KE':'Kenia','MA':'Marruecos','NG':'Nigeria','TN':'Túnez','TZ':'Tanzania','UG':'Uganda','ZA':'Sudáfrica',
-            'AU':'Australia','NZ':'Nueva Zelanda'}
+            'AU':'Australia','NZ':'Nueva Zelanda',
+            # The rest of Latin America, the Caribbean and Africa, added 2026-12-25 at the operator's request.
+            'EC':'Ecuador', 'VE':'Venezuela', 'CR':'Costa Rica', 'PA':'Panamá', 'GT':'Guatemala', 'HN':'Honduras',
+            'SV':'El Salvador', 'NI':'Nicaragua', 'DO':'República Dominicana', 'CU':'Cuba', 'HT':'Haití', 'JM':'Jamaica',
+            'TT':'Trinidad y Tobago', 'BS':'Bahamas', 'BB':'Barbados', 'BZ':'Belice', 'GY':'Guyana', 'SR':'Surinam',
+            'AG':'Antigua y Barbuda', 'DM':'Dominica', 'GD':'Granada', 'KN':'San Cristóbal y Nieves', 'LC':'Santa Lucía', 'VC':'San Vicente y las Granadinas',
+            'BJ':'Benín', 'BF':'Burkina Faso', 'BI':'Burundi', 'BW':'Botsuana', 'CV':'Cabo Verde', 'CF':'República Centroafricana',
+            'TD':'Chad', 'KM':'Comoras', 'CG':'República del Congo', 'DJ':'Yibuti', 'GQ':'Guinea Ecuatorial', 'ER':'Eritrea',
+            'SZ':'Esuatini', 'GA':'Gabón', 'GM':'Gambia', 'GN':'Guinea', 'GW':'Guinea-Bisáu', 'LS':'Lesoto',
+            'LR':'Liberia', 'LY':'Libia', 'MG':'Madagascar', 'MW':'Malaui', 'ML':'Malí', 'MR':'Mauritania',
+            'MU':'Mauricio', 'MZ':'Mozambique', 'NA':'Namibia', 'NE':'Níger', 'RW':'Ruanda', 'ST':'Santo Tomé y Príncipe',
+            'SN':'Senegal', 'SC':'Seychelles', 'SL':'Sierra Leona', 'SO':'Somalia', 'SS':'Sudán del Sur', 'SD':'Sudán',
+            'TG':'Togo', 'ZM':'Zambia', 'ZW':'Zimbabue'}
 def spanish_names(names,codes):
     unnamed=sorted(c for c in codes if c not in FIRST_COUNTRIES and c not in COUNTRY_ES)
     if unnamed: raise ValueError('Falta el nombre en español de '+', '.join(unnamed)+': agregarlo a COUNTRY_ES en generate.py. No se genera publicación.')

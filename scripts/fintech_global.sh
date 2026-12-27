@@ -90,7 +90,7 @@ case "${1:-}" in
     if [[ -e "$WORK/frequency-policy.json" ]]; then echo 'Ya hay una política de frecuencia registrada; no se reemplazará.'; exit 0; fi
     if [[ ! -e "$WORK/frequency-proposal.json" ]]; then
       CAP="$("$PY" -c 'from qmonitor import campaign as c, attestation as a, sustainable_policy as s; print(s.global_catalogue_ceiling(c.catalogue(a.read_limited("examples/institutions.csv",c.MAX_CSV)),__import__("sys").argv[1]))' "$SECTOR")"
-      RULE=(--rule-v5)
+      RULE=(--rule-v6)
       "$PY" -m qmonitor.sustainable_policy proposal --native-policy "$NH" --daily-cap "$CAP" "${RULE[@]}" --out "$WORK/frequency-proposal.json" > "$WORK/frequency-proposal-result.tmp"
       mv -- "$WORK/frequency-proposal-result.tmp" "$WORK/frequency-proposal-result.json"
     fi
@@ -145,7 +145,7 @@ case "${1:-}" in
       "$PY" -m qmonitor.fintech_global control --native-policy "$NH" --frequency-policy "$FH" --out "$CONTROL"
       echo "Control privado: $CONTROL"
       echo 'El control propio no identifica retroactivamente los fallos de terceros. No reintentar los fallos históricos.'
-      echo 'Nueva regla V5: los diagnósticos individuales reconocidos se registran como no analizados, sin reintentos. Un lote enteramente indeterminado exige un control exitoso sobre i-314.com; nunca se reconsulta al destino fallido. Restricciones explícitas, DNS no admisible, diagnósticos no reconocidos y anomalías graves mantienen prioridad. El control propio no demuestra permiso de acceso en terceros.'
+      echo 'Regla V6: los diagnósticos individuales reconocidos, incluida una dirección DNS no admitida (nunca se la contacta), se registran como no analizados, sin reintentos. Un lote enteramente indeterminado o con una dirección no admitida exige un control exitoso sobre i-314.com; nunca se reconsulta al destino fallido. Restricciones explícitas, diagnósticos no reconocidos y anomalías graves mantienen prioridad. El control propio no demuestra permiso de acceso en terceros.'
       read -r -p 'Responsable de revisión efectiva: ' REVIEWER
       read -r -p 'Referencia de revisión de recuperación y cambio de criterio: ' REF
       read -r -p 'Hallazgos reales, condiciones de acceso y exclusiones aplicadas a los pendientes: ' BASIS
@@ -153,7 +153,7 @@ case "${1:-}" in
       [[ "$YES" == SI ]] || exit 2
       LOG="$(log_path diagnostics recovery)"
       RESULT="$(log_path diagnostics recovery-result)"
-      "$PY" -m qmonitor.fintech_global recover --rule-v5 --native-policy "$NH" --frequency-policy "$FH" --control "$CONTROL" --expect-stop-sha256 "$STOP_HASH" --reviewer "$REVIEWER" --reference "$REF" --basis "$BASIS" --confirm-recovery --out "$RESULT" 2>&1 | tee "$LOG"
+      "$PY" -m qmonitor.fintech_global recover --rule-v6 --native-policy "$NH" --frequency-policy "$FH" --control "$CONTROL" --expect-stop-sha256 "$STOP_HASH" --reviewer "$REVIEWER" --reference "$REF" --basis "$BASIS" --confirm-recovery --out "$RESULT" 2>&1 | tee "$LOG"
       TMP="$(mktemp "$WORK/.recovery-frequency-policy.XXXXXXXX")"
       cp -- "$RESULT" "$TMP"
       mv -- "$TMP" "$WORK/recovery-frequency-policy.json"

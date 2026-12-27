@@ -7,6 +7,7 @@ import os
 import re
 import ssl
 import subprocess
+import sys
 import tempfile
 import time
 from collections import Counter
@@ -265,7 +266,7 @@ def verify_record(instance,env,plan,review,objects,now=None):
     state=a.state(instance/'attestation')
     if not a.HEX.fullmatch(kid) or state['keys'].get(kid,{}).get('status') not in ('ACTIVE','RETIRED'): raise ValueError('Clave no confiable o revocada')
     public=a.private_read(instance/'attestation'/'keys'/kid/'public.pem',10000)
-    if a.key_id(public)!=kid: raise ValueError('Clave pública alterada')
+    if _key_id(public)!=kid: raise ValueError('Clave pública alterada')
     a.verify_bytes(public,msg,a.unb64(env['signature_b64']))
     if (body['engine']!=ENGINE or body['scope']!=SCOPE or body['plan_sha256']!=a.sha(a.canonical(plan)) or
         body['review_sha256']!=a.sha(a.canonical(review)) or body['hostname'] not in {r['hostname'] for r in plan['items']} or
@@ -418,24 +419,107 @@ def run(instance,cat,plan,expected,reviewer,reference,basis,confirmed=False,freq
 # limit is raised in place; no record or verification rule changes.
 MAX_PLAN=8_000_000
 
-def verified_history(instance):
+# Verification cache (added in place on 2026-12-26 at the operator's request). A campaign recomputes coverage after
+# every batch, and re-verifying the whole signed history each time (two OpenSSL processes per record) had become
+# most of the night: about 170 s of CPU per batch of 5 sites at 11,000 records. Two changes, neither of which
+# accepts a record that the full verification would reject:
+#  * the SPKI digest of a public key is computed once per process and key, not once per record (same bytes, same
+#    digest); this also speeds up the full verification;
+#  * verified_history(instance, cache=True), used only by the per-batch coverage (sector_certificates.snapshot),
+#    skips the ML-DSA signature and replay checks of a batch that has already verified clean with exactly the same
+#    files: the private file verified-batches.json keeps, per batch, the sha256 of its name and of every file read
+#    (plan, review, reservation and each record). Any changed, added or missing file means a full verification of
+#    that batch. The whole cache is void when the keyring, a public key, the verifier's code or the OpenSSL build
+#    changes. A batch with any rejected record is never cached. Even on a cache hit the key must still be ACTIVE or
+#    RETIRED and every certificate object must still match its digest. Pause release, publication and the
+#    scientific reports keep the full verification (cache=False, the default).
+CACHE_SCHEMA='QM-VERIFIED-BATCHES-1'
+CACHE_FILE='verified-batches.json'
+MAX_CACHE=50_000_000
+_KEY_IDS={}
+
+
+def _key_id(public):
+    digest=a.sha(public)
+    if digest not in _KEY_IDS: _KEY_IDS[digest]=a.key_id(public)
+    return _KEY_IDS[digest]
+
+
+def _verify_context(instance,keyring):
+    keys={}
+    for kid in sorted(keyring['keys']):
+        try: keys[kid]=a.sha(a.private_read(instance/'attestation'/'keys'/kid/'public.pem',10000))
+        except (ValueError,OSError): keys[kid]=None
+    code={m.__name__:a.sha(Path(m.__file__).read_bytes()) for m in (a,ci,n,f,core,sys.modules[__name__])}
+    return a.sha(a.canonical({'schema':CACHE_SCHEMA,'keyring':keyring,'public_keys':keys,'code':code,
+                              'openssl':a.run('version','-a').decode('utf-8','replace')}))
+
+
+def _load_cache(root,context):
+    try:
+        d=a.parse(a.private_read(root/CACHE_FILE,MAX_CACHE))
+        if (isinstance(d,dict) and d.get('schema')==CACHE_SCHEMA and d.get('context')==context and isinstance(d.get('batches'),dict)):
+            return {k:v for k,v in d['batches'].items() if isinstance(k,str) and isinstance(v,str) and a.HEX.fullmatch(v)}
+    except (ValueError,OSError,KeyError,TypeError): pass
+    return {}
+
+
+def _batch_fingerprint(name,files):
+    return a.sha(a.canonical([name,[[k,a.sha(v)] for k,v in files]]))
+
+
+def _replay_cached(env,keyring,objects):
+    # The signature and replay of these exact bytes passed before; key status and objects are checked again.
+    body=env['body']
+    if set(env)!={'body','report_sha256','signature_b64'} or keyring['keys'].get(body['key_id'],{}).get('status') not in ('ACTIVE','RETIRED'):
+        raise ValueError('Clave no confiable o revocada')
+    if body['state']=='CLASSIFIED':
+        digest=body['certificate_sha256']
+        if not a.HEX.fullmatch(digest) or a.sha(a.private_read(objects/(digest+'.der'),ci.MAX_CERT))!=digest: raise ValueError('Certificado alterado')
+    return body
+
+
+def verified_history(instance,cache=False):
     root=instance/'public-tls-pilot'; rows=[]; rejected=0; reserved=0
     if (root/'batches').exists():
         a.private_dir(root,False); batches=a.private_dir(root/'batches',False); objects=a.private_dir(root/'objects',False)
+        if cache:
+            keyring=a.state(instance/'attestation'); context=_verify_context(instance,keyring)
+            known=_load_cache(root,context); clean={}
         for p in sorted(batches.iterdir()):
             try:
                 a.private_dir(p,False)
-                plan=a.parse(a.private_read(p/'plan.json',MAX_PLAN)); review=a.parse(a.private_read(p/'review.json',20000)); reservation=a.parse(a.private_read(p/'reservation.json',20000))
-                if p.name!=a.sha(a.canonical(plan)) or reservation['hosts']!=[r['hostname'] for r in plan['items']] or reservation['reserved_at']!=review['reviewed_at']: raise ValueError('Lote inválido')
-                reserved+=len(reservation['hosts'])
-                for i,host in enumerate(reservation['hosts']):
-                    if not (p/(str(i)+'.json')).exists(): continue
+                raw={name:a.private_read(p/name,limit) for name,limit in (('plan.json',MAX_PLAN),('review.json',20000),('reservation.json',20000))}
+                plan=a.parse(raw['plan.json']); review=a.parse(raw['review.json']); reservation=a.parse(raw['reservation.json'])
+                records=hit=fingerprint=None
+                if cache:
+                    # Read every record once: what is fingerprinted is exactly what is verified. On any trouble here the
+                    # batch falls back to the uncached path below, with its usual per-record accounting.
                     try:
-                        env=a.parse(a.private_read(p/(str(i)+'.json'),MAX_OUTPUT)); body=verify_record(instance,env,plan,review,objects)
+                        records={}
+                        for i in range(len(reservation['hosts'])):
+                            q=p/(str(i)+'.json')
+                            if q.exists(): records[i]=a.private_read(q,MAX_OUTPUT)
+                        fingerprint=_batch_fingerprint(p.name,[*sorted(raw.items()),*[(str(i)+'.json',b) for i,b in sorted(records.items())]])
+                        hit=known.get(p.name)==fingerprint
+                    except (ValueError,OSError,KeyError,TypeError,OverflowError): records=fingerprint=None; hit=False
+                if (not hit and p.name!=a.sha(a.canonical(plan))) or reservation['hosts']!=[r['hostname'] for r in plan['items']] or reservation['reserved_at']!=review['reviewed_at']: raise ValueError('Lote inválido')
+                reserved+=len(reservation['hosts']); bad=0
+                for i,host in enumerate(reservation['hosts']):
+                    if records is not None:
+                        if i not in records: continue
+                    elif not (p/(str(i)+'.json')).exists(): continue
+                    try:
+                        env=a.parse(records[i] if records is not None else a.private_read(p/(str(i)+'.json'),MAX_OUTPUT))
+                        body=_replay_cached(env,keyring,objects) if hit else verify_record(instance,env,plan,review,objects)
                         if body['hostname']!=host: raise ValueError('Registro fuera de posición')
                         rows.append({**body, "catalogue_sha256": plan["catalogue_sha256"]})
-                    except (ValueError,OSError,KeyError,TypeError,OverflowError): rejected+=1
+                    except (ValueError,OSError,KeyError,TypeError,OverflowError): rejected+=1; bad+=1
+                if cache and fingerprint is not None and not bad: clean[p.name]=fingerprint
             except (ValueError,OSError,KeyError,TypeError,OverflowError): rejected+=1
+        if cache and clean!=known:
+            try: a.write_atomic(root/CACHE_FILE,a.canonical({'schema':CACHE_SCHEMA,'context':context,'batches':clean}),replace=True)
+            except OSError: pass
     return rows, rejected, reserved
 
 

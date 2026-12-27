@@ -14,6 +14,7 @@ from . import public_tls_pilot as pilot, sector_certificates as sc, sustainable_
 ENGINE='FINTECH-GLOBAL-1.0'
 RULE_V4='DIAGNOSTIC_AWARE_V4'
 RULE_V5=sp.RULE_V5
+RULE_V6=sp.RULE_V6
 
 
 def now():
@@ -172,18 +173,39 @@ def endpoint_disposition(item):
     return 'STOP'
 
 
-def independent_batch_evaluation(results):
+def non_admissible_address(item):
+    """The public name resolved to a private, reserved or otherwise non-admissible address; no session was opened.
+
+    Exact diagnostic only. The address is refused as always: this says how the campaign goes on, not what may be contacted.
+    """
+    return (item.get('state')=='DNS_INDETERMINATE' and item.get('certificate_sha256') is None and
+            item.get('failure_diagnostic')=={'schema':1,'stage':'DNS','code':'DNS_ADDRESS_NOT_ADMISSIBLE',
+                                             'process_returncode':None,'client_hints':[]})
+
+
+def rule_disposition(item,rule):
+    """Disposition of one failed item under an independent-endpoint rule (V5 or V6)."""
+    if rule==RULE_V6 and non_admissible_address(item): return 'NOT_ANALYZED_ADDRESS'
+    return endpoint_disposition(item)
+
+
+def independent_batch_evaluation(results,rule=RULE_V5):
+    """V6 differs from V5 in one diagnostic, and asks for the own-domain control whenever it appears.
+
+    A resolver that answers private addresses for everything would fail that control too, so a fault of the
+    workstation still pauses the campaign (PAUSED_LOCAL_HEALTH).
+    """
     categories=Counter(); hard=None
     for item in results:
         if item['state']=='CLASSIFIED': disposition='VERIFIED_HANDSHAKE'
         elif item['state'] in ('TLS_INDETERMINATE','DNS_INDETERMINATE'):
-            disposition=endpoint_disposition(item)
+            disposition=rule_disposition(item,rule)
         else: raise ValueError('Estado no reconocido')
         categories[disposition]+=1
         if disposition=='STOP' and hard is None: hard=item
-    return {'rule':RULE_V5,'trailing_unknown':0,'peak_unknown':0,'threshold_seen':False,
+    return {'rule':rule,'trailing_unknown':0,'peak_unknown':0,'threshold_seen':False,
             'categories':dict(categories),'decision':'PAUSED_DIAGNOSTIC_REVIEW' if hard is not None else None,
-            'trigger':hard,'own_health_control_required':bool(results) and hard is None and not categories['VERIFIED_HANDSHAKE']}
+            'trigger':hard,'own_health_control_required':bool(results) and hard is None and (not categories['VERIFIED_HANDSHAKE'] or bool(categories['NOT_ANALYZED_ADDRESS']))}
 
 
 def batch_evaluation(results,consecutive,rule):
@@ -194,7 +216,7 @@ def batch_evaluation(results,consecutive,rule):
     certificate/protocol response, without reclassifying any unknown result.
     Hard stops always take priority. V1/V2 keep their original latch.
     """
-    if rule==RULE_V5: return independent_batch_evaluation(results)
+    if rule in sp.INDEPENDENT_RULES: return independent_batch_evaluation(results,rule)
     hard=None; threshold=False; peak=consecutive; categories=Counter()
     for item in results:
         if item['state']=='CLASSIFIED':
@@ -233,7 +255,7 @@ def replay_report(report):
     Earlier batches are report inputs, not a fresh integrity verification.
     """
     out={}
-    for rule in ('DIAGNOSTIC_AWARE_V3',RULE_V4,RULE_V5):
+    for rule in ('DIAGNOSTIC_AWARE_V3',RULE_V4,RULE_V5,RULE_V6):
         consecutive=0; records=[]
         for i,b in enumerate(report['batches'],1):
             e=batch_evaluation(b['results'],consecutive,rule)
@@ -241,14 +263,14 @@ def replay_report(report):
             records.append({'batch':i,'decision':e['decision'],'trailing_unknown':consecutive,
                             'peak_unknown':e['peak_unknown'],'categories':e['categories'],
                             **({'own_health_control_required':e['own_health_control_required'],
-                                'control_result':'NOT_EXECUTED_OFFLINE' if e['own_health_control_required'] else 'NOT_REQUIRED'} if rule==RULE_V5 else {})})
+                                'control_result':'NOT_EXECUTED_OFFLINE' if e['own_health_control_required'] else 'NOT_REQUIRED'} if rule in sp.INDEPENDENT_RULES else {})})
             if e['decision']: break
         out[rule]={'first_pause_batch':next((r['batch'] for r in records if r['decision']),None),
                    'evaluations':records}
     return {'available':True,'counterfactual_only':True,'network_calls':0,'rules':out}
 
 
-def corroborated_batch(instance,cat,st,stop,nh,fh,sector='FINTECH'):
+def corroborated_batch(instance,cat,st,stop,nh,fh,sector='FINTECH',rule=None):
     root=a.private_dir(n.global_root(instance,sector)/'runs',False)
     path=Path(stop['run'])
     if path.name!='summary.json' or path.parent.parent!=root: raise ValueError('Ruta de informe fuera de campaña')
@@ -261,7 +283,7 @@ def corroborated_batch(instance,cat,st,stop,nh,fh,sector='FINTECH'):
         host=i['hostname']
         rows=[r for r in st['rows'] if r['hostname']==host and r['catalogue_sha256']==cat['source_sha256'] and r['state']==i['state'] and r.get('failure_diagnostic')==i.get('failure_diagnostic') and r.get('certificate_sha256')==i.get('certificate_sha256') and pilot.utc(report['started_at'])<=pilot.utc(r['finished_at'])<=pilot.utc(stop['at'])]
         if len(rows)!=1 or host not in st['reserved']: raise ValueError('Último lote no corroborado por historial firmado')
-        if failure_disposition(i,True)=='STOP': raise ValueError('Detonante grave requiere revisión específica')
+        if failure_disposition(i,True)=='STOP' and not (rule==RULE_V6 and non_admissible_address(i)): raise ValueError('Detonante grave requiere revisión específica')
     return {'report_sha256':a.sha(raw),'results':results}
 
 
@@ -279,7 +301,7 @@ def diagnostic_trigger(instance,cat,st,stop,sector='FINTECH'):
         raise ValueError('Informe no corresponde a suspensión')
     items=report['batches'][-1]['results']
     rule=report['batches'][-1].get('batch_evaluation',{}).get('rule')
-    trigger=next((i for i in items if i['state']!='CLASSIFIED' and (endpoint_disposition(i) if rule==RULE_V5 else failure_disposition(i))=='STOP'),None)
+    trigger=next((i for i in items if i['state']!='CLASSIFIED' and (rule_disposition(i,rule) if rule in sp.INDEPENDENT_RULES else failure_disposition(i))=='STOP'),None)
     if not trigger: raise ValueError('Sin detonante diagnóstico en último lote')
     host=trigger['hostname']; d=trigger['failure_diagnostic']
     rows=[r for r in st['rows'] if r['hostname']==host and r['catalogue_sha256']==cat['source_sha256'] and
@@ -345,9 +367,9 @@ def control(instance,cat,nh,fh):
             'session_attempts':body['session_attempts'],'publication_enabled':False}
 
 
-def recover(instance,cat,nh,fh,control_path,expected_stop,reviewer,reference,basis,confirmed,at=None,rule_v2=False,rule_v3=False,rule_v4=False,rule_v5=False):
+def recover(instance,cat,nh,fh,control_path,expected_stop,reviewer,reference,basis,confirmed,at=None,rule_v2=False,rule_v3=False,rule_v4=False,rule_v5=False,rule_v6=False):
     """Local reviewed transition. Does not run the campaign or retry any host."""
-    if not confirmed or sum((rule_v2,rule_v3,rule_v4,rule_v5))>1: raise ValueError('Revisión efectiva explícita y regla única requeridas')
+    if not confirmed or sum((rule_v2,rule_v3,rule_v4,rule_v5,rule_v6))>1: raise ValueError('Revisión efectiva explícita y regla única requeridas')
     reviewer,reference,basis=map(pilot.text,(reviewer,reference,basis))
     at=at or now()
     with a.locked(instance/'native-campaign'):
@@ -357,7 +379,7 @@ def recover(instance,cat,nh,fh,control_path,expected_stop,reviewer,reference,bas
             st=sc.snapshot(instance,at); root=a.private_dir(n.global_root(instance,policy['scope']['sector']),False)
             if st['stopped'] or st['rejected']: raise ValueError('Piloto suspendido o historial rechazado')
             marker=root/'STOP'; raw=a.private_read(marker,20000); stop=a.parse(raw)
-            if a.sha(raw)!=expected_stop or stop.get('reason') not in (('PAUSED_CONSECUTIVE_INDETERMINATE','PAUSED_LOCAL_HEALTH') if rule_v5 else ('PAUSED_CONSECUTIVE_INDETERMINATE',)):
+            if a.sha(raw)!=expected_stop or stop.get('reason') not in (('PAUSED_CONSECUTIVE_INDETERMINATE','PAUSED_LOCAL_HEALTH') if rule_v5 or rule_v6 else ('PAUSED_CONSECUTIVE_INDETERMINATE',)):
                 raise ValueError('STOP cambiado o motivo requiere revisión específica')
             control_raw=a.private_read(Path(control_path),20000); c=a.parse(control_raw)
             if (c.get('control_ok') is not True or c.get('control_host')!='i-314.com' or c.get('native_policy_sha256')!=nh or
@@ -365,10 +387,10 @@ def recover(instance,cat,nh,fh,control_path,expected_stop,reviewer,reference,bas
                 not pilot.utc(stop['at'])<=pilot.utc(c['checked_at'])<=at or (at-pilot.utc(c['checked_at'])).total_seconds()>3600):
                 raise ValueError('Control propio exitoso y reciente requerido')
             # New frequency review explicitly documents the revised interpretation of indeterminate.
-            verified_batch=corroborated_batch(instance,cat,st,stop,nh,fh,policy['scope']['sector']) if rule_v2 or rule_v3 or rule_v4 or rule_v5 else None
-            if rule_v5 and independent_batch_evaluation(verified_batch['results'])['decision']:
+            verified_batch=corroborated_batch(instance,cat,st,stop,nh,fh,policy['scope']['sector'],RULE_V6 if rule_v6 else None) if rule_v2 or rule_v3 or rule_v4 or rule_v5 or rule_v6 else None
+            if (rule_v5 or rule_v6) and independent_batch_evaluation(verified_batch['results'],RULE_V6 if rule_v6 else RULE_V5)['decision']:
                 raise ValueError('Detonante no evaluable como fallo individual; revisión específica requerida')
-            prop=sp.proposal(instance,cat,nh,cap,at,RULE_V5 if rule_v5 else RULE_V4 if rule_v4 else 'DIAGNOSTIC_AWARE_V3' if rule_v3 else 'DIAGNOSTIC_AWARE_V2' if rule_v2 else True)
+            prop=sp.proposal(instance,cat,nh,cap,at,RULE_V6 if rule_v6 else RULE_V5 if rule_v5 else RULE_V4 if rule_v4 else 'DIAGNOSTIC_AWARE_V3' if rule_v3 else 'DIAGNOSTIC_AWARE_V2' if rule_v2 else True)
             new=sp.register(instance,cat,prop,a.sha(a.canonical(prop)),reviewer,reference,basis,True,at)
             new_hash=new['frequency_policy_sha256']
             audit={'engine':ENGINE,'reviewed_at':at.isoformat(),'reviewer':reviewer,'reference':reference,'basis':basis,
@@ -446,8 +468,8 @@ def run(instance,cat,nh,fh,confirmed,emit=print):
                 consecutive,decision,trigger=(evaluation[k] for k in ('trailing_unknown','decision','trigger'))
                 result['batch_evaluation']=evaluation
                 save()
-                # Only V5 policies explicitly reviewed for this check; never contact a failed target.
-                if rule==RULE_V5 and evaluation['own_health_control_required']:
+                # Only V5/V6 policies explicitly reviewed for this check; never contact a failed target.
+                if rule in sp.INDEPENDENT_RULES and evaluation['own_health_control_required']:
                     try:
                         with a.locked(instance/'public-tls-pilot'):
                             health=control(instance,cat,nh,fh)
@@ -492,6 +514,7 @@ def main():
                 rules.add_argument('--rule-v3',action='store_true')
                 rules.add_argument('--rule-v4',action='store_true')
                 rules.add_argument('--rule-v5',action='store_true')
+                rules.add_argument('--rule-v6',action='store_true')
         else:q.add_argument('--out')
     args=p.parse_args()
     try:
@@ -509,7 +532,7 @@ def main():
             if args.cmd=='recover-diagnostic':
                 result=recover_diagnostic(instance,cat,args.native_policy,args.frequency_policy,args.control,args.expect_stop_sha256,args.exclude_host,args.reviewer,args.reference,args.basis,args.confirm_recovery)
             else:
-                result=recover(instance,cat,args.native_policy,args.frequency_policy,args.control,args.expect_stop_sha256,args.reviewer,args.reference,args.basis,args.confirm_recovery,rule_v2=args.rule_v2,rule_v3=args.rule_v3,rule_v4=args.rule_v4,rule_v5=args.rule_v5)
+                result=recover(instance,cat,args.native_policy,args.frequency_policy,args.control,args.expect_stop_sha256,args.reviewer,args.reference,args.basis,args.confirm_recovery,rule_v2=args.rule_v2,rule_v3=args.rule_v3,rule_v4=args.rule_v4,rule_v5=args.rule_v5,rule_v6=args.rule_v6)
             a.write_atomic(Path(args.out),a.canonical(result))
         else:
             at=now(); policy,cap=reviewed(instance,cat,args.native_policy,args.frequency_policy,at)

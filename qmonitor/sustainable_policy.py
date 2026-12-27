@@ -11,6 +11,9 @@ from . import public_tls_pilot as pilot, sector_certificates as sc
 
 ENGINE = 'SUSTAINABLE-POLICY-1.0'
 RULE_V5='INDEPENDENT_ENDPOINT_V5'
+# V6 = V5, except that a public name whose DNS answer is a non-admissible address ends as that site's own result.
+RULE_V6='INDEPENDENT_ENDPOINT_V6'
+INDEPENDENT_RULES=(RULE_V5,RULE_V6)
 # Engineering ceiling, NOT an authorization or an asserted provider limit.
 MAX_DAILY = 20
 def global_catalogue_ceiling(cat, sector='FINTECH'):
@@ -61,9 +64,9 @@ def proposal(instance,cat,native_hash,cap,at,diagnostic_aware=False):
     ceiling=global_catalogue_ceiling(cat,p['scope']['sector']) if global_mode else MAX_DAILY
     if type(cap) is not int or not pilot.MAX_BATCH<=cap<=ceiling:
         raise ValueError(f'Frecuencia propuesta fuera del rango 5–{ceiling}')
-    if diagnostic_aware is not False and (not (diagnostic_aware is True or diagnostic_aware in ('DIAGNOSTIC_AWARE_V2','DIAGNOSTIC_AWARE_V3','DIAGNOSTIC_AWARE_V4',RULE_V5)) or not global_mode):
+    if diagnostic_aware is not False and (not (diagnostic_aware is True or diagnostic_aware in ('DIAGNOSTIC_AWARE_V2','DIAGNOSTIC_AWARE_V3','DIAGNOSTIC_AWARE_V4',*INDEPENDENT_RULES)) or not global_mode):
         raise ValueError('Regla diagnóstica solo para primera pasada global revisada')
-    return {**({'indeterminate_rule':diagnostic_aware if diagnostic_aware in ('DIAGNOSTIC_AWARE_V2','DIAGNOSTIC_AWARE_V3','DIAGNOSTIC_AWARE_V4',RULE_V5) else 'DIAGNOSTIC_AWARE_V1'} if diagnostic_aware else {}),**({'global_first_pass':True,'max_run_hours':24,'inter_batch_seconds':3,'stop_after_consecutive_indeterminate':None if diagnostic_aware==RULE_V5 else 3,**({'own_health_control_on_all_indeterminate_batch':True,'own_health_control_host':'i-314.com'} if diagnostic_aware==RULE_V5 else {}),'no_retry':True} if global_mode else {}),'engine':ENGINE,'native_policy_sha256':native_hash,
+    return {**({'indeterminate_rule':diagnostic_aware if diagnostic_aware in ('DIAGNOSTIC_AWARE_V2','DIAGNOSTIC_AWARE_V3','DIAGNOSTIC_AWARE_V4',*INDEPENDENT_RULES) else 'DIAGNOSTIC_AWARE_V1'} if diagnostic_aware else {}),**({'global_first_pass':True,'max_run_hours':24,'inter_batch_seconds':3,'stop_after_consecutive_indeterminate':None if diagnostic_aware in INDEPENDENT_RULES else 3,**({'own_health_control_on_all_indeterminate_batch':True,'own_health_control_host':'i-314.com'} if diagnostic_aware in INDEPENDENT_RULES else {}),**({'own_health_control_on_non_admissible_address':True} if diagnostic_aware==RULE_V6 else {}),'no_retry':True} if global_mode else {}),'engine':ENGINE,'native_policy_sha256':native_hash,
             'scope_sha256':p['scope_sha256'],'sector':p['scope']['sector'],
             'catalogue_sha256':cat['source_sha256'],'max_domains_24h':cap,
             'max_batch':pilot.MAX_BATCH,'max_sessions_per_domain_24h':1,
@@ -148,7 +151,7 @@ def main():
         if name=='status':
             q.add_argument('--sector',choices=native.ORDER,default='FINTECH');q.add_argument('--native-policy');q.add_argument('--frequency-policy')
         elif name=='proposal':
-            q.add_argument('--native-policy',required=True);q.add_argument('--daily-cap',type=int,required=True);q.add_argument('--out',required=True);rules=q.add_mutually_exclusive_group();rules.add_argument('--rule-v2',action='store_true');rules.add_argument('--rule-v3',action='store_true');rules.add_argument('--rule-v4',action='store_true');rules.add_argument('--rule-v5',action='store_true')
+            q.add_argument('--native-policy',required=True);q.add_argument('--daily-cap',type=int,required=True);q.add_argument('--out',required=True);rules=q.add_mutually_exclusive_group();rules.add_argument('--rule-v2',action='store_true');rules.add_argument('--rule-v3',action='store_true');rules.add_argument('--rule-v4',action='store_true');rules.add_argument('--rule-v5',action='store_true');rules.add_argument('--rule-v6',action='store_true')
         else:
             for arg in ('proposal','expect-proposal-sha256','reviewer','reference','basis'):q.add_argument('--'+arg,required=True)
             q.add_argument('--confirm-reviewed-frequency',action='store_true')
@@ -165,7 +168,7 @@ def main():
                 cap=authorize(instance,cat,args.frequency_policy,args.native_policy,at)
             result=assessment(cat,sc.snapshot(instance,at),args.sector,cap,at=at)
         elif args.cmd=='proposal':
-            prop=proposal(instance,cat,args.native_policy,args.daily_cap,at,RULE_V5 if args.rule_v5 else 'DIAGNOSTIC_AWARE_V4' if args.rule_v4 else 'DIAGNOSTIC_AWARE_V3' if args.rule_v3 else 'DIAGNOSTIC_AWARE_V2' if args.rule_v2 else False);raw=a.canonical(prop);a.write_atomic(Path(args.out),raw)
+            prop=proposal(instance,cat,args.native_policy,args.daily_cap,at,RULE_V6 if args.rule_v6 else RULE_V5 if args.rule_v5 else 'DIAGNOSTIC_AWARE_V4' if args.rule_v4 else 'DIAGNOSTIC_AWARE_V3' if args.rule_v3 else 'DIAGNOSTIC_AWARE_V2' if args.rule_v2 else False);raw=a.canonical(prop);a.write_atomic(Path(args.out),raw)
             result={'proposal_sha256':a.sha(raw),'output':args.out,**prop,'network_calls':0}
         else:
             prop=a.parse(a.private_read(Path(args.proposal),native.MAX_SCOPE))
