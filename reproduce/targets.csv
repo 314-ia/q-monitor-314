@@ -4029,7 +4029,6 @@ BR-TECH-001,TOTVS S.A.,BR,TECH,PRIVATE,totvs.com,https://totvs.com/,true,SOFTWAR
 CA-TECH-001,Shopify Inc.,CA,TECH,PRIVATE,shopify.com,https://shopify.com/,true,SOFTWARE,NORTH_AMERICA
 US-TECH-001,Apple Inc.,US,TECH,PRIVATE,apple.com,https://apple.com/,true,HARDWARE,NORTH_AMERICA
 AE-TECH-001,Presight AI Holding PLC,AE,TECH,PRIVATE,presight.ai,https://presight.ai/,true,AI,Asia
-AR-TECH-001,Despegar.com Corp.,AR,TECH,PRIVATE,despegar.com.ar,https://despegar.com.ar/,true,PLATFORM,LATAM
 AT-TECH-001,AT&S Austria Technologie & Systemtechnik Aktiengesellschaft,AT,TECH,PRIVATE,ats.net,https://ats.net/,true,HARDWARE,Europa
 CL-TECH-001,Sonda S.A.,CL,TECH,PRIVATE,sonda.com,https://sonda.com/,true,IT_SERVICES,LATAM
 CN-TECH-001,Tencent Holdings Limited,CN,TECH,PRIVATE,tencent.com,https://tencent.com/,true,PLATFORM,Asia
@@ -4050,7 +4049,6 @@ BR-TECH-002,Locaweb Serviços de Internet S.A.,BR,TECH,PRIVATE,locaweb.com.br,ht
 CA-TECH-002,Constellation Software Inc.,CA,TECH,PRIVATE,csisoftware.com,https://csisoftware.com/,true,SOFTWARE,NORTH_AMERICA
 US-TECH-002,Microsoft Corporation,US,TECH,PRIVATE,microsoft.com,https://microsoft.com/,true,SOFTWARE,NORTH_AMERICA
 AE-TECH-002,Alpha Data PJSC,AE,TECH,PRIVATE,alpha.ae,https://alpha.ae/,true,IT_SERVICES,Asia
-AR-TECH-002,Mirgor S.A.C.I.F.I.A.,AR,TECH,PRIVATE,mirgor.com,https://mirgor.com/,true,HARDWARE,LATAM
 AT-TECH-002,Frequentis AG,AT,TECH,PRIVATE,frequentis.com,https://frequentis.com/,true,IT_SERVICES,Europa
 CL-TECH-002,Nubox,CL,TECH,PRIVATE,nubox.com,https://nubox.com/,true,SOFTWARE,LATAM
 CN-TECH-002,Alibaba Group Holding Limited,CN,TECH,PRIVATE,alibabagroup.com,https://alibabagroup.com/,true,PLATFORM,Asia
@@ -4746,7 +4744,6 @@ PH-GOVERNMENT-003,Korte Suprema ng Pilipinas,PH,GOV,PUBLIC,sc.judiciary.gov.ph,h
 PH-TELECOM-003,DITO Telecommunity Corporation,PH,TELECOM,PRIVATE,dito.ph,https://dito.ph/,true,,Asia
 PH-TECH-003,DFNN Inc,PH,TECH,PRIVATE,dfnn.com,https://dfnn.com/,true,IT_SERVICES,Asia
 UY-TECH-003,Bantotal,UY,TECH,PRIVATE,bantotal.com,https://bantotal.com/,true,SOFTWARE,LATAM
-AR-TECH-003,Intraway Corporation,AR,TECH,PRIVATE,intraway.com,https://intraway.com/,true,SOFTWARE,LATAM
 PT-TECH-003,Reditus SGPS SA,PT,TECH,PRIVATE,reditus.pt,https://reditus.pt/,true,IT_SERVICES,Europa
 RU-TECH-003,МКПАО Озон Холдингз,RU,TECH,PRIVATE,ozon.ru,https://ozon.ru/,true,PLATFORM,Europa
 SE-TECH-003,Sinch AB,SE,TECH,PRIVATE,sinch.com,https://sinch.com/,true,CLOUD,Europa
@@ -4922,7 +4919,6 @@ PH-GOVERNMENT-004,Kagawaran ng Pananalapi,PH,GOV,PUBLIC,dof.gov.ph,https://dof.g
 PH-TELECOM-004,Converge ICT Solutions Inc,PH,TELECOM,PRIVATE,convergeict.com,https://convergeict.com/,true,,Asia
 PH-TECH-004,Stratpoint Technologies Inc,PH,TECH,PRIVATE,stratpoint.com,https://stratpoint.com/,true,CLOUD,Asia
 UY-TECH-004,Arnaldo C. Castro S.A.,UY,TECH,PRIVATE,arnaldocastro.com.uy,https://arnaldocastro.com.uy/,true,IT_SERVICES,LATAM
-AR-TECH-004,Snoop Consulting,AR,TECH,PRIVATE,snoopconsulting.com,https://snoopconsulting.com/,true,IT_SERVICES,LATAM
 RU-TECH-004,ПАО Хэдхантер,RU,TECH,PRIVATE,hh.ru,https://hh.ru/,true,PLATFORM,Europa
 SE-TECH-004,Embracer Group AB,SE,TECH,PRIVATE,embracer.com,https://embracer.com/,true,SOFTWARE,Europa
 PY-OILGAS-005,Puma Energy Paraguay S.A.,PY,OIL_GAS,PRIVATE,puma-energy.com.py,https://puma-energy.com.py/,true,,LATAM
@@ -5286,7 +5282,6 @@ PH-OILGAS-005,Phoenix Petroleum Philippines Inc,PH,OIL_GAS,PRIVATE,phoenixfuels.
 PH-GOVERNMENT-005,Kagawaran ng Impormasyon at Komunikasyong Teknolohiya,PH,GOV,PUBLIC,dict.gov.ph,https://dict.gov.ph/,true,,Asia
 PH-TELECOM-005,Eastern Telecommunications Philippines Inc,PH,TELECOM,PRIVATE,eastern.com.ph,https://eastern.com.ph/,true,,Asia
 PH-TECH-005,White Cloak Technologies Inc,PH,TECH,PRIVATE,whitecloak.com,https://whitecloak.com/,true,CYBERSECURITY,Asia
-AR-TECH-005,Baufest,AR,TECH,PRIVATE,baufest.com,https://baufest.com/,true,IT_SERVICES,LATAM
 RU-TECH-005,Группа Позитив,RU,TECH,PRIVATE,ptsecurity.com,https://ptsecurity.com/,true,CYBERSECURITY,Europa
 SE-TECH-005,Truecaller AB,SE,TECH,PRIVATE,truecaller.com,https://truecaller.com/,true,PLATFORM,Europa
 PY-GOVERNMENT-006,Ministerio de Relaciones Exteriores,PY,GOV,PUBLIC,mre.gov.py,https://mre.gov.py/,true,,LATAM
@@ -5579,7 +5574,6 @@ PH-BANK-006,China Banking Corporation,PH,BANKING,PRIVATE,chinabank.ph,https://ch
 PH-HEALTH-006,Lung Center of the Philippines,PH,HEALTH,PUBLIC,lcp.gov.ph,https://lcp.gov.ph/,true,,Asia
 PH-ENERGY-006,First Gen Corporation,PH,ENERGY,PRIVATE,firstgen.com.ph,https://firstgen.com.ph/,true,,Asia
 PH-GOVERNMENT-006,Kagawaran ng Kalakalan at Industriya,PH,GOV,PUBLIC,www.dti.gov.ph,https://www.dti.gov.ph/,true,,Asia
-AR-TECH-006,Finnegans,AR,TECH,PRIVATE,finneg.com,https://finneg.com/,true,SOFTWARE,LATAM
 RU-TECH-006,ПАО Группа Астра,RU,TECH,PRIVATE,astra.ru,https://astra.ru/,true,SOFTWARE,Europa
 SE-TECH-006,Fortnox AB,SE,TECH,PRIVATE,fortnox.se,https://fortnox.se/,true,SOFTWARE,Europa
 HK-OILGAS-006,China Gas Holdings Limited,HK,OIL_GAS,MIXED,chinagasholdings.com.hk,https://chinagasholdings.com.hk/,true,,Asia
@@ -8344,7 +8338,6 @@ CD-HEALTH-004,Autorité Congolaise de Réglementation Pharmaceutique,CD,HEALTH,P
 CD-TELECOM-004,Airtel Congo RDC,CD,TELECOM,PRIVATE,airtel.cd,https://airtel.cd/,true,,AFRICA
 CD-TECH-004,SENTECH RDC,CD,TECH,PRIVATE,sentechrdc.com,https://sentechrdc.com/,true,IT_SERVICES,AFRICA
 TN-GOVERNMENT-004,Cour des Comptes,TN,GOV,PUBLIC,courdescomptes.nat.tn,https://courdescomptes.nat.tn/,true,,AFRICA
-TN-TELECOM-004,Topnet,TN,TELECOM,MIXED,topnet.tn,https://topnet.tn/,true,,AFRICA
 TN-TECH-004,SMART Tunisie,TN,TECH,PRIVATE,smart.com.tn,https://smart.com.tn/,true,IT_SERVICES,AFRICA
 KE-TELECOM-004,Jamii Telecommunications Limited,KE,TELECOM,PRIVATE,jtl.co.ke,https://jtl.co.ke/,true,,AFRICA
 KE-TECH-004,Software Technologies Limited,KE,TECH,PRIVATE,stl-horizon.com,https://stl-horizon.com/,true,SOFTWARE,AFRICA
@@ -10126,9 +10119,7 @@ US-OILGAS-104,HighPeak Energy Inc.,US,OIL_GAS,PRIVATE,highpeakenergy.com,https:/
 US-OILGAS-105,Helix Energy Solutions Group Inc.,US,OIL_GAS,PRIVATE,helixesg.com,https://helixesg.com/,true,,NORTH_AMERICA
 US-OILGAS-106,Oil States International Inc.,US,OIL_GAS,PRIVATE,oilstatesintl.com,https://oilstatesintl.com/,true,,NORTH_AMERICA
 US-OILGAS-107,Summit Midstream Corporation,US,OIL_GAS,PRIVATE,summitmidstream.com,https://summitmidstream.com/,true,,NORTH_AMERICA
-AR-TECH-007,Mercap,AR,TECH,PRIVATE,mercapsoftware.com,https://mercapsoftware.com/,true,SOFTWARE,LATAM
 NO-TELECOM-008,Phonero AS,NO,TELECOM,PRIVATE,phonero.no,https://phonero.no/,true,,Europa
-AR-TECH-008,BGH S.A.,AR,TECH,PRIVATE,bgh.com.ar,https://bgh.com.ar/,true,HARDWARE,LATAM
 NO-TELECOM-009,Space Norway,NO,TELECOM,PUBLIC,spacenorway.com,https://spacenorway.com/,true,,Europa
 NO-TELECOM-010,Tampnet,NO,TELECOM,PRIVATE,tampnet.com,https://tampnet.com/,true,,Europa
 NL-BANK-011,FMO,NL,BANKING,MIXED,fmo.nl,https://fmo.nl/,true,,Europa
