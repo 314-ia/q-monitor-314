@@ -5613,6 +5613,7 @@ PL-GOVERNMENT-007,Urząd Ochrony Konkurencji i Konsumentów,PL,GOV,PUBLIC,uokik.
 PL-BANK-007,Alior Bank S.A.,PL,BANKING,MIXED,aliorbank.pl,https://aliorbank.pl/,true,,Europa
 PL-HEALTH-007,PZU Zdrowie S.A.,PL,HEALTH,MIXED,zdrowie.pzu.pl,https://zdrowie.pzu.pl/,true,,Europa
 LU-BANK-007,ING Luxembourg,LU,BANKING,PRIVATE,ing.lu,https://ing.lu/,true,,Europa
+TR-BANK-007,Akbank T.A.Ş.,TR,BANKING,PRIVATE,akbank.com,https://akbank.com/,true,,Europa
 NO-TELECOM-007,Telenor ASA,NO,TELECOM,MIXED,telenor.com,https://telenor.com/,true,,Europa
 CN-TECH-007,中芯国际集成电路制造有限公司,CN,TECH,MIXED,smics.com,https://smics.com/,true,HARDWARE,Asia
 HU-GOVERNMENT-007,Állami Számvevőszék,HU,GOV,PUBLIC,asz.hu,https://asz.hu/,true,,Europa
@@ -5851,6 +5852,7 @@ IE-GOVERNMENT-008,Central Statistics Office,IE,GOV,PUBLIC,cso.ie,https://cso.ie/
 PL-GOVERNMENT-008,Komisja Nadzoru Finansowego,PL,GOV,PUBLIC,knf.gov.pl,https://knf.gov.pl/,true,,Europa
 PL-BANK-008,BNP Paribas Bank Polska S.A.,PL,BANKING,PRIVATE,bnpparibas.pl,https://bnpparibas.pl/,true,,Europa
 LU-BANK-008,Clearstream Banking,LU,BANKING,PRIVATE,clearstream.com,https://clearstream.com/,true,,Europa
+TR-BANK-008,Yapı ve Kredi Bankası A.Ş.,TR,BANKING,PRIVATE,yapikredi.com.tr,https://yapikredi.com.tr/,true,,Europa
 CN-TECH-008,杭州海康威视数字技术股份有限公司,CN,TECH,MIXED,hikvision.com,https://hikvision.com/,true,HARDWARE,Asia
 HK-FINTECH-008,OSL Digital Securities Limited,HK,FINTECH,PRIVATE,osl.com,https://osl.com/,true,CRYPTO_EXCHANGE,Asia
 HK-HEALTH-008,Matilda International Hospital,HK,HEALTH,PRIVATE,matilda.org,https://matilda.org/,true,,Asia
@@ -5914,6 +5916,7 @@ IE-GOVERNMENT-009,Workplace Relations Commission,IE,GOV,PUBLIC,workplacerelation
 PL-GOVERNMENT-009,Główny Urząd Statystyczny,PL,GOV,PUBLIC,stat.gov.pl,https://stat.gov.pl/,true,,Europa
 PL-BANK-009,Bank Gospodarstwa Krajowego,PL,BANKING,PUBLIC,bgk.pl,https://bgk.pl/,true,,Europa
 LU-BANK-009,Quintet Private Bank (Europe),LU,BANKING,PRIVATE,quintet.com,https://quintet.com/,true,,Europa
+TR-BANK-009,QNB Bank A.Ş.,TR,BANKING,PRIVATE,qnb.com.tr,https://qnb.com.tr/,true,,Europa
 CN-TECH-009,立讯精密工业股份有限公司,CN,TECH,PRIVATE,luxshare-ict.com,https://luxshare-ict.com/,true,HARDWARE,Asia
 HK-FINTECH-009,Hash Blockchain Limited,HK,FINTECH,PRIVATE,hashkey.com,https://hashkey.com/,true,CRYPTO_EXCHANGE,Asia
 HK-HEALTH-009,Gleneagles Hospital Hong Kong,HK,HEALTH,PRIVATE,gleneagles.hk,https://gleneagles.hk/,true,,Asia
@@ -5968,6 +5971,7 @@ IE-ENERGY-010,Pinergy,IE,ENERGY,PRIVATE,pinergy.ie,https://pinergy.ie/,true,,Eur
 IE-GOVERNMENT-010,Competition and Consumer Protection Commission,IE,GOV,PUBLIC,ccpc.ie,https://ccpc.ie/,true,,Europa
 PL-GOVERNMENT-010,Zakład Ubezpieczeń Społecznych,PL,GOV,PUBLIC,zus.pl,https://zus.pl/,true,,Europa
 PL-BANK-010,Narodowy Bank Polski,PL,BANKING,PUBLIC,nbp.pl,https://nbp.pl/,true,,Europa
+TR-BANK-010,DenizBank A.Ş.,TR,BANKING,PRIVATE,denizbank.com,https://denizbank.com/,true,,Europa
 CN-TECH-010,京东方科技集团股份有限公司,CN,TECH,MIXED,boe.com,https://boe.com/,true,HARDWARE,Asia
 HK-HEALTH-010,Bupa (Asia) Limited,HK,HEALTH,PRIVATE,bupa.com.hk,https://bupa.com.hk/,true,,Asia
 SG-HEALTH-010,Singapore Life Ltd,SG,HEALTH,PRIVATE,singlife.com,https://singlife.com/,true,,Asia
@@ -6100,6 +6104,7 @@ ZA-GOVERNMENT-001,The Presidency,ZA,GOV,PUBLIC,thepresidency.gov.za,https://thep
 AU-BANK-001,Commonwealth Bank of Australia,AU,BANKING,PRIVATE,commbank.com.au,https://commbank.com.au/,true,,OCEANIA
 AU-FINTECH-001,Zip Co Limited,AU,FINTECH,PRIVATE,zip.co,https://zip.co/,true,LENDING,OCEANIA
 AU-HEALTH-001,Ramsay Health Care Limited,AU,HEALTH,PRIVATE,ramsayhealth.com,https://ramsayhealth.com/,true,,OCEANIA
+NZ-FINTECH-001,PaySauce Limited,NZ,FINTECH,PRIVATE,paysauce.com,https://paysauce.com/,true,PAYMENTS,OCEANIA
 ZA-TELECOM-001,Vodacom South Africa,ZA,TELECOM,PRIVATE,vodacom.co.za,https://vodacom.co.za/,true,,AFRICA
 ZA-TECH-001,Naspers Limited,ZA,TECH,PRIVATE,naspers.com,https://naspers.com/,true,PLATFORM,AFRICA
 EG-BANK-001,National Bank of Egypt,EG,BANKING,PUBLIC,nbe.com.eg,https://nbe.com.eg/,true,,AFRICA
@@ -7449,6 +7454,7 @@ NG-TECH-002,Omatek Ventures Plc,NG,TECH,PRIVATE,omatek.ng,https://omatek.ng/,tru
 CD-ENERGY-002,Nuru,CD,ENERGY,PRIVATE,nuru.cd,https://nuru.cd/,true,,AFRICA
 CD-OILGAS-002,Société Congolaise des Industries de Raffinage SA,CD,OIL_GAS,MIXED,socir.com,https://socir.com/,true,,AFRICA
 AU-TECH-002,TechnologyOne Limited,AU,TECH,PRIVATE,technologyonecorp.com,https://technologyonecorp.com/,true,SOFTWARE,OCEANIA
+NZ-FINTECH-002,Sharesies Limited,NZ,FINTECH,PRIVATE,sharesies.nz,https://sharesies.nz/,true,WEALTHTECH,OCEANIA
 NZ-OILGAS-002,Greymouth Petroleum Limited,NZ,OIL_GAS,PRIVATE,greymouthpetroleum.co.nz,https://greymouthpetroleum.co.nz/,true,,OCEANIA
 NZ-TELECOM-002,Chorus Limited,NZ,TELECOM,PRIVATE,chorus.co.nz,https://chorus.co.nz/,true,,OCEANIA
 NZ-TECH-002,Vista Group International Limited,NZ,TECH,PRIVATE,vista.co,https://vista.co/,true,SOFTWARE,OCEANIA
@@ -7480,6 +7486,7 @@ NG-TECH-003,Zinox Technologies Limited,NG,TECH,PRIVATE,zinoxtechnologies.com,htt
 CD-ENERGY-003,Virunga Energies SAU,CD,ENERGY,PRIVATE,energies.virunga.org,https://energies.virunga.org/,true,,AFRICA
 CD-OILGAS-003,Cobil SA,CD,OIL_GAS,PUBLIC,cobil.cd,https://cobil.cd/,true,,AFRICA
 AU-TECH-003,NEXTDC Limited,AU,TECH,PRIVATE,nextdc.com,https://nextdc.com/,true,CLOUD,OCEANIA
+NZ-FINTECH-003,Harmoney Services Limited,NZ,FINTECH,PRIVATE,harmoney.co.nz,https://harmoney.co.nz/,true,LENDING,OCEANIA
 NZ-OILGAS-003,OMV New Zealand Limited,NZ,OIL_GAS,PRIVATE,omv.nz,https://omv.nz/,true,,OCEANIA
 NZ-TECH-003,Serko Limited,NZ,TECH,PRIVATE,serko.com,https://serko.com/,true,SOFTWARE,OCEANIA
 DZ-OILGAS-003,Agence Nationale pour la Valorisation des Ressources en Hydrocarbures,DZ,OIL_GAS,PUBLIC,www.alnaft.gov.dz,https://www.alnaft.gov.dz/,true,,AFRICA
@@ -7511,6 +7518,7 @@ CD-ENERGY-004,Sattel International,CD,ENERGY,PRIVATE,sattel.cd,https://sattel.cd
 CD-OILGAS-004,SEP Congo,CD,OIL_GAS,MIXED,sepcongo.com,https://sepcongo.com/,true,,AFRICA
 AU-TECH-004,REA Group Limited,AU,TECH,PRIVATE,rea-group.com,https://rea-group.com/,true,PLATFORM,OCEANIA
 AU-HEALTH-004,Sonic Healthcare Limited,AU,HEALTH,PRIVATE,sonichealthcare.com,https://sonichealthcare.com/,true,,OCEANIA
+NZ-FINTECH-004,Windcave Limited,NZ,FINTECH,PRIVATE,windcave.com,https://windcave.com/,true,PAYMENTS,OCEANIA
 NZ-OILGAS-004,First Gas Limited,NZ,OIL_GAS,PRIVATE,firstgas.co.nz,https://firstgas.co.nz/,true,,OCEANIA
 NZ-TECH-004,EROAD Limited,NZ,TECH,PRIVATE,eroad.co.nz,https://eroad.co.nz/,true,SOFTWARE,OCEANIA
 DZ-OILGAS-004,Autorité de Régulation des Hydrocarbures,DZ,OIL_GAS,PUBLIC,www.arh.gov.dz,https://www.arh.gov.dz/,true,,AFRICA
@@ -7540,6 +7548,7 @@ NG-TELECOM-005,ipNX Nigeria Limited,NG,TELECOM,PRIVATE,ipnxnigeria.net,https://i
 NG-TECH-005,Chams Holding Company Plc,NG,TECH,PRIVATE,chamsplc.com,https://chamsplc.com/,true,SOFTWARE,AFRICA
 CD-OILGAS-005,Engen RDC SA,CD,OIL_GAS,PRIVATE,www.engendrc.cd,https://www.engendrc.cd/,true,,AFRICA
 AU-TECH-005,CAR Group Limited,AU,TECH,PRIVATE,cargroup.com,https://cargroup.com/,true,PLATFORM,OCEANIA
+NZ-FINTECH-005,Centrapay Limited,NZ,FINTECH,PRIVATE,centrapay.com,https://centrapay.com/,true,PAYMENTS,OCEANIA
 NZ-OILGAS-005,Powerco Limited,NZ,OIL_GAS,PRIVATE,powerco.co.nz,https://powerco.co.nz/,true,,OCEANIA
 NZ-TECH-005,Enprise Group Limited,NZ,TECH,PRIVATE,enprisegroup.com,https://enprisegroup.com/,true,SOFTWARE,OCEANIA
 DZ-OILGAS-005,Entreprise Nationale de Forage,DZ,OIL_GAS,MIXED,enafor.dz,https://enafor.dz/,true,,AFRICA
@@ -7567,6 +7576,7 @@ NG-GOVERNMENT-006,Federal Ministry of Foreign Affairs,NG,GOV,PUBLIC,foreignaffai
 NG-TELECOM-006,Spectranet Limited,NG,TELECOM,PRIVATE,spectranet.com.ng,https://spectranet.com.ng/,true,,AFRICA
 NG-TECH-006,Seamfix Nigeria Limited,NG,TECH,PRIVATE,seamfix.com,https://seamfix.com/,true,SOFTWARE,AFRICA
 AU-TECH-006,SEEK Limited,AU,TECH,PRIVATE,seek.com.au,https://seek.com.au/,true,PLATFORM,OCEANIA
+NZ-FINTECH-006,Akahu Technologies Limited,NZ,FINTECH,PRIVATE,akahu.nz,https://akahu.nz/,true,OPEN_FINANCE,OCEANIA
 NZ-OILGAS-006,GasNet Limited,NZ,OIL_GAS,PUBLIC,gasnet.co.nz,https://gasnet.co.nz/,true,,OCEANIA
 NZ-TECH-006,ikeGPS Group Limited,NZ,TECH,PRIVATE,ikegps.com,https://ikegps.com/,true,HARDWARE,OCEANIA
 DZ-OILGAS-006,Hyproc Shipping Company,DZ,OIL_GAS,PUBLIC,www.hyproc.dz,https://www.hyproc.dz/,true,,AFRICA
@@ -7594,6 +7604,7 @@ NG-TELECOM-007,Smile Communications Nigeria Limited,NG,TELECOM,PRIVATE,smile.com
 NG-TECH-007,Digital Encode Limited,NG,TECH,PRIVATE,digitalencode.net,https://digitalencode.net/,true,CYBERSECURITY,AFRICA
 AU-TECH-007,Pro Medicus Limited,AU,TECH,PRIVATE,promed.com.au,https://promed.com.au/,true,SOFTWARE,OCEANIA
 AU-FINTECH-007,Iress Limited,AU,FINTECH,PRIVATE,iress.com,https://iress.com/,true,WEALTHTECH,OCEANIA
+NZ-FINTECH-007,Blink Pay NZ Limited,NZ,FINTECH,PRIVATE,blinkpay.co.nz,https://blinkpay.co.nz/,true,PAYMENTS,OCEANIA
 NZ-OILGAS-007,Channel Infrastructure NZ Limited,NZ,OIL_GAS,PRIVATE,channelnz.com,https://channelnz.com/,true,,OCEANIA
 NZ-TECH-007,Black Pearl Group Limited,NZ,TECH,PRIVATE,blackpearl.com,https://blackpearl.com/,true,SOFTWARE,OCEANIA
 DZ-GOVERNMENT-007,Cour des Comptes,DZ,GOV,PUBLIC,ccomptes.dz,https://ccomptes.dz/,true,,AFRICA
@@ -7614,6 +7625,7 @@ NG-TELECOM-008,Tizeti Network Limited,NG,TELECOM,PRIVATE,tizeti.com,https://tize
 NG-TECH-008,Termii Webtech Limited,NG,TECH,PRIVATE,termii.com,https://termii.com/,true,SOFTWARE,AFRICA
 AU-TECH-008,Megaport Limited,AU,TECH,PRIVATE,megaport.com,https://megaport.com/,true,CLOUD,OCEANIA
 AU-FINTECH-008,Pepper Money Limited,AU,FINTECH,PRIVATE,peppermoney.com.au,https://peppermoney.com.au/,true,LENDING,OCEANIA
+NZ-FINTECH-008,Paymark Limited,NZ,FINTECH,PRIVATE,paymark.co.nz,https://paymark.co.nz/,true,PAYMENTS,OCEANIA
 NZ-TECH-008,Trade Window Holdings Limited,NZ,TECH,PRIVATE,tradewindow.io,https://tradewindow.io/,true,SOFTWARE,OCEANIA
 NO-BANK-008,Sparebanken Møre,NO,BANKING,PRIVATE,sbm.no,https://sbm.no/,true,,Europa
 DZ-GOVERNMENT-008,Ministère de la Justice,DZ,GOV,PUBLIC,mjustice.dz,https://mjustice.dz/,true,,AFRICA
@@ -10209,3 +10221,79 @@ US-TECH-116,Tenable Holdings Inc.,US,TECH,PRIVATE,tenable.com,https://tenable.co
 US-TECH-117,Rapid7 Inc.,US,TECH,PRIVATE,rapid7.com,https://rapid7.com/,true,CYBERSECURITY,NORTH_AMERICA
 US-TECH-118,Commvault Systems Inc.,US,TECH,PRIVATE,commvault.com,https://commvault.com/,true,SOFTWARE,NORTH_AMERICA
 US-TECH-119,Manhattan Associates Inc.,US,TECH,PRIVATE,manh.com,https://manh.com/,true,SOFTWARE,NORTH_AMERICA
+NZ-FINTECH-009,Hnry Limited,NZ,FINTECH,PRIVATE,hnry.co.nz,https://hnry.co.nz/,true,PAYMENTS,OCEANIA
+TR-BANK-011,Kuveyt Türk Katılım Bankası A.Ş.,TR,BANKING,MIXED,kuveytturk.com.tr,https://kuveytturk.com.tr/,true,,Europa
+TR-BANK-012,Türk Ekonomi Bankası A.Ş.,TR,BANKING,PRIVATE,teb.com.tr,https://teb.com.tr/,true,,Europa
+US-BANK-104,Hanmi Financial Corporation,US,BANKING,PRIVATE,hanmi.com,https://hanmi.com/,true,,NORTH_AMERICA
+US-BANK-105,The Bancorp Inc.,US,BANKING,PRIVATE,thebancorp.com,https://thebancorp.com/,true,,NORTH_AMERICA
+US-BANK-106,S&T Bancorp Inc.,US,BANKING,PRIVATE,stbank.com,https://stbank.com/,true,,NORTH_AMERICA
+US-BANK-107,TowneBank,US,BANKING,PRIVATE,townebank.com,https://townebank.com/,true,,NORTH_AMERICA
+US-BANK-108,OFG Bancorp,US,BANKING,PRIVATE,ofgbancorp.com,https://ofgbancorp.com/,true,,NORTH_AMERICA
+US-BANK-109,SLM Corporation,US,BANKING,PRIVATE,salliemae.com,https://salliemae.com/,true,,NORTH_AMERICA
+US-BANK-110,Eagle Bancorp Inc.,US,BANKING,PRIVATE,eaglebankcorp.com,https://eaglebankcorp.com/,true,,NORTH_AMERICA
+US-BANK-111,Columbia Financial Inc.,US,BANKING,PRIVATE,columbiabank.com,https://columbiabank.com/,true,,NORTH_AMERICA
+US-OILGAS-113,DNOW Inc.,US,OIL_GAS,PRIVATE,dnow.com,https://dnow.com/,true,,NORTH_AMERICA
+US-OILGAS-114,MRC Global Inc.,US,OIL_GAS,PRIVATE,mrcglobal.com,https://mrcglobal.com/,true,,NORTH_AMERICA
+US-OILGAS-115,Delek Logistics Partners LP,US,OIL_GAS,PRIVATE,deleklogistics.com,https://deleklogistics.com/,true,,NORTH_AMERICA
+US-OILGAS-116,NGL Energy Partners LP,US,OIL_GAS,PRIVATE,nglenergypartners.com,https://nglenergypartners.com/,true,,NORTH_AMERICA
+US-OILGAS-117,SandRidge Energy Inc.,US,OIL_GAS,PRIVATE,sandridgeenergy.com,https://sandridgeenergy.com/,true,,NORTH_AMERICA
+US-OILGAS-118,Ring Energy Inc.,US,OIL_GAS,PRIVATE,ringenergy.com,https://ringenergy.com/,true,,NORTH_AMERICA
+US-OILGAS-119,Amplify Energy Corp.,US,OIL_GAS,PRIVATE,amplifyenergy.com,https://amplifyenergy.com/,true,,NORTH_AMERICA
+US-OILGAS-120,Riley Exploration Permian Inc.,US,OIL_GAS,PRIVATE,rileypermian.com,https://rileypermian.com/,true,,NORTH_AMERICA
+US-TECH-120,Paylocity Holding Corporation,US,TECH,PRIVATE,paylocity.com,https://paylocity.com/,true,SOFTWARE,NORTH_AMERICA
+US-OILGAS-121,Evolution Petroleum Corporation,US,OIL_GAS,PRIVATE,evolutionpetroleum.com,https://evolutionpetroleum.com/,true,,NORTH_AMERICA
+US-TECH-121,Procore Technologies Inc.,US,TECH,PRIVATE,procore.com,https://procore.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-122,Match Group Inc.,US,TECH,PRIVATE,mtch.com,https://mtch.com/,true,PLATFORM,NORTH_AMERICA
+US-TECH-123,Etsy Inc.,US,TECH,PRIVATE,etsy.com,https://etsy.com/,true,PLATFORM,NORTH_AMERICA
+US-TECH-124,Lyft Inc.,US,TECH,PRIVATE,lyft.com,https://lyft.com/,true,PLATFORM,NORTH_AMERICA
+US-TECH-125,GitLab Inc.,US,TECH,PRIVATE,gitlab.com,https://gitlab.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-126,UiPath Inc.,US,TECH,PRIVATE,uipath.com,https://uipath.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-127,Unity Software Inc.,US,TECH,PRIVATE,unity.com,https://unity.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-128,Box Inc.,US,TECH,PRIVATE,box.com,https://box.com/,true,CLOUD,NORTH_AMERICA
+US-TECH-129,DigitalOcean Holdings Inc.,US,TECH,PRIVATE,digitalocean.com,https://digitalocean.com/,true,CLOUD,NORTH_AMERICA
+US-TECH-130,Cirrus Logic Inc.,US,TECH,PRIVATE,cirrus.com,https://cirrus.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-131,Rambus Inc.,US,TECH,PRIVATE,rambus.com,https://rambus.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-132,Lattice Semiconductor Corporation,US,TECH,PRIVATE,latticesemi.com,https://latticesemi.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-133,Teradata Corporation,US,TECH,PRIVATE,teradata.com,https://teradata.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-134,Varonis Systems Inc.,US,TECH,PRIVATE,varonis.com,https://varonis.com/,true,CYBERSECURITY,NORTH_AMERICA
+US-TECH-135,C3.ai Inc.,US,TECH,PRIVATE,c3.ai,https://c3.ai/,true,AI,NORTH_AMERICA
+US-TECH-136,SoundHound AI Inc.,US,TECH,PRIVATE,soundhound.com,https://soundhound.com/,true,AI,NORTH_AMERICA
+US-TECH-137,Rigetti Computing Inc.,US,TECH,PRIVATE,rigetti.com,https://rigetti.com/,true,QUANTUM,NORTH_AMERICA
+US-TECH-138,D-Wave Quantum Inc.,US,TECH,PRIVATE,dwavequantum.com,https://dwavequantum.com/,true,QUANTUM,NORTH_AMERICA
+US-TECH-139,Applied Digital Corporation,US,TECH,PRIVATE,applieddigital.com,https://applieddigital.com/,true,CLOUD,NORTH_AMERICA
+US-BANK-112,Amerant Bancorp Inc.,US,BANKING,PRIVATE,amerantbank.com,https://amerantbank.com/,true,,NORTH_AMERICA
+US-BANK-113,Capital City Bank Group Inc.,US,BANKING,PRIVATE,ccbg.com,https://ccbg.com/,true,,NORTH_AMERICA
+US-BANK-114,TrustCo Bank Corp NY,US,BANKING,PRIVATE,trustcobank.com,https://trustcobank.com/,true,,NORTH_AMERICA
+US-BANK-115,Washington Trust Bancorp Inc.,US,BANKING,PRIVATE,washtrust.com,https://washtrust.com/,true,,NORTH_AMERICA
+US-BANK-116,Preferred Bank,US,BANKING,PRIVATE,preferredbank.com,https://preferredbank.com/,true,,NORTH_AMERICA
+US-BANK-117,ConnectOne Bancorp Inc.,US,BANKING,PRIVATE,connectone.com,https://connectone.com/,true,,NORTH_AMERICA
+US-BANK-118,Byline Bancorp Inc.,US,BANKING,PRIVATE,bylinebank.com,https://bylinebank.com/,true,,NORTH_AMERICA
+US-BANK-119,Burke & Herbert Financial Services Corp.,US,BANKING,PRIVATE,burkeandherbert.com,https://burkeandherbert.com/,true,,NORTH_AMERICA
+US-OILGAS-122,Expro Group Holdings N.V.,US,OIL_GAS,PRIVATE,expro.com,https://expro.com/,true,,NORTH_AMERICA
+US-OILGAS-123,TETRA Technologies Inc.,US,OIL_GAS,PRIVATE,onetetra.com,https://onetetra.com/,true,,NORTH_AMERICA
+US-OILGAS-124,ProFrac Holding Corp.,US,OIL_GAS,PRIVATE,pfholdings.com,https://pfholdings.com/,true,,NORTH_AMERICA
+US-OILGAS-125,Ranger Energy Services Inc.,US,OIL_GAS,PRIVATE,rangerenergy.com,https://rangerenergy.com/,true,,NORTH_AMERICA
+US-OILGAS-126,Natural Gas Services Group Inc.,US,OIL_GAS,PRIVATE,ngsgi.com,https://ngsgi.com/,true,,NORTH_AMERICA
+US-OILGAS-127,CrossAmerica Partners LP,US,OIL_GAS,PRIVATE,crossamericapartners.com,https://crossamericapartners.com/,true,,NORTH_AMERICA
+US-OILGAS-128,Martin Midstream Partners L.P.,US,OIL_GAS,PRIVATE,martinmlp.com,https://martinmlp.com/,true,,NORTH_AMERICA
+US-OILGAS-129,Forum Energy Technologies Inc.,US,OIL_GAS,PRIVATE,f-e-t.com,https://f-e-t.com/,true,,NORTH_AMERICA
+US-TECH-140,Kyndryl Holdings Inc.,US,TECH,PRIVATE,kyndryl.com,https://kyndryl.com/,true,IT_SERVICES,NORTH_AMERICA
+US-TECH-141,CACI International Inc,US,TECH,PRIVATE,caci.com,https://caci.com/,true,IT_SERVICES,NORTH_AMERICA
+US-TECH-142,Science Applications International Corporation,US,TECH,PRIVATE,saic.com,https://saic.com/,true,IT_SERVICES,NORTH_AMERICA
+US-TECH-143,Bentley Systems Incorporated,US,TECH,PRIVATE,bentley.com,https://bentley.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-144,Entegris Inc.,US,TECH,PRIVATE,entegris.com,https://entegris.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-145,Dolby Laboratories Inc.,US,TECH,PRIVATE,dolby.com,https://dolby.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-146,Cognex Corporation,US,TECH,PRIVATE,cognex.com,https://cognex.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-147,Itron Inc.,US,TECH,PRIVATE,itron.com,https://itron.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-148,Amkor Technology Inc.,US,TECH,PRIVATE,amkor.com,https://amkor.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-149,Roku Inc.,US,TECH,PRIVATE,roku.com,https://roku.com/,true,PLATFORM,NORTH_AMERICA
+US-TECH-150,Klaviyo Inc.,US,TECH,PRIVATE,klaviyo.com,https://klaviyo.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-151,Figma Inc.,US,TECH,PRIVATE,figma.com,https://figma.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-152,SailPoint Inc.,US,TECH,PRIVATE,sailpoint.com,https://sailpoint.com/,true,CYBERSECURITY,NORTH_AMERICA
+US-TECH-153,Netskope Inc.,US,TECH,PRIVATE,netskope.com,https://netskope.com/,true,CYBERSECURITY,NORTH_AMERICA
+US-TECH-154,RingCentral Inc.,US,TECH,PRIVATE,ringcentral.com,https://ringcentral.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-155,DXC Technology Company,US,TECH,PRIVATE,dxc.com,https://dxc.com/,true,IT_SERVICES,NORTH_AMERICA
+US-TECH-156,Workiva Inc.,US,TECH,PRIVATE,workiva.com,https://workiva.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-157,Blackbaud Inc.,US,TECH,PRIVATE,blackbaud.com,https://blackbaud.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-158,Sanmina Corporation,US,TECH,PRIVATE,sanmina.com,https://sanmina.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-159,MKS Inc.,US,TECH,PRIVATE,mks.com,https://mks.com/,true,HARDWARE,NORTH_AMERICA

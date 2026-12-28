@@ -7440,6 +7440,15 @@ Lodestone Energy Limited,NZ,ENERGY
 Mercury NZ Limited,NZ,ENERGY
 Meridian Energy Limited,NZ,ENERGY
 Vector Limited,NZ,ENERGY
+Akahu Technologies Limited,NZ,FINTECH
+Blink Pay NZ Limited,NZ,FINTECH
+Centrapay Limited,NZ,FINTECH
+Harmoney Services Limited,NZ,FINTECH
+Hnry Limited,NZ,FINTECH
+Paymark Limited,NZ,FINTECH
+PaySauce Limited,NZ,FINTECH
+Sharesies Limited,NZ,FINTECH
+Windcave Limited,NZ,FINTECH
 Courts of New Zealand,NZ,GOV
 Department of Conservation,NZ,GOV
 Department of Corrections,NZ,GOV
@@ -8949,12 +8958,18 @@ Nety,TN,TELECOM
 Ooredoo Tunisie,TN,TELECOM
 Orange Tunisie,TN,TELECOM
 Société Nationale des Télécommunications (Tunisie Telecom),TN,TELECOM
+Akbank T.A.Ş.,TR,BANKING
+DenizBank A.Ş.,TR,BANKING
+Kuveyt Türk Katılım Bankası A.Ş.,TR,BANKING
+QNB Bank A.Ş.,TR,BANKING
+Türk Ekonomi Bankası A.Ş.,TR,BANKING
 Türkiye Cumhuriyet Merkez Bankası,TR,BANKING
 Türkiye Cumhuriyeti Ziraat Bankası A.Ş.,TR,BANKING
 Türkiye Garanti Bankası A.Ş.,TR,BANKING
 Türkiye Halk Bankası A.Ş.,TR,BANKING
 Türkiye İş Bankası A.Ş.,TR,BANKING
 Türkiye Vakıflar Bankası T.A.O.,TR,BANKING
+Yapı ve Kredi Bankası A.Ş.,TR,BANKING
 Başkent Elektrik Dağıtım A.Ş.,TR,ENERGY
 Boğaziçi Elektrik Dağıtım A.Ş.,TR,ENERGY
 Cengiz Enerji A.Ş.,TR,ENERGY
@@ -9237,6 +9252,7 @@ Savannah Fibre Limited,UG,TELECOM
 Tangerine Uganda (Lyca Mobile),UG,TELECOM
 Uganda Communications Commission,UG,TELECOM
 Ally Bank,US,BANKING
+Amerant Bancorp Inc.,US,BANKING
 Ameris Bancorp,US,BANKING
 Associated Banc-Corp,US,BANKING
 Atlantic Union Bankshares Corporation,US,BANKING
@@ -9251,6 +9267,9 @@ Banner Corporation,US,BANKING
 Beacon Financial Corporation,US,BANKING
 Board of Governors of the Federal Reserve System,US,BANKING
 BOK Financial Corporation,US,BANKING
+Burke & Herbert Financial Services Corp.,US,BANKING
+Byline Bancorp Inc.,US,BANKING
+Capital City Bank Group Inc.,US,BANKING
 Capital One National Association,US,BANKING
 Capitol Federal Financial Inc.,US,BANKING
 Cathay General Bancorp,US,BANKING
@@ -9259,11 +9278,14 @@ Citibank National Association,US,BANKING
 Citizens Bank N.A.,US,BANKING
 City Holding Company,US,BANKING
 Columbia Banking System Inc.,US,BANKING
+Columbia Financial Inc.,US,BANKING
 Commerce Bancshares Inc.,US,BANKING
 Community Financial System Inc.,US,BANKING
+ConnectOne Bancorp Inc.,US,BANKING
 Cullen/Frost Bankers Inc.,US,BANKING
 Customers Bancorp Inc.,US,BANKING
 CVB Financial Corp,US,BANKING
+Eagle Bancorp Inc.,US,BANKING
 East West Bancorp Inc.,US,BANKING
 Eastern Bankshares Inc.,US,BANKING
 Enterprise Financial Services Corp,US,BANKING
@@ -9285,6 +9307,7 @@ Fulton Financial Corporation,US,BANKING
 Glacier Bancorp Inc.,US,BANKING
 Goldman Sachs Bank USA,US,BANKING
 Hancock Whitney Corporation,US,BANKING
+Hanmi Financial Corporation,US,BANKING
 Hilltop Holdings Inc.,US,BANKING
 Home BancShares Inc.,US,BANKING
 Hope Bancorp Inc,US,BANKING
@@ -9303,19 +9326,23 @@ NBT Bancorp Inc.,US,BANKING
 Nicolet Bankshares Inc.,US,BANKING
 Northern Trust Company,US,BANKING
 Northwest Bancshares Inc.,US,BANKING
+OFG Bancorp,US,BANKING
 Old National Bancorp,US,BANKING
 Park National Corporation,US,BANKING
 Pathward Financial Inc.,US,BANKING
 Pinnacle Financial Partners Inc.,US,BANKING
 PNC Bank National Association,US,BANKING
 Popular Inc.,US,BANKING
+Preferred Bank,US,BANKING
 Prosperity Bancshares Inc.,US,BANKING
 Provident Financial Services Inc.,US,BANKING
 Regions Financial Corporation,US,BANKING
 Renasant Corporation,US,BANKING
+S&T Bancorp Inc.,US,BANKING
 Seacoast Banking Corporation of Florida,US,BANKING
 ServisFirst Bancshares Inc.,US,BANKING
 Simmons First National Corporation,US,BANKING
+SLM Corporation,US,BANKING
 SouthState Bank Corp.,US,BANKING
 State Street Bank and Trust Company,US,BANKING
 Stock Yards Bancorp Inc.,US,BANKING
@@ -9323,8 +9350,11 @@ Synchrony Financial,US,BANKING
 TD Bank N.A.,US,BANKING
 Texas Capital Bancshares Inc,US,BANKING
 TFS Financial Corporation,US,BANKING
+The Bancorp Inc.,US,BANKING
 The Bank of New York Mellon,US,BANKING
+TowneBank,US,BANKING
 Truist Bank,US,BANKING
+TrustCo Bank Corp NY,US,BANKING
 Trustmark Corporation,US,BANKING
 U.S. Bank National Association,US,BANKING
 UMB Financial Corporation,US,BANKING
@@ -9332,6 +9362,7 @@ United Bankshares Inc.,US,BANKING
 United Community Banks Inc.,US,BANKING
 Valley National Bancorp,US,BANKING
 WaFd Inc.,US,BANKING
+Washington Trust Bancorp Inc.,US,BANKING
 Webster Financial Corporation,US,BANKING
 Wells Fargo Bank National Association,US,BANKING
 WesBanco Inc,US,BANKING
@@ -9587,6 +9618,7 @@ U.S. Physical Therapy Inc.,US,HEALTH
 UnitedHealth Group Incorporated,US,HEALTH
 Universal Health Services Inc.,US,HEALTH
 Viemed Healthcare Inc.,US,HEALTH
+Amplify Energy Corp.,US,OIL_GAS
 Antero Midstream Corporation,US,OIL_GAS
 Antero Resources Corporation,US,OIL_GAS
 APA Corporation,US,OIL_GAS
@@ -9610,19 +9642,25 @@ ConocoPhillips,US,OIL_GAS
 Core Laboratories Inc,US,OIL_GAS
 Coterra Energy Inc.,US,OIL_GAS
 Crescent Energy Company,US,OIL_GAS
+CrossAmerica Partners LP,US,OIL_GAS
 CVR Energy Inc.,US,OIL_GAS
+Delek Logistics Partners LP,US,OIL_GAS
 Delek US Holdings Inc.,US,OIL_GAS
 Devon Energy Corporation,US,OIL_GAS
 Diamondback Energy Inc.,US,OIL_GAS
+DNOW Inc.,US,OIL_GAS
 Dorchester Minerals L.P.,US,OIL_GAS
 DT Midstream Inc.,US,OIL_GAS
 Energy Transfer LP,US,OIL_GAS
 Enterprise Products Partners L.P.,US,OIL_GAS
 EOG Resources Inc.,US,OIL_GAS
 EQT Corporation,US,OIL_GAS
+Evolution Petroleum Corporation,US,OIL_GAS
 Excelerate Energy Inc.,US,OIL_GAS
 Expand Energy Corporation,US,OIL_GAS
+Expro Group Holdings N.V.,US,OIL_GAS
 Exxon Mobil Corporation,US,OIL_GAS
+Forum Energy Technologies Inc.,US,OIL_GAS
 Genesis Energy L.P.,US,OIL_GAS
 Global Partners LP,US,OIL_GAS
 Granite Ridge Resources Inc.,US,OIL_GAS
@@ -9645,13 +9683,17 @@ Liberty Energy Inc,US,OIL_GAS
 Mach Natural Resources LP,US,OIL_GAS
 Magnolia Oil & Gas Corporation,US,OIL_GAS
 Marathon Petroleum Corporation,US,OIL_GAS
+Martin Midstream Partners L.P.,US,OIL_GAS
 Matador Resources Company,US,OIL_GAS
 MPLX LP,US,OIL_GAS
+MRC Global Inc.,US,OIL_GAS
 Murphy Oil Corporation,US,OIL_GAS
 National Fuel Gas Company,US,OIL_GAS
+Natural Gas Services Group Inc.,US,OIL_GAS
 New Fortress Energy Inc.,US,OIL_GAS
 New Jersey Resources Corporation,US,OIL_GAS
 NextDecade Corporation,US,OIL_GAS
+NGL Energy Partners LP,US,OIL_GAS
 Noble Corporation,US,OIL_GAS
 Northern Oil & Gas Inc,US,OIL_GAS
 Northwest Natural Holding Company,US,OIL_GAS
@@ -9668,11 +9710,16 @@ PBF Energy Inc.,US,OIL_GAS
 Permian Resources Corporation,US,OIL_GAS
 Phillips 66 Company,US,OIL_GAS
 Plains All American Pipeline L.P.,US,OIL_GAS
+ProFrac Holding Corp.,US,OIL_GAS
 ProPetro Holding Corp,US,OIL_GAS
 Railroad Commission of Texas,US,OIL_GAS
 Range Resources Corporation,US,OIL_GAS
+Ranger Energy Services Inc.,US,OIL_GAS
+Riley Exploration Permian Inc.,US,OIL_GAS
+Ring Energy Inc.,US,OIL_GAS
 RPC Inc.,US,OIL_GAS
 Sable Offshore Corp.,US,OIL_GAS
+SandRidge Energy Inc.,US,OIL_GAS
 Select Water Solutions Inc.,US,OIL_GAS
 SLB Limited,US,OIL_GAS
 SM Energy Company,US,OIL_GAS
@@ -9685,6 +9732,7 @@ Summit Midstream Corporation,US,OIL_GAS
 Sunoco LP,US,OIL_GAS
 Talos Energy Inc,US,OIL_GAS
 Targa Resources Corp.,US,OIL_GAS
+TETRA Technologies Inc.,US,OIL_GAS
 Texas Pacific Land Corporation,US,OIL_GAS
 The Williams Companies Inc.,US,OIL_GAS
 Tidewater Inc.,US,OIL_GAS
@@ -9705,9 +9753,11 @@ Airbnb Inc.,US,TECH
 Akamai Technologies Inc.,US,TECH
 Alphabet Inc.,US,TECH
 Amazon.com Inc.,US,TECH
+Amkor Technology Inc.,US,TECH
 Amphenol Corporation,US,TECH
 Analog Devices Inc.,US,TECH
 Apple Inc.,US,TECH
+Applied Digital Corporation,US,TECH
 Applied Materials Inc.,US,TECH
 AppLovin Corporation,US,TECH
 Arista Networks Inc.,US,TECH
@@ -9715,14 +9765,21 @@ Astera Labs Inc.,US,TECH
 Atlassian Corporation,US,TECH
 Autodesk Inc.,US,TECH
 Automatic Data Processing Inc.,US,TECH
+Bentley Systems Incorporated,US,TECH
+Blackbaud Inc.,US,TECH
 Booking Holdings Inc.,US,TECH
 Booz Allen Hamilton Holding Corporation,US,TECH
+Box Inc.,US,TECH
 Broadcom Inc.,US,TECH
+C3.ai Inc.,US,TECH
+CACI International Inc,US,TECH
 Cadence Design Systems Inc.,US,TECH
 CDW Corporation,US,TECH
 Ciena Corporation,US,TECH
+Cirrus Logic Inc.,US,TECH
 Cisco Systems Inc.,US,TECH
 Cloudflare Inc.,US,TECH
+Cognex Corporation,US,TECH
 Cognizant Technology Solutions Corporation,US,TECH
 Coherent Corp.,US,TECH
 Commvault Systems Inc.,US,TECH
@@ -9730,21 +9787,29 @@ CoreWeave Inc.,US,TECH
 Corning Incorporated,US,TECH
 Credo Technology Group Holding Ltd,US,TECH
 CrowdStrike Holdings Inc.,US,TECH
+D-Wave Quantum Inc.,US,TECH
 Datadog Inc.,US,TECH
 Dell Technologies Inc.,US,TECH
+DigitalOcean Holdings Inc.,US,TECH
 Docusign Inc.,US,TECH
+Dolby Laboratories Inc.,US,TECH
 DoorDash Inc.,US,TECH
 Dropbox Inc.,US,TECH
+DXC Technology Company,US,TECH
 Dynatrace Inc.,US,TECH
 eBay Inc.,US,TECH
+Entegris Inc.,US,TECH
 EPAM Systems Inc.,US,TECH
+Etsy Inc.,US,TECH
 Everpure Inc.,US,TECH
 Expedia Group Inc.,US,TECH
 F5 Inc.,US,TECH
 Fair Isaac Corporation,US,TECH
+Figma Inc.,US,TECH
 Fortinet Inc.,US,TECH
 Gartner Inc.,US,TECH
 Gen Digital Inc.,US,TECH
+GitLab Inc.,US,TECH
 GoDaddy Inc.,US,TECH
 Guidewire Software Inc.,US,TECH
 Hewlett Packard Enterprise Company,US,TECH
@@ -9754,23 +9819,31 @@ Intel Corporation,US,TECH
 International Business Machines Corporation,US,TECH
 Intuit Inc.,US,TECH
 IonQ Inc.,US,TECH
+Itron Inc.,US,TECH
 Jabil Inc.,US,TECH
 Keysight Technologies Inc.,US,TECH
 KLA Corporation,US,TECH
+Klaviyo Inc.,US,TECH
+Kyndryl Holdings Inc.,US,TECH
 Lam Research Corporation,US,TECH
+Lattice Semiconductor Corporation,US,TECH
 Leidos Holdings Inc.,US,TECH
 Lumentum Holdings Inc.,US,TECH
+Lyft Inc.,US,TECH
 Manhattan Associates Inc.,US,TECH
 Marvell Technology Inc.,US,TECH
+Match Group Inc.,US,TECH
 Meta Platforms Inc.,US,TECH
 Microchip Technology Incorporated,US,TECH
 Micron Technology Inc.,US,TECH
 Microsoft Corporation,US,TECH
+MKS Inc.,US,TECH
 MongoDB Inc.,US,TECH
 Monolithic Power Systems Inc.,US,TECH
 Motorola Solutions Inc.,US,TECH
 NetApp Inc.,US,TECH
 Netflix Inc.,US,TECH
+Netskope Inc.,US,TECH
 Nutanix Inc.,US,TECH
 NVIDIA Corporation,US,TECH
 Okta Inc.,US,TECH
@@ -9779,30 +9852,41 @@ Oracle Corporation,US,TECH
 Palantir Technologies Inc.,US,TECH
 Palo Alto Networks Inc.,US,TECH
 Paycom Software Inc.,US,TECH
+Paylocity Holding Corporation,US,TECH
 Pegasystems Inc.,US,TECH
 Pinterest Inc.,US,TECH
+Procore Technologies Inc.,US,TECH
 PTC Inc.,US,TECH
 Qorvo Inc.,US,TECH
 QUALCOMM Incorporated,US,TECH
 Qualys Inc.,US,TECH
+Rambus Inc.,US,TECH
 Rapid7 Inc.,US,TECH
 Reddit Inc.,US,TECH
+Rigetti Computing Inc.,US,TECH
+RingCentral Inc.,US,TECH
 Roblox Corporation,US,TECH
+Roku Inc.,US,TECH
 Roper Technologies Inc.,US,TECH
 Rubrik Inc.,US,TECH
+SailPoint Inc.,US,TECH
 Salesforce Inc.,US,TECH
 Samsara Inc.,US,TECH
 Sandisk Corporation,US,TECH
+Sanmina Corporation,US,TECH
+Science Applications International Corporation,US,TECH
 SentinelOne Inc.,US,TECH
 ServiceNow Inc.,US,TECH
 Skyworks Solutions Inc.,US,TECH
 Snap Inc.,US,TECH
 Snowflake Inc.,US,TECH
+SoundHound AI Inc.,US,TECH
 Strategy Inc,US,TECH
 Super Micro Computer Inc.,US,TECH
 Synopsys Inc.,US,TECH
 Take-Two Interactive Software Inc.,US,TECH
 Tenable Holdings Inc.,US,TECH
+Teradata Corporation,US,TECH
 Teradyne Inc.,US,TECH
 Texas Instruments Incorporated,US,TECH
 Trimble Inc.,US,TECH
@@ -9810,11 +9894,15 @@ Twilio Inc.,US,TECH
 Tyler Technologies Inc.,US,TECH
 Uber Technologies Inc.,US,TECH
 Ubiquiti Inc.,US,TECH
+UiPath Inc.,US,TECH
+Unity Software Inc.,US,TECH
+Varonis Systems Inc.,US,TECH
 Veeva Systems Inc.,US,TECH
 VeriSign Inc.,US,TECH
 Vertiv Holdings Co,US,TECH
 Western Digital Corporation,US,TECH
 Workday Inc.,US,TECH
+Workiva Inc.,US,TECH
 Zebra Technologies Corporation,US,TECH
 Zoom Communications Inc.,US,TECH
 Zscaler Inc.,US,TECH
