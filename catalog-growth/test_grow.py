@@ -7,6 +7,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import grow
 
@@ -714,6 +715,50 @@ class PriorityCountries(Case):
         self.assertEqual(len([c for c in night['cells'] if c.get('focus')]), 2)
         self.assertEqual(len(cells), len(set((c['country'], c['sector'], c.get('focus')) for c in night['cells'])))
         self.assertTrue({'ZA', 'KE', 'AU'} <= {c for c, _ in cells})
+
+    def test_a_focus_industry_that_keeps_coming_back_empty_rests_a_week(self):
+        focus = [{'country': 'US', 'sector': s, 'ask': 25, 'themes': ['official register of this industry']} for s in ('GOV', 'BANKING')]
+        self.set_plan(daily_min=1, daily_max=100, cells_per_night=12, cell_target=5, focus=focus)
+        (self.state / 'cells.json').write_text(json.dumps({'US|GOV': {'asked': 9, 'empty_streak': 6, 'last_asked': '2030-01-01'},
+                                                           'US|BANKING': {'asked': 9, 'empty_streak': 0, 'last_asked': '2030-01-01'}}))
+        def focused(day):
+            night = json.loads(self.run_cli('targets', '--json', '--date', day)[1])
+            return sorted(c['sector'] for c in night['cells'] if c.get('focus'))
+        self.assertEqual(focused('2030-01-02'), ['BANKING'])          # GOV rests, BANKING still yields
+        self.assertEqual(focused('2030-01-08'), ['BANKING', 'GOV'])   # after the week GOV is asked again
+
+    def test_the_night_is_shared_between_new_countries_and_those_already_there(self):
+        # 28 de diciembre de 2026: las celdas de los países nuevos, siempre más chicas, se llevaban toda la búsqueda.
+        sectors = VOCAB['sectors']
+        def night(stats=None, day='2030-01-20', **plan):
+            self.set_plan(**dict(dict(daily_min=1, daily_max=100, cells_per_night=8, cell_target=100,
+                                      new_countries={'ZA': 'AFRICA', 'KE': 'AFRICA'}), **plan))
+            (self.state / 'cells.json').write_text(json.dumps(stats or {}))
+            cells = json.loads(self.run_cli('targets', '--lane', 'registers', '--json', '--date', day)[1])['cells']
+            return [(c['country'], c['sector']) for c in cells]
+        self.assertEqual({c for c, _ in night()}, {'ZA', 'KE'})                # sin reparto, como antes
+        with mock.patch.object(grow, 'ESTABLISHED_MIN', 1):
+            cells = night(growth_cells=4)
+            new = [x for x in cells if x[0] in ('ZA', 'KE')]
+            old = [x for x in cells if x[0] not in ('ZA', 'KE')]
+            self.assertEqual((len(new), len(old), len(set(cells))), (4, 4, 8))
+            first = old[0][0]
+            # Lo pedido hace poco espera su turno: la noche siguiente salen otras celdas.
+            asked = {'%s|%s' % x: {'asked': 1, 'empty_streak': 0, 'last_asked': '2030-01-20'} for x in old}
+            self.assertFalse(set(old) & set(night(asked, '2030-01-21', growth_cells=4)))
+            # growth_first abre la vuelta.
+            other = sorted({c for c, _ in old} - {first} or {first})[-1]
+            self.assertEqual(night(growth_cells=4, growth_first=[other])[0][0], other)
+            # Cuando los países nuevos no llenan su parte, la usa la otra, y nada que descansa se pide.
+            resting = {'%s|%s' % (c, s): {'asked': 2, 'empty_streak': 2, 'last_asked': '2030-01-19'} for c in ('ZA', 'KE') for s in sectors}
+            self.assertFalse({c for c, _ in night(resting, growth_cells=4)} & {'ZA', 'KE'})
+            self.assertGreater(len(night(resting, growth_cells=4)), 4)
+
+    def test_the_share_of_the_night_is_checked(self):
+        for bad in ({'growth_cells': -1}, {'growth_cells': 61}, {'growth_cells': True}, {'growth_first': 'BR'}, {'growth_first': ['Brasil']}):
+            self.set_plan(**dict({'cells_per_night': 60}, **bad))
+            with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+                self.run_cli('status')
 
     def test_a_focus_is_checked(self):
         for bad in ([{'country': 'US', 'sector': 'GOV', 'ask': 99, 'themes': ['ministries and departments']}],

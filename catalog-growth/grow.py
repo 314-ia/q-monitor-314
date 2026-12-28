@@ -365,6 +365,16 @@ def load_plan(path):
     if not isinstance(plan['priority_countries'], list) or len(plan['priority_countries']) > 10 \
             or any(not isinstance(c, str) or not re.fullmatch('[A-Z]{2}', c) for c in plan['priority_countries']):
         die('plan.json: priority_countries debe ser una lista de hasta 10 códigos de país')
+    # Reparto de la búsqueda (28 de diciembre de 2026): de las celdas de la noche, cuántas van a los países que ya están en
+    # el catálogo (ESTABLISHED_MIN sitios o más) y siguen bajo su objetivo; el resto, a los países nuevos. Con 0, todo va
+    # primero a los nuevos, como antes. growth_first: países que abren cada vuelta de esa parte.
+    plan.setdefault('growth_cells', 0)
+    plan.setdefault('growth_first', [])
+    if type(plan['growth_cells']) is not int or not 0 <= plan['growth_cells'] <= plan['cells_per_night']:
+        die('plan.json: growth_cells fuera de rango')
+    if not isinstance(plan['growth_first'], list) or len(plan['growth_first']) > 10 \
+            or any(not isinstance(c, str) or not re.fullmatch('[A-Z]{2}', c) for c in plan['growth_first']):
+        die('plan.json: growth_first debe ser una lista de hasta 10 códigos de país')
     if type(plan['listing_cells']) is not int or not 1 <= plan['listing_cells'] <= 60:
         die('plan.json: listing_cells fuera de rango')
     # Foco (desde el 14 de diciembre de 2026): un país e industria que se busca a fondo, con una celda por
@@ -484,6 +494,32 @@ def cmd_index(a):
         index['catalog_rows'], len({d for c in index['cells'].values() for d in c['domains']}), len(index['cells']), index['catalog_sha256'][:12]))
 
 
+FOCUS_REST_DAYS = 7
+ESTABLISHED_MIN = 50     # sitios en el catálogo (más la cola) desde los que un país deja de contar como nuevo
+GROWTH_EVERY_DAYS = 5    # una celda de esos países no se repite antes de estos días mientras queden otras por pedir
+
+
+def growth_order(candidates, counts, stats, plan, day, limit):
+    """Hasta limit celdas de los países que ya están, por turnos: primero las que no se pidieron en los últimos días y,
+    entre ellas, las de growth_first; después, el país y la industria con menos celdas esta noche, la que hace más tiempo
+    que no se pide y la más chica. Así la búsqueda recorre todos los países y no vuelve cada noche sobre los mismos."""
+    today, countries, sectors, picked = datetime.date.fromisoformat(day), collections.Counter(), collections.Counter(), []
+
+    def key(x):
+        last = stats.get(x[0] + '|' + x[1], {}).get('last_asked') or ''
+        recent = bool(last) and (today - datetime.date.fromisoformat(last)).days < GROWTH_EVERY_DAYS
+        return (recent, x[0] not in plan['growth_first'], countries[x[0]], last, sectors[x[1]], counts[x[0] + '|' + x[1]], x)
+
+    rest = list(candidates)
+    while rest and len(picked) < limit:
+        item = min(rest, key=key)
+        rest.remove(item)
+        picked.append(item)
+        countries[item[0]] += 1
+        sectors[item[1]] += 1
+    return picked
+
+
 def targets(index, plan, rows, stats, day, lane='all'):
     """Las celdas a investigar esta noche, con todas las industrias representadas: primero las de los países nuevos
     y las de las industrias nuevas (en todos los países) hasta su objetivo; después, la celda más chica de cada
@@ -530,8 +566,17 @@ def targets(index, plan, rows, stats, day, lane='all'):
         phase = 'listings' if phase == 'growth' else phase + '+listings'
     if full:
         phase = 'priority'
-    # El foco va antes que todo: una celda por tema, sin objetivo ni descanso.
-    focused = [(f['country'], f['sector'], theme, f['ask']) for f in focus for theme in f['themes']]
+    # El foco va antes que todo: una celda por tema, sin objetivo. Desde el 27 de diciembre de 2026 una industria del foco
+    # que ya no da nada descansa FOCUS_REST_DAYS días (antes, ninguno): un foco agotado seguía ocupando cada noche lugares
+    # de otros países. Pasado el descanso se vuelve a preguntar; si sigue vacía, descansa otra vez. Las industrias del
+    # foco que todavía rinden siguen cada noche.
+    def focus_resting(f):
+        seen = stats.get(f['country'] + '|' + f['sector'], {})
+        if seen.get('empty_streak', 0) < 2 or not seen.get('last_asked'):
+            return False
+        return (datetime.date.fromisoformat(day) - datetime.date.fromisoformat(seen['last_asked'])).days < FOCUS_REST_DAYS
+
+    focused = [(f['country'], f['sector'], theme, f['ask']) for f in focus if not focus_resting(f) for theme in f['themes']]
     focused = focused[:max(0, plan['cells_per_night'] - len(listed_cells))]
     if focused:
         phase = 'focus+' + phase
@@ -541,6 +586,22 @@ def targets(index, plan, rows, stats, day, lane='all'):
     # Lo que ya recorre el foco tampoco entra aquí: antes ocupaba lugares que después se descartaban (16 de diciembre de 2026).
     focus_pairs = {(f['country'], f['sector']) for f in focus}
     pool = sorted((x for x in pool if not resting(x[0] + '|' + x[1]) and x not in taken and x not in focus_pairs), key=lambda x: (x[0] not in urgent, counts[x[0] + '|' + x[1]]))
+    # Parte de la noche para los países que ya están: sin esto, las celdas de los países nuevos, siempre más chicas, se
+    # llevaban toda la búsqueda y volvían vacías en su mayoría (121 de 202 el 27 de diciembre de 2026).
+    growth = []
+    if plan['growth_cells'] and not full:
+        total = collections.Counter()
+        for (c, s) in ((c, s) for c in everywhere for s in sectors):
+            total[c] += counts[c + '|' + s]
+        candidates = [(c, s) for c in everywhere if total[c] >= ESTABLISHED_MIN for s in sectors
+                      if counts[c + '|' + s] < plan['cell_target'] and not resting(c + '|' + s) and (c, s) not in taken and (c, s) not in focus_pairs]
+        fresh_pool = [x for x in pool if total[x[0]] < ESTABLISHED_MIN or x[0] in urgent]
+        # Si a una de las dos partes le faltan celdas, sus lugares los usa la otra.
+        share = max(min(plan['growth_cells'], room), room - len(fresh_pool))
+        growth = growth_order(candidates, counts, stats, plan, day, share)
+        if growth:
+            pool = [x for x in fresh_pool if x not in growth]
+            room -= len(growth)
     # Una celda por industria (la que menos tiene); si quedan lugares, las siguientes más chicas. Ninguna noche es de una sola industria.
     # Antes, todas las celdas de los países urgentes.
     chosen = [item for item in pool if item[0] in urgent][:room]
@@ -558,7 +619,7 @@ def targets(index, plan, rows, stats, day, lane='all'):
         rest.remove(item)
         chosen.append(item)
         tonight[item[0]] += 1
-    chosen = chosen[:room]
+    chosen = growth + chosen[:room]
     cells = list(listed_cells)
     for country, sector, theme, ask in focused + [(c, s, '', plan['ask_per_cell']) for c, s in chosen if (c, s) not in {(f['country'], f['sector']) for f in focus}]:
         key = country + '|' + sector
