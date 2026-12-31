@@ -1,0 +1,585 @@
+#!/usr/bin/env python3
+"""Tests of the self-check: python3 -B -m unittest -q test_check.py   (from this folder; no network beyond 127.0.0.1)
+
+The parts that talk to other machines are tested against servers started here: a DNS server written for the test,
+and `openssl s_server` where the installed OpenSSL knows the ML-KEM groups (skipped where it does not)."""
+import contextlib, http.client, io, json, os, pathlib, random, re, shutil, socket, struct, subprocess, sys, tempfile, threading, time, unittest
+
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import check, service
+
+KEY = '0123456789abcdef0123456789abcdef'
+OPENSSL = shutil.which('openssl')
+
+
+def free_port():
+    with socket.socket() as s: s.bind(('127.0.0.1', 0)); return s.getsockname()[1]
+
+
+def name_bytes(name): return b''.join(bytes([len(l)]) + l.encode() for l in name.split('.')) + b'\0'
+
+
+def dns_reply(query, answers, truncated=False, code=0):
+    """A DNS answer to `query`: answers are (type number, record data), owned by the name that was asked."""
+    i = 12
+    while query[i]: i += 1 + query[i]
+    body = b''.join(b'\xc0\x0c' + struct.pack('!HHIH', kind, 1, 60, len(data)) + data for kind, data in answers)
+    return query[:2] + struct.pack('!HHHHH', 0x8400 | (0x0200 if truncated else 0) | code, 1, len(answers), 0, 0) + query[12:i + 5] + body
+
+
+class Names(unittest.TestCase):
+    def test_host_names_are_normalized_and_everything_else_is_refused(self):
+        self.assertEqual(check.hostname(' WWW.Example.ORG. '), 'www.example.org')
+        self.assertEqual(check.hostname('xn--mnchen-3ya.de'), 'xn--mnchen-3ya.de')
+        for bad in ('', 'localhost', '1.2.3.4', '[::1]', 'a b.com', 'exa_mple.com', 'https://example.org', 'example.org/path', 'example.org:443', '-a.com', 'a-.com',
+                    'example.123', 'a..com', 'münchen.de', 'a' * 64 + '.com', '.'.join(['a' * 60] * 5), None, 7, ['example.org']):
+            with self.assertRaises(check.Refused, msg=repr(bad)) as e: check.hostname(bad)
+            self.assertEqual(e.exception.code, 'invalid_domain')
+
+    def test_the_record_depends_on_host_and_key_and_does_not_show_the_key(self):
+        name, value = check.record('www.example.org', KEY)
+        self.assertEqual(name, '_qmonitor-check.www.example.org')
+        # Pinned: records that people have already published must keep working. sha256('qmonitor-check:v1:<host>:<key>'), 40 hex digits.
+        self.assertEqual(value, 'qmonitor-check=134a4b68e6275026c856a15efaf04e0e567f2ae3'); self.assertNotIn(KEY, value)
+        self.assertEqual(check.record('www.example.org', KEY), (name, value))
+        self.assertNotEqual(check.record('example.org', KEY)[1], value); self.assertNotEqual(check.record('www.example.org', 'f' * 32)[1], value)
+        for bad in ('', 'F' * 32, 'g' * 32, 'f' * 31, 'f' * 33, None, 5):
+            with self.assertRaises(check.Refused) as e: check.record('www.example.org', bad)
+            self.assertEqual(e.exception.code, 'invalid_key')
+
+    def test_only_public_addresses_are_admissible(self):
+        for a in ('1.1.1.1', '93.184.215.14', '2606:4700:4700::1111'): self.assertTrue(check.admissible(a), a)
+        for a in ('127.0.0.1', '10.0.0.8', '192.168.0.1', '172.16.3.4', '169.254.169.254', '100.64.0.1', '0.0.0.0', '224.0.0.1', '::1', '::', 'fe80::1', 'fc00::1',
+                  '::ffff:10.0.0.1', '::ffff:1.1.1.1', '2002:0a00:0001::1', '64:ff9b::a00:1', 'example.org', ''):
+            self.assertFalse(check.admissible(a), a)
+
+    def test_addresses_drop_what_is_not_public(self):
+        look = lambda *found: (lambda host, port, **k: [(0, 0, 0, '', (a, port)) for a in found])
+        self.assertEqual(check.addresses('x.example.org', lookup=look('2606:4700::1', '10.0.0.1', '1.1.1.1', '1.1.1.1')), ['1.1.1.1', '2606:4700::1'])
+        with self.assertRaises(check.Refused) as e: check.addresses('x.example.org', lookup=look('127.0.0.1', '192.168.1.1'))
+        self.assertEqual(e.exception.code, 'no_public_address')
+        def missing(*a, **k): raise socket.gaierror('none')
+        with self.assertRaises(check.Refused) as e: check.addresses('x.example.org', lookup=missing)
+        self.assertEqual(e.exception.code, 'no_address')
+
+
+class Dns(unittest.TestCase):
+    """dns_query against a server of the test, on 127.0.0.1."""
+    def serve(self, answer, tcp_answer=None):
+        udp = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); udp.bind(('127.0.0.1', 0)); udp.settimeout(5); port = udp.getsockname()[1]
+        tcp = socket.socket(); tcp.bind(('127.0.0.1', port)); tcp.listen(1); tcp.settimeout(5)
+        self.addCleanup(udp.close); self.addCleanup(tcp.close); self.seen = []
+        def run():
+            try:
+                query, peer = udp.recvfrom(4096); self.seen.append(query); udp.sendto(answer(query), peer)
+                if tcp_answer:
+                    conn, _ = tcp.accept()
+                    with conn:
+                        size = struct.unpack('!H', conn.recv(2))[0]; query = conn.recv(size); reply = tcp_answer(query); conn.sendall(struct.pack('!H', len(reply)) + reply)
+            except OSError: pass
+        t = threading.Thread(target=run, daemon=True); t.start(); self.addCleanup(t.join, 6)
+        return port
+
+    def test_a_txt_answer_is_read_with_its_strings_joined(self):
+        port = self.serve(lambda q: dns_reply(q, [(16, b'\x03abc\x04defg'), (16, b'\x05other'), (99, b'\x01\x02')]))
+        code, answers = check.dns_query('_qmonitor-check.example.org', 'TXT', '127.0.0.1', port=port)
+        self.assertEqual(code, 0); self.assertEqual(answers, [('_qmonitor-check.example.org', 'TXT', 'abcdefg'), ('_qmonitor-check.example.org', 'TXT', 'other')])
+        flags, questions, additional = struct.unpack('!H', self.seen[0][2:4])[0], self.seen[0][4:6], self.seen[0][10:12]
+        self.assertEqual((flags, questions, additional), (0x0100, b'\0\1', b'\0\1'))          # recursion asked for, one question, EDNS
+
+    def test_name_servers_and_addresses_are_read_and_a_missing_name_gives_its_code(self):
+        port = self.serve(lambda q: dns_reply(q, [(2, name_bytes('NS1.Example.net')), (2, b'\x03ns2\xc0\x0c'), (1, bytes([192, 0, 2, 7])), (28, bytes(15) + b'\x01')]))
+        self.assertEqual(check.dns_query('example.org', 'NS', '127.0.0.1', recurse=False, port=port)[1],
+                         [('example.org', 'NS', 'ns1.example.net'), ('example.org', 'NS', 'ns2.example.org'), ('example.org', 'A', '192.0.2.7'), ('example.org', 'AAAA', '::1')])
+        self.assertEqual(struct.unpack('!H', self.seen[0][2:4])[0], 0)                          # no recursion asked of the zone's own server
+        port = self.serve(lambda q: dns_reply(q, [], code=3))
+        self.assertEqual(check.dns_query('nothing.example.org', 'TXT', '127.0.0.1', port=port), (3, []))
+
+    def test_a_truncated_answer_is_asked_again_over_tcp(self):
+        port = self.serve(lambda q: dns_reply(q, [], truncated=True), lambda q: dns_reply(q, [(16, b'\x04full')]))
+        self.assertEqual(check.dns_query('example.org', 'TXT', '127.0.0.1', port=port)[1], [('example.org', 'TXT', 'full')])
+
+    def test_an_answer_to_another_question_or_a_broken_one_is_an_error_not_a_crash(self):
+        port = self.serve(lambda q: b'\0\0' + dns_reply(q, [(16, b'\x01a')])[2:] if q[:2] != b'\0\0' else dns_reply(b'\1\1' + q[2:], []))
+        with self.assertRaises(check.DNS_ERRORS): check.dns_query('example.org', 'TXT', '127.0.0.1', port=port)
+        good = dns_reply(b'\x12\x34' + struct.pack('!HHHHH', 0x0100, 1, 0, 0, 0) + name_bytes('example.org') + struct.pack('!HH', 16, 1), [(16, b'\x03abc'), (2, b'\x03ns1\xc0\x0c')])
+        self.assertEqual(len(check._answers(good, 0x1234)[1]), 2)
+        rng = random.Random(314)
+        for _ in range(400):
+            bad = bytearray(good[:rng.randrange(len(good))] if rng.random() < .5 else good)
+            for _ in range(rng.randrange(4)):
+                if len(bad) > 2: bad[rng.randrange(2, len(bad))] = rng.randrange(256)
+            try: check._answers(bytes(bad), 0x1234)
+            except check.DNS_ERRORS: pass
+
+    def test_a_name_that_points_at_itself_does_not_loop(self):
+        with self.assertRaises(check.DNS_ERRORS): check._read_name(b'\0' * 12 + b'\xc0\x0c', 12)
+
+
+class FindTxt(unittest.TestCase):
+    NAME = '_qmonitor-check.www.example.org'
+
+    def net(self, zone_answer, resolver_txt=(), ns=('ns1.dns.example', 'ns2.dns.example'), ns_addresses=('198.51.100.1',), admit=lambda a: not a.startswith('10.')):
+        asked = self.asked = []
+        def query(name, kind, server, recurse=True):
+            asked.append((name, kind, server, recurse))
+            if server == 'resolver':
+                if kind == 'NS': return 0, [(name, 'NS', n) for n in ns] if name == 'example.org' else []
+                if isinstance(resolver_txt, Exception): raise resolver_txt
+                return 0, [(name, 'TXT', v) for v in resolver_txt]
+            return zone_answer(name, server)
+        return {'query': query, 'lookup': lambda host, port, **k: [(0, 0, 0, '', (a, port)) for a in ns_addresses], 'resolv': ['resolver'], 'admit': admit}
+
+    def test_the_servers_of_the_zone_are_asked_first_and_without_recursion(self):
+        values, source = check.find_txt(self.NAME, **self.net(lambda name, server: (0, [(name, 'TXT', 'qmonitor-check=abc')])))
+        self.assertEqual((values, source), (['qmonitor-check=abc'], 'authoritative'))
+        zones = [a[0] for a in self.asked if a[1] == 'NS']
+        self.assertEqual(zones, [self.NAME, 'www.example.org', 'example.org'])              # the closest zone; never the top-level domain alone
+        direct = [a for a in self.asked if a[2] != 'resolver']
+        self.assertTrue(direct); self.assertTrue(all(a == (self.NAME, 'TXT', '198.51.100.1', False) for a in direct)); self.assertLessEqual(len(direct), 3)
+
+    def test_a_zone_that_says_the_record_is_missing_is_believed(self):
+        self.assertEqual(check.find_txt(self.NAME, **self.net(lambda name, server: (3, []), resolver_txt=('stale',))), ([], 'authoritative'))
+
+    def test_the_resolver_is_asked_when_the_zone_cannot_be(self):
+        def down(name, server): raise TimeoutError()
+        self.assertEqual(check.find_txt(self.NAME, **self.net(down, resolver_txt=('v',))), (['v'], 'resolver'))
+        self.assertEqual(check.find_txt(self.NAME, **self.net(lambda n, s: (2, []), resolver_txt=('v',))), (['v'], 'resolver'))        # SERVFAIL
+        self.assertEqual(check.find_txt(self.NAME, **self.net(lambda n, s: (0, [(n, 'CNAME', 'elsewhere.example')]), resolver_txt=('v',))), (['v'], 'resolver'))
+
+    def test_a_name_server_on_a_private_address_is_never_asked(self):
+        values, source = check.find_txt(self.NAME, **self.net(lambda name, server: self.fail('asked a private address'), resolver_txt=('v',), ns_addresses=('10.0.0.5',)))
+        self.assertEqual((values, source), (['v'], 'resolver')); self.assertFalse([a for a in self.asked if a[2] != 'resolver'])
+        with self.assertRaises(check.Refused):                                            # with the real rule: this machine, a private network
+            check.find_txt(self.NAME, **{**self.net(lambda n, s: self.fail('asked'), resolver_txt=OSError('down'), ns_addresses=('127.0.0.1', '192.168.0.1')), 'admit': check.admissible})
+
+    def test_without_any_dns_the_check_is_refused(self):
+        def dead(name, kind, server, recurse=True): raise TimeoutError()
+        calls = []
+        with self.assertRaises(check.Refused) as e: check.find_txt(self.NAME, query=lambda *a, **k: (calls.append(a), dead(*a))[1], lookup=None, resolv=['r1', 'r2'])
+        self.assertEqual(e.exception.code, 'dns_unavailable'); self.assertLessEqual(len(calls), 4)       # it does not insist on a resolver that is down
+
+    def test_verified_needs_the_record_of_this_very_key(self):
+        name, value = check.record('www.example.org', KEY)
+        ok = lambda *values: self.net(lambda n, s: (0, [(n, 'TXT', v) for v in values]))
+        self.assertEqual(check.verified('www.example.org', KEY, **ok('v=spf1 -all', value)), (True, 'authoritative'))
+        self.assertEqual(check.verified('www.example.org', KEY, **ok(f' "{value.upper()}" ')), (True, 'authoritative'))
+        for wrong in ((), ('qmonitor-check=',), (value[:-1],), (value + '0',), (check.record('www.example.org', 'f' * 32)[1],), (check.record('example.org', KEY)[1],)):
+            self.assertEqual(check.verified('www.example.org', KEY, **ok(*wrong)), (False, 'authoritative'), wrong)
+
+
+def parse_hello(record):
+    """The fields of a ClientHello that the tests look at."""
+    kind, _, size = struct.unpack('!BHH', record[:5]); message = record[5:]
+    assert kind == 22 and size == len(message) and message[0] == 1 and int.from_bytes(message[1:4], 'big') == len(message) - 4
+    i = 4 + 2 + 32; i += 1 + message[i]; suites = message[i + 2:i + 2 + struct.unpack('!H', message[i:i + 2])[0]]; i += 2 + len(suites); i += 1 + message[i]
+    end = i + 2 + struct.unpack('!H', message[i:i + 2])[0]; i += 2; ext = {}
+    while i < end:
+        k, n = struct.unpack('!HH', message[i:i + 4]); ext[k] = message[i + 4:i + 4 + n]; i += 4 + n
+    assert end == len(message)
+    return suites, ext
+
+
+def server_hello(group=None, version=0x0304, retry=False, extensions=True):
+    ext = b''
+    if version: ext += struct.pack('!HHH', 43, 2, version)
+    if group: ext += struct.pack('!HHH', 51, 2, group) if retry else struct.pack('!HHHH', 51, 4 + 4, group, 4) + b'\1\2\3\4'
+    body = b'\x03\x03' + (check.RETRY if retry else bytes(range(32))) + b'\x20' + bytes(32) + b'\x13\x01\x00' + (struct.pack('!H', len(ext)) + ext if extensions else b'')
+    return b'\x02' + len(body).to_bytes(3, 'big') + body
+
+
+class Hello(unittest.TestCase):
+    def test_the_greeting_offers_one_key_share_and_only_tls_13(self):
+        suites, ext = parse_hello(check.client_hello('www.example.org'))
+        self.assertEqual(suites, b'\x13\x01\x13\x02\x13\x03')
+        self.assertEqual(ext[0], b'\x00\x12\x00\x00\x0fwww.example.org'); self.assertEqual(ext[43], b'\x02\x03\x04')
+        groups = struct.unpack('!6H', ext[10][2:]); self.assertEqual(groups[0], 0x11EC); self.assertIn(0x001D, groups); self.assertIn(0x0017, groups)
+        size, group, length = struct.unpack('!HHH', ext[51][:6]); share = ext[51][6:]
+        self.assertEqual((group, length, size), (0x11EC, 1184 + 32, len(ext[51]) - 2)); self.assertEqual(len(share), 1216)
+        packed = share[:1152]                                                       # every ML-KEM coefficient below q, as a server checks
+        for j in range(0, 1152, 3):
+            a, b = packed[j] | ((packed[j + 1] & 0x0F) << 8), (packed[j + 1] >> 4) | (packed[j + 2] << 4)
+            self.assertLess(a, 3329); self.assertLess(b, 3329)
+        self.assertNotEqual(check.client_hello('www.example.org'), check.client_hello('www.example.org'))
+
+    def test_the_first_answer_of_a_server_is_read(self):
+        self.assertEqual(check.read_hello(server_hello(0x11EC)), (False, 0x0304, 0x11EC))
+        self.assertEqual(check.read_hello(server_hello(0x001D, retry=True)), (True, 0x0304, 0x001D))
+        self.assertEqual(check.read_hello(server_hello(version=None)), (False, None, None))
+        self.assertEqual(check.read_hello(server_hello(extensions=False)), (False, None, None))
+        with self.assertRaises(ValueError): check.read_hello(b'\x0b' + server_hello(0x11EC)[1:])
+        good, rng = server_hello(0x11EC), random.Random(314)
+        for _ in range(400):
+            bad = bytearray(good[:rng.randrange(1, len(good))] if rng.random() < .5 else good)
+            for _ in range(rng.randrange(4)): bad[rng.randrange(len(bad))] = rng.randrange(256)
+            try: check.read_hello(bytes(bad))
+            except (ValueError, IndexError, struct.error): pass
+
+    def probe_of(self, *records):
+        """probe() against a server of the test that sends these bytes and closes."""
+        listener = socket.socket(); listener.bind(('127.0.0.1', 0)); listener.listen(1); listener.settimeout(5); self.addCleanup(listener.close); got = []
+        def run():
+            try:
+                conn, _ = listener.accept()
+                with conn: got.append(conn.recv(4096)); conn.sendall(b''.join(records))
+            except OSError: pass
+        t = threading.Thread(target=run, daemon=True); t.start()
+        out = check.probe('www.example.org', '127.0.0.1', timeout=3, port=listener.getsockname()[1]); t.join(5)
+        self.assertEqual(got[0][:3], b'\x16\x03\x01')
+        return out
+
+    def test_what_the_server_chose_becomes_the_result(self):
+        record = lambda message, kind=0x16: struct.pack('!BHH', kind, 0x0303, len(message)) + message
+        self.assertEqual(self.probe_of(record(server_hello(0x11EC))), {'result': 'hybrid', 'group': 'X25519MLKEM768', 'detail': 'hello'})
+        self.assertEqual(self.probe_of(record(server_hello(0x11EB, retry=True))), {'result': 'other_hybrid', 'group': 'SecP256r1MLKEM768', 'detail': 'retry'})
+        self.assertEqual(self.probe_of(record(server_hello(0x001D, retry=True))), {'result': 'classical', 'group': 'X25519', 'detail': 'retry'})
+        self.assertEqual(self.probe_of(record(server_hello(0x4242)))['group'], '0x4242')
+        self.assertEqual(self.probe_of(record(server_hello(version=None)))['result'], 'no_tls13')
+        self.assertEqual(self.probe_of(record(b'\x02\x46', 0x15))['result'], 'no_tls13')          # alert: protocol_version
+        self.assertEqual(self.probe_of(record(b'\x02\x28', 0x15))['result'], 'inconclusive')      # alert: handshake_failure
+        hello = server_hello(0x11EC)
+        self.assertEqual(self.probe_of(record(hello[:20]), record(hello[20:]))['result'], 'hybrid')   # a message split in two records
+        for junk in (b'', b'HTTP/1.1 400 Bad Request\r\n\r\n', record(b'\x02\x00\x00\x02ab'), b'\x16\x03\x03\xff\xff'):
+            self.assertEqual(self.probe_of(junk)['result'], 'inconclusive', junk)
+
+    def test_a_site_that_does_not_answer_is_inconclusive(self):
+        self.assertEqual(check.probe('www.example.org', '127.0.0.1', timeout=2, port=free_port())['result'], 'inconclusive')
+
+
+@unittest.skipUnless(OPENSSL, 'no openssl program')
+class Certificates(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.dir = tempfile.TemporaryDirectory(); cls.addClassCleanup(cls.dir.cleanup)
+
+    def make(self, *key, days=30):
+        base = os.path.join(self.dir.name, re.sub(r'\W', '_', '-'.join(key)))
+        done = subprocess.run([OPENSSL, 'req', '-x509', '-newkey', key[0], *sum((['-pkeyopt', o] for o in key[1:]), []), '-nodes', '-keyout', base + '.key', '-out', base + '.pem',
+                               '-subj', '/CN=www.example.org', '-addext', 'subjectAltName=DNS:www.example.org', '-days', str(days)], capture_output=True, text=True, timeout=60)
+        if done.returncode: self.skipTest('this openssl does not make %s keys' % key[0])
+        der = subprocess.run([OPENSSL, 'x509', '-in', base + '.pem', '-outform', 'DER'], capture_output=True, timeout=30, check=True).stdout
+        return der, base
+
+    def test_the_key_of_a_certificate_and_its_place_in_the_nist_dates(self):
+        for key, name, status in ((('rsa', 'rsa_keygen_bits:2048'), 'RSA 2048', 'large'), (('rsa', 'rsa_keygen_bits:1024'), 'RSA 1024', 'weak'), (('rsa', 'rsa_keygen_bits:3072'), 'RSA 3072', 'large'),
+                                  (('ec', 'ec_paramgen_curve:P-256'), 'ECDSA P-256', 'small'), (('ec', 'ec_paramgen_curve:P-384'), 'ECDSA P-384', 'large'),
+                                  (('ec', 'ec_paramgen_curve:secp256k1'), 'ECDSA (other curve)', 'unlisted'), (('ed25519',), 'Ed25519', 'small'), (('ed448',), 'Ed448', 'large')):
+            with self.subTest(name):
+                found = check.certificate(self.make(*key)[0])
+                self.assertEqual((found['key'], found['status']), (name, status)); self.assertRegex(found['not_after'], r'^20\d\d-\d\d-\d\d$')
+
+    def test_a_post_quantum_certificate_is_recognized(self):
+        self.assertEqual(check.certificate(self.make('mldsa65')[0])['key'], 'ML-DSA-65'); self.assertEqual(check.status('ML-DSA-65'), 'pqc')
+
+    def test_the_expiry_date_is_the_certificate_s(self):
+        import datetime
+        expected = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=400)).date()
+        found = datetime.date.fromisoformat(check.certificate(self.make('ed25519', days=400)[0])['not_after'])
+        self.assertLessEqual(abs((found - expected).days), 1)
+
+    def test_broken_certificates_raise_what_the_caller_expects(self):
+        good, rng = self.make('ec', 'ec_paramgen_curve:P-256')[0], random.Random(314)
+        for _ in range(400):
+            bad = bytearray(good[:rng.randrange(len(good))] if rng.random() < .4 else good)
+            for _ in range(rng.randrange(1, 4)):
+                if bad: bad[rng.randrange(len(bad))] = rng.randrange(256)
+            try: check.certificate(bytes(bad))
+            except (ValueError, IndexError, TypeError): pass
+
+    def serve(self, *options):
+        """An `openssl s_server` on 127.0.0.1 with a self-signed certificate; its port."""
+        _, base = self.make('ec', 'ec_paramgen_curve:P-256'); port = free_port()
+        server = subprocess.Popen([OPENSSL, 's_server', '-accept', f'127.0.0.1:{port}', '-cert', base + '.pem', '-key', base + '.key', '-www', *options],
+                                  stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        self.addCleanup(server.wait, 5); self.addCleanup(server.terminate)
+        for _ in range(50):
+            if server.poll() is not None: self.skipTest('this openssl does not serve with ' + ' '.join(options))
+            try: socket.create_connection(('127.0.0.1', port), .2).close(); return port
+            except OSError: time.sleep(.1)
+        self.skipTest('openssl s_server did not start')
+
+    def test_a_real_server_answers_the_hand_made_greeting(self):
+        for options, result, group in ((('-groups', 'X25519MLKEM768'), 'hybrid', 'X25519MLKEM768'), (('-groups', 'X25519'), 'classical', 'X25519'),
+                                       (('-groups', 'SecP256r1MLKEM768'), 'other_hybrid', 'SecP256r1MLKEM768'), (('-groups', 'P-384'), 'classical', 'P-384'), (('-tls1_2',), 'no_tls13', None)):
+            with self.subTest(options):
+                found = check.probe('www.example.org', '127.0.0.1', timeout=4, port=self.serve(*options))
+                self.assertEqual((found['result'], found['group']), (result, group), found)
+
+    def test_an_ordinary_handshake_reads_version_validity_and_key(self):
+        found = check.handshake('www.example.org', '127.0.0.1', timeout=4, port=self.serve('-groups', 'X25519:P-256'))
+        self.assertEqual(found['version'], 'TLSv1.3'); self.assertIs(found['valid'], False); self.assertEqual(found['error'], 'self_signed')
+        self.assertEqual(found['certificate']['key'], 'ECDSA P-256')
+        self.assertEqual(check.handshake('www.example.org', '127.0.0.1', timeout=4, port=self.serve('-tls1_2'))['version'], 'TLSv1.2')
+        closed = check.handshake('www.example.org', '127.0.0.1', timeout=2, port=free_port())
+        self.assertEqual((closed['version'], closed['error']), (None, 'connection'))
+
+
+class Whole(unittest.TestCase):
+    CERT = {'key': 'ECDSA P-256', 'status': 'small', 'not_after': '2027-02-26'}
+
+    def run_check(self, version='TLSv1.3', valid=True, result='hybrid', addresses=('192.0.2.1',), dead=()):
+        self.connected, self.asked = [], []
+        def connect(host, address):
+            self.connected.append(address)
+            if address in dead: return {'version': None, 'valid': None, 'error': 'connection', 'certificate': None}
+            return {'version': version, 'valid': valid, 'error': None if valid else 'expired', 'certificate': self.CERT}
+        def ask(host, address): self.asked.append(address); return {'result': result, 'group': 'X25519MLKEM768' if result == 'hybrid' else 'X25519', 'detail': 'hello'}
+        return check.check('www.example.org', resolve=lambda host: list(addresses), connect=connect, ask=ask)
+
+    def test_how_the_observatory_would_count_the_site(self):
+        for kwargs, counted in (({}, 'pqc'), ({'result': 'classical'}, 'no_pqc'), ({'result': 'no_tls13'}, 'no_pqc'), ({'result': 'other_hybrid'}, 'uncertain'),
+                                ({'result': 'inconclusive'}, 'not_conclusive'), ({'valid': False}, 'not_conclusive'), ({'version': 'TLSv1.2'}, 'no_pqc')):
+            with self.subTest(kwargs): self.assertEqual(self.run_check(**kwargs)['observatory'], counted)
+
+    def test_the_result_says_what_was_measured_and_nothing_else(self):
+        r = self.run_check()
+        self.assertEqual(set(r), {'domain', 'address', 'checked_at', 'tls', 'key_exchange', 'certificate', 'observatory'})
+        self.assertEqual((r['domain'], r['address'], r['certificate'], r['tls']), ('www.example.org', '192.0.2.1', self.CERT, {'version': 'TLSv1.3', 'certificate_valid': True, 'certificate_error': None}))
+        self.assertEqual(self.run_check(valid=False)['tls']['certificate_error'], 'expired'); json.dumps(r)
+
+    def test_the_address_is_resolved_once_and_used_for_every_connection(self):
+        r = self.run_check(addresses=('192.0.2.1', '192.0.2.2', '192.0.2.3'), dead=('192.0.2.1',))
+        self.assertEqual((self.connected, self.asked, r['address']), (['192.0.2.1', '192.0.2.2'], ['192.0.2.2'], '192.0.2.2'))
+        self.run_check(version='TLSv1.2'); self.assertEqual(self.asked, [])                    # no greeting for a site without TLS 1.3
+        with self.assertRaises(check.Refused) as e: self.run_check(addresses=('192.0.2.1', '192.0.2.2', '192.0.2.3'), dead=('192.0.2.1', '192.0.2.2'))
+        self.assertEqual(e.exception.code, 'unreachable'); self.assertEqual(self.connected, ['192.0.2.1', '192.0.2.2'])
+
+
+class Limits(unittest.TestCase):
+    def test_a_limit_counts_within_its_window_only(self):
+        now = [0.0]; limit = service.Limiter(3, window=60, clock=lambda: now[0])
+        self.assertEqual([limit.allow('a') for _ in range(4)], [True, True, True, False]); self.assertTrue(limit.allow('b'))
+        now[0] = 59; self.assertFalse(limit.allow('a')); now[0] = 61; self.assertTrue(limit.allow('a'))
+
+    def test_keys_nobody_asks_about_are_forgotten(self):
+        now = [0.0]; limit = service.Limiter(3, window=60, clock=lambda: now[0])
+        for i in range(5002): limit.allow(i)
+        now[0] = 100; limit.allow('new'); self.assertLess(len(limit.events), 10)
+
+
+class Record(unittest.TestCase):
+    """The record of requests: who asked about which site and what happened. Never the key, never the result."""
+    def setUp(self):
+        import datetime
+        self.dt = datetime; tmp = tempfile.TemporaryDirectory(); self.addCleanup(tmp.cleanup); self.folder = pathlib.Path(tmp.name)
+        self.now = [datetime.datetime(2026, 12, 31, 23, 59, 58, tzinfo=datetime.timezone.utc)]
+
+    def journal(self, **kwargs): return service.Journal(self.folder, clock=lambda: self.now[0], **kwargs)
+
+    def test_one_line_per_request_in_the_file_of_its_day(self):
+        j = self.journal(); j.note('203.0.113.9', 'www.example.org', 'checked'); j.note('2001:db8::7', 'other.example.org', 'no-record')
+        self.now[0] += self.dt.timedelta(seconds=5); j.note('203.0.113.9', 'www.example.org', 'failed:unreachable')
+        self.assertEqual(sorted(f.name for f in self.folder.iterdir()), ['checks-2026-12-31.log', 'checks-2027-01-01.log'])
+        self.assertEqual((self.folder / 'checks-2026-12-31.log').read_text(), '2026-12-31T23:59:58Z\t203.0.113.9\twww.example.org\tchecked\n2026-12-31T23:59:58Z\t2001:db8::7\tother.example.org\tno-record\n')
+        self.assertEqual((self.folder / 'checks-2027-01-01.log').read_text(), '2027-01-01T00:00:03Z\t203.0.113.9\twww.example.org\tfailed:unreachable\n')
+        self.assertEqual((self.folder / 'checks-2026-12-31.log').stat().st_mode & 0o777, 0o640)
+
+    def test_what_is_older_than_twelve_months_is_deleted(self):
+        self.assertEqual(service.KEEP_DAYS, 365)
+        for name in ('checks-2025-12-30.log', 'checks-2025-12-31.log', 'checks-2026-01-01.log', 'checks-2026-12-30.log', 'notes.txt', 'checks-old.log'): (self.folder / name).write_text('x\n')
+        self.journal().note('203.0.113.9', 'www.example.org', 'checked')
+        self.assertEqual(sorted(f.name for f in self.folder.iterdir()), ['checks-2025-12-31.log', 'checks-2026-01-01.log', 'checks-2026-12-30.log', 'checks-2026-12-31.log', 'checks-old.log', 'notes.txt'])
+
+    def test_a_flood_cannot_fill_the_disk_and_a_restart_does_not_reset_the_count(self):
+        j = self.journal(cap=5)
+        for i in range(9): j.note('203.0.113.9', 'www.example.org', 'limited')
+        lines = (self.folder / 'checks-2026-12-31.log').read_text().splitlines()
+        self.assertEqual(len(lines), 5); self.assertTrue(lines[-1].endswith('\tlog-full')); self.assertTrue(lines[-2].endswith('\tlimited'))
+        again = self.journal(cap=5); again.note('203.0.113.9', 'www.example.org', 'checked')
+        self.assertEqual(len((self.folder / 'checks-2026-12-31.log').read_text().splitlines()), 5)
+        self.now[0] += self.dt.timedelta(days=1); again.note('203.0.113.9', 'www.example.org', 'checked')        # a new day starts a new count
+        self.assertEqual((self.folder / 'checks-2027-01-01.log').read_text().count('\n'), 1)
+
+    def test_without_a_folder_nothing_is_written_and_a_folder_that_fails_does_not_stop_the_service(self):
+        service.Journal(None).note('203.0.113.9', 'www.example.org', 'checked'); self.assertEqual(list(self.folder.iterdir()), [])
+        with contextlib.redirect_stderr(io.StringIO()) as err: service.Journal(self.folder / 'missing' / 'deeper', clock=lambda: self.now[0]).note('203.0.113.9', 'www.example.org', 'checked')
+        self.assertIn('could not be written', err.getvalue()); self.assertNotIn('example.org', err.getvalue())
+
+
+class Service(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory(); self.addCleanup(tmp.cleanup); self.folder = pathlib.Path(tmp.name)
+        self.state = service.State(log=self.folder); self.calls = []
+        self.state.verified = lambda domain, key: (self.calls.append(('verified', domain, key)), (domain == 'mine.example.org', 'authoritative'))[1]
+        self.state.check = lambda domain: (self.calls.append(('check', domain)), {'domain': domain, 'key_exchange': {'result': 'hybrid'}})[1]
+        old = service.STATE; service.STATE = self.state; self.addCleanup(setattr, service, 'STATE', old)
+        self.server = service.ThreadingHTTPServer(('127.0.0.1', 0), service.Handler); self.server.daemon_threads = True; self.port = self.server.server_address[1]
+        threading.Thread(target=self.server.serve_forever, daemon=True).start(); self.addCleanup(self.server.server_close); self.addCleanup(self.server.shutdown)
+        self.log = io.StringIO(); guard = contextlib.redirect_stderr(self.log); guard.__enter__(); self.addCleanup(guard.__exit__, None, None, None)
+
+    def ask(self, method='POST', path='/check/api/run', body=None, headers=None, raw=None):
+        conn = http.client.HTTPConnection('127.0.0.1', self.port, timeout=10); self.addCleanup(conn.close)
+        data = raw if raw is not None else json.dumps(body).encode() if body is not None else None
+        conn.request(method, path, body=data, headers={'Content-Type': 'application/json', **(headers or {})} if method == 'POST' else (headers or {}))
+        answer = conn.getresponse(); text = answer.read()
+        return answer.status, (json.loads(text) if answer.getheader('Content-Type') == 'application/json' and text else text), answer
+
+    def test_the_page_is_served_with_its_restrictions(self):
+        status, text, answer = self.ask('GET', '/check/')
+        self.assertEqual(status, 200); self.assertIn(b'<script src="app.js"></script>', text); self.assertEqual(answer.getheader('Content-Type'), 'text/html; charset=utf-8')
+        policy = answer.getheader('Content-Security-Policy')
+        for part in ("default-src 'none'", "script-src 'self'", "style-src 'self'", "connect-src 'self'", "form-action 'none'", "frame-ancestors 'none'"): self.assertIn(part, policy)
+        self.assertEqual(answer.getheader('Cache-Control'), 'no-store, no-transform'); self.assertEqual(answer.getheader('Referrer-Policy'), 'no-referrer')
+        self.assertEqual(self.ask('GET', '/check/app.js')[0], 200); self.assertEqual(self.ask('GET', '/check/style.css')[0], 200)
+        self.assertEqual(self.ask('GET', '/')[0], 302); self.assertEqual(self.ask('HEAD', '/check/')[1], b'')
+        for path in ('/check/service.py', '/check/../service.py', '/check/api/run', '/check/index.html', '/etc/passwd', '/check/x?lang=es'): self.assertEqual(self.ask('GET', path)[0], 404, path)
+        self.assertEqual(self.ask('GET', '/check/?lang=es')[0], 200)                          # the language travels in the query
+
+    def test_without_the_record_the_site_is_not_touched(self):
+        status, body, _ = self.ask(body={'domain': 'other.example.org', 'key': KEY})
+        name, value = check.record('other.example.org', KEY)
+        self.assertEqual((status, body), (403, {'error': 'not_verified', 'dns': 'authoritative', 'record': {'name': name, 'value': value}}))
+        self.assertEqual(self.calls, [('verified', 'other.example.org', KEY)])
+
+    def test_with_the_record_the_result_comes_back(self):
+        status, body, _ = self.ask(body={'domain': 'Mine.Example.org.', 'key': KEY}, headers={'Sec-Fetch-Site': 'same-origin', 'Origin': f'http://127.0.0.1:{self.port}'})
+        self.assertEqual(status, 200); self.assertEqual(body, {'domain': 'mine.example.org', 'key_exchange': {'result': 'hybrid'}, 'dns': 'authoritative'})
+        self.assertEqual(self.calls, [('verified', 'mine.example.org', KEY), ('check', 'mine.example.org')])
+
+    def test_requests_that_are_not_the_page_s_are_refused_before_any_dns(self):
+        good = {'domain': 'mine.example.org', 'key': KEY}
+        for expected, kwargs in ((403, {'body': good, 'headers': {'Sec-Fetch-Site': 'cross-site'}}), (403, {'body': good, 'headers': {'Sec-Fetch-Site': 'same-site'}}),
+                                 (403, {'body': good, 'headers': {'Origin': 'https://elsewhere.example'}}), (415, {'body': good, 'headers': {'Content-Type': 'text/plain'}}),
+                                 (415, {'body': good, 'headers': {'Content-Type': 'application/x-www-form-urlencoded'}}), (413, {'raw': b'{"domain":"' + b'a' * 600 + b'"}'}),
+                                 (400, {'raw': b'not json'}), (400, {'raw': b'[1,2]'}), (400, {'raw': b'\xff\xfe'}), (400, {'body': {'domain': 'mine.example.org'}}),
+                                 (400, {'body': {**good, 'port': 8443}}), (400, {'body': {'domain': '127.0.0.1', 'key': KEY}}), (400, {'body': {'domain': 'localhost', 'key': KEY}}),
+                                 (400, {'body': {'domain': ['mine.example.org'], 'key': KEY}}), (400, {'body': {'domain': 'mine.example.org', 'key': 'short'}}),
+                                 (400, {'body': {'domain': 'mine.example.org', 'key': 5}}), (404, {'path': '/check/api/other', 'body': good}), (404, {'path': '/check/', 'body': good})):
+            with self.subTest(kwargs): self.assertEqual(self.ask(**kwargs)[0], expected)
+        self.assertEqual(self.calls, [])
+
+    def test_the_limits_hold(self):
+        for i in range(service.MAX_DOMAIN): self.assertEqual(self.ask(body={'domain': 'other.example.org', 'key': KEY})[0], 403)
+        self.assertEqual(self.ask(body={'domain': 'other.example.org', 'key': KEY})[:2], (429, {'error': 'rate_limited'}))
+        self.assertEqual(self.ask(body={'domain': 'another.example.org', 'key': KEY})[0], 403)             # another site is not affected
+        for i in range(service.MAX_CLIENT): self.state.client.allow('127.0.0.1')
+        self.assertEqual(self.ask(body={'domain': 'third.example.org', 'key': KEY})[0], 429)
+        self.assertEqual(len(self.calls), service.MAX_DOMAIN + 1)
+
+    def test_the_visitor_is_the_one_the_web_server_names(self):
+        for i in range(service.MAX_CLIENT): self.state.client.allow('203.0.113.9')
+        self.assertEqual(self.ask(body={'domain': 'other.example.org', 'key': KEY}, headers={'X-Real-IP': '203.0.113.9'})[0], 429)
+        self.assertEqual(self.ask(body={'domain': 'other.example.org', 'key': KEY}, headers={'X-Real-IP': '203.0.113.10'})[0], 403)
+
+    def test_no_more_than_two_checks_at_once(self):
+        self.assertTrue(self.state.slots.acquire(blocking=False)); self.assertTrue(self.state.slots.acquire(blocking=False))
+        self.assertEqual(self.ask(body={'domain': 'mine.example.org', 'key': KEY})[:2], (503, {'error': 'busy'})); self.assertEqual(self.calls, [])
+        self.state.slots.release(); self.assertEqual(self.ask(body={'domain': 'mine.example.org', 'key': KEY})[0], 200)
+        self.assertTrue(self.state.slots.acquire(blocking=False)); self.state.slots.release(); self.state.slots.release()      # the slot was given back
+
+    def test_a_failure_inside_does_not_reach_the_visitor(self):
+        def refuse(domain): raise check.Refused('unreachable', 'secret detail')
+        def crash(domain): raise RuntimeError('secret detail')
+        self.state.check = refuse; self.assertEqual(self.ask(body={'domain': 'mine.example.org', 'key': KEY})[:2], (502, {'error': 'unreachable'}))
+        self.state.check = crash; self.assertEqual(self.ask(body={'domain': 'mine.example.org', 'key': KEY})[:2], (500, {'error': 'internal'}))
+        def no_dns(domain, key): raise check.Refused('dns_unavailable')
+        self.state.verified = no_dns; self.assertEqual(self.ask(body={'domain': 'mine.example.org', 'key': KEY})[:2], (502, {'error': 'dns_unavailable'}))
+        self.assertTrue(self.state.slots.acquire(blocking=False)); self.assertTrue(self.state.slots.acquire(blocking=False))
+
+    def record(self): return [line.split('\t')[1:] for f in sorted(self.folder.iterdir()) for line in f.read_text().splitlines()]
+
+    def test_each_request_is_recorded_with_visitor_site_and_outcome_and_nothing_else(self):
+        self.state.check = lambda domain: {'domain': domain, 'address': '192.0.2.44', 'key_exchange': {'result': 'hybrid', 'group': 'X25519MLKEM768'}, 'certificate': {'key': 'ECDSA P-256'}}
+        self.ask(body={'domain': 'mine.example.org', 'key': KEY}, headers={'X-Real-IP': '203.0.113.9'})
+        self.ask(body={'domain': 'other.example.org', 'key': KEY}, headers={'X-Real-IP': '2001:db8::7'})
+        def refuse(domain): raise check.Refused('unreachable', 'detail')
+        self.state.check = refuse; self.ask(body={'domain': 'mine.example.org', 'key': KEY}, headers={'X-Real-IP': '203.0.113.9'})
+        self.state.slots.acquire(); self.state.slots.acquire(); self.ask(body={'domain': 'mine.example.org', 'key': KEY}, headers={'X-Real-IP': '203.0.113.9'}); self.state.slots.release(); self.state.slots.release()
+        for i in range(service.MAX_CLIENT): self.state.client.allow('203.0.113.50')
+        self.ask(body={'domain': 'mine.example.org', 'key': KEY}, headers={'X-Real-IP': '203.0.113.50'})
+        self.assertEqual(self.record(), [['203.0.113.9', 'mine.example.org', 'checked'], ['2001:db8::7', 'other.example.org', 'no-record'], ['203.0.113.9', 'mine.example.org', 'failed:unreachable'],
+                                         ['203.0.113.9', 'mine.example.org', 'busy'], ['203.0.113.50', 'mine.example.org', 'limited']])
+        text = ''.join(f.read_text() for f in self.folder.iterdir())
+        for secret in (KEY, 'qmonitor-check=', 'hybrid', 'X25519', 'ECDSA', '192.0.2.44', 'detail'): self.assertNotIn(secret, text)
+        self.assertRegex(text.splitlines()[0], r'^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ\t203\.0\.113\.9\tmine\.example\.org\tchecked$')
+
+    def test_requests_that_name_no_valid_site_are_not_recorded(self):
+        for kwargs in ({'raw': b'not json'}, {'body': {'domain': '127.0.0.1', 'key': KEY}}, {'body': {'domain': 'mine.example.org', 'key': 'short'}}, {'body': {'domain': 'mine.example.org', 'key': KEY}, 'headers': {'Sec-Fetch-Site': 'cross-site'}}):
+            self.ask(**kwargs)
+        self.ask('GET', '/check/'); self.assertEqual(self.record(), [])
+
+    def test_only_an_address_is_taken_from_the_web_server_s_header(self):
+        for sent in ('not an address', '203.0.113.9\tinjected', '203.0.113.9, 10.0.0.1', '', ' 203.0.113.77 '):
+            self.ask(body={'domain': 'other.example.org', 'key': KEY}, headers={'X-Real-IP': sent} if sent else {})
+        self.assertEqual([r[0] for r in self.record()], ['127.0.0.1', '127.0.0.1', '127.0.0.1', '127.0.0.1', '203.0.113.77'])
+
+    def test_the_output_of_the_service_never_carries_the_site_or_the_key(self):
+        self.ask(body={'domain': 'mine.example.org', 'key': KEY}); self.ask(body={'domain': 'other.example.org', 'key': KEY})
+        self.ask('GET', '/check/mine.example.org'); self.ask('GET', '/check/?d=mine.example.org&k=' + KEY); self.ask('GET', '/check/')
+        time.sleep(.1); log = self.log.getvalue()
+        self.assertIn('POST /check/api/run 200', log); self.assertIn('POST /check/api/run 403', log); self.assertEqual(log.count('GET /check/ 200'), 2); self.assertIn('GET - 404', log)
+        for secret in ('example.org', KEY, 'qmonitor-check='): self.assertNotIn(secret, log)
+
+
+class Page(unittest.TestCase):
+    html = (HERE / 'page/index.html').read_text(); js = (HERE / 'page/app.js').read_text(); css = (HERE / 'page/style.css').read_text()
+
+    def texts(self):
+        node = shutil.which('node')
+        if not node: self.skipTest('no node program')
+        block = self.js[self.js.index('const T = {'):self.js.index('\n};', self.js.index('const T = {')) + 3]
+        return json.loads(subprocess.run([node, '-e', block + 'process.stdout.write(JSON.stringify(T))'], capture_output=True, text=True, timeout=30, check=True).stdout)
+
+    def test_every_text_exists_in_the_three_languages(self):
+        T = self.texts()
+        for key, value in T.items():
+            self.assertEqual(len(value), 3, key); self.assertTrue(all(isinstance(v, str) and v.strip() for v in value), key)
+            self.assertEqual(len({tuple(sorted(set(re.findall(r'\{\d\}', v)))) for v in value}), 1, key)            # the same values in each language
+        used = set(re.findall(r'data-t="(\w+)"', self.html)) | set(re.findall(r"\bt\('(\w+)'", self.js)) | set(re.findall(r"key: '(\w+)'", self.js))
+        self.assertFalse(used - set(T), used - set(T))
+        states = re.findall(r"\['(?:good|warn|none)', '.', '(\w+)'\]", self.js); self.assertGreater(len(states), 12)
+        for key in states: self.assertIn(key, T); self.assertIn(key + 'Text', T)                 # each state has its label and its explanation
+        # What the service and the check can answer has its text.
+        for code in ('rate_limited', 'busy', 'no_address', 'no_public_address', 'unreachable', 'dns_unavailable', 'invalid_domain', 'failed', 'not_valid', *check.INVALID.values()): self.assertIn(code, T)
+
+    def test_the_page_handles_every_result_the_check_can_give(self):
+        for word in ('hybrid:', 'other_hybrid:', 'classical:', 'no_tls13:', 'pqc:', 'small:', 'large:', 'weak:', 'no_pqc:', 'uncertain:'): self.assertIn(word, self.js)
+        self.assertEqual({check.status(k) for k in ('ML-DSA-65', 'ECDSA P-256', 'Ed25519', 'ECDSA P-384', 'RSA 2048', 'RSA 1024', 'DSA', 'other')}, {'pqc', 'small', 'large', 'weak', 'unlisted'})
+
+    def test_the_page_keeps_nothing_and_loads_nothing_from_elsewhere(self):
+        for banned in ('innerHTML', 'outerHTML', 'insertAdjacentHTML', 'document.write', 'eval(', 'localStorage', 'sessionStorage', 'indexedDB', 'cookie', 'sendBeacon', 'XMLHttpRequest', 'WebSocket', 'import('):
+            self.assertNotIn(banned, self.js, banned)
+        self.assertEqual(re.findall(r"fetch\('([^']+)'", self.js), ['api/run', '../qmonitor-tls-aggregates.json']); self.assertEqual(self.js.count('fetch('), 2)
+        self.assertEqual(self.js.count("method: 'POST'"), 1); self.assertIn("JSON.stringify({domain: state.domain, key: state.key})", self.js)
+        self.assertEqual(sorted(set(re.findall(r'(?:src|href)="([^"]+)"', self.html))), ['../', 'app.js', 'https://i-314.com', 'mailto:contact@i-314.com?subject=Q-MONITOR-314', 'style.css'])
+        for banned in ('<form', '<iframe', '<img', ' style="', ' onclick', 'javascript:', '<script>'): self.assertNotIn(banned, self.html)
+        self.assertNotIn('url(', self.css); self.assertNotIn('@import', self.css)
+
+    def test_the_page_names_no_institution_of_the_catalogue(self):
+        # The same guard as the dashboard: a word of the page that is also the name of a catalogued institution would stop an edition.
+        folder = HERE.parent / 'public-edition'
+        if not (folder / 'generate.py').is_file(): self.skipTest('the dashboard generator is not here')
+        sys.path.insert(0, str(folder)); import generate
+        try: generate.require_clean({'check/index.html': self.html, 'check/app.js': self.js, 'check/style.css': self.css})
+        except FileNotFoundError: self.skipTest('the catalogue is not here')        # a copy of the code without the private catalogue
+
+    def test_the_page_tells_what_the_service_records(self):
+        T = self.texts()
+        for told, kept in ((T['about4'][0], ('date and time', 'IP address', 'name of the site', 'whether the check was made', 'neither the key nor what your site negotiates')),
+                           (T['about5'][0], ('security', 'prevent abuse', 'deletes it after 12 months', 'contact@i-314.com'))):
+            for words in kept: self.assertIn(words, told)
+        self.assertEqual(service.KEEP_DAYS, 365)                                             # the 12 months of the text
+        for lang in range(3):
+            self.assertIn('12', T['about5'][lang]); self.assertIn('IP', T['about4'][lang]); self.assertIn('contact@i-314.com', T['about5'][lang])
+        self.assertNotIn('noindex', self.html)
+
+    def test_the_page_and_the_service_agree_on_names(self):
+        self.assertIn(check.HOST.pattern.replace(r'\Z', '$'), self.js); self.assertIn(check.KEY.pattern, self.js)
+        self.assertIn('`qmonitor-check:v1:${domain}:${key}`', self.js); self.assertIn("`_qmonitor-check.${domain}`", self.js); self.assertIn("'qmonitor-check=' +", self.js)
+
+    def test_the_browser_shows_the_record_the_service_looks_for(self):
+        browser = shutil.which('chromium') or shutil.which('chromium-browser') or shutil.which('google-chrome')
+        if not browser: self.skipTest('no browser program')
+        server = service.ThreadingHTTPServer(('127.0.0.1', 0), service.Handler); server.daemon_threads = True
+        threading.Thread(target=server.serve_forever, daemon=True).start(); self.addCleanup(server.server_close); self.addCleanup(server.shutdown)
+        with tempfile.TemporaryDirectory() as profile, contextlib.redirect_stderr(io.StringIO()):
+            dom = subprocess.run([browser, '--headless=new', '--no-sandbox', '--disable-gpu', f'--user-data-dir={profile}', '--virtual-time-budget=6000', '--dump-dom',
+                                  f'http://127.0.0.1:{server.server_address[1]}/check/?lang=es#d=WWW.Example.org&k={KEY}'], capture_output=True, text=True, timeout=90).stdout
+        name, value = check.record('www.example.org', KEY)
+        self.assertIn(f'<code id="recName">{name}</code>', dom); self.assertIn(f'<code id="recValue">{value}</code>', dom)
+        self.assertIn('<html lang="es">', dom); self.assertIn('2 · Demuestre que es suyo', dom); self.assertIn('<section class="panel" id="result" hidden="">', dom)
+        self.assertNotRegex(dom, r'id="step2" hidden')
+
+
+if __name__ == '__main__': unittest.main()

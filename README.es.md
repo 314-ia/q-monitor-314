@@ -64,6 +64,12 @@ Corte del 2026-12-31: 11.427 instituciones, 11.277 sitios web, 68 países, 8 ind
 
 El tablero se actualiza todas las noches, y esta tabla con él. Las cifras por país e industria están en [qmonitor.i-314.com](https://qmonitor.i-314.com/?lang=es) y en sus archivos de datos abiertos.
 
+## Chequee su propio sitio
+
+En [qmonitor.i-314.com/check](https://qmonitor.i-314.com/check/?lang=es), quien controla el DNS de un sitio web puede ver qué negocia hoy ese sitio: si el intercambio de claves es post-cuántico, con qué clave prueba su identidad y cómo queda frente a las fechas de transición de NIST. El control se demuestra con un registro TXT en el DNS; sin él, el sitio no se contacta.
+
+Es un chequeo rápido, aparte de la medición que sostiene las cifras de arriba: lo que negocia un sitio se le muestra a quien lo pidió, no se guarda y no entra en ninguna cifra. El código, sus resguardos y sus pruebas están en [`self-check/`](self-check/) (documentación en inglés).
+
 ## Qué se puede afirmar y qué no
 
 - **Un sitio web con PQC no es una organización que migró.** La medición ve la puerta de entrada pública. Los sistemas internos, las API, el correo, las VPN y los datos guardados no se miden.
@@ -113,14 +119,16 @@ Comprobado el 12 de diciembre de 2026: corriendo los dos últimos pasos sobre lo
 | [`docs/`](docs/) | Notas de diseño de cada módulo, en el orden en que se escribieron |
 | [`catalog-growth/`](catalog-growth/) | Cómo crece el catálogo y cómo se renuevan las mediciones dentro de un cupo diario |
 | [`scripts/`](scripts/) | Los envoltorios con los que el observatorio corre sus campañas revisadas |
+| [`self-check/`](self-check/) | El chequeo del sitio propio: la prueba por DNS, un saludo TLS 1.3 armado a mano que lee el intercambio de claves sin OpenSSL 3.5, el servicio y su página |
 | [`assets/`](assets/) | La animación de arriba, en los dos idiomas, y el programa que la dibuja a partir de las cifras publicadas |
 
-**No está en este repositorio:** las claves de firma y el historial firmado del observatorio, ningún resultado por sitio, las páginas del tablero público ni los programas que operan sus servidores.
+**No está en este repositorio:** las claves de firma y el historial firmado del observatorio, ningún resultado por sitio, las páginas del tablero público (la del chequeo del sitio propio sí está) ni los programas que operan sus servidores.
 
 ### Correr las pruebas
 
 ```bash
 .venv/bin/python -m unittest discover -s tests
+(cd self-check && python3 -B -m unittest -q test_check.py)      # el chequeo del sitio propio: solo biblioteca estándar
 ```
 
 ## Medición responsable

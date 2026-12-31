@@ -1,0 +1,92 @@
+# Check your own site
+
+The self-check of Q-MONITOR-314, live at <https://qmonitor.i-314.com/check/>: whoever controls the DNS of a public
+website can see what that site negotiates today.
+
+- **Key exchange:** whether the site accepts X25519MLKEM768 (ML-KEM-768 combined with X25519) when it is offered.
+- **Identity:** the key of its certificate, and where NIST's transition timelines put it.
+- **Protocol and certificate:** the TLS version, and whether the certificate validates.
+- **Next to it:** the figures the observatory publishes, for the country and industry the visitor picks.
+
+It is a quick check, from one place and at one moment. It is not the measurement behind the published figures
+([`reproduce/`](../reproduce/), [`qmonitor/`](../qmonitor/)): what a site negotiates is shown to whoever asked, is not
+stored and enters no figure.
+
+## Who may ask
+
+Only a site whose DNS the visitor controls is ever contacted.
+
+1. The visitor types the host. Their browser picks a random key (32 hex digits) that lives only in the address of the
+   page, after the `#`, which a browser never sends.
+2. The page shows a TXT record: name `_qmonitor-check.<host>`, value `qmonitor-check=` followed by the first 40 hex
+   digits of `sha256("qmonitor-check:v1:<host>:<key>")`. Publishing it does not reveal the key.
+3. On «Check now» the page sends host and key. The service computes the record again and looks for it, first at the
+   name servers of the zone (a record just added is seen at once), then through a resolver. Without the record the
+   site is not contacted. With it, the check runs and the result goes back to that visitor.
+
+The service keeps no keys and no sessions: every request carries what is needed to verify it.
+
+## How the key exchange is read
+
+[`check.py`](check.py) builds a TLS 1.3 ClientHello by hand, with the Python standard library only. It lists the
+ML-KEM hybrids and the classical groups and carries one key share, for X25519MLKEM768, and reads the server's first
+message: a ServerHello with that group, or a HelloRetryRequest that names the group the server wants instead. The
+connection is dropped there, so nothing is completed or decrypted. The share has the form of an ML-KEM-768
+encapsulation key (FIPS 203), because a server checks it before it answers, but no key pair stands behind it.
+
+This is why the service runs where OpenSSL 3.5 is not installed, which the observatory's own collector needs. The
+certificate comes from an ordinary handshake with the system's TLS library; its key and expiry are read from the DER
+bytes.
+
+One check is: DNS questions about the host, then two connections to port 443 of one public address of the site, three
+if its certificate does not validate. No web request is sent.
+
+## Safeguards
+
+| Risk | How it is avoided |
+|---|---|
+| Measuring somebody else's site | No connection to a site without the TXT record of the request's key |
+| Reaching internal networks through the service | Public addresses only, for the site and for its name servers; the address is resolved once and that one is used; port 443 only |
+| Load | Per hour: 20 requests per visitor, 12 per site, 120 in all; never more than two checks at once. The web server in front adds its own limit |
+| Another website using it from a visitor's browser | JSON requests from the page's own origin only |
+| The site ending up in the web server's access log | It travels in the body of a POST, never in an address |
+
+## What is recorded
+
+When `QMONITOR_CHECK_LOG` names a folder, the service writes one line per request: time (UTC), the visitor's address,
+the host and what happened (`checked`, `no-record`, `failed:<why>`, `limited`, `busy`). It never writes the key or
+what the site negotiates. Files are one per day and are deleted after 365 days. Without that variable nothing is
+written.
+
+The observatory's deployment keeps this record, uses it for security and against abuse, and says so on the page and in
+the privacy note of the dashboard. If you run your own copy, make your page say what yours keeps.
+
+## Run it
+
+```bash
+# The page and its one request, on this machine only: http://127.0.0.1:55558/check/
+QMONITOR_CHECK_AGGREGATES=reproduce/published/qmonitor-tls-aggregates.json python3 self-check/service.py
+
+# Without a page: the check of a host whose DNS carries the record of that key
+python3 self-check/check.py www.example.org 0123456789abcdef0123456789abcdef
+```
+
+Python 3.11 or newer; nothing to install. In production the service listens on the loopback interface behind a web
+server that passes the visitor's address in `X-Real-IP`, and runs as an unprivileged, sandboxed system service.
+
+## Tests
+
+```bash
+cd self-check && python3 -B -m unittest -q test_check.py
+```
+
+They do not leave the machine: the DNS server and the TLS servers of the tests are started on 127.0.0.1. The parts that
+need `openssl s_server` with the ML-KEM groups (OpenSSL 3.5), `node` or a headless browser are skipped where those are
+missing.
+
+| File | |
+|---|---|
+| [`check.py`](check.py) | The check: DNS, the hand-built greeting, the certificate |
+| [`service.py`](service.py) | The page's one request, the limits and the record of requests |
+| [`page/`](page/) | The page, in English, Spanish and Portuguese |
+| [`test_check.py`](test_check.py) | The tests |

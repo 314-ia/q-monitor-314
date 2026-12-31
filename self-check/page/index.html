@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- Q-MONITOR-314 · self-check. One page in three languages: every text is written by app.js from its table, in the
+     language of <html lang>. It is the only page of the site that sends anything, and only when "Check now" is pressed.
+     What the server records of each request is told in the list at the end; it must match service.py (Journal). -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Check what your own website negotiates today: post-quantum key exchange, the key of its certificate and the NIST transition dates. For sites whose DNS you control."><meta name="referrer" content="no-referrer">
+<title>Check your own site · Q-MONITOR-314</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="../"><span class="orb"></span><span>Q-MONITOR-<b>314</b><small>I-314 RESEARCH DIVISION</small></span></a>
+<div class="top"><div class="langs" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en" aria-pressed="true" title="English">EN</button><button type="button" data-lang="es" aria-pressed="false" title="Español">ES</button><button type="button" data-lang="pt" aria-pressed="false" title="Português">PT</button></div><a class="tag" href="../" data-t="back"></a></div></header>
+<main>
+<p class="proto" id="proto" data-t="proto" hidden></p>
+<small data-t="kicker"></small>
+<h1 data-t="title"></h1>
+<p class="lead" data-t="lead"></p>
+
+<section class="panel" id="step1"><h2 data-t="s1Title"></h2>
+<label for="domain" data-t="s1Label"></label>
+<div class="row"><input id="domain" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="300" placeholder="www.example.org"><button type="button" id="start" data-t="s1Button"></button></div>
+<p class="note" data-t="s1Hint"></p><p class="msg bad" id="domainError" role="alert" hidden></p></section>
+
+<section class="panel" id="step2" hidden><h2 id="s2Title" tabindex="-1" data-t="s2Title"></h2><p data-t="s2Text"></p>
+<dl class="record"><div><dt data-t="recType"></dt><dd><code>TXT</code></dd></div>
+<div><dt data-t="recName"></dt><dd><code id="recName"></code><button type="button" class="copy" data-copy="recName" data-t="copy"></button></dd></div>
+<div><dt data-t="recValue"></dt><dd><code id="recValue"></code><button type="button" class="copy" data-copy="recValue" data-t="copy"></button></dd></div></dl>
+<p class="note" data-t="s2Panel"></p><p class="note" data-t="s2Keep"></p>
+<div class="row"><button type="button" id="run" data-t="runButton"></button><button type="button" id="reset" class="ghost" data-t="resetButton"></button></div>
+<p class="msg" id="status" role="status" aria-live="polite" hidden></p></section>
+
+<section class="panel" id="result" hidden><h2 data-t="s3Title"></h2><p class="note" id="measured"></p><div id="findings"></div><p class="note" data-t="quick"></p>
+<h3 data-t="cmpTitle"></h3><div id="compare"></div>
+<p class="actions"><a class="dl" href="mailto:contact@i-314.com?subject=Q-MONITOR-314" data-t="report"></a></p></section>
+
+<section class="panel" id="about"><h2 data-t="aboutTitle"></h2><ul><li data-t="about1"></li><li data-t="about2"></li><li data-t="about3"></li><li data-t="about4"></li><li data-t="about5"></li><li data-t="about6"></li></ul></section>
+</main>
+<footer class="bottom">© I-314 S.A. · <a href="https://i-314.com" target="_blank" rel="noopener noreferrer">i-314.com</a></footer>
+<script src="app.js"></script></body></html>

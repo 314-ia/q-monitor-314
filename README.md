@@ -64,6 +64,12 @@ Cut-off of 2026-12-31: 11,427 institutions, 11,277 websites, 68 countries, 8 ind
 
 The dashboard is updated every night, and this table with it. The figures by country and industry are at [qmonitor.i-314.com](https://qmonitor.i-314.com) and in its open data files.
 
+## Check your own site
+
+At [qmonitor.i-314.com/check](https://qmonitor.i-314.com/check/), whoever controls the DNS of a website can see what that site negotiates today: whether its key exchange is post-quantum, which key proves its identity, and where that leaves it against the NIST transition dates. Control is shown with a DNS TXT record; without it the site is not contacted.
+
+It is a quick check, separate from the measurement behind the figures above: what a site negotiates is shown to whoever asked, is not stored and enters no figure. The code, its safeguards and its tests are in [`self-check/`](self-check/).
+
 ## What can and cannot be claimed
 
 - **A website with PQC is not an organization that migrated.** The measurement sees the public front door. Internal systems, APIs, email, VPNs and stored data are not measured.
@@ -113,14 +119,16 @@ Checked on 12 December 2026: running the last two steps on the observatory's own
 | [`docs/`](docs/) | Design notes of each module, in the order they were written |
 | [`catalog-growth/`](catalog-growth/) | How the catalog grows and how measurements are renewed inside a daily quota |
 | [`scripts/`](scripts/) | The wrappers the observatory uses to run reviewed campaigns |
+| [`self-check/`](self-check/) | The self-check of one's own site: the DNS proof, a TLS 1.3 greeting built by hand that reads the key exchange without OpenSSL 3.5, the service and its page |
 | [`assets/`](assets/) | The animation above, in both languages, and the script that draws it from the published figures |
 
-**Not in this repository:** the signing keys and the signed history of the observatory, any per-site result, the pages of the public dashboard and the scripts that operate its servers.
+**Not in this repository:** the signing keys and the signed history of the observatory, any per-site result, the pages of the public dashboard (the self-check page is here) and the scripts that operate its servers.
 
 ### Run the tests
 
 ```bash
 .venv/bin/python -m unittest discover -s tests
+(cd self-check && python3 -B -m unittest -q test_check.py)      # the self-check: standard library only
 ```
 
 ## Responsible measurement
