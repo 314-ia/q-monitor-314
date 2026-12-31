@@ -68,7 +68,9 @@ All of this is done by the page in the browser, with no request to the service.
   site is contacted.
 - **Print or save as PDF.** Only the result whose button was pressed goes to paper, dark on white. Browsers print the
   address of the page, and that address carries the key of a check: the page takes it off before printing and puts it
-  back afterwards.
+  back afterwards. A result fits one sheet, upright or sideways, on letter or A4 paper: smaller type than on screen,
+  two cards abreast, and no block cut in two by the end of the page. A test prints the longest result and counts the
+  sheets.
 - **Margin calculator.** Two numbers of the visitor's own (the years a migration would take and the years the
   information must stay secret) against an official date. It is Mosca's inequality, X + Y > Z, with an official
   deadline in the place of Z: the page gives no estimate of when a quantum computer able to break today's public-key

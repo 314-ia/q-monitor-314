@@ -5,7 +5,7 @@ The parts that talk to other machines are tested against servers started here: a
 and `openssl s_server` where the installed OpenSSL knows the ML-KEM groups (skipped where it does not). The page's own
 reading of a pasted certificate is run with node and compared with check.py's; a headless browser pastes one into the
 page while a server started here notes every request it receives."""
-import contextlib, http.client, http.server, io, json, os, pathlib, random, re, shutil, socket, struct, subprocess, sys, tempfile, threading, time, unittest
+import concurrent.futures, contextlib, http.client, http.server, io, json, os, pathlib, random, re, shutil, socket, struct, subprocess, sys, tempfile, threading, time, unittest
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -75,8 +75,13 @@ class Names(unittest.TestCase):
 class Dns(unittest.TestCase):
     """dns_query against a server of the test, on 127.0.0.1."""
     def serve(self, answer, tcp_answer=None):
-        udp = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); udp.bind(('127.0.0.1', 0)); udp.settimeout(5); port = udp.getsockname()[1]
-        tcp = socket.socket(); tcp.bind(('127.0.0.1', port)); tcp.listen(1); tcp.settimeout(5)
+        for _ in range(50):                                    # one number for both: a port free for UDP can be taken for TCP by another program
+            udp = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); udp.bind(('127.0.0.1', 0)); udp.settimeout(5); port = udp.getsockname()[1]
+            tcp = socket.socket()
+            try: tcp.bind(('127.0.0.1', port)); break
+            except OSError: udp.close(); tcp.close()
+        else: self.fail('no port free for both UDP and TCP')
+        tcp.listen(1); tcp.settimeout(5)
         self.addCleanup(udp.close); self.addCleanup(tcp.close); self.seen = []
         def run():
             try:
@@ -618,9 +623,15 @@ class Page(unittest.TestCase):
     def test_a_printed_result_is_the_result_alone_and_dark_on_white(self):
         self.assertEqual(sorted(re.findall(r'<button type="button" class="ghost" data-print="(\w+)" data-t="print"></button>', self.html)), ['certResult', 'planResult', 'result'])
         paper = self.css[self.css.index('@media print{'):]
-        for rule in ('--bg:#fff', '--ink:#14161a', 'body[data-print="result"] main>:not(#result):not(.printonly)', 'body[data-print="certResult"] main>:not(#cert):not(.printonly)',
-                     'body[data-print="planResult"] main>:not(#plan):not(.printonly)', '.top,button,', '.finding{break-inside:avoid}'): self.assertIn(rule, paper)
-        self.assertIn('.printonly{display:none}', self.css); self.assertEqual(self.html.count('<p class="printonly" id="printLine"></p>'), 1)
+        for rule in ('--bg:#fff', '--ink:#14161a', 'body[data-print="result"] main>:not(#result),', 'body[data-print="certResult"] main>:not(#cert),',
+                     'body[data-print="planResult"] main>:not(#plan){', '.top,button,#embed,.actions,', '.finding{break-inside:avoid;'): self.assertIn(rule, paper)
+        # One sheet, upright or sideways: two cards abreast whatever the paper, no block cut by the end of the page, and
+        # the line that says where and when it was printed closing the sheet inside the footer, never alone on a new one.
+        for rule in ('#findings,#certFindings,#planFindings{grid-template-columns:repeat(2,minmax(0,1fr));', 'h2,h3{break-after:avoid}', '#compare,#certCompare,#certNotes,.note,.msg,li{break-inside:avoid}',
+                     '.printonly{display:inline}', 'break-before:avoid;break-inside:avoid}', 'print-color-adjust:exact'): self.assertIn(rule, paper)
+        self.assertNotIn('@page', self.css)                                               # paper and orientation stay the reader's choice
+        self.assertIn('.printonly{display:none}', self.css[:self.css.index('@media print{')]); self.assertEqual(self.html.count('id="printLine"'), 1)
+        self.assertIn('</a><p class="printonly" id="printLine"></p> © I-314 S.A.</footer>', self.html)
         # The address of the page carries the key of a check and browsers print the address: it is taken off first.
         self.assertIn("function paper(which) { toPrint = which; bare(); setTimeout(() => window.print(), 80); }", self.js)
         self.assertIn("history.replaceState(null, '', location.pathname + location.search)", self.js); self.assertEqual(self.js.count('window.print()'), 1)
@@ -753,10 +764,11 @@ class PastedCertificate(Maker, unittest.TestCase):
 
 
 class Driven:        # the page in a headless browser, served here with the restrictions of the service
-    def drive(self, script, lang='es', address=''):
-        """The page in a headless browser, with `script` run after the page's own; the DOM and every request the server got."""
+    def drive(self, script, lang='es', address='', paper=None):
+        """The page in a headless browser, with `script` run after the page's own; the DOM and every request the server got.
+        With `paper` (a size for @page) the page is printed on it instead, and the number of sheets comes in place of the DOM."""
         seen, files = [], {'/check/': ((PAGE / 'index.html').read_text().replace('<script src="app.js"></script>', '<script src="app.js"></script><script src="drive.js"></script>'), 'text/html; charset=utf-8'),
-                           '/check/app.js': (JS, 'text/javascript; charset=utf-8'), '/check/style.css': ((PAGE / 'style.css').read_text(), 'text/css; charset=utf-8'), '/check/drive.js': (script, 'text/javascript; charset=utf-8'),
+                           '/check/app.js': (JS, 'text/javascript; charset=utf-8'), '/check/style.css': ((PAGE / 'style.css').read_text() + (f'@page{{size:{paper}}}' if paper else ''), 'text/css; charset=utf-8'), '/check/drive.js': (script, 'text/javascript; charset=utf-8'),
                            '/qmonitor-tls-aggregates.json': (json.dumps({'infra': {'shared': {'pqc': 3, 'valid': 4}, 'other': {'pqc': 1, 'valid': 4}}, 'algorithms': {'signature': {'rsa_pss_rsae_sha256': 7, 'ecdsa_secp256r1_sha256': 1}},
                                                                          'country': {}, 'sector': {}, 'countries': {}, 'cut_utc': '2026-12-31T13:51:00Z', 'minimum': 5, 'low_coverage_pct': 40}), 'application/json')}
 
@@ -771,8 +783,10 @@ class Driven:        # the page in a headless browser, served here with the rest
         server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), Handler); server.daemon_threads = True
         threading.Thread(target=server.serve_forever, daemon=True).start(); self.addCleanup(server.server_close); self.addCleanup(server.shutdown)
         with tempfile.TemporaryDirectory() as profile, contextlib.redirect_stderr(io.StringIO()):
-            dom = subprocess.run([BROWSER, '--headless=new', '--no-sandbox', '--disable-gpu', f'--user-data-dir={profile}', '--virtual-time-budget=6000', '--dump-dom',
+            sheet = pathlib.Path(profile) / 'sheet.pdf'
+            dom = subprocess.run([BROWSER, '--headless=new', '--no-sandbox', '--disable-gpu', f'--user-data-dir={profile}', '--virtual-time-budget=6000', *((f'--print-to-pdf={sheet}', '--no-pdf-header-footer') if paper else ('--dump-dom',)),
                                   f'http://127.0.0.1:{server.server_address[1]}/check/?lang={lang}{address}'], capture_output=True, text=True, timeout=90).stdout
+            if paper: dom = len(re.findall(rb'/Type\s*/Page\b', sheet.read_bytes()))
         return dom, seen
 
 
@@ -896,6 +910,15 @@ class InTheBrowser(Driven, unittest.TestCase):
                   "dispatchEvent(new Event('afterprint'));document.body.dataset.after=location.hash+'|'+String(document.body.dataset.print);")
         dom, _ = self.drive(script, lang='en', address='#d=www.example.org&k=' + KEY)
         self.assertIn('data-during="|result|Printed from qmonitor.i-314.com/check on"', dom); self.assertIn(f'data-after="#d=www.example.org&amp;k={KEY}|undefined"', dom)
+
+    def test_a_printed_result_is_one_sheet_upright_or_sideways(self):
+        # The result with most to say, three findings with a next step each, on the shortest sheet: letter paper sideways.
+        script = ("Object.assign(state,{message:null,example:false,result:{domain:'www.example.org',address:'192.0.2.10',checked_at:later(0),tls:{version:'TLSv1.3',certificate_valid:false,certificate_error:'unknown_issuer'},"
+                  "key_exchange:{result:'classical',group:'X25519'},certificate:{key:'RSA 1024',status:'weak',not_after:later(200)},observatory:'no_pqc'}});published();paint();toPrint='result';")
+        jobs = [('en', 'letter landscape'), ('es', 'letter landscape'), ('pt', 'letter landscape'), ('es', 'A4 portrait'), ('es', 'A5 landscape')]
+        with concurrent.futures.ThreadPoolExecutor(len(jobs)) as pool: sheets = list(pool.map(lambda job: self.drive(script, lang=job[0], paper=job[1])[0], jobs))
+        self.assertEqual(sheets[:4], [1, 1, 1, 1])
+        self.assertGreater(sheets[4], 1)                                                  # on a sheet too small it does run over: what was counted is the result itself
 
 
 if __name__ == '__main__': unittest.main()
