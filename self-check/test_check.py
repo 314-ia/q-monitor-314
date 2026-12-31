@@ -544,6 +544,8 @@ class Page(unittest.TestCase):
         self.assertEqual(self.js.count("method: 'POST'"), 1); self.assertIn("JSON.stringify({domain: state.domain, key: state.key})", self.js)
         self.assertEqual(sorted(set(re.findall(r'(?:src|href)="([^"]+)"', self.html))), ['../', 'app.js', 'https://i-314.com', 'mailto:contact@i-314.com?subject=Q-MONITOR-314', 'style.css'])
         for banned in ('<form', '<iframe', '<img', ' style="', ' onclick', 'javascript:', '<script>'): self.assertNotIn(banned, self.html)
+        self.assertEqual(self.html.count('<footer class="bottom"><a class="i314" href="https://i-314.com" target="_blank" rel="noopener noreferrer" title="i-314.com"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">'), 1)   # the mark of I-314, linking to its site
+        self.assertIn('a.i314{', self.css)
         self.assertNotIn('url(', self.css); self.assertNotIn('@import', self.css)
         self.assertIn('main{width:92%;', self.css)                                          # the page takes 92% of the screen (operator's request)
 

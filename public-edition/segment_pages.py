@@ -18,6 +18,13 @@ PAGES=tuple(filename(s,l) for s in SUBJECTS for l in LANGS)
 HOME={'en':'/','es':'/?lang=es','pt':'/?lang=pt'}
 OFFER={'en':'https://i-314.com/cryptographic-security-testing.html','es':'https://i-314.com/cryptographic-security-testing-es.html','pt':'https://i-314.com/cryptographic-security-testing-pt.html'}
 OG_LOCALE={'en':'en_US','es':'es_AR','pt':'pt_BR'}
+def i314_logo(gid):
+    """The mark of I-314 as its own site draws it (an open ring with its gradient, and the name), linking there.
+    The same markup as in assets/index.html; gid is the id of the gradient, one per copy in a page."""
+    return ('<a class="i314" href="https://i-314.com" target="_blank" rel="noopener noreferrer" title="i-314.com">'
+            '<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><defs><linearGradient id="%s" x1="85%%" y1="15%%" x2="15%%" y2="85%%">'
+            '<stop offset="0" stop-color="#c9d6e6"/><stop offset=".4" stop-color="#9fb5d4"/><stop offset=".75" stop-color="#5c8ec9"/><stop offset="1" stop-color="#9fb5d4"/>'
+            '</linearGradient></defs><path d="M66 20.5A30 30 0 1 0 77.5 35" fill="none" stroke="url(#%s)" stroke-width="12" stroke-linecap="round"/></svg><b>I-314</b></a>')%(gid,gid)
 
 # Every text, as (English, Spanish, Portuguese). Placeholders are filled with figures already formatted.
 TEXT={
@@ -227,7 +234,7 @@ def render(data,js,icon,style='style.css'):
 <a class="skip" href="#top">{esc(t('skip'))}</a>
 <aside><div class="brand"><span class="orb"></span><div>Q-MONITOR-<b>314</b><small>I-314 RESEARCH DIVISION</small></div></div>
 <nav aria-label="{esc(t('sections'))}">{''.join(f'<a href="{h}"'+(' class="on" aria-current="page"' if on else '')+f'>{esc(x)}</a>' for h,x,on in nav)}</nav>
-<footer>{esc(t('independent'))}<br>© I-314 S.A.<br><a href="https://i-314.com" target="_blank" rel="noopener noreferrer">i-314.com</a></footer></aside>
+<footer>{i314_logo('i314-side')}{esc(t('independent'))}<br>© I-314 S.A.</footer></aside>
 <main>
 <header>
 <div><small>{esc(t('observatory'))}</small><div class="muted">{esc(t('open'))}</div></div>
@@ -248,7 +255,7 @@ def render(data,js,icon,style='style.css'):
 <div class="method-grid terms">{faq}</div>
 <p class="note">{t('more',home=HOME[lang],other=filename(other,lang),othername=esc(t('n_'+other)).lower())}</p>
 </section>
-<div class="bottom">Q-MONITOR-314 · I-314 S.A. · {esc(t('bottom'))}</div>
+<div class="bottom">{i314_logo('i314-foot')}Q-MONITOR-314 · I-314 S.A. · {esc(t('bottom'))}</div>
 </main>
 </body></html>
 '''
