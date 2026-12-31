@@ -11,13 +11,15 @@
 [![reproducible](https://img.shields.io/badge/cifras-reproducibles-5c8ec9.svg)](REPRODUCIR.txt)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216931.svg)](https://doi.org/10.5281/zenodo.25216931)
 
-**[Tablero en vivo](https://qmonitor.i-314.com/?lang=es)** · **[Reproducir las cifras](REPRODUCIR.txt)** · **[Datos abiertos](reproduce/published/)** · **[Lista de objetivos](reproduce/targets.csv)**
+**[Tablero en vivo](https://qmonitor.i-314.com/?lang=es)** · **[Chequee su propio sitio](https://qmonitor.i-314.com/check/?lang=es)** · **[Reproducir las cifras](REPRODUCIR.txt)** · **[Datos abiertos](reproduce/published/)** · **[Lista de objetivos](reproduce/targets.csv)**
 
 > Las cifras describen **sitios web públicos, no organizaciones**. Parte de lo observado lo activa la infraestructura compartida que sirve al sitio, no la institución que está detrás. No se publica el resultado de ninguna institución, ni acá ni en el tablero. Ver [Qué se puede afirmar y qué no](#qué-se-puede-afirmar-y-qué-no).
 
 ¿Qué criptografía post-cuántica negocian **hoy** los sitios web públicos de bancos, fintech, hospitales, gobiernos y empresas de energía y telecomunicaciones? Q-MONITOR-314 se lo pregunta a cada sitio directamente: abre una conexión TLS 1.3, ofrece un intercambio de claves híbrido post-cuántico junto a uno clásico y anota cuál elige el servidor.
 
 Este repositorio contiene el motor de medición del observatorio y todo lo necesario para **repetir la medición y comprobar las cifras publicadas por tu cuenta**.
+
+**¿Y su propio sitio?** Quien controla su DNS puede [ver qué negocia hoy](https://qmonitor.i-314.com/check/?lang=es). El resultado se le muestra solo a quien lo pidió: no se guarda y no entra en ninguna cifra. Más en [Chequee su propio sitio](#chequee-su-propio-sitio).
 
 ## Cómo funciona la medición
 

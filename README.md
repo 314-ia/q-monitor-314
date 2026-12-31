@@ -11,13 +11,15 @@
 [![reproducible](https://img.shields.io/badge/figures-reproducible-5c8ec9.svg)](REPRODUCE.txt)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216931.svg)](https://doi.org/10.5281/zenodo.25216931)
 
-**[Live dashboard](https://qmonitor.i-314.com)** · **[Reproduce the figures](REPRODUCE.txt)** · **[Open data](reproduce/published/)** · **[Target list](reproduce/targets.csv)**
+**[Live dashboard](https://qmonitor.i-314.com)** · **[Check your own site](https://qmonitor.i-314.com/check/)** · **[Reproduce the figures](REPRODUCE.txt)** · **[Open data](reproduce/published/)** · **[Target list](reproduce/targets.csv)**
 
 > The figures describe **public websites, not organizations**. Part of what is observed is switched on by the shared infrastructure that serves a site, not by the institution behind it. No result of any individual institution is published, here or on the dashboard. See [What can and cannot be claimed](#what-can-and-cannot-be-claimed).
 
 Which post-quantum cryptography do the public websites of banks, fintechs, hospitals, governments, energy and telecom companies negotiate **today**? Q-MONITOR-314 asks each website directly: it opens one TLS 1.3 connection, offers a hybrid post-quantum key exchange next to a classical one, and writes down which one the server chooses.
 
 This repository holds the measurement engine of the observatory and everything needed to **repeat the measurement and check the published figures yourself**.
+
+**And your own site?** Whoever controls its DNS can [see what it negotiates today](https://qmonitor.i-314.com/check/). The result is shown only to whoever asked: it is not stored and enters no figure. More in [Check your own site](#check-your-own-site).
 
 ## How the measurement works
 
