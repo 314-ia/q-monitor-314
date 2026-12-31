@@ -545,6 +545,7 @@ class Page(unittest.TestCase):
         self.assertEqual(sorted(set(re.findall(r'(?:src|href)="([^"]+)"', self.html))), ['../', 'app.js', 'https://i-314.com', 'mailto:contact@i-314.com?subject=Q-MONITOR-314', 'style.css'])
         for banned in ('<form', '<iframe', '<img', ' style="', ' onclick', 'javascript:', '<script>'): self.assertNotIn(banned, self.html)
         self.assertNotIn('url(', self.css); self.assertNotIn('@import', self.css)
+        self.assertIn('main{width:92%;', self.css)                                          # the page takes 92% of the screen (operator's request)
 
     def test_the_page_names_no_institution_of_the_catalogue(self):
         # The same guard as the dashboard: a word of the page that is also the name of a catalogued institution would stop an edition.
