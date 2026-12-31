@@ -1,5 +1,6 @@
 // Q-MONITOR-314 · self-check page. No library, no storage: the host and the key of a check live in the address of
-// the page, after the #, which a browser never sends to a server. The only request with data is the POST of run().
+// the page, after the #, which a browser never sends to a server. The only request with data is the POST of run();
+// from the badge's own button it also says that a badge is asked for (what is kept then: badge.py).
 // A certificate pasted for an internal system is read by the page itself and goes into no request at all; the same
 // holds for the examples and for the margin calculator.
 'use strict';
@@ -93,9 +94,9 @@ const T = {
   obsNoText: ['With this result, the nightly measurement would count a site like this one as not having PQC.', 'Con este resultado, la medición nocturna contaría un sitio como este entre los que no tienen PQC.', 'Com este resultado, a medição noturna contaria um site como este entre os que não têm PQC.'],
   obsMaybeText: ['The nightly measurement offers X25519MLKEM768 only: a site like this one may not be counted as having PQC.', 'La medición nocturna ofrece solo X25519MLKEM768: un sitio como este puede no contarse entre los que tienen PQC.', 'A medição noturna oferece apenas X25519MLKEM768: um site como este pode não ser contado entre os que têm PQC.'],
   obsNoneText: ['The nightly measurement needs a verified identity and a readable answer: a site like this one would not reach a conclusive result.', 'La medición nocturna necesita una identidad verificada y una respuesta legible: un sitio como este no llegaría a un resultado concluyente.', 'A medição noturna precisa de uma identidade verificada e de uma resposta legível: um site como este não chegaria a um resultado conclusivo.'],
-  quick: ['This is a quick check, from one place and at one moment, not the verified measurement behind the observatory. What your site negotiates is shown here only: it is not stored, not published and does not enter any figure.',
-    'Este es un chequeo rápido, desde un solo lugar y en un solo momento, no la medición verificada del observatorio. Lo que negocia su sitio se muestra solo acá: no se guarda, no se publica y no entra en ninguna cifra.',
-    'Esta é uma verificação rápida, de um só lugar e em um só momento, não a medição verificada do observatório. O que o seu site negocia é mostrado apenas aqui: não é guardado, não é publicado e não entra em nenhum número.'],
+  quick: ['This is a quick check, from one place and at one moment, not the verified measurement behind the observatory. What your site negotiates is shown here only: it is not stored, not published and does not enter any figure. The one exception is a badge, if you ask for one.',
+    'Este es un chequeo rápido, desde un solo lugar y en un solo momento, no la medición verificada del observatorio. Lo que negocia su sitio se muestra solo acá: no se guarda, no se publica y no entra en ninguna cifra. La única excepción es una insignia, si usted la pide.',
+    'Esta é uma verificação rápida, de um só lugar e em um só momento, não a medição verificada do observatório. O que o seu site negocia é mostrado apenas aqui: não é guardado, não é publicado e não entra em nenhum número. A única exceção é um selo, se você o pedir.'],
   cmpTitle: ['Against the published figures', 'Frente a las cifras publicadas', 'Diante dos números publicados'],
   cmpInfra: ['Measured websites that negotiate a post-quantum key exchange: {0} of {1} on shared infrastructure ({2}) and {3} of {4} on infrastructure that is not shared ({5}).',
     'Sitios web medidos que negocian un intercambio de claves post-cuántico: {0} de {1} en infraestructura compartida ({2}) y {3} de {4} en infraestructura no compartida ({5}).',
@@ -217,9 +218,9 @@ const T = {
   ownYear: ['Another year, of your choice (counted to its last day)', 'Otro año, a su elección (contado hasta su último día)', 'Outro ano, à sua escolha (contado até o seu último dia)'],
   report: ['Request a detailed, customized report', 'Solicitar informe detallado y personalizado', 'Solicitar relatório detalhado e personalizado'],
   aboutTitle: ['What this check does', 'Qué hace este chequeo', 'O que esta verificação faz'],
-  about1: ['The page sends nothing about you or your site until you press «Check now». Then it sends our server the name of the site and the key carried in its address.',
-    'La página no envía nada sobre usted ni sobre su sitio hasta que aprieta «Chequear ahora». Recién entonces le envía a nuestro servidor el nombre del sitio y la clave que lleva en su dirección.',
-    'A página não envia nada sobre você nem sobre o seu site até você apertar «Verificar agora». Só então envia ao nosso servidor o nome do site e a chave que leva no seu endereço.'],
+  about1: ['The page sends nothing about you or your site until you press «Check now» or ask for a badge. Then it sends our server the name of the site and the key carried in its address.',
+    'La página no envía nada sobre usted ni sobre su sitio hasta que aprieta «Chequear ahora» o pide una insignia. Recién entonces le envía a nuestro servidor el nombre del sitio y la clave que lleva en su dirección.',
+    'A página não envia nada sobre você nem sobre o seu site até você apertar «Verificar agora» ou pedir um selo. Só então envia ao nosso servidor o nome do site e a chave que leva no seu endereço.'],
   about2: ['The server looks for the TXT record in the DNS. Without it, your site is not contacted.', 'El servidor busca el registro TXT en el DNS. Sin él, no se contacta a su sitio.', 'O servidor procura o registro TXT no DNS. Sem ele, o seu site não é contatado.'],
   about3: ['With it, the server opens two connections to port 443 of your site and reads how it answers a TLS 1.3 greeting; three if the certificate does not validate. It sends no web request and completes no session.',
     'Con él, el servidor abre dos conexiones al puerto 443 de su sitio y lee cómo responde a un saludo TLS 1.3; tres si el certificado no valida. No envía ninguna solicitud web ni completa ninguna sesión.',
@@ -230,13 +231,33 @@ const T = {
   about5: ['I-314 S.A. uses that record for security and to prevent abuse of this tool, combines it with no other data and deletes it after 12 months. Questions or requests about it: contact@i-314.com.',
     'I-314 S.A. usa ese registro para seguridad y para prevenir el abuso de esta herramienta, no lo combina con otros datos y lo elimina a los 12 meses. Consultas o pedidos sobre él: contact@i-314.com.',
     'A I-314 S.A. usa esse registro para segurança e para prevenir o abuso desta ferramenta, não o combina com outros dados e o elimina após 12 meses. Dúvidas ou pedidos sobre ele: contact@i-314.com.'],
-  about6: ['When you are done you can delete the TXT record. There is a limit of checks per hour for each site.', 'Cuando termine puede borrar el registro TXT. Hay un límite de chequeos por hora para cada sitio.', 'Quando terminar, você pode apagar o registro TXT. Há um limite de verificações por hora para cada site.'],
+  about6: ['When you are done you can delete the TXT record, unless you asked for a badge: it lasts while the record does. There is a limit of checks per hour for each site.', 'Cuando termine puede borrar el registro TXT, salvo que haya pedido una insignia: dura mientras dure el registro. Hay un límite de chequeos por hora para cada sitio.', 'Quando terminar, você pode apagar o registro TXT, a não ser que tenha pedido um selo: ele dura enquanto o registro durar. Há um limite de verificações por hora para cada site.'],
   about7: ['A certificate pasted under «Internal systems» is read in your browser. It is not sent to our server, so nothing about it is recorded.',
     'Un certificado pegado en «Sistemas internos» se lee en su navegador. No se envía a nuestro servidor, así que no se registra nada sobre él.',
     'Um certificado colado em «Sistemas internos» é lido no seu navegador. Não é enviado ao nosso servidor, portanto nada sobre ele é registrado.'],
   about8: ['The examples and the margin calculator run in your browser too: what you choose or type there is not sent.',
     'Los ejemplos y la calculadora de margen también corren en su navegador: lo que elija o escriba allí no se envía.',
-    'Os exemplos e a calculadora de margem também rodam no seu navegador: o que você escolher ou digitar ali não é enviado.']
+    'Os exemplos e a calculadora de margem também rodam no seu navegador: o que você escolher ou digitar ali não é enviado.'],
+  about9: ['If you ask for a badge, the server keeps the name of your site, the value of its TXT record and its latest result, and shows that result at the address of the badge. It measures your site again once a day while the record is in your DNS; after three days in a row without the record it deletes all of that. The key is never kept, and no badge enters any figure.',
+    'Si pide una insignia, el servidor guarda el nombre de su sitio, el valor de su registro TXT y su último resultado, y muestra ese resultado en la dirección de la insignia. Vuelve a medir su sitio una vez por día mientras el registro esté en su DNS; después de tres días seguidos sin el registro, elimina todo eso. La clave nunca se guarda, y ninguna insignia entra en ninguna cifra.',
+    'Se você pedir um selo, o servidor guarda o nome do seu site, o valor do seu registro TXT e o seu último resultado, e mostra esse resultado no endereço do selo. Ele volta a medir o seu site uma vez por dia enquanto o registro estiver no seu DNS; depois de três dias seguidos sem o registro, elimina tudo isso. A chave nunca é guardada, e nenhum selo entra em nenhum número.'],
+  embedTitle: ['A badge for your site', 'Una insignia para su sitio', 'Um selo para o seu site'],
+  embedLead: ['You can show this result on your own site or repository with a small picture that Q-MONITOR-314 keeps up to date. It names your site, says what its key exchange is and gives the day it was last measured.',
+    'Puede mostrar este resultado en su propio sitio o repositorio con una imagen pequeña que Q-MONITOR-314 mantiene al día. Nombra su sitio, dice cómo es su intercambio de claves y da el día en que se midió por última vez.',
+    'Você pode mostrar este resultado no seu próprio site ou repositório com uma imagem pequena que o Q-MONITOR-314 mantém atualizada. Ela nomeia o seu site, diz como é a sua troca de chaves e dá o dia em que foi medida pela última vez.'],
+  embedKeeps: ['Asking for it changes what is said above: the name of your site and its latest result are kept on our server and shown to anyone at the address of the badge. Your site is measured again once a day, and only while the TXT record stays in your DNS. Delete the record and, after three days in a row without it, the badge and everything kept for it are deleted. If the result changes, the badge changes with it.',
+    'Pedirla cambia lo dicho arriba: el nombre de su sitio y su último resultado se guardan en nuestro servidor y se muestran a cualquiera en la dirección de la insignia. Su sitio se vuelve a medir una vez por día, y solo mientras el registro TXT siga en su DNS. Si borra el registro, después de tres días seguidos sin él se eliminan la insignia y todo lo guardado para ella. Si el resultado cambia, la insignia cambia con él.',
+    'Pedi-lo muda o que foi dito acima: o nome do seu site e o seu último resultado ficam guardados no nosso servidor e são mostrados a qualquer pessoa no endereço do selo. O seu site volta a ser medido uma vez por dia, e somente enquanto o registro TXT continuar no seu DNS. Se você apagar o registro, depois de três dias seguidos sem ele o selo e tudo o que foi guardado para ele são eliminados. Se o resultado mudar, o selo muda com ele.'],
+  embedButton: ['Get the badge', 'Obtener la insignia', 'Obter o selo'],
+  embedWorking: ['Looking for the record and measuring again… it can take up to half a minute.', 'Buscando el registro y midiendo de nuevo… puede llevar hasta medio minuto.', 'Procurando o registro e medindo de novo… pode levar até meio minuto.'],
+  embedAfter: ['Paste one of the two wherever you want the badge to appear. It updates by itself; keep the TXT record in your DNS for as long as you want it shown.',
+    'Pegue una de las dos donde quiera que aparezca la insignia. Se actualiza sola; conserve el registro TXT en su DNS mientras quiera que se muestre.',
+    'Cole uma das duas onde quiser que o selo apareça. Ele se atualiza sozinho; mantenha o registro TXT no seu DNS enquanto quiser que seja mostrado.'],
+  embedNoRecord: ['The TXT record was not found this time, so no badge was made. Check that it is still in your DNS and try again.',
+    'Esta vez no se encontró el registro TXT, así que no se creó la insignia. Verifique que siga en su DNS y pruebe de nuevo.',
+    'Desta vez o registro TXT não foi encontrado, então o selo não foi criado. Verifique se ele continua no seu DNS e tente de novo.'],
+  embedNotConclusive: ['This time the measurement settled nothing, so no badge was made. Try again later.', 'Esta vez la medición no fue concluyente, así que no se creó la insignia. Pruebe de nuevo más tarde.', 'Desta vez a medição não foi conclusiva, então o selo não foi criado. Tente de novo mais tarde.'],
+  embedFull: ['No more badges can be given for now. Write to contact@i-314.com.', 'Por ahora no se pueden dar más insignias. Escriba a contact@i-314.com.', 'Por enquanto não é possível dar mais selos. Escreva para contact@i-314.com.']
 };
 const SECTORS = {FINTECH: ['Fintech', 'Fintech', 'Fintech'], BANKING: ['Banking', 'Banca', 'Bancos'], HEALTH: ['Healthcare', 'Salud', 'Saúde'], OIL_GAS: ['Oil & Gas', 'Oil & Gas', 'Oil & Gas'],
   GOV: ['Government', 'Gobierno', 'Governo'], ENERGY: ['Energy', 'Energía', 'Energia'], TELECOM: ['Telecom', 'Telco', 'Telecom'], TECH: ['Technology', 'Tecnología', 'Tecnologia']};
@@ -366,7 +387,7 @@ const wholeYears = (text, least, most) => /^\d{1,4}$/.test(text.trim()) && Numbe
 // <<< margin
 
 // What is on screen. `message`, `result` and `cert` are kept as data so that a change of language redraws them.
-const state = {domain: null, key: null, record: null, busy: false, message: null, result: null, example: false, cert: null, data: undefined, country: '', sector: '', deadline: 'nist32'};
+const state = {domain: null, key: null, record: null, busy: false, message: null, result: null, example: false, embed: null, cert: null, data: undefined, country: '', sector: '', deadline: 'nist32'};
 
 function readAddress() {
   const p = new URLSearchParams(location.hash.slice(1)), d = hostname(p.get('d') || ''), k = p.get('k') || '';
@@ -379,7 +400,7 @@ function writeAddress() {
   try { history.replaceState(null, '', url); } catch { /* refused on some pages; the check still works */ }
 }
 async function open(domain, key) {
-  Object.assign(state, {domain, key, record: null, message: null, result: null, example: false});
+  Object.assign(state, {domain, key, record: null, message: null, result: null, example: false, embed: null});
   state.record = await record(domain, key); writeAddress(); paint();
 }
 async function start() {
@@ -392,18 +413,24 @@ async function start() {
   $('s2Title').focus(); $('step2').scrollIntoView({behavior: 'smooth', block: 'nearest'});
 }
 function reset() {
-  Object.assign(state, {domain: null, key: null, record: null, message: null, result: null, example: false});
+  Object.assign(state, {domain: null, key: null, record: null, message: null, result: null, example: false, embed: null});
   writeAddress(); $('domain').value = ''; paint(); $('domain').focus();
 }
-async function run() {
+async function run(forBadge) {
+  const embed = forBadge === true;                        // only the badge's own button asks for one: «Check now» passes its click here, not true
   if (state.busy || !state.domain) return;
-  Object.assign(state, {busy: true, result: null, example: false, message: {key: 'working'}}); paint();
+  Object.assign(state, embed ? {busy: true, embed: {busy: true}} : {busy: true, result: null, example: false, embed: null, message: {key: 'working'}}); paint();
   let body;
   try {
-    const answer = await fetch('api/run', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({domain: state.domain, key: state.key}), cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer'});
+    const answer = await fetch('api/run', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: embed ? JSON.stringify({domain: state.domain, key: state.key, badge: true}) : JSON.stringify({domain: state.domain, key: state.key}), cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer'});
     body = await answer.json();
   } catch { body = {error: 'failed'}; }
   state.busy = false;
+  if (embed) {                                            // the result on screen stays; only a measurement that came back replaces it
+    if (body.error || !body.key_exchange) state.embed = {error: body.error === 'not_verified' ? 'embedNoRecord' : T[body.error] ? body.error : 'failed'};
+    else { state.result = body; published(); state.embed = body.badge && body.badge.path ? {path: body.badge.path} : {error: body.badge && body.badge.error === 'full' ? 'embedFull' : 'embedNotConclusive'}; }
+    return paint();
+  }
   if (body.error === 'not_verified') { if (body.record) state.record = body.record; state.message = {key: body.dns === 'authoritative' ? 'notYetZone' : 'notYetResolver', bad: true}; }
   else if (body.error || !body.key_exchange) state.message = {key: T[body.error] ? body.error : 'failed', bad: true};
   else { state.message = null; state.result = body; published(); }
@@ -570,6 +597,15 @@ function paint() {
     $('exampleNote').hidden = !state.example; $('measured').hidden = $('quick').hidden = state.example;
     $('measured').textContent = t('measured', r.domain, r.address, day(r.checked_at, true)); $('findings').replaceChildren(...findings(r)); compare();
   }
+  // The badge: offered for a real result that settles something, made only when its button is pressed.
+  const em = state.embed, can = Boolean(r) && !state.example && ['pqc', 'uncertain', 'no_pqc'].includes(r.observatory), made = Boolean(can && em && em.path);
+  $('embed').hidden = !can; $('embedAsk').hidden = made; $('embedAsk').disabled = state.busy; $('embedMade').hidden = !made;
+  $('embedStatus').hidden = !em || made; $('embedStatus').textContent = em && em.busy ? t('embedWorking') : em && em.error ? t(em.error) : ''; $('embedStatus').className = em && em.error ? 'msg bad' : 'msg';
+  if (made) {
+    const src = new URL(em.path, location.href).href, home = new URL('./', location.href).href, alt = `${r.domain}: key exchange checked daily by Q-MONITOR-314`;
+    if ($('embedShow').dataset.of !== src) { const img = E('img'); img.alt = alt; img.height = 20; img.src = src; $('embedShow').replaceChildren(img); $('embedShow').dataset.of = src; }
+    $('embedMd').textContent = `[![${alt}](${src})](${home})`; $('embedHtml').textContent = `<a href="${home}"><img src="${src}" alt="${alt}" height="20"></a>`;
+  }
   certPaint(); planPaint();
 }
 
@@ -578,7 +614,7 @@ for (const b of document.querySelectorAll('button.copy')) b.addEventListener('cl
   try { await navigator.clipboard.writeText($(b.dataset.copy).textContent); b.textContent = t('copied'); setTimeout(() => { b.textContent = t('copy'); }, 1600); }
   catch { getSelection().selectAllChildren($(b.dataset.copy)); }
 });
-$('start').addEventListener('click', start); $('run').addEventListener('click', run); $('reset').addEventListener('click', reset);
+$('start').addEventListener('click', start); $('run').addEventListener('click', run); $('reset').addEventListener('click', reset); $('embedAsk').addEventListener('click', () => run(true));
 $('certRun').addEventListener('click', certRun); $('certClear').addEventListener('click', () => { certShow(null, ''); $('certText').focus(); });
 $('certFile').addEventListener('change', e => { const file = e.target.files[0]; e.target.value = ''; if (file) certFile(file); });
 $('example').addEventListener('click', example); $('certExample').addEventListener('click', () => certShow(exampleCertificate(), ''));

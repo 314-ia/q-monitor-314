@@ -84,9 +84,9 @@ TEXT={
              'Cada célula apresenta a proporção dos sites medidos com PQC básica ou superior, e abaixo quantos sites foram medidos.'),
  'sorted':('Sorted by the part marked in green, the highest first.','Ordenado por la parte marcada en verde, de mayor a menor.','Ordenado pela parte marcada em verde, da maior para a menor.'),
  # Shared by both
- 'caution':('The figures describe websites, not organizations: on shared infrastructure the provider usually enables PQC for all its customers at once. No result is published for any individual institution.',
-            'Las cifras describen sitios web, no organizaciones: en infraestructura compartida el proveedor suele activar PQC para todos sus clientes a la vez. No se publica el resultado de ninguna institución.',
-            'Os números descrevem sites, não organizações: em infraestrutura compartilhada, o provedor costuma ativar PQC para todos os seus clientes de uma vez. O resultado de nenhuma instituição é publicado.'),
+ 'caution':('The figures describe websites, not organizations: on shared infrastructure the provider usually enables PQC for all its customers at once. No result is published for any individual institution, unless whoever controls its site asks for a badge.',
+            'Las cifras describen sitios web, no organizaciones: en infraestructura compartida el proveedor suele activar PQC para todos sus clientes a la vez. No se publica el resultado de ninguna institución, salvo que quien controla su sitio pida una insignia.',
+            'Os números descrevem sites, não organizações: em infraestrutura compartilhada, o provedor costuma ativar PQC para todos os seus clientes de uma vez. O resultado de nenhuma instituição é publicado, a não ser que quem controla o seu site peça um selo.'),
  'key':('How to read basic PQC: two colours, two different things','Cómo leer el PQC básico: dos colores, dos cosas distintas','Como ler a PQC básica: duas cores, duas coisas diferentes'),
  'key_own':('<b>Green · possibly in-house.</b> Observed on an address that the site does not share with other catalog domains. It may be the institution’s own decision, or a provider that the catalog cannot reveal.',
             '<b>Verde · posiblemente propio.</b> Observado en una dirección que el sitio no comparte con otros dominios del catálogo. Puede ser una decisión de la institución, o un proveedor que el catálogo no detecta.',

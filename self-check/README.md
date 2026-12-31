@@ -76,6 +76,29 @@ All of this is done by the page in the browser, with no request to the service.
   without a day is counted from its first day. The arithmetic is in [`page/app.js`](page/app.js), between the
   `margin` marks, and the tests check that it touches neither the page nor the network.
 
+## A badge for a site
+
+A badge is a small picture that names one site, says how the observatory would count its key exchange and gives the
+day it was last measured. It is the one result of a single site that is ever shown to the public, and it exists only
+because whoever controls the DNS of that site asked for it ([`badge.py`](badge.py)).
+
+- **Asking.** After a check that settled something, the page offers "Get the badge". The request is the request of a
+  check with `"badge": true`: the TXT record is looked for again, the site is measured again, and only then the site
+  enters the register. Nothing else creates a badge; a result is never taken from the request.
+- **What is kept, and until when.** The name of the site, the value of its TXT record (public: it is in the DNS; the
+  key is never kept), the latest result and four dates. Nothing about the visitor. All of it for as long as the badge
+  exists, and no longer.
+- **Every day** the record is looked for again, and the site is measured again only if it is there. "Without the
+  record the site is not contacted" holds for every refresh.
+- **Withdrawing.** Delete the TXT record. After three daily looks in a row that do not find it, the site leaves the
+  register and the address of the badge answers 404. A site whose DNS could not be read for 30 days leaves too.
+- **What it says.** `PQC key exchange`, `classical key exchange` or `no TLS 1.3`, with the day of the last measurement
+  that settled something. After 7 days without one it says `no recent measurement`. It says "checked", never
+  "verified": it is this quick check repeated daily, not the verified measurement behind the figures, and no badge
+  enters any figure.
+- **The picture** is served at `/check/badge/<site>.svg` to any site that embeds it. It carries no script, no style
+  and no outside reference.
+
 ## Safeguards
 
 | Risk | How it is avoided |
@@ -89,12 +112,15 @@ All of this is done by the page in the browser, with no request to the service.
 ## What is recorded
 
 When `QMONITOR_CHECK_LOG` names a folder, the service writes one line per request: time (UTC), the visitor's address,
-the host and what happened (`checked`, `no-record`, `failed:<why>`, `limited`, `busy`). It never writes the key or
+the host and what happened (`checked`, `badge`, `no-record`, `failed:<why>`, `limited`, `busy`). It never writes the key or
 what the site negotiates. Files are one per day and are deleted after 365 days. Without that variable nothing is
 written.
 
 The observatory's deployment keeps this record, uses it for security and against abuse, and says so on the page and in
 the privacy note of the dashboard. If you run your own copy, make your page say what yours keeps.
+
+When `QMONITOR_CHECK_STATE` names a folder, the register of badges is kept there in one file, `badges.json`; without
+that variable it lives in memory and is gone when the service stops.
 
 ## Run it
 
@@ -112,7 +138,7 @@ server that passes the visitor's address in `X-Real-IP`, and runs as an unprivil
 ## Tests
 
 ```bash
-cd self-check && python3 -B -m unittest -q test_check.py
+cd self-check && python3 -B -m unittest -q test_check.py test_badge.py
 ```
 
 They do not leave the machine: the DNS server and the TLS servers of the tests are started on 127.0.0.1. The parts that
@@ -123,5 +149,6 @@ missing.
 |---|---|
 | [`check.py`](check.py) | The check: DNS, the hand-built greeting, the certificate |
 | [`service.py`](service.py) | The page's one request, the limits and the record of requests |
+| [`badge.py`](badge.py) | The badge of a site: the register, the daily look and the picture |
 | [`page/`](page/) | The page, in English, Spanish and Portuguese: the reader of a pasted certificate, the examples and the margin calculator |
-| [`test_check.py`](test_check.py) | The tests |
+| [`test_check.py`](test_check.py), [`test_badge.py`](test_badge.py) | The tests |

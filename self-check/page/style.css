@@ -68,10 +68,11 @@ a.i314:hover,a.i314:focus-visible{opacity:1}
 @media(max-width:900px){#findings,#certFindings,#planFindings{grid-template-columns:1fr}}
 @media(max-width:640px){#plan .fields label,#plan .fields label.wide{flex-basis:100%;max-width:none}html{scroll-padding-top:10px}header{position:static;padding:12px 4%}main{padding:20px 0 8px}.panel{padding:18px 16px}.record>div{grid-template-columns:1fr;gap:4px}}
 /* On paper, or saved as PDF: dark ink on white, no controls, and only the result whose button was pressed. */
+#embed{margin:26px 0 0;padding:2px 0 0;border-top:1px solid var(--line)}#embedShow{margin:18px 0 0}#embedShow img{display:block;max-width:100%;height:20px}#embedMade code{overflow-wrap:anywhere}
 @media print{
 :root{color-scheme:light;--bg:#fff;--panel:#fff;--inset:#fff;--line:#b9bec6;--ink:#14161a;--muted:#4a4f57;--blue:#2b5a94;--none:#6f7782}
 body{font-size:11.5pt}header{position:static;border:0;padding:0 0 12pt}main{width:100%;padding:0}
-.top,button,label.pick,textarea,select,input,.proto,#compare .row,a.dl,a.i314,#plan .fields,#plan .fields+.note,label[for]{display:none!important}
+.top,button,#embed,label.pick,textarea,select,input,.proto,#compare .row,a.dl,a.i314,#plan .fields,#plan .fields+.note,label[for]{display:none!important}
 .panel{border:0;border-radius:0;padding:0;margin:0 0 16pt}.finding{break-inside:avoid}.lead,.value{color:var(--ink)}.orb{box-shadow:none;background:#fff}
 .badge i{-webkit-print-color-adjust:exact;print-color-adjust:exact}.printonly{display:block;color:var(--muted);font-size:9.5pt;margin:14pt 0 0}
 body[data-print="result"] main>:not(#result):not(.printonly),body[data-print="certResult"] main>:not(#cert):not(.printonly),body[data-print="planResult"] main>:not(#plan):not(.printonly){display:none!important}

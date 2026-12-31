@@ -748,7 +748,8 @@ class PastedCertificate(Maker, unittest.TestCase):
             body = after[after.index('function ' + name):]; body = body[:body.index('\n}\n') if '\n}\n' in body[:4000] and not body.split('\n', 1)[0].rstrip().endswith('}') else body.index('\n')]
             for word in ('fetch', 'XMLHttpRequest', 'sendBeacon', 'WebSocket', 'location', 'history'): self.assertNotIn(word, body, (name, word))
         self.assertEqual(JS.count('fetch('), 2)
-        self.assertIn("body: JSON.stringify({domain: state.domain, key: state.key})", JS)                             # the one request with data carries the site and its key, nothing else
+        # The one request with data carries the site and its key; from the badge's own button it also says that a badge is asked for. Nothing else.
+        self.assertIn("body: embed ? JSON.stringify({domain: state.domain, key: state.key, badge: true}) : JSON.stringify({domain: state.domain, key: state.key})", JS)
 
 
 class Driven:        # the page in a headless browser, served here with the restrictions of the service
