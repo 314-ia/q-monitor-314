@@ -13,13 +13,13 @@
 
 **[Tablero en vivo](https://qmonitor.i-314.com/?lang=es)** · **[Chequee su propio sitio](https://qmonitor.i-314.com/check/?lang=es)** · **[Reproducir las cifras](REPRODUCIR.txt)** · **[Datos abiertos](reproduce/published/)** · **[Lista de objetivos](reproduce/targets.csv)**
 
-> Las cifras describen **sitios web públicos, no organizaciones**. Parte de lo observado lo activa la infraestructura compartida que sirve al sitio, no la institución que está detrás. No se publica el resultado de ninguna institución, ni acá ni en el tablero. Ver [Qué se puede afirmar y qué no](#qué-se-puede-afirmar-y-qué-no).
+> Las cifras describen **sitios web públicos, no organizaciones**. Parte de lo observado lo activa la infraestructura compartida que sirve al sitio, no la institución que está detrás. No se publica el resultado de ninguna institución, ni acá ni en el tablero, con una excepción: una [insignia](#chequee-su-propio-sitio) muestra el resultado de un solo sitio porque lo pidió quien controla su DNS. Ver [Qué se puede afirmar y qué no](#qué-se-puede-afirmar-y-qué-no).
 
 ¿Qué criptografía post-cuántica negocian **hoy** los sitios web públicos de bancos, fintech, hospitales, gobiernos y empresas de energía y telecomunicaciones? Q-MONITOR-314 se lo pregunta a cada sitio directamente: abre una conexión TLS 1.3, ofrece un intercambio de claves híbrido post-cuántico junto a uno clásico y anota cuál elige el servidor.
 
 Este repositorio contiene el motor de medición del observatorio y todo lo necesario para **repetir la medición y comprobar las cifras publicadas por tu cuenta**.
 
-**¿Y su propio sitio?** Quien controla su DNS puede [ver qué negocia hoy](https://qmonitor.i-314.com/check/?lang=es). El resultado se le muestra solo a quien lo pidió: no se guarda y no entra en ninguna cifra. Más en [Chequee su propio sitio](#chequee-su-propio-sitio).
+**¿Y su propio sitio?** Quien controla su DNS puede [ver qué negocia hoy](https://qmonitor.i-314.com/check/?lang=es). El resultado se le muestra solo a quien lo pidió: no se guarda y no entra en ninguna cifra, salvo que pida una insignia para mostrarlo. Más en [Chequee su propio sitio](#chequee-su-propio-sitio).
 
 ## Cómo funciona la medición
 
@@ -74,6 +74,8 @@ La misma página también trabaja sin contactar nada: lee un certificado pegado 
 
 Es un chequeo rápido, aparte de la medición que sostiene las cifras de arriba: lo que negocia un sitio se le muestra a quien lo pidió, no se guarda y no entra en ninguna cifra. El código, sus resguardos y sus pruebas están en [`self-check/`](self-check/) (documentación en inglés).
 
+Quien hizo el chequeo puede además pedir una **insignia**: una imagen chica que nombra el sitio, dice cómo es su intercambio de claves y da el día en que se midió por última vez, para mostrarla en las páginas o el repositorio del propio sitio. Es el único resultado de un sitio individual que se muestra al público. Para una insignia el servicio guarda el nombre del sitio, el valor de su registro TXT y su último resultado, y vuelve a medir el sitio una vez por día mientras el registro esté en su DNS; después de tres días seguidos sin el registro, todo eso se elimina. Una insignia dice «checked», no «verified», y no entra en ninguna cifra.
+
 ## Qué se puede afirmar y qué no
 
 - **Un sitio web con PQC no es una organización que migró.** La medición ve la puerta de entrada pública. Los sistemas internos, las API, el correo, las VPN y los datos guardados no se miden.
@@ -123,7 +125,7 @@ Comprobado el 12 de diciembre de 2026: corriendo los dos últimos pasos sobre lo
 | [`docs/`](docs/) | Notas de diseño de cada módulo, en el orden en que se escribieron |
 | [`catalog-growth/`](catalog-growth/) | Cómo crece el catálogo y cómo se renuevan las mediciones dentro de un cupo diario |
 | [`scripts/`](scripts/) | Los envoltorios con los que el observatorio corre sus campañas revisadas |
-| [`self-check/`](self-check/) | El chequeo del sitio propio: la prueba por DNS, un saludo TLS 1.3 armado a mano que lee el intercambio de claves sin OpenSSL 3.5, el servicio y su página |
+| [`self-check/`](self-check/) | El chequeo del sitio propio: la prueba por DNS, un saludo TLS 1.3 armado a mano que lee el intercambio de claves sin OpenSSL 3.5, el servicio y su página, y la insignia de un sitio |
 | [`assets/`](assets/) | La animación de arriba, en los dos idiomas, y el programa que la dibuja a partir de las cifras publicadas |
 
 **No está en este repositorio:** las claves de firma y el historial firmado del observatorio, ningún resultado por sitio, las páginas del tablero público (la del chequeo del sitio propio sí está) ni los programas que operan sus servidores.

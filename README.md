@@ -13,13 +13,13 @@
 
 **[Live dashboard](https://qmonitor.i-314.com)** · **[Check your own site](https://qmonitor.i-314.com/check/)** · **[Reproduce the figures](REPRODUCE.txt)** · **[Open data](reproduce/published/)** · **[Target list](reproduce/targets.csv)**
 
-> The figures describe **public websites, not organizations**. Part of what is observed is switched on by the shared infrastructure that serves a site, not by the institution behind it. No result of any individual institution is published, here or on the dashboard. See [What can and cannot be claimed](#what-can-and-cannot-be-claimed).
+> The figures describe **public websites, not organizations**. Part of what is observed is switched on by the shared infrastructure that serves a site, not by the institution behind it. No result of any individual institution is published, here or on the dashboard, with one exception: a [badge](#check-your-own-site) shows the result of a single site because whoever controls its DNS asked for it. See [What can and cannot be claimed](#what-can-and-cannot-be-claimed).
 
 Which post-quantum cryptography do the public websites of banks, fintechs, hospitals, governments, energy and telecom companies negotiate **today**? Q-MONITOR-314 asks each website directly: it opens one TLS 1.3 connection, offers a hybrid post-quantum key exchange next to a classical one, and writes down which one the server chooses.
 
 This repository holds the measurement engine of the observatory and everything needed to **repeat the measurement and check the published figures yourself**.
 
-**And your own site?** Whoever controls its DNS can [see what it negotiates today](https://qmonitor.i-314.com/check/). The result is shown only to whoever asked: it is not stored and enters no figure. More in [Check your own site](#check-your-own-site).
+**And your own site?** Whoever controls its DNS can [see what it negotiates today](https://qmonitor.i-314.com/check/). The result is shown only to whoever asked: it is not stored and enters no figure, unless they ask for a badge to show it. More in [Check your own site](#check-your-own-site).
 
 ## How the measurement works
 
@@ -74,6 +74,8 @@ The same page also works without contacting anything: it reads a certificate pas
 
 It is a quick check, separate from the measurement behind the figures above: what a site negotiates is shown to whoever asked, is not stored and enters no figure. The code, its safeguards and its tests are in [`self-check/`](self-check/).
 
+Whoever made the check can also ask for a **badge**: a small picture that names the site, says what its key exchange is and gives the day it was last measured, to show on the site's own pages or repository. It is the one result of a single site that is shown to the public. For a badge the service keeps the name of the site, the value of its TXT record and its latest result, and measures the site again once a day while the record is in its DNS; after three days in a row without the record, all of that is deleted. A badge says "checked", not "verified", and enters no figure.
+
 ## What can and cannot be claimed
 
 - **A website with PQC is not an organization that migrated.** The measurement sees the public front door. Internal systems, APIs, email, VPNs and stored data are not measured.
@@ -123,7 +125,7 @@ Checked on 12 December 2026: running the last two steps on the observatory's own
 | [`docs/`](docs/) | Design notes of each module, in the order they were written |
 | [`catalog-growth/`](catalog-growth/) | How the catalog grows and how measurements are renewed inside a daily quota |
 | [`scripts/`](scripts/) | The wrappers the observatory uses to run reviewed campaigns |
-| [`self-check/`](self-check/) | The self-check of one's own site: the DNS proof, a TLS 1.3 greeting built by hand that reads the key exchange without OpenSSL 3.5, the service and its page |
+| [`self-check/`](self-check/) | The self-check of one's own site: the DNS proof, a TLS 1.3 greeting built by hand that reads the key exchange without OpenSSL 3.5, the service and its page, and the badge of a site |
 | [`assets/`](assets/) | The animation above, in both languages, and the script that draws it from the published figures |
 
 **Not in this repository:** the signing keys and the signed history of the observatory, any per-site result, the pages of the public dashboard (the self-check page is here) and the scripts that operate its servers.
