@@ -597,40 +597,40 @@ Parity Quantum Computing GmbH,AT,TECH
 RISE Research Industrial Systems Engineering,AT,TECH
 TTTECH Computertechnik AG,AT,TECH
 USound,AT,TECH
-A1 Telekom Austria,AT,TELECOM
-bob,AT,TELECOM
-Citycom,AT,TELECOM
-Drei Austria,AT,TELECOM
-fonira,AT,TELECOM
-HoT Telekom,AT,TELECOM
-Kabelplus,AT,TELECOM
-Lidl Connect Austria,AT,TELECOM
-LIWEST,AT,TELECOM
-Magenta Telekom,AT,TELECOM
-Mass Response,AT,TELECOM
-next layer,AT,TELECOM
-spusu,AT,TELECOM
-yesss!,AT,TELECOM
 AMP Bank,AU,BANKING
 ANZ Group Holdings Limited,AU,BANKING
+Australian Military Bank Ltd,AU,BANKING
 Auswide Bank,AU,BANKING
 Bank Australia,AU,BANKING
 Bank of Queensland Limited,AU,BANKING
+Bank of Sydney Ltd,AU,BANKING
 Bendigo and Adelaide Bank Limited,AU,BANKING
 Beyond Bank Australia,AU,BANKING
+BNK Banking Corporation Limited,AU,BANKING
 Commonwealth Bank of Australia,AU,BANKING
+Cuscal Limited,AU,BANKING
+Defence Bank Limited,AU,BANKING
+Gateway Bank Ltd,AU,BANKING
 Great Southern Bank,AU,BANKING
+Heartland Bank Australia Limited,AU,BANKING
 Heritage Bank,AU,BANKING
 HSBC Bank Australia,AU,BANKING
+Hume Bank Limited,AU,BANKING
 IMB Bank,AU,BANKING
+Indue Ltd,AU,BANKING
 ING Bank Australia,AU,BANKING
 Judo Capital Holdings Limited,AU,BANKING
 Macquarie Bank,AU,BANKING
 Macquarie Group Limited,AU,BANKING
 MyState Bank,AU,BANKING
 National Australia Bank Limited,AU,BANKING
+Police Bank Ltd,AU,BANKING
+Queensland Country Bank Limited,AU,BANKING
 Rabobank Australia,AU,BANKING
+Regional Australia Bank Ltd,AU,BANKING
 Reserve Bank of Australia,AU,BANKING
+Teachers Mutual Bank Limited,AU,BANKING
+Unity Bank Limited,AU,BANKING
 Westpac Banking Corporation,AU,BANKING
 ActewAGL,AU,ENERGY
 AGL Energy Limited,AU,ENERGY
@@ -1427,12 +1427,19 @@ Zürcher Kantonalbank,CH,BANKING
 Alpiq Holding AG,CH,ENERGY
 Axpo Holding AG,CH,ENERGY
 BKW AG,CH,ENERGY
+CKW AG,CH,ENERGY
 Eidgenössische Elektrizitätskommission,CH,ENERGY
 Elektrizitätswerk der Stadt Zürich,CH,ENERGY
 Elektrizitätswerke des Kantons Zürich,CH,ENERGY
+Energie Wasser Bern,CH,ENERGY
 Groupe E SA,CH,ENERGY
 Industrielle Werke Basel,CH,ENERGY
+Kernkraftwerk Gösgen-Däniken AG,CH,ENERGY
+Kernkraftwerk Leibstadt AG,CH,ENERGY
+Primeo Energie AG,CH,ENERGY
 Repower AG,CH,ENERGY
+Romande Energie SA,CH,ENERGY
+Services Industriels de Genève,CH,ENERGY
 Swissgrid AG,CH,ENERGY
 Bitcoin Suisse AG,CH,FINTECH
 Bivial AG,CH,FINTECH
@@ -1498,10 +1505,18 @@ Universitätsspital Basel,CH,HEALTH
 Universitätsspital Zürich,CH,HEALTH
 Visana,CH,HEALTH
 Agrola AG,CH,OIL_GAS
+AVIA Vereinigung,CH,OIL_GAS
+Energie 360° AG,CH,OIL_GAS
+Gaznat SA,CH,OIL_GAS
+Holdigaz SA,CH,OIL_GAS
 Migrol AG,CH,OIL_GAS
 Shell (Switzerland) AG,CH,OIL_GAS
 SOCAR Energy Switzerland GmbH,CH,OIL_GAS
+Swissgas Schweizerische Aktiengesellschaft für Erdgas,CH,OIL_GAS
 Tamoil SA,CH,OIL_GAS
+TotalEnergies Marketing Suisse SA,CH,OIL_GAS
+Transitgas AG,CH,OIL_GAS
+VAROPreem AG,CH,OIL_GAS
 Ergon Informatik AG,CH,TECH
 INFICON Holding AG,CH,TECH
 Infomaniak Group SA,CH,TECH
@@ -2508,18 +2523,51 @@ UniCredit Bank Czech Republic and Slovakia,CZ,BANKING
 Československá obchodní banka,CZ,BANKING
 Česká národní banka,CZ,BANKING
 Česká spořitelna,CZ,BANKING
+Dalkia Česká republika a.s.,CZ,ENERGY
+E.ON Energie a.s.,CZ,ENERGY
+EG.D,CZ,ENERGY
+OTE,CZ,ENERGY
+Pražská energetika a.s.,CZ,ENERGY
+Sev.en Zeta,CZ,ENERGY
+Sokolovská uhelná právní nástupce a.s.,CZ,ENERGY
+Státní energetická inspekce,CZ,ENERGY
+Státní úřad pro jadernou bezpečnost,CZ,ENERGY
+United Energy a.s.,CZ,ENERGY
+Veolia Energie ČR a.s.,CZ,ENERGY
+ČEPS,CZ,ENERGY
+ČEZ a.s.,CZ,ENERGY
+ČEZ Distribuce a.s.,CZ,ENERGY
 COINMATE,CZ,FINTECH
 Finbricks,CZ,FINTECH
 Fondee,CZ,FINTECH
 MP Developers,CZ,FINTECH
 Twisto payments,CZ,FINTECH
 WOOD Retail Investments,CZ,FINTECH
+Kancelář prezidenta republiky,CZ,GOV
+Ministerstvo dopravy,CZ,GOV
 Ministerstvo financí,CZ,GOV
+Ministerstvo kultury,CZ,GOV
+Ministerstvo pro místní rozvoj,CZ,GOV
+Ministerstvo práce a sociálních věcí,CZ,GOV
+Ministerstvo průmyslu a obchodu,CZ,GOV
+Ministerstvo spravedlnosti,CZ,GOV
+Ministerstvo vnitra,CZ,GOV
+Ministerstvo zahraničních věcí,CZ,GOV
+Ministerstvo zdravotnictví,CZ,GOV
+Ministerstvo zemědělství,CZ,GOV
+Ministerstvo školství mládeže a tělovýchovy,CZ,GOV
+Ministerstvo životního prostředí,CZ,GOV
+Nejvyšší kontrolní úřad,CZ,GOV
 Nejvyšší soud,CZ,GOV
 Nejvyšší správní soud,CZ,GOV
+Národní úřad pro kybernetickou a informační bezpečnost,CZ,GOV
 Poslanecká sněmovna Parlamentu České republiky,CZ,GOV
 Senát Parlamentu České republiky,CZ,GOV
 Ústavní soud,CZ,GOV
+Úřad pro ochranu hospodářské soutěže,CZ,GOV
+Úřad pro ochranu osobních údajů,CZ,GOV
+Úřad vlády České republiky,CZ,GOV
+Český statistický úřad,CZ,GOV
 Oborová zdravotní pojišťovna zaměstnanců bank pojišťoven a stavebnictví,CZ,HEALTH
 Revírní bratrská pokladna zdravotní pojišťovna,CZ,HEALTH
 Vojenská zdravotní pojišťovna České republiky,CZ,HEALTH
@@ -3707,13 +3755,21 @@ AP-HP,FR,HEALTH
 Biogroup,FR,HEALTH
 BioMérieux,FR,HEALTH
 Cerballiance,FR,HEALTH
+CHRU de Tours,FR,HEALTH
 CHU de Bordeaux,FR,HEALTH
+CHU de Brest,FR,HEALTH
 CHU de Lille,FR,HEALTH
+CHU de Limoges,FR,HEALTH
 CHU de Montpellier,FR,HEALTH
 CHU de Nantes,FR,HEALTH
+CHU de Nice,FR,HEALTH
+CHU de Reims,FR,HEALTH
 CHU de Rennes,FR,HEALTH
+CHU de Rouen Normandie,FR,HEALTH
 CHU de Strasbourg,FR,HEALTH
 CHU de Toulouse,FR,HEALTH
+CHU Dijon Bourgogne,FR,HEALTH
+CHU Grenoble Alpes,FR,HEALTH
 Elsan,FR,HEALTH
 Eurofins,FR,HEALTH
 Groupe Clinipole,FR,HEALTH
@@ -5420,6 +5476,20 @@ Yuboto,GR,TELECOM
 Εθνική Επιτροπή Τηλεπικοινωνιών και Ταχυδρομείων,GR,TELECOM
 Ειδησεοφωνική Ελλάς Α.Ε.Ε.,GR,TELECOM
 Οργανισμός Τηλεπικοινωνιών Ελλάδος,GR,TELECOM
+Banco Agromercantil de Guatemala S. A.,GT,BANKING
+Banco Azteca de Guatemala S. A.,GT,BANKING
+Banco de Antigua S. A.,GT,BANKING
+Banco de Desarrollo Rural S. A.,GT,BANKING
+Banco de Guatemala,GT,BANKING
+Banco de los Trabajadores,GT,BANKING
+Banco G&T Continental S. A.,GT,BANKING
+Banco Industrial S. A.,GT,BANKING
+Banco Inmobiliario S. A.,GT,BANKING
+Banco Internacional S. A.,GT,BANKING
+Banco INV S. A.,GT,BANKING
+Banco Promerica S. A.,GT,BANKING
+Crédito Hipotecario Nacional de Guatemala,GT,BANKING
+Vivibanco S. A.,GT,BANKING
 Bank of China (Hong Kong) Limited,HK,BANKING
 China CITIC Bank International Limited,HK,BANKING
 Chong Hing Bank Limited,HK,BANKING
@@ -8341,10 +8411,16 @@ SymphoPay,RO,FINTECH
 Token Payment Services,RO,FINTECH
 Transfer Rapid Electronic,RO,FINTECH
 Westaco,RO,FINTECH
+Agenția Națională de Administrare Fiscală,RO,GOV
+Autoritatea de Supraveghere Financiară,RO,GOV
 Camera Deputaților,RO,GOV
 Curtea Constituțională a României,RO,GOV
+Ministerul Afacerilor Externe,RO,GOV
 Ministerul Afacerilor Interne,RO,GOV
+Ministerul Apărării Naționale,RO,GOV
 Ministerul Finanțelor,RO,GOV
+Ministerul Justiției,RO,GOV
+Ministerul Sănătății,RO,GOV
 Senatul României,RO,GOV
 Înalta Curte de Casație și Justiție,RO,GOV
 Agenția Națională a Medicamentului și a Dispozitivelor Medicale,RO,HEALTH
@@ -9186,11 +9262,17 @@ Param Finansal Teknolojileri A.Ş.,TR,FINTECH
 PayTR Ödeme ve Elektronik Para Kuruluşu A.Ş.,TR,FINTECH
 Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş.,TR,FINTECH
 Acıbadem Sağlık Grubu,TR,HEALTH
+Amerikan Hastanesi,TR,HEALTH
 Anadolu Sağlık Merkezi,TR,HEALTH
+Dünyagöz Hastaneler Grubu,TR,HEALTH
+Grup Florence Nightingale Hastaneleri,TR,HEALTH
+Hacettepe Üniversitesi Hastaneleri,TR,HEALTH
+Medicana Sağlık Grubu,TR,HEALTH
 Memorial Sağlık Grubu,TR,HEALTH
 MLP Sağlık Hizmetleri A.Ş. (Medical Park),TR,HEALTH
 Sosyal Güvenlik Kurumu,TR,HEALTH
 T.C. Sağlık Bakanlığı,TR,HEALTH
+Türkiye İlaç ve Tıbbi Cihaz Kurumu,TR,HEALTH
 Boru Hatları ile Petrol Taşıma A.Ş.,TR,OIL_GAS
 Opet Petrolcülük A.Ş.,TR,OIL_GAS
 Petrol Ofisi A.Ş.,TR,OIL_GAS
@@ -9466,6 +9548,7 @@ Ally Bank,US,BANKING
 Amalgamated Financial Corp.,US,BANKING
 Amerant Bancorp Inc.,US,BANKING
 Ameris Bancorp,US,BANKING
+Arrow Financial Corporation,US,BANKING
 Associated Banc-Corp,US,BANKING
 Atlantic Union Bankshares Corporation,US,BANKING
 Axos Financial Inc.,US,BANKING
@@ -9481,6 +9564,7 @@ Board of Governors of the Federal Reserve System,US,BANKING
 BOK Financial Corporation,US,BANKING
 Burke & Herbert Financial Services Corp.,US,BANKING
 Byline Bancorp Inc.,US,BANKING
+Camden National Corporation,US,BANKING
 Capital City Bank Group Inc.,US,BANKING
 Capital One National Association,US,BANKING
 Capitol Federal Financial Inc.,US,BANKING
@@ -9504,6 +9588,7 @@ East West Bancorp Inc.,US,BANKING
 Eastern Bankshares Inc.,US,BANKING
 Enterprise Financial Services Corp,US,BANKING
 Equity Bancshares Inc.,US,BANKING
+Esquire Financial Holdings Inc.,US,BANKING
 F.N.B. Corporation,US,BANKING
 FB Financial Corporation,US,BANKING
 Fifth Third Bank N.A.,US,BANKING
@@ -9543,17 +9628,21 @@ Manufacturers and Traders Trust Company,US,BANKING
 Mechanics Bancorp,US,BANKING
 Mercantile Bank Corporation,US,BANKING
 Merchants Bancorp,US,BANKING
+Metropolitan Bank Holding Corp.,US,BANKING
+Mid Penn Bancorp Inc.,US,BANKING
 Morgan Stanley Bank N.A.,US,BANKING
 National Bank Holdings Corporation,US,BANKING
 NBT Bancorp Inc.,US,BANKING
 Nicolet Bankshares Inc.,US,BANKING
 Northern Trust Company,US,BANKING
+Northfield Bancorp Inc.,US,BANKING
 Northwest Bancshares Inc.,US,BANKING
 OceanFirst Financial Corp.,US,BANKING
 OFG Bancorp,US,BANKING
 Old National Bancorp,US,BANKING
 Park National Corporation,US,BANKING
 Pathward Financial Inc.,US,BANKING
+Peapack-Gladstone Financial Corporation,US,BANKING
 Peoples Bancorp Inc.,US,BANKING
 Pinnacle Financial Partners Inc.,US,BANKING
 PNC Bank National Association,US,BANKING
@@ -9572,6 +9661,7 @@ SLM Corporation,US,BANKING
 Southside Bancshares Inc.,US,BANKING
 SouthState Bank Corp.,US,BANKING
 State Street Bank and Trust Company,US,BANKING
+Stellar Bancorp Inc.,US,BANKING
 Stock Yards Bancorp Inc.,US,BANKING
 Synchrony Financial,US,BANKING
 TD Bank N.A.,US,BANKING
@@ -9582,6 +9672,7 @@ The Bank of New York Mellon,US,BANKING
 Tompkins Financial Corporation,US,BANKING
 TowneBank,US,BANKING
 TriCo Bancshares,US,BANKING
+Triumph Financial Inc.,US,BANKING
 Truist Bank,US,BANKING
 TrustCo Bank Corp NY,US,BANKING
 Trustmark Corporation,US,BANKING
@@ -9589,6 +9680,7 @@ U.S. Bank National Association,US,BANKING
 UMB Financial Corporation,US,BANKING
 United Bankshares Inc.,US,BANKING
 United Community Banks Inc.,US,BANKING
+Univest Financial Corporation,US,BANKING
 Valley National Bancorp,US,BANKING
 WaFd Inc.,US,BANKING
 Washington Trust Bancorp Inc.,US,BANKING
@@ -9890,6 +9982,7 @@ Coterra Energy Inc.,US,OIL_GAS
 Crescent Energy Company,US,OIL_GAS
 CrossAmerica Partners LP,US,OIL_GAS
 CVR Energy Inc.,US,OIL_GAS
+Dawson Geophysical Company,US,OIL_GAS
 Delek Logistics Partners LP,US,OIL_GAS
 Delek US Holdings Inc.,US,OIL_GAS
 Devon Energy Corporation,US,OIL_GAS
@@ -9900,6 +9993,7 @@ DT Midstream Inc.,US,OIL_GAS
 Energy Transfer LP,US,OIL_GAS
 Enterprise Products Partners L.P.,US,OIL_GAS
 EOG Resources Inc.,US,OIL_GAS
+Epsilon Energy Ltd.,US,OIL_GAS
 EQT Corporation,US,OIL_GAS
 Evolution Petroleum Corporation,US,OIL_GAS
 Excelerate Energy Inc.,US,OIL_GAS
@@ -9931,6 +10025,7 @@ Kosmos Energy Ltd.,US,OIL_GAS
 Liberty Energy Inc,US,OIL_GAS
 Mach Natural Resources LP,US,OIL_GAS
 Magnolia Oil & Gas Corporation,US,OIL_GAS
+Mammoth Energy Services Inc.,US,OIL_GAS
 Marathon Petroleum Corporation,US,OIL_GAS
 Martin Midstream Partners L.P.,US,OIL_GAS
 Matador Resources Company,US,OIL_GAS
@@ -9962,12 +10057,14 @@ Permian Resources Corporation,US,OIL_GAS
 Phillips 66 Company,US,OIL_GAS
 PHX Minerals Inc.,US,OIL_GAS
 Plains All American Pipeline L.P.,US,OIL_GAS
+Prairie Operating Co.,US,OIL_GAS
 PrimeEnergy Resources Corporation,US,OIL_GAS
 ProFrac Holding Corp.,US,OIL_GAS
 ProPetro Holding Corp,US,OIL_GAS
 Railroad Commission of Texas,US,OIL_GAS
 Range Resources Corporation,US,OIL_GAS
 Ranger Energy Services Inc.,US,OIL_GAS
+RGC Resources Inc.,US,OIL_GAS
 Riley Exploration Permian Inc.,US,OIL_GAS
 Ring Energy Inc.,US,OIL_GAS
 RPC Inc.,US,OIL_GAS
@@ -9991,6 +10088,7 @@ Texas Pacific Land Corporation,US,OIL_GAS
 The Williams Companies Inc.,US,OIL_GAS
 Tidewater Inc.,US,OIL_GAS
 TXO Partners L.P.,US,OIL_GAS
+U.S. Energy Corp.,US,OIL_GAS
 UGI Corporation,US,OIL_GAS
 USA Compression Partners LP,US,OIL_GAS
 VAALCO Energy Inc.,US,OIL_GAS
@@ -9998,6 +10096,7 @@ Valero Energy Corporation,US,OIL_GAS
 Venture Global Inc.,US,OIL_GAS
 Viper Energy Inc,US,OIL_GAS
 Vital Energy Inc,US,OIL_GAS
+Vitesse Energy Inc.,US,OIL_GAS
 W&T Offshore Inc,US,OIL_GAS
 Weatherford International Corp,US,OIL_GAS
 Western Midstream Partners LP,US,OIL_GAS
@@ -10006,6 +10105,7 @@ Adobe Inc.,US,TECH
 Advanced Micro Devices Inc.,US,TECH
 Airbnb Inc.,US,TECH
 Akamai Technologies Inc.,US,TECH
+Alarm.com Holdings Inc.,US,TECH
 Allegro MicroSystems Inc.,US,TECH
 Alphabet Inc.,US,TECH
 Amazon.com Inc.,US,TECH
@@ -10027,7 +10127,10 @@ Autodesk Inc.,US,TECH
 Automatic Data Processing Inc.,US,TECH
 Axcelis Technologies Inc.,US,TECH
 Axon Enterprise Inc.,US,TECH
+Backblaze Inc.,US,TECH
+Benchmark Electronics Inc.,US,TECH
 Bentley Systems Incorporated,US,TECH
+BigBear.ai Holdings Inc.,US,TECH
 Blackbaud Inc.,US,TECH
 BlackLine Inc.,US,TECH
 Booking Holdings Inc.,US,TECH
@@ -10040,6 +10143,7 @@ CACI International Inc,US,TECH
 Cadence Design Systems Inc.,US,TECH
 Calix Inc.,US,TECH
 CDW Corporation,US,TECH
+Cerence Inc.,US,TECH
 Ciena Corporation,US,TECH
 Cirrus Logic Inc.,US,TECH
 Cisco Systems Inc.,US,TECH
@@ -10061,6 +10165,7 @@ Diodes Incorporated,US,TECH
 Docusign Inc.,US,TECH
 Dolby Laboratories Inc.,US,TECH
 DoorDash Inc.,US,TECH
+DoubleVerify Holdings Inc.,US,TECH
 Dropbox Inc.,US,TECH
 Duolingo Inc.,US,TECH
 DXC Technology Company,US,TECH
@@ -10078,7 +10183,9 @@ Fair Isaac Corporation,US,TECH
 Fastly Inc.,US,TECH
 Figma Inc.,US,TECH
 Five9 Inc.,US,TECH
+FormFactor Inc.,US,TECH
 Fortinet Inc.,US,TECH
+Freshworks Inc.,US,TECH
 Gartner Inc.,US,TECH
 Gen Digital Inc.,US,TECH
 GitLab Inc.,US,TECH
@@ -10088,12 +10195,14 @@ Guidewire Software Inc.,US,TECH
 Hewlett Packard Enterprise Company,US,TECH
 HP Inc.,US,TECH
 HubSpot Inc.,US,TECH
+Impinj Inc.,US,TECH
 Insight Enterprises Inc.,US,TECH
 Intapp Inc.,US,TECH
 Intel Corporation,US,TECH
 International Business Machines Corporation,US,TECH
 Intuit Inc.,US,TECH
 IonQ Inc.,US,TECH
+IPG Photonics Corporation,US,TECH
 Itron Inc.,US,TECH
 Jabil Inc.,US,TECH
 Keysight Technologies Inc.,US,TECH
@@ -10118,6 +10227,7 @@ MKS Inc.,US,TECH
 MongoDB Inc.,US,TECH
 Monolithic Power Systems Inc.,US,TECH
 Motorola Solutions Inc.,US,TECH
+Navitas Semiconductor Corporation,US,TECH
 NetApp Inc.,US,TECH
 Netflix Inc.,US,TECH
 Netskope Inc.,US,TECH
@@ -10134,6 +10244,7 @@ Paycom Software Inc.,US,TECH
 Paylocity Holding Corporation,US,TECH
 Pegasystems Inc.,US,TECH
 Pinterest Inc.,US,TECH
+Plexus Corp.,US,TECH
 Power Integrations Inc.,US,TECH
 Procore Technologies Inc.,US,TECH
 Progress Software Corporation,US,TECH
@@ -10160,10 +10271,12 @@ Semtech Corporation,US,TECH
 SentinelOne Inc.,US,TECH
 ServiceNow Inc.,US,TECH
 Silicon Laboratories Inc.,US,TECH
+SiTime Corporation,US,TECH
 Skyworks Solutions Inc.,US,TECH
 Snap Inc.,US,TECH
 Snowflake Inc.,US,TECH
 SoundHound AI Inc.,US,TECH
+Sprinklr Inc.,US,TECH
 SPS Commerce Inc.,US,TECH
 Strategy Inc,US,TECH
 Super Micro Computer Inc.,US,TECH
@@ -10176,6 +10289,7 @@ Teradyne Inc.,US,TECH
 Texas Instruments Incorporated,US,TECH
 The Trade Desk Inc.,US,TECH
 Trimble Inc.,US,TECH
+TTM Technologies Inc.,US,TECH
 Twilio Inc.,US,TECH
 Tyler Technologies Inc.,US,TECH
 Uber Technologies Inc.,US,TECH
@@ -10184,16 +10298,21 @@ UiPath Inc.,US,TECH
 Unisys Corporation,US,TECH
 Unity Software Inc.,US,TECH
 Varonis Systems Inc.,US,TECH
+Veeco Instruments Inc.,US,TECH
 Veeva Systems Inc.,US,TECH
 VeriSign Inc.,US,TECH
+Vertex Inc.,US,TECH
 Vertiv Holdings Co,US,TECH
 Viavi Solutions Inc.,US,TECH
+Vicor Corporation,US,TECH
 Vishay Intertechnology Inc.,US,TECH
 Western Digital Corporation,US,TECH
+Wolfspeed Inc.,US,TECH
 Workday Inc.,US,TECH
 Workiva Inc.,US,TECH
 Yelp Inc.,US,TECH
 Zebra Technologies Corporation,US,TECH
+Zeta Global Holdings Corp.,US,TECH
 Zoom Communications Inc.,US,TECH
 Zscaler Inc.,US,TECH
 8x8 Inc.,US,TELECOM
@@ -10393,12 +10512,22 @@ Ufinet Uruguay,UY,TELECOM
 Ngân hàng Nhà nước Việt Nam,VN,BANKING
 Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank),VN,BANKING
 Ngân hàng TMCP Công thương Việt Nam (VietinBank),VN,BANKING
+Ngân hàng TMCP Hàng Hải Việt Nam,VN,BANKING
 Ngân hàng TMCP Kỹ thương Việt Nam (Techcombank),VN,BANKING
+Ngân hàng TMCP Nam Á,VN,BANKING
 Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank),VN,BANKING
+Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh,VN,BANKING
+Ngân hàng TMCP Phương Đông,VN,BANKING
 Ngân hàng TMCP Quân đội (MB),VN,BANKING
+Ngân hàng TMCP Quốc tế Việt Nam,VN,BANKING
+Ngân hàng TMCP Sài Gòn,VN,BANKING
 Ngân hàng TMCP Sài Gòn - Hà Nội (SHB),VN,BANKING
+Ngân hàng TMCP Sài Gòn Thương Tín,VN,BANKING
+Ngân hàng TMCP Tiên Phong,VN,BANKING
 Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank),VN,BANKING
+Ngân hàng TMCP Xuất Nhập khẩu Việt Nam,VN,BANKING
 Ngân hàng TMCP Á Châu (ACB),VN,BANKING
+Ngân hàng TMCP Đông Nam Á,VN,BANKING
 Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV),VN,BANKING
 Tập đoàn Điện lực Việt Nam (EVN),VN,ENERGY
 Tổng Công ty Phát điện 1 (EVNGENCO1),VN,ENERGY
