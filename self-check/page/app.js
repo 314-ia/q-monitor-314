@@ -1,6 +1,7 @@
 // Q-MONITOR-314 · self-check page. No library, no storage: the host and the key of a check live in the address of
 // the page, after the #, which a browser never sends to a server. The only request with data is the POST of run().
-// A certificate pasted for an internal system is read by the page itself and goes into no request at all.
+// A certificate pasted for an internal system is read by the page itself and goes into no request at all; the same
+// holds for the examples and for the margin calculator.
 'use strict';
 const LANGS = ['en', 'es', 'pt'], LOCALES = ['en-US', 'es-AR', 'pt-BR'];
 const asked = new URLSearchParams(location.search).get('lang');
@@ -130,6 +131,90 @@ const T = {
   certNote: ['This is what the pasted certificate declares. The page does not verify who issued it or which system uses it, and it is not the verified measurement behind the observatory. Nothing was sent or stored.',
     'Esto es lo que declara el certificado pegado. La página no verifica quién lo emitió ni qué sistema lo usa, y no es la medición verificada del observatorio. No se envió ni se guardó nada.',
     'Isto é o que o certificado colado declara. A página não verifica quem o emitiu nem que sistema o usa, e não é a medição verificada do observatório. Nada foi enviado nem guardado.'],
+  next: ['Next step', 'Próximo paso', 'Próximo passo'],
+  kexClassicNext: ['Turn on the hybrid group X25519MLKEM768 where TLS ends for your site. It needs TLS 1.3 and a library with ML-KEM, such as OpenSSL 3.5 or later. If a provider ends TLS for you (a content network, a load balancer, a hosting service), the change is theirs: ask them for it.',
+    'Active el grupo híbrido X25519MLKEM768 donde termina el TLS de su sitio. Hace falta TLS 1.3 y una biblioteca con ML-KEM, como OpenSSL 3.5 o posterior. Si el TLS lo termina un proveedor (una red de distribución, un balanceador, un servicio de hosting), el cambio es de ellos: pídaselo.',
+    'Ative o grupo híbrido X25519MLKEM768 onde termina o TLS do seu site. É preciso TLS 1.3 e uma biblioteca com ML-KEM, como o OpenSSL 3.5 ou posterior. Se um provedor termina o TLS por você (uma rede de distribuição, um balanceador, um serviço de hospedagem), a mudança é dele: peça.'],
+  kexOtherNext: ['Add X25519MLKEM768 to the groups your server accepts: it is the one the nightly measurement offers and the one RFC 10024 marks as recommended.',
+    'Agregue X25519MLKEM768 a los grupos que acepta su servidor: es el que ofrece la medición nocturna y el que la RFC 10024 marca como recomendado.',
+    'Acrescente X25519MLKEM768 aos grupos que o seu servidor aceita: é o que a medição noturna oferece e o que a RFC 10024 marca como recomendado.'],
+  kexOldNext: ['Turn on TLS 1.3 first; the hybrid group comes after it.', 'Active primero TLS 1.3; el grupo híbrido viene después.', 'Ative primeiro o TLS 1.3; o grupo híbrido vem depois.'],
+  kexNoneNext: ['Run the check again. If the answer repeats, something in front of the site (a firewall, a load balancer) may be dropping the greetings it does not know: review it with whoever runs it.',
+    'Repita el chequeo. Si la respuesta se repite, algo delante del sitio (un firewall, un balanceador) puede estar descartando los saludos que no conoce: revíselo con quien lo administra.',
+    'Repita a verificação. Se a resposta se repetir, algo na frente do site (um firewall, um balanceador) pode estar descartando as saudações que não conhece: revise com quem o administra.'],
+  sigSmallNext: ['Replace the certificate before 31 December 2027 with one whose key stays allowed after that date: P-384, or RSA of 2048 bits or more. That takes you to 2032 and no further: keep the move to ML-DSA in your plan.',
+    'Renueve el certificado antes del 31 de diciembre de 2027 con una clave que siga admitida después de esa fecha: P-384, o RSA de 2048 bits o más. Eso lo lleva hasta 2032 y no más allá: mantenga en su plan el paso a ML-DSA.',
+    'Renove o certificado antes de 31 de dezembro de 2027 com uma chave que continue admitida depois dessa data: P-384, ou RSA de 2048 bits ou mais. Isso leva você até 2032 e não além: mantenha no seu plano a passagem para ML-DSA.'],
+  sigLargeNext: ['Nothing urgent. Put the move to an ML-DSA certificate in your plan, to be completed before the end of 2032, and ask whoever issues your certificates when they will offer one.',
+    'Nada urgente. Ponga en su plan el paso a un certificado ML-DSA, a completar antes de fin de 2032, y pregunte a quien emite sus certificados cuándo lo ofrecerá.',
+    'Nada urgente. Coloque no seu plano a passagem para um certificado ML-DSA, a concluir antes do fim de 2032, e pergunte a quem emite os seus certificados quando o oferecerá.'],
+  sigWeakNext: ['Replace this key now, with RSA of 2048 bits or more, or with P-384.', 'Reemplace esta clave ahora, por RSA de 2048 bits o más, o por P-384.', 'Substitua esta chave agora, por RSA de 2048 bits ou mais, ou por P-384.'],
+  sigUnlistedNext: ['Find out which algorithm this key uses and look for it among the NIST dates of the dashboard, under «News & deadlines».',
+    'Averigüe qué algoritmo usa esta clave y búsquelo entre las fechas de NIST del tablero, en «Noticias y plazos».',
+    'Descubra que algoritmo esta chave usa e procure-o entre as datas do NIST no painel, em «Notícias e prazos».'],
+  tlsInvalidNext: ['Fix the certificate before anything else: browsers warn their users about it, and the nightly measurement does not count a site whose identity it cannot verify.',
+    'Corrija el certificado antes que nada: los navegadores advierten de él a sus usuarios, y la medición nocturna no cuenta un sitio cuya identidad no puede verificar.',
+    'Corrija o certificado antes de mais nada: os navegadores alertam os usuários sobre ele, e a medição noturna não conta um site cuja identidade não consegue verificar.'],
+  lifeOverNext: ['Replace it, and take the occasion to choose the key.', 'Renuévelo, y aproveche la renovación para elegir la clave.', 'Renove-o, e aproveite a renovação para escolher a chave.'],
+  exampleButton: ['See an example', 'Ver un ejemplo', 'Ver um exemplo'],
+  exampleNote: ['Example: this is not the measurement of any site. It shows what you would see for a site that has not started yet. Nothing was sent.',
+    'Ejemplo: no es la medición de ningún sitio. Muestra lo que vería para un sitio que todavía no empezó. No se envió nada.',
+    'Exemplo: não é a medição de nenhum site. Mostra o que você veria para um site que ainda não começou. Nada foi enviado.'],
+  certExampleNote: ['Example: this is not a real certificate. Nothing was sent.', 'Ejemplo: no es un certificado real. No se envió nada.', 'Exemplo: não é um certificado real. Nada foi enviado.'],
+  print: ['Print or save as PDF', 'Imprimir o guardar como PDF', 'Imprimir ou salvar como PDF'],
+  printLine: ['Printed from qmonitor.i-314.com/check on {0} UTC. A quick check or a sum made in the browser, not the verified measurement behind the observatory.',
+    'Impreso desde qmonitor.i-314.com/check el {0} UTC. Un chequeo rápido o una cuenta hecha en el navegador, no la medición verificada del observatorio.',
+    'Impresso de qmonitor.i-314.com/check em {0} UTC. Uma verificação rápida ou uma conta feita no navegador, não a medição verificada do observatório.'],
+  planTitle: ['Will you be on time? Work out your margin', '¿Llega a tiempo? Calcule su margen', 'Chega a tempo? Calcule a sua margem'],
+  planLead: ['Two numbers of your organization against an official date: how long the migration would take, and for how long what you protect today must stay secret.',
+    'Dos números de su organización frente a un plazo oficial: cuánto le llevaría la migración y por cuánto tiempo debe seguir secreto lo que hoy protege.',
+    'Dois números da sua organização diante de um prazo oficial: quanto tempo a migração levaria e por quanto tempo deve continuar secreto o que você protege hoje.'],
+  planY: ['Years the migration would take', 'Años que llevaría la migración', 'Anos que a migração levaria'],
+  planX: ['Years your information must stay secret', 'Años que su información debe seguir secreta', 'Anos que a sua informação deve continuar secreta'],
+  planZ: ['Date to plan against', 'Plazo de referencia', 'Prazo de referência'], planOwn: ['Year', 'Año', 'Ano'],
+  planHint: ['The dates are the ones under «News & deadlines» in the dashboard, with their sources. A year given without a day is counted from its first day.',
+    'Los plazos son los de «Noticias y plazos» del tablero, con sus fuentes. Un año dado sin día se cuenta desde su primer día.',
+    'Os prazos são os de «Notícias e prazos» do painel, com as suas fontes. Um ano dado sem dia é contado a partir do seu primeiro dia.'],
+  planBad: ['Write whole years: from 1 to 50 for the migration, from 0 to 100 for the secrecy.', 'Escriba años enteros: de 1 a 50 para la migración, de 0 a 100 para el secreto.', 'Escreva anos inteiros: de 1 a 50 para a migração, de 0 a 100 para o sigilo.'],
+  planBadYear: ['Write a year between {0} and 2100.', 'Escriba un año entre {0} y 2100.', 'Escreva um ano entre {0} e 2100.'],
+  planHead: ['Your margin', 'Su margen', 'A sua margem'],
+  planFor: ['Migration: {0} · secrecy: {1} · date: {2} · worked out on {3}', 'Migración: {0} · secreto: {1} · plazo: {2} · calculado el {3}', 'Migração: {0} · sigilo: {1} · prazo: {2} · calculado em {3}'],
+  planA: ['Migration against the date', 'Migración frente al plazo', 'Migração diante do prazo'],
+  planOk: ['On time', 'A tiempo', 'No prazo'], planLate: ['Late', 'Fuera de plazo', 'Fora do prazo'],
+  planOkText: ['Starting today, a migration of {0} ends on {1}. The date chosen is {2}: you have {3} to spare, and {4} is the last day to start.',
+    'Si empieza hoy, una migración de {0} termina el {1}. El plazo elegido es el {2}: le sobran {3}, y el {4} es el último día para empezar.',
+    'Começando hoje, uma migração de {0} termina em {1}. O prazo escolhido é {2}: sobram {3}, e {4} é o último dia para começar.'],
+  planLateText: ['Starting today, a migration of {0} ends on {1}: {3} after the date chosen, {2}. To arrive on time it had to start by {4}.',
+    'Si empieza hoy, una migración de {0} termina el {1}: {3} después del plazo elegido, el {2}. Para llegar a tiempo había que empezar antes del {4}.',
+    'Começando hoje, uma migração de {0} termina em {1}: {3} depois do prazo escolhido, {2}. Para chegar a tempo era preciso começar antes de {4}.'],
+  planLateNext: ['Shorten the migration or bring forward its most exposed parts. The key exchange goes first: traffic already recorded cannot be protected afterwards.',
+    'Acorte la migración o adelante sus partes más expuestas. El intercambio de claves va primero: el tráfico ya grabado no se puede proteger después.',
+    'Encurte a migração ou antecipe as suas partes mais expostas. A troca de chaves vem primeiro: o tráfego já gravado não pode ser protegido depois.'],
+  planB: ['Secrecy of what travels meanwhile', 'Secreto de lo que viaja mientras tanto', 'Sigilo do que trafega enquanto isso'],
+  planIn: ['Within the date', 'Dentro del plazo', 'Dentro do prazo'], planOut: ['Beyond the date', 'Más allá del plazo', 'Além do prazo'],
+  planInText: ['What travels under a classical key exchange until the migration ends must stay secret until {0}. That is before the date chosen, {1}.',
+    'Lo que viaje con intercambio de claves clásico hasta que termine la migración debe seguir secreto hasta el {0}. Eso es antes del plazo elegido, el {1}.',
+    'O que trafegar com troca de chaves clássica até o fim da migração deve continuar secreto até {0}. Isso é antes do prazo escolhido, {1}.'],
+  planOutText: ['What travels under a classical key exchange until the migration ends must stay secret until {0}: {2} beyond the date chosen, {1}. Whoever records that traffic can keep it, and read it once a quantum computer able to break that exchange exists.',
+    'Lo que viaje con intercambio de claves clásico hasta que termine la migración debe seguir secreto hasta el {0}: {2} más allá del plazo elegido, el {1}. Quien grabe ese tráfico puede guardarlo, y leerlo cuando exista una computadora cuántica capaz de romper ese intercambio.',
+    'O que trafegar com troca de chaves clássica até o fim da migração deve continuar secreto até {0}: {2} além do prazo escolhido, {1}. Quem gravar esse tráfego pode guardá-lo, e lê-lo quando existir um computador quântico capaz de quebrar tal troca.'],
+  planOutNext: ['Start with the key exchange: it protects from the day it is turned on, and it is the part that cannot be repaired later. Check above whether your site already negotiates it.',
+    'Empiece por el intercambio de claves: protege desde el día en que se activa, y es lo que no se puede reparar después. Chequee arriba si su sitio ya lo negocia.',
+    'Comece pela troca de chaves: ela protege desde o dia em que é ativada, e é o que não se pode reparar depois. Verifique acima se o seu site já a negocia.'],
+  planNote: ['This is the sum known as Mosca’s inequality: when the years of secrecy (X) plus the years of the migration (Y) exceed the years left (Z), there is exposure. Here Z runs to an official date. Official dates are not a forecast of when a quantum computer able to break today’s public-key cryptography will exist: they are the dates by which the authorities ask to have stopped using it. The sum is made in your browser: what you type is not sent or stored.',
+    'Es la cuenta conocida como desigualdad de Mosca: cuando los años de secreto (X) más los de la migración (Y) superan los que quedan (Z), hay exposición. Aquí Z llega hasta un plazo oficial. Los plazos oficiales no son un pronóstico de cuándo existirá una computadora cuántica capaz de romper la criptografía de clave pública actual: son las fechas en que las autoridades piden haber dejado de usarla. La cuenta se hace en su navegador: lo que escriba no se envía ni se guarda.',
+    'É a conta conhecida como desigualdade de Mosca: quando os anos de sigilo (X) mais os da migração (Y) superam os que restam (Z), há exposição. Aqui Z vai até um prazo oficial. Os prazos oficiais não são uma previsão de quando existirá um computador quântico capaz de quebrar a criptografia de chave pública atual: são as datas em que as autoridades pedem que se tenha deixado de usá-la. A conta é feita no seu navegador: o que você digitar não é enviado nem guardado.'],
+  years: ['{0} years', '{0} años', '{0} anos'], year1: ['1 year', '1 año', '1 ano'], months: ['{0} months', '{0} meses', '{0} meses'], month1: ['1 month', '1 mes', '1 mês'],
+  spanBoth: ['{0} and {1}', '{0} y {1}', '{0} e {1}'], spanNone: ['less than a month', 'menos de un mes', 'menos de um mês'],
+  nist27: ['NIST · 31 Dec 2027 · last day for curves under 384 bits', 'NIST · 31 dic 2027 · último día para las curvas de menos de 384 bits', 'NIST · 31 dez 2027 · último dia para as curvas com menos de 384 bits'],
+  nist32: ['NIST · 31 Dec 2032 · planned last day for RSA and all elliptic curves', 'NIST · 31 dic 2032 · último día previsto para RSA y todas las curvas elípticas', 'NIST · 31 dez 2032 · último dia previsto para RSA e todas as curvas elípticas'],
+  eu30: ['European Union · 31 Dec 2030 · high-risk use cases migrated', 'Unión Europea · 31 dic 2030 · casos de uso de alto riesgo migrados', 'União Europeia · 31 dez 2030 · casos de uso de alto risco migrados'],
+  eu35: ['European Union · 31 Dec 2035 · medium-risk use cases migrated', 'Unión Europea · 31 dic 2035 · casos de uso de riesgo medio migrados', 'União Europeia · 31 dez 2035 · casos de uso de risco médio migrados'],
+  uk31: ['United Kingdom · 1 Jan 2031 · highest-priority migrations completed', 'Reino Unido · 1 ene 2031 · migraciones de mayor prioridad completadas', 'Reino Unido · 1 jan 2031 · migrações de maior prioridade concluídas'],
+  uk35: ['United Kingdom · 2035 · migration of all systems completed', 'Reino Unido · 2035 · migración de todos los sistemas completada', 'Reino Unido · 2035 · migração de todos os sistemas concluída'],
+  ca31: ['Canada · end of 2031 · high-priority federal systems migrated', 'Canadá · fin de 2031 · sistemas federales de alta prioridad migrados', 'Canadá · fim de 2031 · sistemas federais de alta prioridade migrados'],
+  ca35: ['Canada · end of 2035 · remaining federal systems migrated', 'Canadá · fin de 2035 · sistemas federales restantes migrados', 'Canadá · fim de 2035 · sistemas federais restantes migrados'],
+  ownYear: ['Another year, of your choice (counted to its last day)', 'Otro año, a su elección (contado hasta su último día)', 'Outro ano, à sua escolha (contado até o seu último dia)'],
   report: ['Request a detailed, customized report', 'Solicitar informe detallado y personalizado', 'Solicitar relatório detalhado e personalizado'],
   aboutTitle: ['What this check does', 'Qué hace este chequeo', 'O que esta verificação faz'],
   about1: ['The page sends nothing about you or your site until you press «Check now». Then it sends our server the name of the site and the key carried in its address.',
@@ -148,7 +233,10 @@ const T = {
   about6: ['When you are done you can delete the TXT record. There is a limit of checks per hour for each site.', 'Cuando termine puede borrar el registro TXT. Hay un límite de chequeos por hora para cada sitio.', 'Quando terminar, você pode apagar o registro TXT. Há um limite de verificações por hora para cada site.'],
   about7: ['A certificate pasted under «Internal systems» is read in your browser. It is not sent to our server, so nothing about it is recorded.',
     'Un certificado pegado en «Sistemas internos» se lee en su navegador. No se envía a nuestro servidor, así que no se registra nada sobre él.',
-    'Um certificado colado em «Sistemas internos» é lido no seu navegador. Não é enviado ao nosso servidor, portanto nada sobre ele é registrado.']
+    'Um certificado colado em «Sistemas internos» é lido no seu navegador. Não é enviado ao nosso servidor, portanto nada sobre ele é registrado.'],
+  about8: ['The examples and the margin calculator run in your browser too: what you choose or type there is not sent.',
+    'Los ejemplos y la calculadora de margen también corren en su navegador: lo que elija o escriba allí no se envía.',
+    'Os exemplos e a calculadora de margem também rodam no seu navegador: o que você escolher ou digitar ali não é enviado.']
 };
 const SECTORS = {FINTECH: ['Fintech', 'Fintech', 'Fintech'], BANKING: ['Banking', 'Banca', 'Bancos'], HEALTH: ['Healthcare', 'Salud', 'Saúde'], OIL_GAS: ['Oil & Gas', 'Oil & Gas', 'Oil & Gas'],
   GOV: ['Government', 'Gobierno', 'Governo'], ENERGY: ['Energy', 'Energía', 'Energia'], TELECOM: ['Telecom', 'Telco', 'Telecom'], TECH: ['Technology', 'Tecnología', 'Tecnologia']};
@@ -262,8 +350,23 @@ function readCertificate(text) {
 }
 // <<< certificate
 
+// >>> margin
+// The arithmetic of the margin calculator. Pure: dates and years in, dates and whole months out. It is Mosca's
+// inequality (X + Y > Z) with an official date in the place of Z: Y the years a migration takes, X the years the
+// information must stay secret. The dates are those of «News & deadlines» in the dashboard; a year given there without
+// a day is counted from its first day, the reading that leaves less time.
+const DEADLINES = [['nist27', '2027-12-31'], ['nist32', '2032-12-31'], ['eu30', '2030-12-31'], ['eu35', '2035-12-31'], ['uk31', '2031-01-01'], ['uk35', '2035-01-01'], ['ca31', '2031-12-31'], ['ca35', '2035-12-31']];
+const addYears = (date, years) => { const d = new Date(date); d.setUTCFullYear(d.getUTCFullYear() + years); return d; };
+const wholeMonths = (a, b) => Math.max(0, (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + b.getUTCMonth() - a.getUTCMonth() - (b.getUTCDate() < a.getUTCDate() ? 1 : 0));    // from a to b, b not before a
+function margin(today, y, x, deadline) {
+  const limit = new Date(`${deadline}T23:59:59Z`), end = addYears(today, y), secret = addYears(end, x), late = end > limit, beyond = secret > limit;
+  return {end, secret, limit, late, gap: late ? wholeMonths(limit, end) : wholeMonths(end, limit), start_by: addYears(limit, -y), beyond, over: beyond ? wholeMonths(limit, secret) : 0};
+}
+const wholeYears = (text, least, most) => /^\d{1,4}$/.test(text.trim()) && Number(text) >= least && Number(text) <= most ? Number(text) : null;
+// <<< margin
+
 // What is on screen. `message`, `result` and `cert` are kept as data so that a change of language redraws them.
-const state = {domain: null, key: null, record: null, busy: false, message: null, result: null, cert: null, data: undefined, country: '', sector: ''};
+const state = {domain: null, key: null, record: null, busy: false, message: null, result: null, example: false, cert: null, data: undefined, country: '', sector: '', deadline: 'nist32'};
 
 function readAddress() {
   const p = new URLSearchParams(location.hash.slice(1)), d = hostname(p.get('d') || ''), k = p.get('k') || '';
@@ -276,7 +379,7 @@ function writeAddress() {
   try { history.replaceState(null, '', url); } catch { /* refused on some pages; the check still works */ }
 }
 async function open(domain, key) {
-  Object.assign(state, {domain, key, record: null, message: null, result: null});
+  Object.assign(state, {domain, key, record: null, message: null, result: null, example: false});
   state.record = await record(domain, key); writeAddress(); paint();
 }
 async function start() {
@@ -289,12 +392,12 @@ async function start() {
   $('s2Title').focus(); $('step2').scrollIntoView({behavior: 'smooth', block: 'nearest'});
 }
 function reset() {
-  Object.assign(state, {domain: null, key: null, record: null, message: null, result: null});
+  Object.assign(state, {domain: null, key: null, record: null, message: null, result: null, example: false});
   writeAddress(); $('domain').value = ''; paint(); $('domain').focus();
 }
 async function run() {
   if (state.busy || !state.domain) return;
-  Object.assign(state, {busy: true, result: null, message: {key: 'working'}}); paint();
+  Object.assign(state, {busy: true, result: null, example: false, message: {key: 'working'}}); paint();
   let body;
   try {
     const answer = await fetch('api/run', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({domain: state.domain, key: state.key}), cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer'});
@@ -308,27 +411,42 @@ async function run() {
   if (state.result) $('result').scrollIntoView({behavior: 'smooth', block: 'start'});
 }
 
-function finding(title, kind, mark, badge, value, text) {
+// One finding: what was looked at, its state and what it means; and, when there is something to do about it, the next step.
+function finding(title, kind, mark, badge, value, text, next) {
   const row = E('div', undefined, 'finding'), mood = E('span', undefined, `badge ${kind}`), body = E('div');
   const sign = E('i', mark); sign.setAttribute('aria-hidden', 'true'); mood.append(sign, E('span', badge));
   body.append(mood); if (value) body.append(' ', E('span', `· ${value}`, 'value'));
   row.append(E('h3', title), body, E('p', text));
+  if (next) { const p = E('p', undefined, 'next'); p.append(E('b', t('next')), ` ${next}`); row.append(p); }
   return row;
 }
+const step = key => T[`${key}Next`] ? t(`${key}Next`) : null;           // a state has a next step only when its text exists
 const SIGNATURE = {pqc: ['good', '✓', 'sigPqc'], small: ['warn', '!', 'sigSmall'], large: ['warn', '!', 'sigLarge'], weak: ['warn', '!', 'sigWeak']};
 const signature = c => c ? SIGNATURE[c.status] || ['none', '?', 'sigUnlisted'] : ['none', '?', 'sigNone'];
 function findings(r) {
   const x = r.key_exchange, c = r.certificate, tls = r.tls, out = [], version = tls.version.replace('TLSv', 'TLS ');
   const kex = {hybrid: ['good', '✓', 'kexHybrid'], other_hybrid: ['warn', '!', 'kexOther'], classical: ['warn', '!', 'kexClassic'], no_tls13: ['warn', '!', 'kexOld']}[x.result] || ['none', '?', 'kexNone'];
-  out.push(finding(t('kex'), kex[0], kex[1], t(kex[2]), x.group, t(`${kex[2]}Text`, x.group)));
+  out.push(finding(t('kex'), kex[0], kex[1], t(kex[2]), x.group, t(`${kex[2]}Text`, x.group), step(kex[2])));
   const sig = signature(c);
-  out.push(finding(t('sig'), sig[0], sig[1], t(sig[2]), c && c.key, t(`${sig[2]}Text`)));
+  out.push(finding(t('sig'), sig[0], sig[1], t(sig[2]), c && c.key, t(`${sig[2]}Text`), step(sig[2])));
   out.push(tls.certificate_valid
     ? finding(t('tls'), 'good', '✓', t('tlsValid'), version, t('tlsValidText', version, c ? day(c.not_after) : '–'))
-    : finding(t('tls'), 'warn', '!', t('tlsInvalid'), version, t('tlsInvalidText', version, t(T[tls.certificate_error] ? tls.certificate_error : 'not_valid'))));
+    : finding(t('tls'), 'warn', '!', t('tlsInvalid'), version, t('tlsInvalidText', version, t(T[tls.certificate_error] ? tls.certificate_error : 'not_valid')), step('tlsInvalid')));
   const obs = {pqc: ['good', '✓', 'obsPqc'], no_pqc: ['warn', '!', 'obsNo'], uncertain: ['none', '?', 'obsMaybe']}[r.observatory] || ['none', '?', 'obsNone'];
   out.push(finding(t('obs'), obs[0], obs[1], t(obs[2]), '', t(`${obs[2]}Text`)));
   return out;
+}
+
+// Examples, made here: no site is contacted, no certificate is read and nothing is sent. They show a site and a system
+// that have not started yet, with dates that follow the day they are shown on.
+const later = days => new Date(Date.now() + days * 864e5).toISOString();
+const exampleResult = () => ({domain: 'www.example.org', address: '192.0.2.10', checked_at: later(0), tls: {version: 'TLSv1.3', certificate_valid: true, certificate_error: null},
+  key_exchange: {result: 'classical', group: 'X25519'}, certificate: {key: 'ECDSA P-256', status: 'small', not_after: later(200)}, observatory: 'no_pqc'});
+const exampleCertificate = () => ({example: true, count: 1, info: {key: 'RSA 2048', status: 'large', not_before: later(-60), not_after: later(305), names: ['intranet.example.org', 'erp.example.org'], authority: false, self_signed: false}});
+function example() {
+  if (state.busy) return;
+  Object.assign(state, {message: null, result: exampleResult(), example: true}); published(); paint();
+  $('result').scrollIntoView({behavior: 'smooth', block: 'start'});
 }
 
 // The published aggregates of the dashboard: the same file anybody can download from it. Read once, with the first result.
@@ -387,7 +505,7 @@ async function certFile(file) {
 }
 function certFindings(i) {
   const now = Date.now(), life = now > Date.parse(i.not_after) ? ['warn', '!', 'lifeOver'] : now < Date.parse(i.not_before) ? ['warn', '!', 'lifeEarly'] : ['good', '✓', 'lifeGood'], sig = signature(i);
-  return [finding(t('sig'), sig[0], sig[1], t(sig[2]), i.key, t(`${sig[2]}Text`)), finding(t('life'), life[0], life[1], t(life[2]), '', t(`${life[2]}Text`, day(i.not_before), day(i.not_after)))];
+  return [finding(t('sig'), sig[0], sig[1], t(sig[2]), i.key, t(`${sig[2]}Text`), step(sig[2])), finding(t('life'), life[0], life[1], t(life[2]), '', t(`${life[2]}Text`, day(i.not_before), day(i.not_after)), step(life[2]))];
 }
 function certCompare() {
   const D = state.data, box = $('certCompare'); box.replaceChildren();
@@ -398,11 +516,44 @@ function certPaint() {
   const c = state.cert, error = $('certError'), i = c && c.info;
   error.hidden = !(c && c.error); error.textContent = c && c.error ? t(c.error) : '';
   $('certResult').hidden = !i; if (!i) return;
+  $('certExampleNote').hidden = !c.example; $('certNote').hidden = Boolean(c.example);
   $('certFor').textContent = t('certFor', i.names.length ? i.names.slice(0, 4).join(', ') + (i.names.length > 4 ? ` ${t('certMore', fmt(i.names.length - 4))}` : '') : t('certNoName'));
   const notes = [c.count > 1 && t('certFirst', fmt(c.count)), i.self_signed ? t('certSelf') : i.authority && t('certCa')].filter(Boolean);
   $('certNotes').replaceChildren(...notes.map(text => E('p', text, 'note')));
   $('certFindings').replaceChildren(...certFindings(i)); certCompare();
 }
+
+// The margin calculator. The fields keep what was typed; everything else is drawn again from them.
+const inYears = n => n === 1 ? t('year1') : t('years', fmt(n));
+function span(months) {
+  const y = Math.floor(months / 12), m = months % 12, rest = m === 1 ? t('month1') : t('months', fmt(m));
+  return y && m ? t('spanBoth', inYears(y), rest) : y ? inYears(y) : m ? rest : t('spanNone');
+}
+function planPaint() {
+  const pick = $('planZ'), thisYear = new Date().getUTCFullYear();
+  if (pick.dataset.lang !== lang) { pick.replaceChildren(...DEADLINES.map(([key]) => new Option(t(key), key)), new Option(t('ownYear'), 'own')); pick.dataset.lang = lang; }       // the choices, once per language
+  pick.value = state.deadline;
+  const own = state.deadline === 'own'; $('planOwnBox').hidden = !own;
+  const texts = [$('planY').value, $('planX').value, $('planOwn').value], y = wholeYears(texts[0], 1, 50), x = wholeYears(texts[1], 0, 100), year = wholeYears(texts[2], thisYear, 2100);
+  const bad = (texts[0].trim() && y === null) || (texts[1].trim() && x === null) ? t('planBad') : own && texts[2].trim() && year === null ? t('planBadYear', thisYear) : '';
+  const date = own ? year && `${year}-12-31` : (DEADLINES.find(([key]) => key === state.deadline) || [])[1], ready = !bad && y !== null && x !== null && Boolean(date);
+  $('planError').hidden = !bad; $('planError').textContent = bad; $('planResult').hidden = !ready; if (!ready) return;
+  const now = new Date(), m = margin(now, y, x, date), limit = day(m.limit.toISOString()), ends = day(m.end.toISOString());
+  $('planFor').textContent = t('planFor', inYears(y), inYears(x), own ? String(year) : t(state.deadline), day(now.toISOString()));
+  const a = m.late ? ['warn', '!', 'planLate'] : ['good', '✓', 'planOk'], b = m.beyond ? ['warn', '!', 'planOut'] : ['good', '✓', 'planIn'];
+  $('planFindings').replaceChildren(
+    finding(t('planA'), a[0], a[1], t(a[2]), span(m.gap), t(`${a[2]}Text`, inYears(y), ends, limit, span(m.gap), day(m.start_by.toISOString())), step(a[2])),
+    finding(t('planB'), b[0], b[1], t(b[2]), m.beyond ? span(m.over) : '', t(`${b[2]}Text`, day(m.secret.toISOString()), limit, span(m.over)), step(b[2])));
+}
+
+// Printing, or saving as PDF from the print dialog of the browser. A button sends only its own result to paper. Browsers
+// print the address of the page, and that address carries the key of a check: it is taken off while the page is printed.
+let toPrint = null;
+const bare = () => { try { history.replaceState(null, '', location.pathname + location.search); } catch { /* refused on some pages */ } };
+function paper(which) { toPrint = which; bare(); setTimeout(() => window.print(), 80); }       // the address first, so that the browser prints the bare one
+addEventListener('beforeprint', () => { document.body.dataset.print = toPrint || 'all'; $('printLine').textContent = t('printLine', day(later(0), true)); bare(); });
+const printed = () => { toPrint = null; delete document.body.dataset.print; writeAddress(); };
+addEventListener('afterprint', printed); matchMedia('print').addEventListener('change', e => { if (!e.matches) printed(); });       // either signal, whichever the browser gives
 
 function paint() {
   document.documentElement.lang = lang; document.title = t('docTitle');
@@ -415,8 +566,11 @@ function paint() {
   const m = state.message, status = $('status');
   status.hidden = !m; status.textContent = m ? t(m.key) : ''; status.className = m && m.bad ? 'msg bad' : 'msg';
   const r = state.result; $('result').hidden = !r;
-  if (r) { $('measured').textContent = t('measured', r.domain, r.address, day(r.checked_at, true)); $('findings').replaceChildren(...findings(r)); compare(); }
-  certPaint();
+  if (r) {
+    $('exampleNote').hidden = !state.example; $('measured').hidden = $('quick').hidden = state.example;
+    $('measured').textContent = t('measured', r.domain, r.address, day(r.checked_at, true)); $('findings').replaceChildren(...findings(r)); compare();
+  }
+  certPaint(); planPaint();
 }
 
 for (const b of document.querySelectorAll('.langs button')) b.addEventListener('click', () => { if (LANGS.includes(b.dataset.lang)) { lang = b.dataset.lang; writeAddress(); paint(); } });
@@ -427,6 +581,10 @@ for (const b of document.querySelectorAll('button.copy')) b.addEventListener('cl
 $('start').addEventListener('click', start); $('run').addEventListener('click', run); $('reset').addEventListener('click', reset);
 $('certRun').addEventListener('click', certRun); $('certClear').addEventListener('click', () => { certShow(null, ''); $('certText').focus(); });
 $('certFile').addEventListener('change', e => { const file = e.target.files[0]; e.target.value = ''; if (file) certFile(file); });
+$('example').addEventListener('click', example); $('certExample').addEventListener('click', () => certShow(exampleCertificate(), ''));
+for (const id of ['planY', 'planX', 'planOwn']) $(id).addEventListener('input', planPaint);
+$('planZ').addEventListener('change', e => { state.deadline = e.target.value; planPaint(); });
+for (const b of document.querySelectorAll('button[data-print]')) b.addEventListener('click', () => paper(b.dataset.print));
 $('domain').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); if (!e.repeat) start(); } });
 addEventListener('hashchange', () => { const a = readAddress(); if (a && (a.domain !== state.domain || a.key !== state.key)) { $('domain').value = a.domain; open(a.domain, a.key); } });
 paint();

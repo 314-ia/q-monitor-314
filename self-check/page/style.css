@@ -16,7 +16,7 @@ small{font-size:11px;letter-spacing:.14em;font-weight:650}.brand small{display:b
 .langs button:hover{color:#fff}.langs button[aria-pressed="true"]{background:#45576d;color:#fff}
 a.tag{color:var(--blue);border:1px solid #4d6a92;border-radius:5px;text-decoration:none;white-space:nowrap;font-size:13px;font-weight:600;padding:7px 13px}a.tag:hover{color:var(--ink);border-color:var(--blue)}
 main{width:92%;margin:0 auto;padding:28px 0 8px}
-.panel>p,#compare p,#certResult p{max-width:120ch}
+.panel>p,#compare p,#certResult p,#planResult p{max-width:120ch}
 h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:10px 0 12px;font-weight:750;letter-spacing:-.03em;text-wrap:balance}
 h2{font-size:21px;margin:0 0 14px}h2:focus{outline:none}h3{font-size:16px;margin:26px 0 10px}
 .lead{font-size:17px;color:#d5dbe3;max-width:70ch}
@@ -30,7 +30,12 @@ input{flex:1 1 260px;min-width:0;max-width:640px;font-family:ui-monospace,monosp
 button{font:inherit;font-weight:650;color:#fff;background:#45576d;border:1px solid #5d7391;border-radius:7px;padding:10px 18px;min-height:44px;cursor:pointer}
 button:hover{background:#536985}button:disabled{opacity:.55;cursor:progress}
 textarea{display:block;width:100%;max-width:1000px;min-height:150px;font:13px/1.45 ui-monospace,monospace;color:var(--ink);background:var(--inset);border:1px solid #555e69;border-radius:7px;padding:10px 12px;resize:vertical}
-#cert .row{margin-top:12px}#certResult>h3{margin-top:24px}#certNotes p,#certCompare p{margin:8px 0 0}
+#cert .row{margin-top:12px}#certResult>h3,#planResult>h3{margin-top:24px}#certNotes p,#certCompare p{margin:8px 0 0}
+/* An example is told apart from a result before anything else is read. */
+.msg.example{margin:0 0 4px;border-style:dashed;border-color:var(--blue)}
+/* The margin calculator: three fields in a row, the choice of date the widest. */
+#plan .fields{align-items:flex-end;gap:14px;margin-top:16px}#plan .fields label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted);margin:0;flex:1 1 190px;max-width:260px}
+#plan .fields label.wide{flex:3 1 320px;max-width:640px}#plan .fields input,#plan .fields select{flex:none;width:100%;max-width:none}
 /* The file is read by the page and never sent. The real control fills its label, so the keyboard reaches it. */
 label.pick{position:relative;display:inline-flex;align-items:center;margin:0;font-weight:650;color:var(--blue);border:1px solid #4d6a92;border-radius:7px;padding:10px 18px;min-height:44px;cursor:pointer}
 label.pick:hover{color:var(--ink);border-color:var(--blue)}label.pick:focus-within{outline:2px solid var(--blue);outline-offset:2px}
@@ -44,19 +49,31 @@ button.copy{min-height:32px;padding:4px 12px;font-size:12px;flex:none;background
 .msg{margin:16px 0 0;max-width:1000px;padding:10px 14px;border-radius:8px;border:1px solid var(--line);background:var(--inset)}.msg.bad{border-color:var(--warn)}
 /* One card per finding, two abreast on a wide screen: what was looked at, a state with its mark and words (never
    colour alone), and what it means. */
-#findings,#certFindings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
+#findings,#certFindings,#planFindings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
 .finding{background:var(--inset);border:1px solid var(--line);border-radius:9px;padding:16px 18px}
 .finding h3{margin:0 0 10px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:650;color:var(--muted)}.finding p{margin:10px 0 0}
+/* What to do about a finding, when there is something to do: set apart from what it means. */
+.finding .next{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:14px}.finding .next b{display:block;margin-bottom:3px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:650;color:var(--blue)}
 .badge{display:inline-flex;align-items:center;gap:8px;font-weight:650}.badge i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;font-size:13px;color:#16181b;flex:none}
 .badge.good i{background:var(--own)}.badge.warn i{background:var(--warn)}.badge.none i{background:var(--none)}
 .value{font-family:ui-monospace,monospace;color:#d5dbe3}
 #compare p{margin:8px 0}#compare .row{margin:14px 0 4px}#compare label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted);margin:0;flex:1 1 220px;max-width:380px}
-.actions{margin:22px 0 0}a.dl{display:inline-block;color:var(--blue);border:1px solid #4d6a92;border-radius:7px;text-decoration:none;font-weight:600;padding:10px 16px}a.dl:hover{color:var(--ink);border-color:var(--blue)}
+.actions{margin:22px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}.printonly{display:none}a.dl{display:inline-block;color:var(--blue);border:1px solid #4d6a92;border-radius:7px;text-decoration:none;font-weight:600;padding:10px 16px}a.dl:hover{color:var(--ink);border-color:var(--blue)}
 ul{margin:0;padding-left:20px}li{margin:0 0 10px;max-width:120ch}
 .bottom{color:var(--muted);text-align:center;font-size:12px;padding:16px}
 /* The mark of I-314, as its own site draws it, linking there. */
 a.i314{display:flex;align-items:center;gap:8px;width:max-content;margin:0 auto 9px;color:var(--ink);text-decoration:none;opacity:.72;transition:opacity .15s}a.i314 svg{width:23px;height:23px;flex:none}a.i314 b{font-size:14px;font-weight:700;letter-spacing:.01em;line-height:1}
 a.i314:hover,a.i314:focus-visible{opacity:1}
 @media(min-width:1100px){#about ul{columns:2;column-gap:56px}#about li{break-inside:avoid}}
-@media(max-width:900px){#findings,#certFindings{grid-template-columns:1fr}}
-@media(max-width:640px){html{scroll-padding-top:10px}header{position:static;padding:12px 4%}main{padding:20px 0 8px}.panel{padding:18px 16px}.record>div{grid-template-columns:1fr;gap:4px}}
+@media(max-width:900px){#findings,#certFindings,#planFindings{grid-template-columns:1fr}}
+@media(max-width:640px){#plan .fields label,#plan .fields label.wide{flex-basis:100%;max-width:none}html{scroll-padding-top:10px}header{position:static;padding:12px 4%}main{padding:20px 0 8px}.panel{padding:18px 16px}.record>div{grid-template-columns:1fr;gap:4px}}
+/* On paper, or saved as PDF: dark ink on white, no controls, and only the result whose button was pressed. */
+@media print{
+:root{color-scheme:light;--bg:#fff;--panel:#fff;--inset:#fff;--line:#b9bec6;--ink:#14161a;--muted:#4a4f57;--blue:#2b5a94;--none:#6f7782}
+body{font-size:11.5pt}header{position:static;border:0;padding:0 0 12pt}main{width:100%;padding:0}
+.top,button,label.pick,textarea,select,input,.proto,#compare .row,a.dl,a.i314,#plan .fields,#plan .fields+.note,label[for]{display:none!important}
+.panel{border:0;border-radius:0;padding:0;margin:0 0 16pt}.finding{break-inside:avoid}.lead,.value{color:var(--ink)}.orb{box-shadow:none;background:#fff}
+.badge i{-webkit-print-color-adjust:exact;print-color-adjust:exact}.printonly{display:block;color:var(--muted);font-size:9.5pt;margin:14pt 0 0}
+body[data-print="result"] main>:not(#result):not(.printonly),body[data-print="certResult"] main>:not(#cert):not(.printonly),body[data-print="planResult"] main>:not(#plan):not(.printonly){display:none!important}
+body[data-print="certResult"] #cert>:not(#certResult):not(h2),body[data-print="planResult"] #plan>:not(#planResult):not(h2){display:none!important}
+}

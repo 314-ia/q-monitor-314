@@ -70,6 +70,8 @@ The dashboard is updated every night, and this table with it. The figures by cou
 
 At [qmonitor.i-314.com/check](https://qmonitor.i-314.com/check/), whoever controls the DNS of a website can see what that site negotiates today: whether its key exchange is post-quantum, which key proves its identity, and where that leaves it against the NIST transition dates. Control is shown with a DNS TXT record; without it the site is not contacted.
 
+The same page also works without contacting anything: it reads a certificate pasted for an internal system, shows an example of a result, tells the next step for each finding, prints a result or saves it as PDF, and works out the margin of a migration against the official deadlines. All of that runs in the browser and sends nothing.
+
 It is a quick check, separate from the measurement behind the figures above: what a site negotiates is shown to whoever asked, is not stored and enters no figure. The code, its safeguards and its tests are in [`self-check/`](self-check/).
 
 ## What can and cannot be claimed

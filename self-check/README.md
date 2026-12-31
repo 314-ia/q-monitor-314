@@ -58,6 +58,24 @@ the visitor pastes or picks as a file: the names it covers, its key with the sam
   the same certificates, feed the reader damaged ones, and have a browser paste a certificate while a local server
   notes every request it receives.
 
+## Next steps, examples, printing and the margin calculator
+
+All of this is done by the page in the browser, with no request to the service.
+
+- **Next step.** A finding that asks for something says what to do about it; a finding that asks for nothing carries
+  none. The advice follows the NIST dates the page already shows and names no supplier.
+- **Examples.** "See an example" shows a sample result for a site and for a certificate, labelled as an example. No
+  site is contacted.
+- **Print or save as PDF.** Only the result whose button was pressed goes to paper, dark on white. Browsers print the
+  address of the page, and that address carries the key of a check: the page takes it off before printing and puts it
+  back afterwards.
+- **Margin calculator.** Two numbers of the visitor's own (the years a migration would take and the years the
+  information must stay secret) against an official date. It is Mosca's inequality, X + Y > Z, with an official
+  deadline in the place of Z: the page gives no estimate of when a quantum computer able to break today's public-key
+  cryptography will exist. The dates are the ones the dashboard publishes with their sources; a year published
+  without a day is counted from its first day. The arithmetic is in [`page/app.js`](page/app.js), between the
+  `margin` marks, and the tests check that it touches neither the page nor the network.
+
 ## Safeguards
 
 | Risk | How it is avoided |
@@ -105,5 +123,5 @@ missing.
 |---|---|
 | [`check.py`](check.py) | The check: DNS, the hand-built greeting, the certificate |
 | [`service.py`](service.py) | The page's one request, the limits and the record of requests |
-| [`page/`](page/) | The page, in English, Spanish and Portuguese, and its reader of a pasted certificate |
+| [`page/`](page/) | The page, in English, Spanish and Portuguese: the reader of a pasted certificate, the examples and the margin calculator |
 | [`test_check.py`](test_check.py) | The tests |

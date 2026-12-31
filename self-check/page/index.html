@@ -1,7 +1,8 @@
 <!doctype html>
 <!-- Q-MONITOR-314 · self-check. One page in three languages: every text is written by app.js from its table, in the
      language of <html lang>. It is the only page of the site that sends anything, and only when "Check now" is pressed.
-     A certificate pasted under "Internal systems" is read by app.js in the browser and is never sent.
+     A certificate pasted under "Internal systems" is read by app.js in the browser and is never sent; the examples
+     and the margin calculator are made in the browser too.
      What the server records of each request is told in the list at the end; it must match service.py (Journal). -->
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Check what your own website negotiates today: post-quantum key exchange, the key of its certificate and the NIST transition dates. For sites whose DNS you control."><meta name="referrer" content="no-referrer">
 <title>Check your own site · Q-MONITOR-314</title><link rel="stylesheet" href="style.css"></head>
@@ -16,7 +17,7 @@
 
 <section class="panel" id="step1"><h2 data-t="s1Title"></h2>
 <label for="domain" data-t="s1Label"></label>
-<div class="row"><input id="domain" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="300" placeholder="www.example.org"><button type="button" id="start" data-t="s1Button"></button></div>
+<div class="row"><input id="domain" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="300" placeholder="www.example.org"><button type="button" id="start" data-t="s1Button"></button><button type="button" id="example" class="ghost" data-t="exampleButton"></button></div>
 <p class="note" data-t="s1Hint"></p><p class="msg bad" id="domainError" role="alert" hidden></p></section>
 
 <section class="panel" id="step2" hidden><h2 id="s2Title" tabindex="-1" data-t="s2Title"></h2><p data-t="s2Text"></p>
@@ -27,18 +28,29 @@
 <div class="row"><button type="button" id="run" data-t="runButton"></button><button type="button" id="reset" class="ghost" data-t="resetButton"></button></div>
 <p class="msg" id="status" role="status" aria-live="polite" hidden></p></section>
 
-<section class="panel" id="result" hidden><h2 data-t="s3Title"></h2><p class="note" id="measured"></p><div id="findings"></div><p class="note" data-t="quick"></p>
+<section class="panel" id="result" hidden><h2 data-t="s3Title"></h2><p class="msg example" id="exampleNote" data-t="exampleNote" hidden></p><p class="note" id="measured"></p><div id="findings"></div><p class="note" id="quick" data-t="quick"></p>
 <h3 data-t="cmpTitle"></h3><div id="compare"></div>
-<p class="actions"><a class="dl" href="mailto:contact@i-314.com?subject=Q-MONITOR-314" data-t="report"></a></p></section>
+<p class="actions"><button type="button" class="ghost" data-print="result" data-t="print"></button><a class="dl" href="mailto:contact@i-314.com?subject=Q-MONITOR-314" data-t="report"></a></p></section>
 
 <section class="panel" id="cert"><h2 data-t="certTitle"></h2><p data-t="certLead"></p>
 <label for="certText" data-t="certLabel"></label>
 <textarea id="certText" rows="7" spellcheck="false" autocomplete="off" autocapitalize="none" placeholder="-----BEGIN CERTIFICATE-----"></textarea>
-<div class="row"><button type="button" id="certRun" data-t="certRun"></button><label class="pick"><input type="file" id="certFile" accept=".pem,.crt,.cer,.der,.txt"><span data-t="certPick"></span></label><button type="button" id="certClear" class="ghost" data-t="certClear"></button></div>
+<div class="row"><button type="button" id="certRun" data-t="certRun"></button><label class="pick"><input type="file" id="certFile" accept=".pem,.crt,.cer,.der,.txt"><span data-t="certPick"></span></label><button type="button" id="certClear" class="ghost" data-t="certClear"></button><button type="button" id="certExample" class="ghost" data-t="exampleButton"></button></div>
 <p class="note" data-t="certHint"></p><p class="msg bad" id="certError" role="alert" hidden></p>
-<div id="certResult" hidden><h3 data-t="certHead"></h3><p class="note" id="certFor"></p><div id="certNotes"></div><div id="certFindings"></div><p class="note" data-t="certNote"></p><div id="certCompare"></div></div></section>
+<div id="certResult" hidden><h3 data-t="certHead"></h3><p class="msg example" id="certExampleNote" data-t="certExampleNote" hidden></p><p class="note" id="certFor"></p><div id="certNotes"></div><div id="certFindings"></div><p class="note" id="certNote" data-t="certNote"></p><div id="certCompare"></div>
+<p class="actions"><button type="button" class="ghost" data-print="certResult" data-t="print"></button></p></div></section>
 
-<section class="panel" id="about"><h2 data-t="aboutTitle"></h2><ul><li data-t="about1"></li><li data-t="about2"></li><li data-t="about3"></li><li data-t="about4"></li><li data-t="about5"></li><li data-t="about6"></li><li data-t="about7"></li></ul></section>
+<section class="panel" id="plan"><h2 data-t="planTitle"></h2><p data-t="planLead"></p>
+<div class="row fields"><label><span data-t="planY"></span><input id="planY" type="text" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="5"></label>
+<label><span data-t="planX"></span><input id="planX" type="text" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="10"></label>
+<label class="wide"><span data-t="planZ"></span><select id="planZ"></select></label>
+<label id="planOwnBox" hidden><span data-t="planOwn"></span><input id="planOwn" type="text" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="2030"></label></div>
+<p class="note" data-t="planHint"></p><p class="msg bad" id="planError" role="alert" hidden></p>
+<div id="planResult" hidden><h3 data-t="planHead"></h3><p class="note" id="planFor"></p><div id="planFindings"></div><p class="note" data-t="planNote"></p>
+<p class="actions"><button type="button" class="ghost" data-print="planResult" data-t="print"></button></p></div></section>
+
+<section class="panel" id="about"><h2 data-t="aboutTitle"></h2><ul><li data-t="about1"></li><li data-t="about2"></li><li data-t="about3"></li><li data-t="about4"></li><li data-t="about5"></li><li data-t="about6"></li><li data-t="about7"></li><li data-t="about8"></li></ul></section>
+<p class="printonly" id="printLine"></p>
 </main>
 <footer class="bottom"><a class="i314" href="https://i-314.com" target="_blank" rel="noopener noreferrer" title="i-314.com"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><defs><linearGradient id="i314-foot" x1="85%" y1="15%" x2="15%" y2="85%"><stop offset="0" stop-color="#c9d6e6"/><stop offset=".4" stop-color="#9fb5d4"/><stop offset=".75" stop-color="#5c8ec9"/><stop offset="1" stop-color="#9fb5d4"/></linearGradient></defs><path d="M66 20.5A30 30 0 1 0 77.5 35" fill="none" stroke="url(#i314-foot)" stroke-width="12" stroke-linecap="round"/></svg><b>I-314</b></a>© I-314 S.A.</footer>
 <script src="app.js"></script></body></html>

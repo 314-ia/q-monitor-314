@@ -70,6 +70,8 @@ El tablero se actualiza todas las noches, y esta tabla con él. Las cifras por p
 
 En [qmonitor.i-314.com/check](https://qmonitor.i-314.com/check/?lang=es), quien controla el DNS de un sitio web puede ver qué negocia hoy ese sitio: si el intercambio de claves es post-cuántico, con qué clave prueba su identidad y cómo queda frente a las fechas de transición de NIST. El control se demuestra con un registro TXT en el DNS; sin él, el sitio no se contacta.
 
+La misma página también trabaja sin contactar nada: lee un certificado pegado de un sistema interno, muestra un ejemplo de resultado, dice el próximo paso de cada resultado, imprime un resultado o lo guarda como PDF, y calcula el margen de una migración frente a los plazos oficiales. Todo eso corre en el navegador y no envía nada.
+
 Es un chequeo rápido, aparte de la medición que sostiene las cifras de arriba: lo que negocia un sitio se le muestra a quien lo pidió, no se guarda y no entra en ninguna cifra. El código, sus resguardos y sus pruebas están en [`self-check/`](self-check/) (documentación en inglés).
 
 ## Qué se puede afirmar y qué no

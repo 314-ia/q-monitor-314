@@ -18,6 +18,7 @@ BROWSER = shutil.which('chromium') or shutil.which('chromium-browser') or shutil
 PAGE = HERE / 'page'
 JS = (PAGE / 'app.js').read_text()
 PURE = JS[JS.index('// >>> certificate'):JS.index('// <<< certificate')]      # the part of the page that reads a pasted certificate
+SUMS = JS[JS.index('// >>> margin'):JS.index('// <<< margin')]                # the arithmetic of the margin calculator
 
 
 def free_port():
@@ -537,6 +538,12 @@ class Page(unittest.TestCase):
         self.assertFalse(used - set(T), used - set(T))
         states = re.findall(r"\['(?:good|warn|none)', '.', '(\w+)'\]", self.js); self.assertGreater(len(states), 12)
         for key in states: self.assertIn(key, T); self.assertIn(key + 'Text', T)                 # each state has its label and its explanation
+        # 2026-12-31 (operator's request): a state that asks for something tells the next step. A next step belongs to a state
+        # of the page; the states left without one are those where there is nothing for the reader to do.
+        steps = {key[:-4] for key in T if key.endswith('Next')}; self.assertFalse(steps - set(states) - {'tlsInvalid'}, steps - set(states))
+        asking = set(re.findall(r"\['warn', '!', '(\w+)'\]", self.js)) | {'tlsInvalid', 'kexNone', 'sigUnlisted'}
+        self.assertEqual(asking - steps, {'obsNo', 'lifeEarly'}); self.assertFalse(steps & {'kexHybrid', 'sigPqc', 'lifeGood', 'planOk', 'planIn', 'obsPqc'})
+        self.assertIn("if (next) { const p = E('p', undefined, 'next'); p.append(E('b', t('next')), ` ${next}`); row.append(p); }", self.js)
         # What the service and the check can answer has its text.
         for code in ('rate_limited', 'busy', 'no_address', 'no_public_address', 'unreachable', 'dns_unavailable', 'invalid_domain', 'failed', 'not_valid', *check.INVALID.values()): self.assertIn(code, T)
 
@@ -583,6 +590,40 @@ class Page(unittest.TestCase):
             self.assertIn('navegador', T[key][1]); self.assertIn('navegador', T[key][2])
         self.assertEqual(self.html.count('data-t="about7"'), 1); self.assertEqual(self.html.count('<textarea id="certText"'), 1); self.assertEqual(self.html.count('type="file"'), 1)
         self.assertNotIn('name=', self.html.split('<section class="panel" id="cert">')[1].split('</section>')[0])    # no field has a name: there is no form to send
+
+    def test_the_page_says_that_examples_and_sums_stay_in_the_browser(self):
+        T = self.texts()
+        for key, words in (('about8', ('run in your browser', 'is not sent')), ('planNote', ('Mosca', 'not a forecast', 'made in your browser', 'not sent or stored')),
+                           ('exampleNote', ('Example', 'not the measurement of any site', 'Nothing was sent')), ('certExampleNote', ('Example', 'not a real certificate', 'Nothing was sent'))):
+            for w in words: self.assertIn(w, T[key][0], key)
+        for key in ('about8', 'planNote'): self.assertIn('navegador', T[key][1]); self.assertIn('navegador', T[key][2])
+        self.assertEqual(self.html.count('data-t="about8"'), 1); plan = self.html.split('<section class="panel" id="plan">')[1].split('</section>')[0]
+        self.assertNotIn('name=', plan); self.assertEqual(len(re.findall(r'<input id="plan[YX]|<input id="planOwn|<select id="planZ"', plan)), 4)
+        # No break date of our own: the only dates are the ones of the dashboard, or the year the visitor writes.
+        self.assertNotRegex(' '.join(T['planNote'] + T['planLead'] + T['planOutText']), r'20[2-9]\d')
+
+    def test_the_dates_of_the_calculator_are_the_ones_of_the_dashboard(self):
+        T = self.texts(); dates = dict(re.findall(r"\['(\w+)', '(\d{4}-\d\d-\d\d)'\]", SUMS))
+        self.assertEqual(dates, {'nist27': '2027-12-31', 'nist32': '2032-12-31', 'eu30': '2030-12-31', 'eu35': '2035-12-31', 'uk31': '2031-01-01', 'uk35': '2035-01-01', 'ca31': '2031-12-31', 'ca35': '2035-12-31'})
+        said = {'nist27': '31 Dec 2027', 'nist32': '31 Dec 2032', 'eu30': '31 Dec 2030', 'eu35': '31 Dec 2035', 'uk31': '1 Jan 2031', 'uk35': '2035', 'ca31': 'end of 2031', 'ca35': 'end of 2035'}
+        for key, words in said.items():
+            self.assertIn(words, T[key][0], key); self.assertIn(dates[key][:4], T[key][1]); self.assertIn(dates[key][:4], T[key][2])
+        self.assertIn('counted from its first day', T['planHint'][0])                    # how a year without a day is read
+        board = HERE.parent / 'public-edition/assets/index.html'
+        if not board.is_file(): self.skipTest('the dashboard is not here')
+        block = board.read_text().split('<div class="method-grid terms dates" lang="en">', 1)[1].split('\n</div>', 1)[0]
+        for words in ('<dt>31 Dec 2027</dt>', '<dt>31 Dec 2032</dt>', '<dt>31 Dec 2030</dt>', '<dt>31 Dec 2035</dt>', '<dt>2031</dt>', '<dt>2035</dt>', '<dt>End of 2031</dt>', '<dt>End of 2035</dt>'): self.assertIn(words, block)
+        self.assertIn('by 1 January 2031', board.read_text())                            # the day the United Kingdom's date is counted to
+
+    def test_a_printed_result_is_the_result_alone_and_dark_on_white(self):
+        self.assertEqual(sorted(re.findall(r'<button type="button" class="ghost" data-print="(\w+)" data-t="print"></button>', self.html)), ['certResult', 'planResult', 'result'])
+        paper = self.css[self.css.index('@media print{'):]
+        for rule in ('--bg:#fff', '--ink:#14161a', 'body[data-print="result"] main>:not(#result):not(.printonly)', 'body[data-print="certResult"] main>:not(#cert):not(.printonly)',
+                     'body[data-print="planResult"] main>:not(#plan):not(.printonly)', '.top,button,', '.finding{break-inside:avoid}'): self.assertIn(rule, paper)
+        self.assertIn('.printonly{display:none}', self.css); self.assertEqual(self.html.count('<p class="printonly" id="printLine"></p>'), 1)
+        # The address of the page carries the key of a check and browsers print the address: it is taken off first.
+        self.assertIn("function paper(which) { toPrint = which; bare(); setTimeout(() => window.print(), 80); }", self.js)
+        self.assertIn("history.replaceState(null, '', location.pathname + location.search)", self.js); self.assertEqual(self.js.count('window.print()'), 1)
 
     def test_the_page_and_the_service_agree_on_names(self):
         self.assertIn(check.HOST.pattern.replace(r'\Z', '$'), self.js); self.assertIn(check.KEY.pattern, self.js)
@@ -710,9 +751,8 @@ class PastedCertificate(Maker, unittest.TestCase):
         self.assertIn("body: JSON.stringify({domain: state.domain, key: state.key})", JS)                             # the one request with data carries the site and its key, nothing else
 
 
-@unittest.skipUnless(BROWSER and OPENSSL, 'a browser and openssl are needed')
-class PastedInTheBrowser(Maker, unittest.TestCase):
-    def drive(self, script, lang='es'):
+class Driven:        # the page in a headless browser, served here with the restrictions of the service
+    def drive(self, script, lang='es', address=''):
         """The page in a headless browser, with `script` run after the page's own; the DOM and every request the server got."""
         seen, files = [], {'/check/': ((PAGE / 'index.html').read_text().replace('<script src="app.js"></script>', '<script src="app.js"></script><script src="drive.js"></script>'), 'text/html; charset=utf-8'),
                            '/check/app.js': (JS, 'text/javascript; charset=utf-8'), '/check/style.css': ((PAGE / 'style.css').read_text(), 'text/css; charset=utf-8'), '/check/drive.js': (script, 'text/javascript; charset=utf-8'),
@@ -731,9 +771,12 @@ class PastedInTheBrowser(Maker, unittest.TestCase):
         threading.Thread(target=server.serve_forever, daemon=True).start(); self.addCleanup(server.server_close); self.addCleanup(server.shutdown)
         with tempfile.TemporaryDirectory() as profile, contextlib.redirect_stderr(io.StringIO()):
             dom = subprocess.run([BROWSER, '--headless=new', '--no-sandbox', '--disable-gpu', f'--user-data-dir={profile}', '--virtual-time-budget=6000', '--dump-dom',
-                                  f'http://127.0.0.1:{server.server_address[1]}/check/?lang={lang}'], capture_output=True, text=True, timeout=90).stdout
+                                  f'http://127.0.0.1:{server.server_address[1]}/check/?lang={lang}{address}'], capture_output=True, text=True, timeout=90).stdout
         return dom, seen
 
+
+@unittest.skipUnless(BROWSER and OPENSSL, 'a browser and openssl are needed')
+class PastedInTheBrowser(Driven, Maker, unittest.TestCase):
     PASTE = "const f=document.getElementById('certText');f.value=%s;document.getElementById('certRun').click();document.body.dataset.left=String(f.value.length);"
 
     def test_a_pasted_certificate_is_shown_and_nothing_of_it_is_sent(self):
@@ -760,6 +803,98 @@ class PastedInTheBrowser(Maker, unittest.TestCase):
         pem = self.make('ed25519', subj='/CN=<img src=x onerror=alert(1)>', ext=())[0]
         dom, _ = self.drive(self.PASTE % json.dumps(pem), lang='pt')
         self.assertIn('Certificado para: &lt;imgsrc=xonerror=alert(1)&gt;</p>', dom); self.assertNotIn('<img', dom)
+
+
+
+def sums(code):
+    """An expression run by node after the arithmetic of the calculator; its value."""
+    done = subprocess.run([NODE, '-e', SUMS + '\nprocess.stdout.write(JSON.stringify(' + code + '))'], capture_output=True, text=True, timeout=60)
+    if done.returncode: raise AssertionError(done.stderr[-2000:])
+    return json.loads(done.stdout)
+
+
+@unittest.skipUnless(NODE, 'node is needed')
+class Margin(unittest.TestCase):
+    """The margin calculator (app.js, between its `margin` marks): years against an official date."""
+    def test_a_migration_is_on_time_or_late_by_whole_months(self):
+        m = sums("margin(new Date('2026-12-31T15:00:00Z'), 8, 10, '2032-12-31')")
+        self.assertEqual((m['late'], m['gap'], m['beyond'], m['over']), (True, 24, True, 144)); self.assertEqual((m['end'][:10], m['secret'][:10], m['start_by'][:10]), ('2034-12-31', '2044-12-31', '2024-12-31'))
+        m = sums("margin(new Date('2026-12-31T15:00:00Z'), 3, 2, '2035-12-31')")
+        self.assertEqual((m['late'], m['gap'], m['beyond'], m['over'], m['end'][:10], m['secret'][:10], m['start_by'][:10]), (False, 72, False, 0, '2029-12-31', '2031-12-31', '2032-12-31'))
+        m = sums("margin(new Date('2027-03-10T09:00:00Z'), 4, 6, '2032-12-31')")              # on time, and the secret outlives the date
+        self.assertEqual((m['late'], m['gap'], m['beyond'], m['over']), (False, 21, True, 50))
+
+    def test_the_last_day_is_still_on_time_and_the_day_after_is_not(self):
+        self.assertEqual(sums("[margin(new Date('2026-12-31T23:00:00Z'), 6, 0, '2032-12-31'), margin(new Date('2027-01-01T00:30:00Z'), 6, 0, '2032-12-31')].map(m => [m.late, m.beyond, m.gap])"), [[False, False, 0], [True, True, 0]])
+        # A year given without a day counts from its first day: a migration that ends on 2 January 2031 is late for «1 January 2031».
+        self.assertEqual(sums("[margin(new Date('2027-01-01T10:00:00Z'), 4, 0, '2031-01-01').late, margin(new Date('2027-01-02T10:00:00Z'), 4, 0, '2031-01-01').late]"), [False, True])
+
+    def test_only_whole_years_within_their_range_are_taken(self):
+        got = sums("['5', ' 5 ', '50', '51', '0', '5.5', '-1', '1e1', '', 'cinco', '05', '5 años'].map(v => wholeYears(v, 1, 50))")
+        self.assertEqual(got, [5, 5, 50, None, None, None, None, None, None, None, 5, None]); self.assertEqual(sums("[wholeYears('0', 0, 100), wholeYears('2030', 2027, 2100), wholeYears('2026', 2027, 2100)]"), [0, 2030, None])
+
+    def test_the_sum_touches_neither_the_page_nor_the_network(self):
+        for word in ('fetch', 'document', '$(', 'state', 'location', 'navigator', 'XMLHttpRequest', 'WebSocket', 'postMessage', 'console', 'Date.now'): self.assertNotIn(word, SUMS, word)
+        after = JS[JS.index('function planPaint'):]; body = after[:after.index('\n}\n')]
+        for word in ('fetch', 'XMLHttpRequest', 'sendBeacon', 'WebSocket', 'location', 'history', 'published'): self.assertNotIn(word, body, word)
+
+
+@unittest.skipUnless(BROWSER, 'a browser is needed')
+class InTheBrowser(Driven, unittest.TestCase):
+    """Examples, the margin calculator and printing, driven in a real browser: what is shown and what leaves it."""
+    FILES = [('GET', '/check/app.js'), ('GET', '/check/drive.js'), ('GET', '/check/style.css')]
+
+    def requests(self, seen): return sorted({(m, p) for m, p, _ in seen} - {('GET', '/favicon.ico')})
+
+    def test_the_example_of_a_site_is_marked_as_one_and_contacts_nobody(self):
+        dom, seen = self.drive("document.getElementById('example').click();")
+        self.assertIn('<p class="msg example" id="exampleNote" data-t="exampleNote">Ejemplo: no es la medición de ningún sitio.', dom)
+        self.assertIn('<p class="note" id="measured" hidden="">', dom); self.assertIn('<p class="note" id="quick" data-t="quick" hidden="">', dom); self.assertRegex(dom, r'<section class="panel" id="result">')
+        for text in ('Clásico', '· X25519', 'Clásica · plazo 2027', '· ECDSA P-256', 'Sin PQC', '<p class="next"><b>Próximo paso</b> Active el grupo híbrido X25519MLKEM768 donde termina el TLS de su sitio.',
+                     '<p class="next"><b>Próximo paso</b> Renueve el certificado antes del 31 de diciembre de 2027', 'en infraestructura compartida (75,0%)'): self.assertIn(text, dom)
+        self.assertEqual(dom.count('<p class="next">'), 2)                               # the valid certificate and the count of the observatory ask for nothing
+        # Nothing went to the service: the page's files and the published figures, all of them read without a body.
+        self.assertEqual(self.requests(seen), sorted([('GET', '/check/?lang=es'), *self.FILES, ('GET', '/qmonitor-tls-aggregates.json')])); self.assertEqual([b for _, _, b in seen if b], [])
+
+    def test_a_real_check_takes_the_place_of_the_example(self):
+        dom, _ = self.drive("document.getElementById('example').click();document.getElementById('domain').value='www.example.org';document.getElementById('start').click();", lang='en')
+        self.assertIn('<section class="panel" id="result" hidden="">', dom); self.assertNotRegex(dom, r'id="step2" hidden')
+
+    def test_the_example_of_a_certificate_is_marked_as_one(self):
+        dom, seen = self.drive("document.getElementById('certExample').click();", lang='pt')
+        self.assertIn('<p class="msg example" id="certExampleNote" data-t="certExampleNote">Exemplo: não é um certificado real.', dom); self.assertIn('<p class="note" id="certNote" data-t="certNote" hidden="">', dom)
+        for text in ('Certificado para: intranet.example.org, erp.example.org', '· RSA 2048', 'Clássica · horizonte 2032', '<p class="next"><b>Próximo passo</b> Nada urgente.', 'Vigente'): self.assertIn(text, dom)
+        self.assertEqual(self.requests(seen), sorted([('GET', '/check/?lang=pt'), *self.FILES, ('GET', '/qmonitor-tls-aggregates.json')]))
+
+    FILL = "const set=(id,v)=>{const e=document.getElementById(id);e.value=v;e.dispatchEvent(new Event('input'));};set('planY','%s');set('planX','%s');const z=document.getElementById('planZ');z.value='%s';z.dispatchEvent(new Event('change'));%s"
+
+    def test_the_calculator_gives_the_margin_and_sends_nothing(self):
+        dom, seen = self.drive(self.FILL % (3, 2, 'eu35', ''))
+        self.assertRegex(dom, r'<div id="planResult">'); self.assertIn('<p class="msg bad" id="planError" role="alert" hidden="">', dom)
+        for text in ('Migración: 3 años · secreto: 2 años · plazo: Unión Europea · 31 dic 2035 · casos de uso de riesgo medio migrados · calculado el ', 'A tiempo', 'Si empieza hoy, una migración de 3 años termina el ',
+                     'El plazo elegido es el 31 de diciembre de 2035', 'es el último día para empezar.', 'Dentro del plazo', 'Los plazos oficiales no son un pronóstico'): self.assertIn(text, dom)
+        self.assertEqual(dom.split('<div id="planFindings">')[1].split('</section>')[0].count('<p class="next">'), 0)
+        self.assertEqual(self.requests(seen), sorted([('GET', '/check/?lang=es'), *self.FILES]))               # not even the published figures: the sum needs nothing from outside
+        for _, path, _ in seen: self.assertNotIn('plan', path)
+
+    def test_a_late_migration_is_told_with_its_next_step(self):
+        dom, _ = self.drive(self.FILL % (30, 20, 'nist27', ''), lang='en')
+        for text in ('Late', 'To arrive on time it had to start by ', 'Beyond the date', '<p class="next"><b>Next step</b> Shorten the migration or bring forward its most exposed parts.',
+                     '<p class="next"><b>Next step</b> Start with the key exchange:', 'date: NIST · 31 Dec 2027 · last day for curves under 384 bits'): self.assertIn(text, dom)
+
+    def test_a_year_of_one_s_own_and_what_is_not_a_number(self):
+        dom, _ = self.drive(self.FILL % (2, 1, 'own', "set('planOwn','2090');"), lang='en')
+        self.assertIn('date: 2090 · worked out on ', dom); self.assertIn('The date chosen is December 31, 2090', dom); self.assertNotRegex(dom, r'id="planOwnBox" hidden')
+        dom, _ = self.drive(self.FILL % ('cinco', 2, 'nist32', ''), lang='en')
+        self.assertIn('<div id="planResult" hidden="">', dom); self.assertIn('<p class="msg bad" id="planError" role="alert">Write whole years: from 1 to 50 for the migration', dom)
+        dom, _ = self.drive(self.FILL % ('', '', 'nist32', ''))                                     # nothing typed: neither a result nor a complaint
+        self.assertIn('<div id="planResult" hidden="">', dom); self.assertIn('<p class="msg bad" id="planError" role="alert" hidden="">', dom)
+
+    def test_printing_takes_the_key_off_the_address_and_puts_it_back(self):
+        script = ("toPrint='result';dispatchEvent(new Event('beforeprint'));document.body.dataset.during=location.hash+'|'+document.body.dataset.print+'|'+document.getElementById('printLine').textContent.slice(0,40);"
+                  "dispatchEvent(new Event('afterprint'));document.body.dataset.after=location.hash+'|'+String(document.body.dataset.print);")
+        dom, _ = self.drive(script, lang='en', address='#d=www.example.org&k=' + KEY)
+        self.assertIn('data-during="|result|Printed from qmonitor.i-314.com/check on"', dom); self.assertIn(f'data-after="#d=www.example.org&amp;k={KEY}|undefined"', dom)
 
 
 if __name__ == '__main__': unittest.main()

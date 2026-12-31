@@ -113,7 +113,9 @@ OFFICIAL=('https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post
           'https://www.ncsc.gov.uk/guidance/pqc-migration-timelines',
           'https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks',
           'https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography',
-          'https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001')
+          'https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001',
+          'https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization',
+          'https://datatracker.ietf.org/wg/tls/documents/')
 OFFICIAL_LINK=re.compile(r'<a href="(?:'+'|'.join(map(re.escape,OFFICIAL))+r')" target="_blank" rel="noopener noreferrer">')
 VENDORS=('Cloudflare','Akamai','Fastly','Amazon','AWS','CloudFront','Google','Microsoft','Azure','DigiCert','Sectigo','GlobalSign','GoDaddy','Entrust',"Let's Encrypt",'LetsEncrypt','Imperva','Incapsula','Oracle','IBM','Cisco','Apple','Verisign','Comodo','Mozilla','Chrome','Firefox','Safari','Huawei','Alibaba','Tencent')
 EDGE_SCHEMA='qmonitor-edge-networks-v1'
