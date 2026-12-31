@@ -89,7 +89,8 @@ because whoever controls the DNS of that site asked for it ([`badge.py`](badge.p
   key is never kept), the latest result and four dates. Nothing about the visitor. All of it for as long as the badge
   exists, and no longer.
 - **Every day** the record is looked for again, and the site is measured again only if it is there. "Without the
-  record the site is not contacted" holds for every refresh.
+  record the site is not contacted" holds for every refresh. The observatory's deployment does this at night only
+  (`NIGHT` in `badge.py`): by day the service does only what a visitor asks of it.
 - **Withdrawing.** Delete the TXT record. After three daily looks in a row that do not find it, the site leaves the
   register and the address of the badge answers 404. A site whose DNS could not be read for 30 days leaves too.
 - **What it says.** `PQC key exchange`, `classical key exchange` or `no TLS 1.3`, with the day of the last measurement

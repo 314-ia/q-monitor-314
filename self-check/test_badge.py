@@ -23,7 +23,7 @@ RESULT = {'pqc': {'observatory': 'pqc', 'key_exchange': {'result': 'hybrid', 'gr
 
 
 class Clock:
-    def __init__(self, at=1798675200.0): self.at = at          # 2026-12-31 00:00 UTC
+    def __init__(self, at=1798686000.0): self.at = at          # 2026-12-31 03:00 UTC: midnight in Buenos Aires, when the daily look may run
     def __call__(self): return self.at
     def days(self, n): self.at += n * DAY
 
@@ -135,7 +135,28 @@ class Daily(unittest.TestCase):
         self.clock.days(1); self.assertEqual(self.daily.round(), {'measured': 1})
         self.assertEqual(self.calls, [('look', 'mine.example.org', VALUE), ('measure', 'mine.example.org')]); self.assertEqual(self.register.get('mine.example.org')['state'], 'pqc')
         self.assertEqual(self.daily.round(), {}); self.assertEqual(len(self.calls), 2); self.assertEqual(self.pauses, [3])
-        self.assertEqual(badge.EVERY, DAY)
+
+    def test_the_daily_look_runs_at_night_only(self):
+        # The operator's rule: nothing of the observatory is scheduled by day. 22:00 to 07:00, Buenos Aires.
+        self.assertEqual((badge.NIGHT, badge.ZONE.utcoffset(None).total_seconds() / 3600), ((22, 7), -3.0))
+        midnight = self.clock.at; hour = lambda h: Clock(midnight + h * 3600)
+        self.assertEqual([badge.at_night(hour(h)) for h in (-2.01, -2, 0, 6.99, 7, 12, 21.99, 22)], [False, True, True, True, False, False, False, True])
+        self.clock.at = midnight + 36 * 3600                                                   # noon of the next day: the site is due, and waits
+        self.assertEqual(self.daily.round(), {}); self.assertEqual(self.calls, []); self.assertEqual(self.pauses, [])
+        self.clock.at = midnight + 46 * 3600; self.assertEqual(self.daily.round(), {'measured': 1})          # 22:00: now
+        # Once a night, whatever the hour of the night before: a look at 06:50 is followed by one the next night, not two nights later.
+        # The wait between two looks is longer than a night (nine hours), so no site is looked at twice in one, and shorter than a day, so none skips a night.
+        self.assertEqual(badge.EVERY, 20 * 3600); self.assertTrue(9 * 3600 < badge.EVERY < DAY)
+        self.clock.at = midnight + 46 * 3600 + 8.8 * 3600; self.register.found('mine.example.org'); self.calls.clear()         # looked at again at 06:48
+        self.clock.at = midnight + 70 * 3600; self.assertEqual(self.daily.round(), {}); self.assertEqual(self.calls, [])        # 22:00 that same day: too soon
+        self.clock.at = midnight + 75 * 3600; self.assertEqual(self.daily.round(), {'measured': 1})                              # 03:00: later that same night, not a night later
+        self.clock.at = midnight + 78 * 3600; self.assertEqual(self.daily.round(), {}); self.assertEqual(len(self.calls), 2)      # and not twice in one night
+
+    def test_a_round_that_reaches_the_morning_stops_there(self):
+        self.register.enter('second.example.org', VALUE, 'pqc', None); self.clock.days(1)
+        def until_morning(seconds): self.pauses.append(seconds); self.clock.at += 8 * 3600        # the pause after the first site ends past 07:00
+        self.daily.sleep = until_morning
+        self.assertEqual(self.daily.round(), {'measured': 1}); self.assertEqual([c[1] for c in self.calls if c[0] == 'measure'], ['mine.example.org'])
 
     def test_without_the_record_the_site_is_not_contacted(self):
         self.there = False
@@ -160,7 +181,7 @@ class Daily(unittest.TestCase):
         self.clock.days(1); self.daily.round(); self.assertEqual(self.held, 1); self.assertEqual(self.slots._value, 2)
 
     def test_the_longest_wait_goes_first_and_there_is_a_pause_between_sites(self):
-        self.clock.days(0.25); self.register.enter('second.example.org', VALUE, 'pqc', None); self.clock.days(0.25); self.register.enter('third.example.org', VALUE, 'pqc', None)
+        self.clock.days(0.05); self.register.enter('second.example.org', VALUE, 'pqc', None); self.clock.days(0.05); self.register.enter('third.example.org', VALUE, 'pqc', None)
         self.clock.days(1); self.assertEqual(self.daily.round(), {'measured': 3})
         self.assertEqual([c[1] for c in self.calls if c[0] == 'measure'], ['mine.example.org', 'second.example.org', 'third.example.org']); self.assertEqual(self.pauses, [3, 3, 3])
         self.assertGreaterEqual(badge.PAUSE, 2)
@@ -322,7 +343,7 @@ class Told(unittest.TestCase):
             for lang, words in enumerate((('name of your site', 'latest result', 'once a day', 'TXT record', 'three days in a row'), ('nombre de su sitio', 'último resultado', 'una vez por día', 'registro TXT', 'tres días seguidos'),
                                           ('nome do seu site', 'último resultado', 'uma vez por dia', 'registro TXT', 'três dias seguidos'))):
                 for w in words: self.assertIn(w, T[key][lang], (key, lang, w))
-        self.assertEqual(badge.ABSENT_DAYS, 3); self.assertEqual(badge.EVERY, 86400)                # the "three days" and the "once a day" of those texts
+        self.assertEqual(badge.ABSENT_DAYS, 3); self.assertEqual((badge.EVERY, badge.NIGHT), (20 * 3600, (22, 7)))      # the "three days" and the "once a day" of those texts: one look each night
         self.assertIn('shown to anyone at the address of the badge', T['embedKeeps'][0]); self.assertIn('The key is never kept, and no badge enters any figure', T['about9'][0])
         self.assertIn('value of its TXT record', T['about9'][0]); self.assertIn('are deleted', T['embedKeeps'][0]); self.assertIn('deletes all of that', T['about9'][0])
         # What was promised before still stands, with its one exception said where it is promised.

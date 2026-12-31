@@ -13,6 +13,8 @@ only because whoever controls the DNS of that site asked for it, with the TXT re
     for any check (service.py, Journal).
   - Every day the record is looked for again, and the site is measured again only if it is there. The rule of a
     check, "without the record the site is not contacted", holds for every refresh.
+  - That daily look happens at night only: between 22:00 and 07:00 in Buenos Aires (the operator's rule: nothing of
+    the observatory is scheduled by day). By day the service does only what a visitor asks of it.
   - Withdrawing. Whoever controls the DNS deletes the record. After ABSENT_DAYS daily looks in a row that do not find
     it, the site leaves the register and the badge's address answers 404. A site whose DNS could not be read for
     FORGET_DAYS days leaves too.
@@ -30,7 +32,8 @@ import check
 
 MAX_BADGES = 500                                          # the register is small on purpose: a day's refresh must not be noticed
 ABSENT_DAYS, FORGET_DAYS, STALE_DAYS = 3, 30, 7
-EVERY, PAUSE, WAKE = 24 * 3600, 3, 900                    # a site is looked at once a day; seconds between two sites; between two rounds
+EVERY, PAUSE, WAKE = 20 * 3600, 3, 900                    # a site is looked at once a night (see NIGHT); seconds between two sites; between two rounds
+NIGHT, ZONE = (22, 7), datetime.timezone(datetime.timedelta(hours=-3))      # the daily look runs from 22:00 to 07:00, Buenos Aires (no summer time there)
 PATH, SUFFIX = '/check/badge/', '.svg'
 VALUE = re.compile(re.escape(check.PREFIX) + r'[0-9a-f]{40}')
 DAY = re.compile(r'\d{4}-\d{2}-\d{2}')
@@ -55,6 +58,12 @@ def state_of(result):
     if counted == 'uncertain': return 'pqc_other', group
     if counted == 'no_pqc': return ('no_tls13', None) if exchange.get('result') == 'no_tls13' else ('classical', group)
     return None
+
+
+def at_night(clock=time.time):
+    """Whether it is the time of day when the daily look may run."""
+    hour = datetime.datetime.fromtimestamp(clock(), ZONE).hour
+    return hour >= NIGHT[0] or hour < NIGHT[1]
 
 
 def present(domain, value, find=check.find_txt):
@@ -119,7 +128,7 @@ class Register:
             self._save(); return True
 
     def due(self):
-        """The sites not looked at for a day, the longest wait first."""
+        """The sites not looked at since last night, the longest wait first."""
         with self.lock:
             now = self.clock(); return sorted((d for d, e in self.sites.items() if now - e['tried'] >= EVERY), key=lambda d: self.sites[d]['tried'])
 
@@ -155,8 +164,8 @@ class Register:
 
 
 class Refresher(threading.Thread):
-    """Once a day, for each site of the register: look for its record and, only if it is there, measure the site.
-    One site at a time, taking one of the service's two places, with a pause between sites."""
+    """Once a day, at night, for each site of the register: look for its record and, only if it is there, measure
+    the site. One site at a time, taking one of the service's two places, with a pause between sites."""
     def __init__(self, register, slots, look=present, measure=check.check, sleep=time.sleep, pause=PAUSE, wake=WAKE):
         super().__init__(daemon=True, name='badges')
         self.register, self.slots, self.look, self.measure, self.sleep, self.pause, self.wake = register, slots, look, measure, sleep, pause, wake
@@ -175,6 +184,7 @@ class Refresher(threading.Thread):
     def round(self):
         seen = {}
         for domain in self.register.due():
+            if not at_night(self.register.clock): break   # by day nothing is scheduled; what is left waits for the night
             outcome = self.refresh(domain); seen[outcome] = seen.get(outcome, 0) + 1; self.sleep(self.pause)
         if seen:                                          # counts only: no site is named in the service's output
             sys.stderr.write('%s badges: %s\n' % (time.strftime('%Y-%m-%dT%H:%M:%S'), ', '.join('%d %s' % (n, k) for k, n in sorted(seen.items()))))
