@@ -2,8 +2,10 @@
 """Tests of the self-check: python3 -B -m unittest -q test_check.py   (from this folder; no network beyond 127.0.0.1)
 
 The parts that talk to other machines are tested against servers started here: a DNS server written for the test,
-and `openssl s_server` where the installed OpenSSL knows the ML-KEM groups (skipped where it does not)."""
-import contextlib, http.client, io, json, os, pathlib, random, re, shutil, socket, struct, subprocess, sys, tempfile, threading, time, unittest
+and `openssl s_server` where the installed OpenSSL knows the ML-KEM groups (skipped where it does not). The page's own
+reading of a pasted certificate is run with node and compared with check.py's; a headless browser pastes one into the
+page while a server started here notes every request it receives."""
+import contextlib, http.client, http.server, io, json, os, pathlib, random, re, shutil, socket, struct, subprocess, sys, tempfile, threading, time, unittest
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -11,6 +13,11 @@ import check, service
 
 KEY = '0123456789abcdef0123456789abcdef'
 OPENSSL = shutil.which('openssl')
+NODE = shutil.which('node')
+BROWSER = shutil.which('chromium') or shutil.which('chromium-browser') or shutil.which('google-chrome')
+PAGE = HERE / 'page'
+JS = (PAGE / 'app.js').read_text()
+PURE = JS[JS.index('// >>> certificate'):JS.index('// <<< certificate')]      # the part of the page that reads a pasted certificate
 
 
 def free_port():
@@ -264,7 +271,7 @@ class Certificates(unittest.TestCase):
     def test_the_key_of_a_certificate_and_its_place_in_the_nist_dates(self):
         for key, name, status in ((('rsa', 'rsa_keygen_bits:2048'), 'RSA 2048', 'large'), (('rsa', 'rsa_keygen_bits:1024'), 'RSA 1024', 'weak'), (('rsa', 'rsa_keygen_bits:3072'), 'RSA 3072', 'large'),
                                   (('ec', 'ec_paramgen_curve:P-256'), 'ECDSA P-256', 'small'), (('ec', 'ec_paramgen_curve:P-384'), 'ECDSA P-384', 'large'),
-                                  (('ec', 'ec_paramgen_curve:secp256k1'), 'ECDSA (other curve)', 'unlisted'), (('ed25519',), 'Ed25519', 'small'), (('ed448',), 'Ed448', 'large')):
+                                  (('ec', 'ec_paramgen_curve:secp256k1'), 'ECDSA (other)', 'unlisted'), (('ed25519',), 'Ed25519', 'small'), (('ed448',), 'Ed448', 'large')):
             with self.subTest(name):
                 found = check.certificate(self.make(*key)[0])
                 self.assertEqual((found['key'], found['status']), (name, status)); self.assertRegex(found['not_after'], r'^20\d\d-\d\d-\d\d$')
@@ -567,6 +574,16 @@ class Page(unittest.TestCase):
             self.assertIn('12', T['about5'][lang]); self.assertIn('IP', T['about4'][lang]); self.assertIn('contact@i-314.com', T['about5'][lang])
         self.assertNotIn('noindex', self.html)
 
+    def test_the_page_says_the_certificate_stays_in_the_browser(self):
+        T = self.texts()
+        for key, words in (('certLead', ('read in your browser', 'not sent to any server', 'not stored')), ('about7', ('read in your browser', 'not sent to our server', 'nothing about it is recorded')),
+                           ('certNote', ('does not verify who issued it', 'not the verified measurement', 'Nothing was sent or stored')), ('certPrivate', ('private key', 'did not leave your browser', 'emptied'))):
+            for w in words: self.assertIn(w, T[key][0], key)
+        for key in ('certLead', 'about7'):
+            self.assertIn('navegador', T[key][1]); self.assertIn('navegador', T[key][2])
+        self.assertEqual(self.html.count('data-t="about7"'), 1); self.assertEqual(self.html.count('<textarea id="certText"'), 1); self.assertEqual(self.html.count('type="file"'), 1)
+        self.assertNotIn('name=', self.html.split('<section class="panel" id="cert">')[1].split('</section>')[0])    # no field has a name: there is no form to send
+
     def test_the_page_and_the_service_agree_on_names(self):
         self.assertIn(check.HOST.pattern.replace(r'\Z', '$'), self.js); self.assertIn(check.KEY.pattern, self.js)
         self.assertIn('`qmonitor-check:v1:${domain}:${key}`', self.js); self.assertIn("`_qmonitor-check.${domain}`", self.js); self.assertIn("'qmonitor-check=' +", self.js)
@@ -583,6 +600,166 @@ class Page(unittest.TestCase):
         self.assertIn(f'<code id="recName">{name}</code>', dom); self.assertIn(f'<code id="recValue">{value}</code>', dom)
         self.assertIn('<html lang="es">', dom); self.assertIn('2 · Demuestre que es suyo', dom); self.assertIn('<section class="panel" id="result" hidden="">', dom)
         self.assertNotRegex(dom, r'id="step2" hidden')
+
+
+def read(texts):
+    """readCertificate() of the page for each text, run by node."""
+    done = subprocess.run([NODE, '-e', PURE + "\nlet s='';process.stdin.on('data',d=>s+=d).on('end',()=>process.stdout.write(JSON.stringify(JSON.parse(s).map(readCertificate))))"],
+                          input=json.dumps(texts), capture_output=True, text=True, timeout=120)
+    if done.returncode: raise AssertionError(done.stderr[-2000:])
+    return json.loads(done.stdout)
+
+
+class Maker:        # certificates made here with openssl, for the reader of the page
+    @classmethod
+    def setUpClass(cls):
+        cls.dir = tempfile.TemporaryDirectory(); cls.addClassCleanup(cls.dir.cleanup); cls.n = 0
+
+    def make(self, *key, subj='/CN=www.example.org', ext=('subjectAltName=DNS:www.example.org',), more=()):
+        """A self-signed certificate: (PEM text, DER bytes, path of its private key)."""
+        type(self).n += 1; base = os.path.join(self.dir.name, 'c%d' % self.n)
+        done = subprocess.run([OPENSSL, 'req', '-x509', '-newkey', key[0], *sum((['-pkeyopt', o] for o in key[1:]), []), '-nodes', '-keyout', base + '.key', '-out', base + '.pem',
+                               '-subj', subj, *sum((['-addext', e] for e in ext), []), '-days', '30', *more], capture_output=True, text=True, timeout=60)
+        if done.returncode: self.skipTest('this openssl does not make that certificate: ' + done.stderr.strip()[-120:])
+        der = subprocess.run([OPENSSL, 'x509', '-in', base + '.pem', '-outform', 'DER'], capture_output=True, timeout=30, check=True).stdout
+        return pathlib.Path(base + '.pem').read_text(), der, base + '.key'
+
+
+@unittest.skipUnless(NODE and OPENSSL, 'node and openssl are needed')
+class PastedCertificate(Maker, unittest.TestCase):
+    """The certificate of an internal system, read by the page itself (app.js, between its `certificate` marks)."""
+    def test_the_browser_reads_what_the_service_reads(self):
+        made = []
+        for key in (('rsa', 'rsa_keygen_bits:2048'), ('rsa', 'rsa_keygen_bits:1024'), ('rsa', 'rsa_keygen_bits:3072'), ('rsa', 'rsa_keygen_bits:4096'), ('ec', 'ec_paramgen_curve:P-256'),
+                    ('ec', 'ec_paramgen_curve:P-384'), ('ec', 'ec_paramgen_curve:P-521'), ('ec', 'ec_paramgen_curve:secp256k1'), ('ed25519',), ('ed448',), ('mldsa44',), ('mldsa65',), ('mldsa87',)):
+            try: made.append((key, *self.make(*key)[:2]))
+            except unittest.SkipTest: pass
+        self.assertGreaterEqual(len(made), 8)
+        for (key, pem, der), found in zip(made, read([m[1] for m in made])):
+            with self.subTest(key):
+                theirs = check.certificate(der); mine = found['info']
+                self.assertEqual((mine['key'], mine['status'], mine['not_after'][:10]), (theirs['key'], theirs['status'], theirs['not_after']))
+                self.assertEqual(mine['names'], ['www.example.org']); self.assertTrue(mine['self_signed']); self.assertEqual(found['count'], 1)
+                self.assertRegex(mine['not_before'], r'^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ$'); self.assertLess(mine['not_before'], mine['not_after'])
+        self.assertIn('pqc', {f['info']['status'] for f in read([m[1] for m in made])} | ({'pqc'} if not any(k[0].startswith('mldsa') for k, *_ in made) else set()))
+
+    def test_the_names_are_the_listed_ones_and_the_common_name_only_without_them(self):
+        many = self.make('ed25519', subj='/CN=ignored.example.org', ext=('subjectAltName=DNS:intranet.example.org,DNS:*.corp.example.org,IP:192.0.2.7,DNS:a.example.org,DNS:b.example.org,DNS:c.example.org',))[0]
+        none = self.make('ed25519', subj='/O=Example/CN=erp.example.org', ext=())[0]
+        nameless = self.make('ed25519', subj='/O=Example', ext=())[0]
+        a, b, c = read([many, none, nameless])
+        self.assertEqual(a['info']['names'], ['intranet.example.org', '*.corp.example.org', 'a.example.org', 'b.example.org', 'c.example.org'])      # the IP address is not a name
+        self.assertEqual(b['info']['names'], ['erp.example.org']); self.assertEqual(c['info']['names'], [])
+
+    def test_a_name_cannot_carry_what_hides_or_reorders_text(self):
+        odd = self.make('ed25519', subj='/CN=a\u202eb\u200bc d.example.org', ext=(), more=('-utf8',))[0]
+        self.assertEqual(read([odd])[0]['info']['names'], ['abcd.example.org'])
+
+    def test_an_authority_and_a_self_signed_certificate_are_told_apart(self):
+        # `openssl req -x509` marks its certificate as an authority's by default, as many self-signed internal ones are.
+        own = read([self.make('ed25519')[0]])[0]['info']; self.assertTrue(own['self_signed'] and own['authority'])
+        leaf = read([self.make('ed25519', ext=('subjectAltName=DNS:www.example.org', 'basicConstraints=critical,CA:FALSE'))[0]])[0]['info']
+        self.assertTrue(leaf['self_signed']); self.assertFalse(leaf['authority'])
+
+    def test_the_dates_are_the_certificate_s(self):
+        old = self.make('ed25519', more=('-not_before', '20200102030405Z', '-not_after', '20210102030405Z'))[0]
+        info = read([old])[0]['info']; self.assertEqual((info['not_before'], info['not_after']), ('2020-01-02T03:04:05Z', '2021-01-02T03:04:05Z'))
+
+    def test_a_private_key_is_refused_before_anything_else(self):
+        pem, _, key = self.make('ec', 'ec_paramgen_curve:P-256'); secret = pathlib.Path(key).read_text()
+        self.assertIn('PRIVATE KEY-----', secret)
+        # The first line of each kind of private key, put together here: this file carries no key and not even the mark of one.
+        marks = ['-----BEGIN %sPRIVATE KEY-----\nAAAA' % kind for kind in ('', 'RSA ', 'EC ', 'ENCRYPTED ', 'OPENSSH ')]
+        for text in (secret, pem + secret, secret + pem, *marks, 'x' * 500000 + secret):
+            self.assertEqual(read([text])[0], {'error': 'certPrivate'})
+
+    def test_what_is_not_a_certificate_gets_its_message_and_never_an_exception(self):
+        pem, der, key = self.make('ec', 'ec_paramgen_curve:P-256'); body = pem.split('-----')[2]
+        request = subprocess.run([OPENSSL, 'req', '-new', '-key', key, '-subj', '/CN=x'], capture_output=True, text=True, timeout=30, check=True).stdout
+        public = subprocess.run([OPENSSL, 'pkey', '-in', key, '-pubout'], capture_output=True, text=True, timeout=30, check=True).stdout
+        for text in ('', 'hello', request, public, body, '-----BEGIN CERTIFICATE-----\n' + body, '<script>alert(1)</script>'): self.assertEqual(read([text])[0], {'error': 'certNone'}, text[:40])
+        for text in ('-----BEGIN CERTIFICATE-----\n%%%\n-----END CERTIFICATE-----', '-----BEGIN CERTIFICATE-----\n-----END CERTIFICATE-----', '-----BEGIN CERTIFICATE-----\nAAAA\n-----END CERTIFICATE-----',
+                     pem.replace(body, body[:len(body) // 2]), '-----BEGIN CERTIFICATE-----\n' + public.split('-----')[2] + '-----END CERTIFICATE-----'):
+            self.assertEqual(read([text])[0], {'error': 'certNone'} if '%%%' in text else {'error': 'certBroken'}, text[:60])
+        import base64
+        self.assertEqual(read(['-----BEGIN CERTIFICATE-----\n' + base64.b64encode(b'\x30\x83\x01\x86\xa1' + bytes(100001)).decode() + '\n-----END CERTIFICATE-----'])[0], {'error': 'certBig'})
+        self.assertEqual(read(['x' * 400001])[0], {'error': 'certBig'})
+        self.assertEqual(read([pem + '\n' + pem + '\nnotes'])[0]['count'], 2)                      # a chain: the first one is read
+
+    def test_damaged_certificates_never_break_the_reader(self):
+        import base64
+        good, rng, texts = self.make('rsa', 'rsa_keygen_bits:2048')[1], random.Random(314), []
+        for _ in range(600):
+            bad = bytearray(good[:rng.randrange(len(good))] if rng.random() < .4 else good)
+            for _ in range(rng.randrange(1, 4)):
+                if bad: bad[rng.randrange(len(bad))] = rng.randrange(256)
+            texts.append('-----BEGIN CERTIFICATE-----\n' + base64.b64encode(bytes(bad)).decode() + '\n-----END CERTIFICATE-----')
+        found = read(texts); self.assertEqual(len(found), 600)
+        for f in found:
+            self.assertTrue(f.get('error') == 'certBroken' or set(f) == {'info', 'count'}, f)
+            if 'info' in f: self.assertEqual(set(f['info']), {'key', 'status', 'not_before', 'not_after', 'names', 'authority', 'self_signed'})
+        self.assertGreater(sum('error' in f for f in found), 200)
+
+    def test_the_reader_touches_neither_the_page_nor_the_network(self):
+        for word in ('fetch', 'document', '$(', 'state', 'location', 'navigator', 'XMLHttpRequest', 'WebSocket', 'postMessage', 'console'): self.assertNotIn(word, PURE, word)
+        after = JS[JS.index('// <<< certificate'):]
+        for name in ('certShow', 'certRun', 'certFile', 'certFindings', 'certCompare', 'certPaint'):                 # what draws it sends nothing either
+            body = after[after.index('function ' + name):]; body = body[:body.index('\n}\n') if '\n}\n' in body[:4000] and not body.split('\n', 1)[0].rstrip().endswith('}') else body.index('\n')]
+            for word in ('fetch', 'XMLHttpRequest', 'sendBeacon', 'WebSocket', 'location', 'history'): self.assertNotIn(word, body, (name, word))
+        self.assertEqual(JS.count('fetch('), 2)
+        self.assertIn("body: JSON.stringify({domain: state.domain, key: state.key})", JS)                             # the one request with data carries the site and its key, nothing else
+
+
+@unittest.skipUnless(BROWSER and OPENSSL, 'a browser and openssl are needed')
+class PastedInTheBrowser(Maker, unittest.TestCase):
+    def drive(self, script, lang='es'):
+        """The page in a headless browser, with `script` run after the page's own; the DOM and every request the server got."""
+        seen, files = [], {'/check/': ((PAGE / 'index.html').read_text().replace('<script src="app.js"></script>', '<script src="app.js"></script><script src="drive.js"></script>'), 'text/html; charset=utf-8'),
+                           '/check/app.js': (JS, 'text/javascript; charset=utf-8'), '/check/style.css': ((PAGE / 'style.css').read_text(), 'text/css; charset=utf-8'), '/check/drive.js': (script, 'text/javascript; charset=utf-8'),
+                           '/qmonitor-tls-aggregates.json': (json.dumps({'infra': {'shared': {'pqc': 3, 'valid': 4}, 'other': {'pqc': 1, 'valid': 4}}, 'algorithms': {'signature': {'rsa_pss_rsae_sha256': 7, 'ecdsa_secp256r1_sha256': 1}},
+                                                                         'country': {}, 'sector': {}, 'countries': {}, 'cut_utc': '2026-12-31T13:51:00Z', 'minimum': 5, 'low_coverage_pct': 40}), 'application/json')}
+
+        class Handler(http.server.BaseHTTPRequestHandler):
+            def log_message(self, *a): pass
+            def answer(self):
+                size = int(self.headers.get('Content-Length') or 0); seen.append((self.command, self.path, self.rfile.read(size).decode('latin-1') if size else ''))
+                body, kind = files.get(self.path.split('?')[0], ('', 'text/plain')); body = body.encode()
+                self.send_response(200 if self.path.split('?')[0] in files else 404); self.send_header('Content-Type', kind); self.send_header('Content-Length', str(len(body)))
+                self.send_header('Content-Security-Policy', "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"); self.end_headers(); self.wfile.write(body)
+            do_GET = do_POST = do_PUT = answer
+        server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), Handler); server.daemon_threads = True
+        threading.Thread(target=server.serve_forever, daemon=True).start(); self.addCleanup(server.server_close); self.addCleanup(server.shutdown)
+        with tempfile.TemporaryDirectory() as profile, contextlib.redirect_stderr(io.StringIO()):
+            dom = subprocess.run([BROWSER, '--headless=new', '--no-sandbox', '--disable-gpu', f'--user-data-dir={profile}', '--virtual-time-budget=6000', '--dump-dom',
+                                  f'http://127.0.0.1:{server.server_address[1]}/check/?lang={lang}'], capture_output=True, text=True, timeout=90).stdout
+        return dom, seen
+
+    PASTE = "const f=document.getElementById('certText');f.value=%s;document.getElementById('certRun').click();document.body.dataset.left=String(f.value.length);"
+
+    def test_a_pasted_certificate_is_shown_and_nothing_of_it_is_sent(self):
+        pem, der, _ = self.make('ec', 'ec_paramgen_curve:P-256', subj='/CN=intranet.example.org', ext=('subjectAltName=DNS:intranet.example.org,DNS:erp.example.org',))
+        dom, seen = self.drive(self.PASTE % json.dumps(pem + pem))
+        self.assertIn('<html lang="es">', dom); self.assertIn('Sistemas internos: analice un certificado', dom); self.assertRegex(dom, r'<div id="certResult">')
+        self.assertIn('<p class="note" id="certFor">Certificado para: intranet.example.org, erp.example.org</p>', dom)
+        for text in ('Se pegaron 2 certificados; se leyó el primero.', 'Emisor y titular son el mismo: es autofirmado.', '· ECDSA P-256', 'Clásica · plazo 2027', 'NIST: desaconsejada ahora, no admitida después del 31 de diciembre de 2027.',
+                     'Vigente', 'Rige desde el ', 'Firmas post-cuánticas entre los sitios web medidos: 0 de 8.', 'Esto es lo que declara el certificado pegado.'): self.assertIn(text, dom)
+        self.assertIn('<p class="msg bad" id="certError" role="alert" hidden="">', dom); self.assertIn('<section class="panel" id="result" hidden="">', dom)
+        # What the server saw: the page's own files and the published figures. No request carries a body, a query beyond the language, or any piece of the certificate.
+        self.assertEqual(sorted({(m, p) for m, p, _ in seen} - {('GET', '/favicon.ico')}), [('GET', '/check/?lang=es'), ('GET', '/check/app.js'), ('GET', '/check/drive.js'), ('GET', '/check/style.css'), ('GET', '/qmonitor-tls-aggregates.json')])
+        self.assertEqual([b for _, _, b in seen if b], []); body = pem.split('-----')[2].replace('\n', '')
+        for _, path, _ in seen: self.assertNotIn(body[:24], path); self.assertNotIn('intranet', path)
+
+    def test_a_pasted_private_key_is_refused_and_the_field_is_emptied(self):
+        _, _, key = self.make('ec', 'ec_paramgen_curve:P-256')
+        dom, seen = self.drive(self.PASTE % json.dumps(pathlib.Path(key).read_text()), lang='en')
+        self.assertIn('data-left="0"', dom); self.assertIn('<p class="msg bad" id="certError" role="alert">That is a private key: never paste one into a website.', dom)
+        self.assertIn('<div id="certResult" hidden="">', dom)
+        self.assertEqual(sorted({(m, p) for m, p, _ in seen} - {('GET', '/favicon.ico')}), [('GET', '/check/?lang=en'), ('GET', '/check/app.js'), ('GET', '/check/drive.js'), ('GET', '/check/style.css')])
+
+    def test_markup_in_a_name_is_shown_as_text(self):
+        pem = self.make('ed25519', subj='/CN=<img src=x onerror=alert(1)>', ext=())[0]
+        dom, _ = self.drive(self.PASTE % json.dumps(pem), lang='pt')
+        self.assertIn('Certificado para: &lt;imgsrc=xonerror=alert(1)&gt;</p>', dom); self.assertNotIn('<img', dom)
 
 
 if __name__ == '__main__': unittest.main()

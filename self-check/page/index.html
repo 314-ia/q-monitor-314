@@ -1,6 +1,7 @@
 <!doctype html>
 <!-- Q-MONITOR-314 · self-check. One page in three languages: every text is written by app.js from its table, in the
      language of <html lang>. It is the only page of the site that sends anything, and only when "Check now" is pressed.
+     A certificate pasted under "Internal systems" is read by app.js in the browser and is never sent.
      What the server records of each request is told in the list at the end; it must match service.py (Journal). -->
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Check what your own website negotiates today: post-quantum key exchange, the key of its certificate and the NIST transition dates. For sites whose DNS you control."><meta name="referrer" content="no-referrer">
 <title>Check your own site · Q-MONITOR-314</title><link rel="stylesheet" href="style.css"></head>
@@ -30,7 +31,14 @@
 <h3 data-t="cmpTitle"></h3><div id="compare"></div>
 <p class="actions"><a class="dl" href="mailto:contact@i-314.com?subject=Q-MONITOR-314" data-t="report"></a></p></section>
 
-<section class="panel" id="about"><h2 data-t="aboutTitle"></h2><ul><li data-t="about1"></li><li data-t="about2"></li><li data-t="about3"></li><li data-t="about4"></li><li data-t="about5"></li><li data-t="about6"></li></ul></section>
+<section class="panel" id="cert"><h2 data-t="certTitle"></h2><p data-t="certLead"></p>
+<label for="certText" data-t="certLabel"></label>
+<textarea id="certText" rows="7" spellcheck="false" autocomplete="off" autocapitalize="none" placeholder="-----BEGIN CERTIFICATE-----"></textarea>
+<div class="row"><button type="button" id="certRun" data-t="certRun"></button><label class="pick"><input type="file" id="certFile" accept=".pem,.crt,.cer,.der,.txt"><span data-t="certPick"></span></label><button type="button" id="certClear" class="ghost" data-t="certClear"></button></div>
+<p class="note" data-t="certHint"></p><p class="msg bad" id="certError" role="alert" hidden></p>
+<div id="certResult" hidden><h3 data-t="certHead"></h3><p class="note" id="certFor"></p><div id="certNotes"></div><div id="certFindings"></div><p class="note" data-t="certNote"></p><div id="certCompare"></div></div></section>
+
+<section class="panel" id="about"><h2 data-t="aboutTitle"></h2><ul><li data-t="about1"></li><li data-t="about2"></li><li data-t="about3"></li><li data-t="about4"></li><li data-t="about5"></li><li data-t="about6"></li><li data-t="about7"></li></ul></section>
 </main>
 <footer class="bottom"><a class="i314" href="https://i-314.com" target="_blank" rel="noopener noreferrer" title="i-314.com"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><defs><linearGradient id="i314-foot" x1="85%" y1="15%" x2="15%" y2="85%"><stop offset="0" stop-color="#c9d6e6"/><stop offset=".4" stop-color="#9fb5d4"/><stop offset=".75" stop-color="#5c8ec9"/><stop offset="1" stop-color="#9fb5d4"/></linearGradient></defs><path d="M66 20.5A30 30 0 1 0 77.5 35" fill="none" stroke="url(#i314-foot)" stroke-width="12" stroke-linecap="round"/></svg><b>I-314</b></a>© I-314 S.A.</footer>
 <script src="app.js"></script></body></html>

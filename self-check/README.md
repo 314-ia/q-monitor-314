@@ -41,6 +41,23 @@ bytes.
 One check is: DNS questions about the host, then two connections to port 443 of one public address of the site, three
 if its certificate does not validate. No web request is sent.
 
+## A certificate of an internal system
+
+A system that cannot be reached from the Internet cannot be checked as above. For it the page reads a certificate that
+the visitor pastes or picks as a file: the names it covers, its key with the same NIST dates, and its validity.
+
+- **It stays in the browser.** The reading is done by the page itself ([`page/app.js`](page/app.js), between the
+  `certificate` marks) with functions that touch neither the page nor the network. The certificate is not sent to the
+  service, so nothing about it is recorded.
+- **No proof of control is asked.** A certificate is a public document, nothing is contacted and nothing leaves the
+  browser. The DNS proof exists because, in the check of a site, it is the service that connects to it.
+- **It says what it is.** The result is labelled as what the pasted certificate declares: the page does not verify who
+  issued it or which system uses it, and it is not the measurement behind the published figures.
+- **A private key pasted by mistake** is recognized before anything else: the page refuses it and empties the field.
+- **The same reading as [`check.py`](check.py)** makes of the certificate a site presents. The tests compare both on
+  the same certificates, feed the reader damaged ones, and have a browser paste a certificate while a local server
+  notes every request it receives.
+
 ## Safeguards
 
 | Risk | How it is avoided |
@@ -88,5 +105,5 @@ missing.
 |---|---|
 | [`check.py`](check.py) | The check: DNS, the hand-built greeting, the certificate |
 | [`service.py`](service.py) | The page's one request, the limits and the record of requests |
-| [`page/`](page/) | The page, in English, Spanish and Portuguese |
+| [`page/`](page/) | The page, in English, Spanish and Portuguese, and its reader of a pasted certificate |
 | [`test_check.py`](test_check.py) | The tests |

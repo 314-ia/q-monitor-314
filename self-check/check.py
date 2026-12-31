@@ -230,7 +230,7 @@ def certificate(der):
         key = 'RSA %d' % int.from_bytes(der[modulus[1]:modulus[2]], 'big').bit_length()
     elif kind == 'EC':
         curve = CURVES.get(_oid(der[algorithm[1][1]:algorithm[1][2]])) if len(algorithm) > 1 and algorithm[1][0] == 6 else None
-        key = 'ECDSA ' + curve if curve else 'ECDSA (other curve)'
+        key = 'ECDSA ' + curve if curve else 'ECDSA (other)'      # the same words as the page (its certificate reader)
     else: key = kind
     stamp = der[end[1]:end[2]].decode('ascii')
     if end[0] != 0x18: stamp = ('20' if stamp[:2] < '50' else '19') + stamp      # UTCTime has two digits for the year

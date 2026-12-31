@@ -1,5 +1,6 @@
 // Q-MONITOR-314 · self-check page. No library, no storage: the host and the key of a check live in the address of
 // the page, after the #, which a browser never sends to a server. The only request with data is the POST of run().
+// A certificate pasted for an internal system is read by the page itself and goes into no request at all.
 'use strict';
 const LANGS = ['en', 'es', 'pt'], LOCALES = ['en-US', 'es-AR', 'pt-BR'];
 const asked = new URLSearchParams(location.search).get('lang');
@@ -103,6 +104,32 @@ const T = {
   cmpCare: ['Few sites or low coverage: read with care.', 'Pocos sitios o baja cobertura: leer con cuidado.', 'Poucos sites ou baixa cobertura: ler com cuidado.'],
   cmpNote: ['The figures count websites, not organizations. Edition of {0}.', 'Las cifras cuentan sitios web, no organizaciones. Edición del {0}.', 'Os números contam sites, não organizações. Edição de {0}.'],
   cmpMissing: ['The published figures could not be read.', 'No se pudieron leer las cifras publicadas.', 'Não foi possível ler os números publicados.'],
+  certTitle: ['Internal systems: read a certificate', 'Sistemas internos: analice un certificado', 'Sistemas internos: analise um certificado'],
+  certLead: ['For a system that cannot be reached from the Internet, or when you cannot change the DNS. Paste its certificate in PEM format or choose the file. It is read in your browser: it is not sent to any server and it is not stored.',
+    'Para un sistema que no se alcanza desde Internet, o cuando no puede cambiar el DNS. Pegue su certificado en formato PEM o elija el archivo. Se lee en su navegador: no se envía a ningún servidor ni se guarda.',
+    'Para um sistema que não se alcança pela Internet, ou quando você não pode alterar o DNS. Cole o certificado em formato PEM ou escolha o arquivo. Ele é lido no seu navegador: não é enviado a nenhum servidor nem guardado.'],
+  certLabel: ['Certificate (PEM)', 'Certificado (PEM)', 'Certificado (PEM)'],
+  certRun: ['Read certificate', 'Analizar certificado', 'Analisar certificado'], certPick: ['Choose file…', 'Elegir archivo…', 'Escolher arquivo…'], certClear: ['Clear', 'Borrar', 'Limpar'],
+  certHint: ['A certificate shows the identity of a system, not its key exchange: that is only seen in a connection.', 'Un certificado muestra la identidad de un sistema, no su intercambio de claves: eso solo se ve en una conexión.', 'Um certificado mostra a identidade de um sistema, não a sua troca de chaves: isso só se vê em uma conexão.'],
+  certPrivate: ['That is a private key: never paste one into a website. It did not leave your browser and the field was emptied. Paste the certificate, which starts with -----BEGIN CERTIFICATE-----.',
+    'Eso es una clave privada: no la pegue nunca en un sitio web. No salió de su navegador y el campo se vació. Pegue el certificado, que empieza con -----BEGIN CERTIFICATE-----.',
+    'Isso é uma chave privada: nunca a cole em um site. Ela não saiu do seu navegador e o campo foi esvaziado. Cole o certificado, que inicia com -----BEGIN CERTIFICATE-----.'],
+  certNone: ['No certificate in PEM format was found. It starts with -----BEGIN CERTIFICATE-----.', 'No se encontró un certificado en formato PEM. Empieza con -----BEGIN CERTIFICATE-----.', 'Nenhum certificado em formato PEM foi encontrado. Ele inicia com -----BEGIN CERTIFICATE-----.'],
+  certBroken: ['The certificate could not be read: it is incomplete or damaged.', 'No se pudo leer el certificado: está incompleto o dañado.', 'Não foi possível ler o certificado: está incompleto ou danificado.'],
+  certBig: ['Too large to be a certificate.', 'Demasiado grande para ser un certificado.', 'Grande demais para ser um certificado.'],
+  certHead: ['What the certificate declares', 'Qué declara el certificado', 'O que o certificado declara'],
+  certFor: ['Certificate for: {0}', 'Certificado para: {0}', 'Certificado para: {0}'], certMore: ['and {0} more', 'y {0} más', 'e mais {0}'], certNoName: ['(it carries no names)', '(no lleva nombres)', '(não traz nomes)'],
+  certFirst: ['{0} certificates were pasted; the first one was read.', 'Se pegaron {0} certificados; se leyó el primero.', 'Foram colados {0} certificados; o primeiro foi lido.'],
+  certCa: ['This is the certificate of an authority, not the one of a site or system.', 'Este es el certificado de una autoridad, no el de un sitio o sistema.', 'Este é o certificado de uma autoridade, não o de um site ou sistema.'],
+  certSelf: ['Issuer and holder are the same: it is self-signed.', 'Emisor y titular son el mismo: es autofirmado.', 'Emissor e titular são o mesmo: é autoassinado.'],
+  life: ['Validity', 'Vigencia', 'Validade'],
+  lifeGood: ['In force', 'Vigente', 'Vigente'], lifeOver: ['Expired', 'Vencido', 'Vencido'], lifeEarly: ['Not in force yet', 'Todavía no rige', 'Ainda não vigora'],
+  lifeGoodText: ['In force from {0} until {1}.', 'Rige desde el {0} hasta el {1}.', 'Vigora de {0} até {1}.'],
+  lifeOverText: ['It expired on {1}.', 'Venció el {1}.', 'Venceu em {1}.'],
+  lifeEarlyText: ['It will be in force from {0}.', 'Regirá desde el {0}.', 'Vigorará a partir de {0}.'],
+  certNote: ['This is what the pasted certificate declares. The page does not verify who issued it or which system uses it, and it is not the verified measurement behind the observatory. Nothing was sent or stored.',
+    'Esto es lo que declara el certificado pegado. La página no verifica quién lo emitió ni qué sistema lo usa, y no es la medición verificada del observatorio. No se envió ni se guardó nada.',
+    'Isto é o que o certificado colado declara. A página não verifica quem o emitiu nem que sistema o usa, e não é a medição verificada do observatório. Nada foi enviado nem guardado.'],
   report: ['Request a detailed, customized report', 'Solicitar informe detallado y personalizado', 'Solicitar relatório detalhado e personalizado'],
   aboutTitle: ['What this check does', 'Qué hace este chequeo', 'O que esta verificação faz'],
   about1: ['The page sends nothing about you or your site until you press «Check now». Then it sends our server the name of the site and the key carried in its address.',
@@ -118,7 +145,10 @@ const T = {
   about5: ['I-314 S.A. uses that record for security and to prevent abuse of this tool, combines it with no other data and deletes it after 12 months. Questions or requests about it: contact@i-314.com.',
     'I-314 S.A. usa ese registro para seguridad y para prevenir el abuso de esta herramienta, no lo combina con otros datos y lo elimina a los 12 meses. Consultas o pedidos sobre él: contact@i-314.com.',
     'A I-314 S.A. usa esse registro para segurança e para prevenir o abuso desta ferramenta, não o combina com outros dados e o elimina após 12 meses. Dúvidas ou pedidos sobre ele: contact@i-314.com.'],
-  about6: ['When you are done you can delete the TXT record. There is a limit of checks per hour for each site.', 'Cuando termine puede borrar el registro TXT. Hay un límite de chequeos por hora para cada sitio.', 'Quando terminar, você pode apagar o registro TXT. Há um limite de verificações por hora para cada site.']
+  about6: ['When you are done you can delete the TXT record. There is a limit of checks per hour for each site.', 'Cuando termine puede borrar el registro TXT. Hay un límite de chequeos por hora para cada sitio.', 'Quando terminar, você pode apagar o registro TXT. Há um limite de verificações por hora para cada site.'],
+  about7: ['A certificate pasted under «Internal systems» is read in your browser. It is not sent to our server, so nothing about it is recorded.',
+    'Un certificado pegado en «Sistemas internos» se lee en su navegador. No se envía a nuestro servidor, así que no se registra nada sobre él.',
+    'Um certificado colado em «Sistemas internos» é lido no seu navegador. Não é enviado ao nosso servidor, portanto nada sobre ele é registrado.']
 };
 const SECTORS = {FINTECH: ['Fintech', 'Fintech', 'Fintech'], BANKING: ['Banking', 'Banca', 'Bancos'], HEALTH: ['Healthcare', 'Salud', 'Saúde'], OIL_GAS: ['Oil & Gas', 'Oil & Gas', 'Oil & Gas'],
   GOV: ['Government', 'Gobierno', 'Governo'], ENERGY: ['Energy', 'Energía', 'Energia'], TELECOM: ['Telecom', 'Telco', 'Telecom'], TECH: ['Technology', 'Tecnología', 'Tecnologia']};
@@ -143,8 +173,97 @@ async function record(domain, key) {
   return {name: `_qmonitor-check.${domain}`, value: 'qmonitor-check=' + [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 40)};
 }
 
-// What is on screen. `message` and `result` are kept as data so that a change of language redraws them.
-const state = {domain: null, key: null, record: null, busy: false, message: null, result: null, data: undefined, country: '', sector: ''};
+// >>> certificate
+// A certificate read on the visitor's device. Pure functions: no page and no network, so nothing of it can leave the
+// browser. The same reading as check.py makes of the certificate a site presents (certificate, status), plus the names.
+const CERT_MAX = 100000;
+const KEYS = {'1.2.840.113549.1.1.1': 'RSA', '1.2.840.113549.1.1.10': 'RSA', '1.2.840.10045.2.1': 'EC', '1.3.101.112': 'Ed25519', '1.3.101.113': 'Ed448',
+  '1.2.840.10040.4.1': 'DSA', '2.16.840.1.101.3.4.3.17': 'ML-DSA-44', '2.16.840.1.101.3.4.3.18': 'ML-DSA-65', '2.16.840.1.101.3.4.3.19': 'ML-DSA-87'};
+const CURVES = {'1.2.840.10045.3.1.7': 'P-256', '1.3.132.0.34': 'P-384', '1.3.132.0.35': 'P-521', '1.3.132.0.33': 'P-224'};
+function tlv(b, i, end = b.length) {                    // one DER element inside [i, end): its tag and where its content lies
+  if (i + 2 > end) throw new RangeError('short');
+  const tag = b[i]; let n = b[i + 1]; i += 2;
+  if (n & 0x80) {
+    const k = n & 0x7f; if (k < 1 || k > 4 || i + k > end) throw new RangeError('length');
+    n = 0; for (let j = 0; j < k; j++) n = n * 256 + b[i + j]; i += k;
+  }
+  if (i + n > end) throw new RangeError('short');
+  return [tag, i, i + n];
+}
+function items(b, start, end) {
+  const out = [];
+  while (start < end) { const x = tlv(b, start, end); out.push(x); start = x[2]; if (out.length > 2000) throw new RangeError('many'); }
+  return out;
+}
+const inside = (b, x) => items(b, ...tlv(b, x[1], x[2]).slice(1));          // the elements of the one element that x wraps
+function oid(b, x) {
+  if (x[0] !== 0x06 || x[2] <= x[1]) throw new RangeError('oid');
+  const first = Math.min(Math.floor(b[x[1]] / 40), 2), parts = [first, b[x[1]] - 40 * first]; let n = 0;
+  for (let i = x[1] + 1; i < x[2]; i++) { n = n * 128 + (b[i] & 0x7f); if (!(b[i] & 0x80)) { parts.push(n); n = 0; } }
+  return parts.join('.');
+}
+function keyStatus(key) {                               // where NIST's transition timelines put a signature key: check.py, status()
+  if (key.startsWith('ML-DSA')) return 'pqc';
+  if (['ECDSA P-256', 'ECDSA P-224', 'Ed25519'].includes(key)) return 'small';
+  if (['ECDSA P-384', 'ECDSA P-521', 'Ed448'].includes(key)) return 'large';
+  if (key.startsWith('RSA ')) return Number(key.split(' ')[1]) >= 2048 ? 'large' : 'weak';
+  return 'unlisted';
+}
+function stamp(b, x) {                                  // UTCTime or GeneralizedTime, as an ISO date
+  const s = String.fromCharCode(...b.subarray(x[1], Math.min(x[2], x[1] + 20))), full = x[0] === 0x18 ? s : (s.slice(0, 2) < '50' ? '20' : '19') + s;
+  if (!/^\d{14}Z$/.test(full) || Number.isNaN(Date.parse(`${full.slice(0, 4)}-${full.slice(4, 6)}-${full.slice(6, 8)}`))) throw new RangeError('time');
+  return `${full.slice(0, 4)}-${full.slice(4, 6)}-${full.slice(6, 8)}T${full.slice(8, 10)}:${full.slice(10, 12)}:${full.slice(12, 14)}Z`;
+}
+// A name is shown as text and never as markup; what could hide or reorder it on screen is dropped all the same.
+const named = (b, x) => new TextDecoder().decode(b.subarray(x[1], Math.min(x[2], x[1] + 253))).replace(/[\u0000-\u0020\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2066-\u2069\ufeff\ufffd]/g, '');
+function certificate(der) {
+  const outer = tlv(der, 0); if (outer[0] !== 0x30 || outer[2] !== der.length) throw new RangeError('shape');
+  const top = items(der, outer[1], outer[2]); if (top.length !== 3 || top[0][0] !== 0x30) throw new RangeError('shape');
+  const f = items(der, top[0][1], top[0][2]), k = f.length && f[0][0] === 0xa0 ? 1 : 0;          // the version field is optional
+  if (f.length < k + 6) throw new RangeError('shape');
+  const [issuer, life, holder, spki] = [f[k + 2], items(der, f[k + 3][1], f[k + 3][2]), f[k + 4], items(der, f[k + 5][1], f[k + 5][2])];
+  if (life.length !== 2 || spki.length !== 2 || spki[1][0] !== 0x03) throw new RangeError('shape');
+  const algorithm = items(der, spki[0][1], spki[0][2]); if (!algorithm.length) throw new RangeError('shape');
+  const kind = KEYS[oid(der, algorithm[0])] || 'other'; let key = kind;
+  if (kind === 'RSA') {
+    const modulus = items(der, ...tlv(der, spki[1][1] + 1, spki[1][2]).slice(1))[0];
+    if (!modulus || modulus[0] !== 0x02 || modulus[2] <= modulus[1]) throw new RangeError('shape');
+    let a = modulus[1]; while (a < modulus[2] - 1 && der[a] === 0) a++;
+    key = `RSA ${(modulus[2] - a - 1) * 8 + 32 - Math.clz32(der[a])}`;
+  } else if (kind === 'EC') {
+    const known = algorithm.length > 1 && algorithm[1][0] === 0x06 ? CURVES[oid(der, algorithm[1])] : undefined;
+    key = known ? `ECDSA ${known}` : 'ECDSA (other)';
+  }
+  const names = []; let authority = false;
+  const extensions = f.slice(k + 6).find(x => x[0] === 0xa3);
+  if (extensions) for (const e of inside(der, extensions)) {
+    const part = items(der, e[1], e[2]), value = part[part.length - 1]; if (part.length < 2 || value[0] !== 0x04) continue;
+    const id = oid(der, part[0]);
+    if (id === '2.5.29.17') { for (const g of inside(der, value)) if (g[0] === 0x82 && names.length < 500) names.push(named(der, g)); }
+    else if (id === '2.5.29.19') { const basic = inside(der, value); authority = basic.length > 0 && basic[0][0] === 0x01 && der[basic[0][1]] !== 0; }
+  }
+  if (!names.length) for (const set of items(der, holder[1], holder[2])) for (const pair of items(der, set[1], set[2])) {       // no names listed: the common name
+    const part = items(der, pair[1], pair[2]); if (part.length === 2 && oid(der, part[0]) === '2.5.4.3') names.push(named(der, part[1]));
+  }
+  const same = issuer[2] - issuer[1] === holder[2] - holder[1] && der.subarray(issuer[1], issuer[2]).every((v, i) => v === der[holder[1] + i]);
+  return {key, status: keyStatus(key), not_before: stamp(der, life[0]), not_after: stamp(der, life[1]), names: names.filter(Boolean), authority, self_signed: same};
+}
+// What was pasted: {info, count} for a certificate that could be read, {error} with the text to show otherwise.
+// A private key is recognized before anything else, so that the page can empty the field.
+function readCertificate(text) {
+  if (/-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----/.test(text)) return {error: 'certPrivate'};
+  if (text.length > 4 * CERT_MAX) return {error: 'certBig'};
+  const blocks = [...text.matchAll(/-----BEGIN CERTIFICATE-----([A-Za-z0-9+/=\s]*?)-----END CERTIFICATE-----/g)];
+  if (!blocks.length) return {error: 'certNone'};
+  try {
+    const der = Uint8Array.from(atob(blocks[0][1].replace(/\s+/g, '')), c => c.charCodeAt(0));
+    return der.length > CERT_MAX ? {error: 'certBig'} : {info: certificate(der), count: blocks.length};
+  } catch { return {error: 'certBroken'}; }
+}
+// <<< certificate
+
+// What is on screen. `message`, `result` and `cert` are kept as data so that a change of language redraws them.
+const state = {domain: null, key: null, record: null, busy: false, message: null, result: null, cert: null, data: undefined, country: '', sector: ''};
 
 function readAddress() {
   const p = new URLSearchParams(location.hash.slice(1)), d = hostname(p.get('d') || ''), k = p.get('k') || '';
@@ -196,11 +315,13 @@ function finding(title, kind, mark, badge, value, text) {
   row.append(E('h3', title), body, E('p', text));
   return row;
 }
+const SIGNATURE = {pqc: ['good', '✓', 'sigPqc'], small: ['warn', '!', 'sigSmall'], large: ['warn', '!', 'sigLarge'], weak: ['warn', '!', 'sigWeak']};
+const signature = c => c ? SIGNATURE[c.status] || ['none', '?', 'sigUnlisted'] : ['none', '?', 'sigNone'];
 function findings(r) {
   const x = r.key_exchange, c = r.certificate, tls = r.tls, out = [], version = tls.version.replace('TLSv', 'TLS ');
   const kex = {hybrid: ['good', '✓', 'kexHybrid'], other_hybrid: ['warn', '!', 'kexOther'], classical: ['warn', '!', 'kexClassic'], no_tls13: ['warn', '!', 'kexOld']}[x.result] || ['none', '?', 'kexNone'];
   out.push(finding(t('kex'), kex[0], kex[1], t(kex[2]), x.group, t(`${kex[2]}Text`, x.group)));
-  const sig = c ? {pqc: ['good', '✓', 'sigPqc'], small: ['warn', '!', 'sigSmall'], large: ['warn', '!', 'sigLarge'], weak: ['warn', '!', 'sigWeak']}[c.status] || ['none', '?', 'sigUnlisted'] : ['none', '?', 'sigNone'];
+  const sig = signature(c);
   out.push(finding(t('sig'), sig[0], sig[1], t(sig[2]), c && c.key, t(`${sig[2]}Text`)));
   out.push(tls.certificate_valid
     ? finding(t('tls'), 'good', '✓', t('tlsValid'), version, t('tlsValidText', version, c ? day(c.not_after) : '–'))
@@ -215,15 +336,18 @@ function published() {
   if (state.data !== undefined || state.loading) return;
   state.loading = true;
   fetch('../qmonitor-tls-aggregates.json', {cache: 'no-cache', credentials: 'omit'}).then(r => r.status === 200 ? r.json() : null).catch(() => null)
-    .then(d => { state.data = d && d.infra && d.algorithms && d.country && d.sector ? d : null; if (state.result) compare(); });
+    .then(d => { state.data = d && d.infra && d.algorithms && d.country && d.sector ? d : null; if (state.result) compare(); certCompare(); });
+}
+function quantumSignatures(D) {
+  const dist = Object.entries(D.algorithms.signature || {}), total = dist.reduce((n, [, v]) => n + v, 0);
+  return total ? t('sigAll', fmt(dist.filter(([k]) => /^ml-?dsa/i.test(k)).reduce((n, [, v]) => n + v, 0)), fmt(total)) : null;
 }
 function compare() {
   const D = state.data, box = $('compare'); box.replaceChildren();
   if (!D) { if (D === null) box.append(E('p', t('cmpMissing'), 'note')); return; }
   const s = D.infra.shared, o = D.infra.other;
   box.append(E('p', t('cmpInfra', fmt(s.pqc), fmt(s.valid), pct(s.pqc, s.valid), fmt(o.pqc), fmt(o.valid), pct(o.pqc, o.valid))));
-  const dist = Object.entries(D.algorithms.signature || {}), total = dist.reduce((n, [, v]) => n + v, 0);
-  if (total) box.append(E('p', t('sigAll', fmt(dist.filter(([k]) => /^ml-?dsa/i.test(k)).reduce((n, [, v]) => n + v, 0)), fmt(total))));
+  const signatures = quantumSignatures(D); if (signatures) box.append(E('p', signatures));
   let names; try { names = new Intl.DisplayNames([LOCALES[at()]], {type: 'region'}); } catch { names = null; }
   const country = k => { try { return (names && names.of(k)) || D.countries[k] || k; } catch { return D.countries[k] || k; } };
   const picker = (label, id, options, chosen) => {
@@ -244,6 +368,42 @@ function compare() {
   box.append(E('p', t('cmpNote', day(D.cut_utc)), 'note'));
 }
 
+// The certificate of an internal system: read here, by the functions above, and shown. It never goes into a request.
+function certShow(found, text) {
+  state.cert = found; $('certText').value = text;
+  if (found && found.info) published();
+  paint();
+  if (found && found.info) $('certResult').scrollIntoView({behavior: 'smooth', block: 'nearest'});
+}
+function certRun() { const text = $('certText').value, found = readCertificate(text); certShow(found, found.error === 'certPrivate' ? '' : text); }
+async function certFile(file) {
+  if (file.size > 4 * CERT_MAX) return certShow({error: 'certBig'}, '');
+  const bytes = new Uint8Array(await file.arrayBuffer()), binary = bytes[0] === 0x30;          // a certificate in DER, not in PEM
+  let text = '';
+  if (binary) { let raw = ''; for (const b of bytes) raw += String.fromCharCode(b); text = `-----BEGIN CERTIFICATE-----\n${btoa(raw).replace(/(.{64})/g, '$1\n').trim()}\n-----END CERTIFICATE-----`; }
+  else text = new TextDecoder().decode(bytes);
+  const found = readCertificate(text);
+  certShow(found, found.info || (!binary && found.error !== 'certPrivate') ? text : '');        // what is not a certificate is not left on screen
+}
+function certFindings(i) {
+  const now = Date.now(), life = now > Date.parse(i.not_after) ? ['warn', '!', 'lifeOver'] : now < Date.parse(i.not_before) ? ['warn', '!', 'lifeEarly'] : ['good', '✓', 'lifeGood'], sig = signature(i);
+  return [finding(t('sig'), sig[0], sig[1], t(sig[2]), i.key, t(`${sig[2]}Text`)), finding(t('life'), life[0], life[1], t(life[2]), '', t(`${life[2]}Text`, day(i.not_before), day(i.not_after)))];
+}
+function certCompare() {
+  const D = state.data, box = $('certCompare'); box.replaceChildren();
+  const line = D && state.cert && state.cert.info ? quantumSignatures(D) : null;
+  if (line) box.append(E('p', line), E('p', t('cmpNote', day(D.cut_utc)), 'note'));
+}
+function certPaint() {
+  const c = state.cert, error = $('certError'), i = c && c.info;
+  error.hidden = !(c && c.error); error.textContent = c && c.error ? t(c.error) : '';
+  $('certResult').hidden = !i; if (!i) return;
+  $('certFor').textContent = t('certFor', i.names.length ? i.names.slice(0, 4).join(', ') + (i.names.length > 4 ? ` ${t('certMore', fmt(i.names.length - 4))}` : '') : t('certNoName'));
+  const notes = [c.count > 1 && t('certFirst', fmt(c.count)), i.self_signed ? t('certSelf') : i.authority && t('certCa')].filter(Boolean);
+  $('certNotes').replaceChildren(...notes.map(text => E('p', text, 'note')));
+  $('certFindings').replaceChildren(...certFindings(i)); certCompare();
+}
+
 function paint() {
   document.documentElement.lang = lang; document.title = t('docTitle');
   for (const b of document.querySelectorAll('.langs button')) b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
@@ -256,6 +416,7 @@ function paint() {
   status.hidden = !m; status.textContent = m ? t(m.key) : ''; status.className = m && m.bad ? 'msg bad' : 'msg';
   const r = state.result; $('result').hidden = !r;
   if (r) { $('measured').textContent = t('measured', r.domain, r.address, day(r.checked_at, true)); $('findings').replaceChildren(...findings(r)); compare(); }
+  certPaint();
 }
 
 for (const b of document.querySelectorAll('.langs button')) b.addEventListener('click', () => { if (LANGS.includes(b.dataset.lang)) { lang = b.dataset.lang; writeAddress(); paint(); } });
@@ -264,6 +425,8 @@ for (const b of document.querySelectorAll('button.copy')) b.addEventListener('cl
   catch { getSelection().selectAllChildren($(b.dataset.copy)); }
 });
 $('start').addEventListener('click', start); $('run').addEventListener('click', run); $('reset').addEventListener('click', reset);
+$('certRun').addEventListener('click', certRun); $('certClear').addEventListener('click', () => { certShow(null, ''); $('certText').focus(); });
+$('certFile').addEventListener('change', e => { const file = e.target.files[0]; e.target.value = ''; if (file) certFile(file); });
 $('domain').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); if (!e.repeat) start(); } });
 addEventListener('hashchange', () => { const a = readAddress(); if (a && (a.domain !== state.domain || a.key !== state.key)) { $('domain').value = a.domain; open(a.domain, a.key); } });
 paint();
