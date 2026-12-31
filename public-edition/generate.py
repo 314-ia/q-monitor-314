@@ -102,6 +102,19 @@ EDGE_FILE=HERE/'edge_networks.json'
 # This list covers infrastructure, certificate and browser vendors; the catalogue is checked in full.
 CODE_URL='https://github.com/314-ia/q-monitor-314'   # public repository: code, target list and guide to reproduce the figures
 CODE_LINK=re.compile(r'<a class="dl repo" href="'+re.escape(CODE_URL)+r'"[^>]*>.*?</a>',re.S)   # its link in the page: mark, name and address of the host
+# Official sources of «News & deadlines» (2026-12-31): government pages, cited by their exact address. Their addresses may
+# contain the host of a catalogued source (gov.uk, for one); only the opening tag of a link to exactly one of these pages
+# is left out of the name guard. The text of the link and everything around it are still checked.
+OFFICIAL=('https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography',
+          'https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities',
+          'https://csrc.nist.gov/projects/crypto-transitions',
+          'https://csrc.nist.gov/projects/crypto-transitions/timelines',
+          'https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration',
+          'https://www.ncsc.gov.uk/guidance/pqc-migration-timelines',
+          'https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks',
+          'https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography',
+          'https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001')
+OFFICIAL_LINK=re.compile(r'<a href="(?:'+'|'.join(map(re.escape,OFFICIAL))+r')" target="_blank" rel="noopener noreferrer">')
 VENDORS=('Cloudflare','Akamai','Fastly','Amazon','AWS','CloudFront','Google','Microsoft','Azure','DigiCert','Sectigo','GlobalSign','GoDaddy','Entrust',"Let's Encrypt",'LetsEncrypt','Imperva','Incapsula','Oracle','IBM','Cisco','Apple','Verisign','Comodo','Mozilla','Chrome','Firefox','Safari','Huawei','Alibaba','Tencent')
 EDGE_SCHEMA='qmonitor-edge-networks-v1'
 
@@ -235,7 +248,7 @@ def require_clean(texts):
     # The link to the observatory's own code repository (asked for by the operator with the host's name and mark) is the
     # one place where the page names an outside service. It is not a reference to a company in the sense of this guard,
     # and must not stop an edition if that host is ever cataloged. Only those link elements are left out of the check.
-    texts={name:CODE_LINK.sub('',text) for name,text in texts.items()}
+    texts={name:OFFICIAL_LINK.sub('',CODE_LINK.sub('',text)) for name,text in texts.items()}
     found=audit(texts,catalogue_rows(),[m['label'] for m in load_networks().values()])
     if found: raise ValueError('Referencias a empresas en la edición pública; no se genera ni exporta: '+'; '.join(f'{f}: {kind} «{term}»' for f,kind,term in found[:20]))
 
