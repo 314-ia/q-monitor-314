@@ -36,10 +36,10 @@ except ValueError: pass
 BEGIN, END = '<!-- news:begin -->', '<!-- news:end -->'
 # Hosts whose pages may be cited. Operator's instruction (1 January 2027): sites of the highest trust, of the United States
 # and of Europe. Here that means governments, their agencies and the institutions of the European Union, plus the two
-# standards bodies the page already names (NIST, IETF): no media and no companies, which the page may not name. A host
-# matches itself and its subdomains.
+# standards bodies the page already names (NIST, IETF): no media and no companies, which the page may not name. ETSI, the
+# European standards body, was added by the operator's decision the same day. A host matches itself and its subdomains.
 OFFICIAL_HOSTS = ('nsa.gov', 'cisa.gov', 'nist.gov', 'whitehouse.gov', 'federalregister.gov', 'defense.gov', 'war.gov', 'dni.gov', 'gao.gov', 'congress.gov',
-                  'ietf.org', 'rfc-editor.org',
+                  'ietf.org', 'rfc-editor.org', 'etsi.org',
                   'europa.eu', 'ncsc.gov.uk', 'gov.uk', 'bsi.bund.de', 'cyber.gouv.fr', 'ncsc.nl', 'aivd.nl', 'ccn.cni.es', 'ccn-cert.cni.es', 'incibe.es',
                   'acn.gov.it', 'ncsc.admin.ch')
 # Listing pages of official sites that refuse the agent's own reader (nsa.gov answers it 403): the program loads them
@@ -52,7 +52,9 @@ MONTHS = {'en': ('January', 'February', 'March', 'April', 'May', 'June', 'July',
           'es': ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'),
           'pt': ('janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'),
           'fr': ('janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'),
-          'de': ('Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember')}
+          'de': ('Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'),
+          'it': ('gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'),
+          'nl': ('januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december')}
 WORDS = {'source': {'en': 'Source', 'es': 'Fuente', 'pt': 'Fonte'},
          'newer': {'en': 'Newer', 'es': 'Más recientes', 'pt': 'Mais recentes'},
          'older': {'en': 'Older', 'es': 'Anteriores', 'pt': 'Anteriores'},

@@ -2,7 +2,7 @@ You are looking for news for the «News & deadlines» section of a public observ
 
 ## What to find
 
-Official announcements about post-quantum / quantum-safe / quantum-resistant cryptography published between {since} and {today} by the governments of the United States and of Europe, their agencies, the institutions of the European Union, or the standards bodies NIST and IETF. Only sources of the highest trust. What counts as news for this section:
+Official announcements about post-quantum / quantum-safe / quantum-resistant cryptography published between {since} and {today} by the governments of the United States and of Europe, their agencies, the institutions of the European Union, or the standards bodies NIST, IETF and ETSI. Only sources of the highest trust. What counts as news for this section:
 
 - a new or changed deadline, mandate, regulation or executive decision about the migration to post-quantum cryptography;
 - a standard, guidance, roadmap, advisory or joint statement published or updated (for example a FIPS, an RFC, a national migration plan, an update of an algorithm suite);
