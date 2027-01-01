@@ -942,7 +942,10 @@ def cmd_build(a):
         # Se valida todo de nuevo contra el maestro real: el índice de la VM pudo quedar atrás.
         row, bad = normalize(dict(queued, subsector=queued['subsector'] or queued['category']), index, plan, queued['batch'], queued['received_on'])
         row['reason'] = queued['reason'] if queued['reason'] in ('ASSOCIATION', 'DISTINCT') else ''
-        if queued['domain'] == 'www.' + row['domain']:
+        # Una asociación aprobada suma a otro país el sitio que ya está en el catálogo, con el nombre que tiene allí: si la
+        # cola lo trae con «www.» quedaba frenada como subdominio de ese mismo sitio (tres casos, del 13 al 20 de diciembre
+        # de 2026, destrabados a mano el 1 de enero de 2027).
+        if queued['domain'] == 'www.' + row['domain'] and not (row['reason'] == 'ASSOCIATION' and row['domain'] in in_master):
             row['domain'] = queued['domain']               # admitido con «www.» porque el nombre sin él no resuelve
         problem = bad or (known.conflict(row) or (None, None, None))[1:]
         if problem[0]:

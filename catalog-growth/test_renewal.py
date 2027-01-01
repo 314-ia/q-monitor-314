@@ -16,7 +16,8 @@ class TestSelection(unittest.TestCase):
 
     def test_bulk_measured_together_is_spread_evenly_and_nobody_passes_the_target_age(self):
         # The first catalogue: thousands of sites measured within hours. The same share goes each night, oldest first.
-        left = {'A': {'s%04d.example' % i: ago(8, i) for i in range(2800)}}
+        # With 14 days as the target, sites of 8 days have 7 nights left: 1,400 of them are 200 a night.
+        left = {'A': {'s%04d.example' % i: ago(8, i) for i in range(1400)}}
         chosen, want = r.select(left, AT, WIDE, {}, 0)
         self.assertEqual((count(chosen), want), (200, 200)); self.assertEqual(chosen['A'][0], 's0000.example'); self.assertEqual(chosen['A'], sorted(chosen['A']))
         at = AT; sizes = []
@@ -25,12 +26,12 @@ class TestSelection(unittest.TestCase):
             picked = r.select(left, at, WIDE, {}, 0)[0]['A']; sizes.append(len(picked))
             for h in picked: del left['A'][h]
             at += datetime.timedelta(days=1)
-        self.assertEqual(sizes, [200] * 14)
+        self.assertEqual(sizes, [200] * 7)
 
     def test_inconclusive_sites_go_first_without_taking_the_place_of_the_oldest(self):
-        # 2,800 sites measured together, eight days ago; 30 of the newest had a failed session (a network cut).
-        ready = {'A': {'s%04d.example' % i: ago(8, i) for i in range(2800)}}
-        cut = {'s%04d.example' % i for i in range(2770, 2800)}
+        # 1,400 sites measured together, eight days ago; 30 of the newest had a failed session (a network cut).
+        ready = {'A': {'s%04d.example' % i: ago(8, i) for i in range(1400)}}
+        cut = {'s%04d.example' % i for i in range(1370, 1400)}
         chosen, want = r.select(ready, AT, WIDE, {}, 0, cut)
         self.assertEqual(want, 200)
         self.assertEqual(count(chosen), 230)
@@ -38,7 +39,7 @@ class TestSelection(unittest.TestCase):
         self.assertEqual(sorted(set(chosen['A']) - cut)[:3], ['s0000.example', 's0001.example', 's0002.example'])
         self.assertIn('30 de ellos por no haber sido concluyentes', r.summary(ready, chosen, want, AT, cut))
         # Never more than PRIORITY_MAX of them in a night.
-        many = {'s%04d.example' % i for i in range(1000, 2000)}
+        many = {'s%04d.example' % i for i in range(400, 1400)}
         chosen, _ = r.select(ready, AT, WIDE, {}, 0, many)
         self.assertEqual(len(set(chosen['A']) & many), r.PRIORITY_MAX + len(set(chosen['A']) & many - set(sorted(many)[:r.PRIORITY_MAX])))
 
@@ -48,7 +49,7 @@ class TestSelection(unittest.TestCase):
         self.assertEqual(want, 40); self.assertTrue(all(h.startswith('old') for h in chosen['A'])); self.assertEqual(len(chosen['A']), 40)
 
     def test_steady_state_follows_what_was_added_each_day(self):
-        ready = {'A': {'d%02d-%03d.example' % (d, i): ago(d) for d in range(7, 22) for i in range(150)}}
+        ready = {'A': {'d%02d-%03d.example' % (d, i): ago(d) for d in range(r.MIN_AGE, r.TARGET_AGE + 1) for i in range(150)}}
         self.assertEqual(count(r.select(ready, AT, WIDE, {}, 0)[0]), 150)
 
 

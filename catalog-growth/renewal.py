@@ -32,7 +32,9 @@ import argparse, datetime, json, math, os, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MIN_AGE = 7       # días: lo mínimo que admite el motor para una renovación
-TARGET_AGE = 21   # días: a ritmo parejo, nadie espera más que esto (quedan 9 hasta los 30 de la ventana publicada)
+# 14 desde el 1 de enero de 2027 (antes 21): las noches terminaban con seis horas libres y el margen hasta los 30 días de la
+# ventana publicada era de 9; con 14 quedan 16 días para las noches en que la estación no mide.
+TARGET_AGE = 14   # días: a ritmo parejo, nadie espera más que esto
 ALERT_AGE = 25    # días: desde aquí un sitio que no entra esta noche está por salir de las cifras
 HORIZON = 8       # horas: los sitios que cumplen MIN_AGE días mientras corren las campañas de esta noche también esperan
 MARGIN = 20       # reservas que se dejan sin usar en cada tope (controles del motor y lo que aquí no se modela)
