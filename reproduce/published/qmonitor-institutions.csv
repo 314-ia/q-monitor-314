@@ -597,6 +597,21 @@ Parity Quantum Computing GmbH,AT,TECH
 RISE Research Industrial Systems Engineering,AT,TECH
 TTTECH Computertechnik AG,AT,TECH
 USound,AT,TECH
+A1 Telekom Austria,AT,TELECOM
+bob,AT,TELECOM
+Citycom,AT,TELECOM
+Drei Austria,AT,TELECOM
+fonira,AT,TELECOM
+HoT Telekom,AT,TELECOM
+Kabelplus,AT,TELECOM
+Lidl Connect Austria,AT,TELECOM
+LIWEST,AT,TELECOM
+Magenta Telekom,AT,TELECOM
+Mass Response,AT,TELECOM
+next layer,AT,TELECOM
+Rundfunk und Telekom Regulierungs-GmbH,AT,TELECOM
+spusu,AT,TELECOM
+yesss!,AT,TELECOM
 AMP Bank,AU,BANKING
 ANZ Group Holdings Limited,AU,BANKING
 Australian Military Bank Ltd,AU,BANKING
@@ -1414,15 +1429,22 @@ OrionCom,CD,TELECOM
 Société Congolaise de Fibre Optique,CD,TELECOM
 Société Congolaise des Postes et Télécommunications,CD,TELECOM
 Vodacom Congo,CD,TELECOM
+Banque Cantonale de Genève,CH,BANKING
 Banque Cantonale Vaudoise,CH,BANKING
 Basler Kantonalbank,CH,BANKING
 Berner Kantonalbank AG,CH,BANKING
+Cembra Money Bank AG,CH,BANKING
+EFG International AG,CH,BANKING
 Julius Bär Gruppe AG,CH,BANKING
+Luzerner Kantonalbank AG,CH,BANKING
 Migros Bank AG,CH,BANKING
 PostFinance AG,CH,BANKING
 Raiffeisen Schweiz Genossenschaft,CH,BANKING
 Schweizerische Nationalbank,CH,BANKING
+St.Galler Kantonalbank AG,CH,BANKING
 UBS Group AG,CH,BANKING
+Valiant Holding AG,CH,BANKING
+Vontobel Holding AG,CH,BANKING
 Zürcher Kantonalbank,CH,BANKING
 Alpiq Holding AG,CH,ENERGY
 Axpo Holding AG,CH,ENERGY
@@ -2619,7 +2641,9 @@ Berliner Sparkasse,DE,BANKING
 BW-Bank,DE,BANKING
 Commerzbank,DE,BANKING
 DekaBank,DE,BANKING
+Deutsche Apotheker- und Ärztebank,DE,BANKING
 Deutsche Bank,DE,BANKING
+Deutsche Bundesbank,DE,BANKING
 Deutsche Pfandbriefbank,DE,BANKING
 DKB,DE,BANKING
 DZ Bank,DE,BANKING
@@ -2632,17 +2656,22 @@ Helaba,DE,BANKING
 HypoVereinsbank,DE,BANKING
 ING Deutschland,DE,BANKING
 KfW,DE,BANKING
+Landeskreditbank Baden-Württemberg - Förderbank,DE,BANKING
+Landwirtschaftliche Rentenbank,DE,BANKING
 LBBW,DE,BANKING
 M.M.Warburg,DE,BANKING
 Metzler,DE,BANKING
+Münchener Hypothekenbank,DE,BANKING
 N26,DE,BANKING
 NordLB,DE,BANKING
+NRW.BANK,DE,BANKING
 Oldenburgische Landesbank,DE,BANKING
 Postbank,DE,BANKING
 Quirin Privatbank,DE,BANKING
 Santander Deutschland,DE,BANKING
 Solaris,DE,BANKING
 Sparda-Bank Berlin,DE,BANKING
+Sparkasse KölnBonn,DE,BANKING
 Targobank,DE,BANKING
 UmweltBank,DE,BANKING
 50Hertz,DE,ENERGY
@@ -3722,10 +3751,14 @@ Treezor,FR,FINTECH
 Worldline,FR,FINTECH
 Yomoni,FR,FINTECH
 Younited,FR,FINTECH
+Agence nationale de la sécurité des systèmes d'information,FR,GOV
 Assemblée nationale,FR,GOV
+Autorité de la concurrence,FR,GOV
+Autorité des marchés financiers,FR,GOV
 CNIL,FR,GOV
 Conseil constitutionnel,FR,GOV
 Conseil d'État,FR,GOV
+Conseil économique social et environnemental,FR,GOV
 Cour de cassation,FR,GOV
 Cour des comptes,FR,GOV
 Direction générale des finances publiques,FR,GOV
@@ -3734,16 +3767,23 @@ France Travail,FR,GOV
 Gouvernement français,FR,GOV
 INSEE,FR,GOV
 Légifrance,FR,GOV
+Ministère de l'Agriculture et de la Souveraineté alimentaire,FR,GOV
 Ministère de l'Europe et des Affaires étrangères,FR,GOV
+Ministère de l'Intérieur,FR,GOV
 Ministère de l'Économie,FR,GOV
 Ministère de l'Éducation nationale,FR,GOV
 Ministère de la Culture,FR,GOV
 Ministère de la Justice,FR,GOV
 Ministère de la Transition écologique,FR,GOV
+Ministère des Armées,FR,GOV
 Présidence de la République,FR,GOV
+Région Auvergne-Rhône-Alpes,FR,GOV
 Région Bretagne,FR,GOV
+Région Grand Est,FR,GOV
+Région Hauts-de-France,FR,GOV
 Région Nouvelle-Aquitaine,FR,GOV
 Région Occitanie,FR,GOV
+Région Pays de la Loire,FR,GOV
 Région Île-de-France,FR,GOV
 Service public,FR,GOV
 Sénat,FR,GOV
@@ -3832,24 +3872,29 @@ Wifirst,FR,TELECOM
 Aldermore Bank,GB,BANKING
 Allica Bank,GB,BANKING
 Atom Bank,GB,BANKING
+Bank of England,GB,BANKING
 Bank of London and the Middle East,GB,BANKING
 Bank of Scotland,GB,BANKING
 Barclays,GB,BANKING
+C. Hoare & Co,GB,BANKING
 Cambridge & Counties Bank,GB,BANKING
 Close Brothers,GB,BANKING
 Crown Agents Bank,GB,BANKING
 DF Capital Bank,GB,BANKING
 Hampden Bank,GB,BANKING
 Hampshire Trust Bank,GB,BANKING
+Handelsbanken plc,GB,BANKING
 Hodge Bank,GB,BANKING
 HSBC Innovation Bank,GB,BANKING
 HSBC UK,GB,BANKING
+Investec plc,GB,BANKING
 Lloyds Bank,GB,BANKING
 Metro Bank,GB,BANKING
 Monzo Bank,GB,BANKING
 Nationwide Building Society,GB,BANKING
 NatWest,GB,BANKING
 OakNorth Bank,GB,BANKING
+OSB Group plc,GB,BANKING
 Paragon Bank,GB,BANKING
 Royal Bank of Scotland,GB,BANKING
 Santander UK,GB,BANKING
@@ -3857,6 +3902,8 @@ Secure Trust Bank,GB,BANKING
 Shawbrook Bank,GB,BANKING
 Standard Chartered,GB,BANKING
 Starling Bank,GB,BANKING
+Tesco Bank,GB,BANKING
+The Co-operative Bank,GB,BANKING
 TSB Bank,GB,BANKING
 Unity Trust Bank,GB,BANKING
 Weatherbys Bank,GB,BANKING
@@ -6285,6 +6332,7 @@ Vodafone Idea,IN,TELECOM
 YOU Broadband,IN,TELECOM
 Banca Agricola Popolare di Sicilia,IT,BANKING
 Banca CF+,IT,BANKING
+Banca d'Italia,IT,BANKING
 Banca del Fucino,IT,BANKING
 Banca del Piemonte,IT,BANKING
 Banca di Asti,IT,BANKING
@@ -6299,11 +6347,15 @@ Banca Sella,IT,BANKING
 Banca Sistema,IT,BANKING
 Banca Valsabbina,IT,BANKING
 Banco BPM,IT,BANKING
+Banco di Desio e della Brianza,IT,BANKING
+BFF Bank,IT,BANKING
 BPER Banca,IT,BANKING
 Cassa Centrale Banca,IT,BANKING
 Credem,IT,BANKING
+Crédit Agricole Italia,IT,BANKING
 FinecoBank,IT,BANKING
 Iccrea Banca,IT,BANKING
+illimity Bank,IT,BANKING
 Intesa Sanpaolo,IT,BANKING
 Mediobanca,IT,BANKING
 Monte dei Paschi di Siena,IT,BANKING
@@ -6778,6 +6830,34 @@ PeopleFund,KR,FINTECH
 PortOne,KR,FINTECH
 Qraft Technologies,KR,FINTECH
 Viva Republica (Toss),KR,FINTECH
+Board of Audit and Inspection,KR,GOV
+Busan Metropolitan City,KR,GOV
+Constitutional Court,KR,GOV
+Daegu Metropolitan City,KR,GOV
+Daejeon Metropolitan City,KR,GOV
+Government24,KR,GOV
+Gyeonggi Provincial Government,KR,GOV
+Incheon Metropolitan City,KR,GOV
+Jeju Special Self-Governing Province,KR,GOV
+Korea Customs Service,KR,GOV
+Korea Fair Trade Commission,KR,GOV
+Ministry of Education,KR,GOV
+Ministry of Employment and Labor,KR,GOV
+Ministry of Foreign Affairs,KR,GOV
+Ministry of Interior and Safety,KR,GOV
+Ministry of Justice,KR,GOV
+Ministry of Land Infrastructure and Transport,KR,GOV
+Ministry of Science and ICT,KR,GOV
+Ministry of Trade Industry and Resources,KR,GOV
+National Assembly of Korea,KR,GOV
+National Election Commission,KR,GOV
+National Tax Service,KR,GOV
+Personal Information Protection Commission,KR,GOV
+Seoul Metropolitan Government,KR,GOV
+Supreme Court of Korea,KR,GOV
+국방부,KR,GOV
+금융감독원,KR,GOV
+금융위원회,KR,GOV
 Ajou University Hospital,KR,HEALTH
 Asan Medical Center,KR,HEALTH
 Celltrion,KR,HEALTH
@@ -8497,23 +8577,6 @@ T Plus,RU,ENERGY
 Tatenergo,RU,ENERGY
 TGK-1,RU,ENERGY
 Unipro,RU,ENERGY
-BCS,RU,FINTECH
-CloudPayments,RU,FINTECH
-Finam,RU,FINTECH
-JetLend,RU,FINTECH
-KoronaPay,RU,FINTECH
-Lime,RU,FINTECH
-Moneta,RU,FINTECH
-MoneyMan,RU,FINTECH
-PayMaster,RU,FINTECH
-Potok,RU,FINTECH
-Robokassa,RU,FINTECH
-Uniteller,RU,FINTECH
-Webbankir,RU,FINTECH
-WebMoney,RU,FINTECH
-YooKassa,RU,FINTECH
-YooMoney,RU,FINTECH
-Zaymer,RU,FINTECH
 Accounts Chamber,RU,GOV
 Constitutional Court,RU,GOV
 Federal Antimonopoly Service,RU,GOV
@@ -9196,16 +9259,23 @@ Société Monétique Tunisie,TN,FINTECH
 Wafacash Tunisie,TN,FINTECH
 Zitouna Paiement,TN,FINTECH
 Assemblée des Représentants du Peuple,TN,GOV
+Centre National de l'Informatique,TN,GOV
 Conseil National des Régions et des Districts,TN,GOV
 Cour des Comptes,TN,GOV
 Instance Supérieure Indépendante pour les Elections,TN,GOV
+Institut National de la Statistique,TN,GOV
 Ministère de l'Agriculture des Ressources Hydrauliques et de la Pêche Maritime,TN,GOV
+Ministère de l'Education,TN,GOV
+Ministère de l'Industrie des Mines et de l'Energie,TN,GOV
 Ministère de l'Intérieur,TN,GOV
+Ministère de la Défense Nationale,TN,GOV
 Ministère de la Justice,TN,GOV
 Ministère des Affaires Etrangères de la Migration et des Tunisiens à l'Etranger,TN,GOV
 Ministère des Finances,TN,GOV
 Ministère des Technologies de la Communication,TN,GOV
 Ministère du Commerce et du Développement des Exportations,TN,GOV
+Ministère du Tourisme,TN,GOV
+Présidence de la République,TN,GOV
 Présidence du Gouvernement,TN,GOV
 Tribunal Administratif,TN,GOV
 Compagnie des Transports par Pipelines au Sahara,TN,OIL_GAS
@@ -9421,17 +9491,37 @@ Selcom Paytech Limited,TZ,FINTECH
 Swahilies,TZ,FINTECH
 Tembo,TZ,FINTECH
 Y9 Microfinance Limited,TZ,FINTECH
+Bodi ya Mikopo ya Elimu ya Juu,TZ,GOV
 Bunge la Tanzania,TZ,GOV
+Idara ya Uhamiaji Tanzania,TZ,GOV
 Ikulu Ofisi ya Rais,TZ,GOV
+Jeshi la Polisi Tanzania,TZ,GOV
 Mahakama ya Tanzania,TZ,GOV
+Mamlaka ya Hali ya Hewa Tanzania,TZ,GOV
 Mamlaka ya Mapato Tanzania,TZ,GOV
+Mamlaka ya Serikali Mtandao,TZ,GOV
+Mamlaka ya Vitambulisho vya Taifa,TZ,GOV
+Ofisi ya Makamu wa Rais,TZ,GOV
+Ofisi ya Rais - Menejimenti ya Utumishi wa Umma,TZ,GOV
+Ofisi ya Rais - Tawala za Mikoa na Serikali za Mitaa,TZ,GOV
 Ofisi ya Taifa ya Takwimu,TZ,GOV
 Ofisi ya Waziri Mkuu,TZ,GOV
+Shirika la Viwango Tanzania,TZ,GOV
+Tume ya Vyuo Vikuu Tanzania,TZ,GOV
+Wakala wa Usajili Ufilisi na Udhamini,TZ,GOV
+Wakala wa Usajili wa Biashara na Leseni,TZ,GOV
 Wizara ya Afya,TZ,GOV
+Wizara ya Ardhi na Maendeleo ya Makazi,TZ,GOV
 Wizara ya Elimu Sayansi na Teknolojia,TZ,GOV
 Wizara ya Fedha,TZ,GOV
+Wizara ya Katiba na Sheria,TZ,GOV
+Wizara ya Kilimo,TZ,GOV
+Wizara ya Madini,TZ,GOV
+Wizara ya Maji,TZ,GOV
+Wizara ya Maliasili na Utalii,TZ,GOV
 Wizara ya Mambo ya Ndani ya Nchi,TZ,GOV
 Wizara ya Mambo ya Nje na Ushirikiano wa Afrika Mashariki,TZ,GOV
+Wizara ya Mifugo na Uvuvi,TZ,GOV
 Wizara ya Nishati,TZ,GOV
 Benjamin Mkapa Hospital,TZ,HEALTH
 Comprehensive Community Based Rehabilitation in Tanzania,TZ,HEALTH
@@ -10101,6 +10191,8 @@ W&T Offshore Inc,US,OIL_GAS
 Weatherford International Corp,US,OIL_GAS
 Western Midstream Partners LP,US,OIL_GAS
 World Kinect Corporation,US,OIL_GAS
+A10 Networks Inc.,US,TECH
+ACM Research Inc.,US,TECH
 Adobe Inc.,US,TECH
 Advanced Micro Devices Inc.,US,TECH
 Airbnb Inc.,US,TECH
@@ -10142,6 +10234,7 @@ C3.ai Inc.,US,TECH
 CACI International Inc,US,TECH
 Cadence Design Systems Inc.,US,TECH
 Calix Inc.,US,TECH
+CCC Intelligent Solutions Holdings Inc.,US,TECH
 CDW Corporation,US,TECH
 Cerence Inc.,US,TECH
 Ciena Corporation,US,TECH
@@ -10151,8 +10244,10 @@ Cloudflare Inc.,US,TECH
 Cognex Corporation,US,TECH
 Cognizant Technology Solutions Corporation,US,TECH
 Coherent Corp.,US,TECH
+Cohu Inc.,US,TECH
 Commvault Systems Inc.,US,TECH
 Conduent Incorporated,US,TECH
+Core Scientific Inc.,US,TECH
 CoreWeave Inc.,US,TECH
 Corning Incorporated,US,TECH
 Credo Technology Group Holding Ltd,US,TECH
@@ -10160,10 +10255,12 @@ CrowdStrike Holdings Inc.,US,TECH
 D-Wave Quantum Inc.,US,TECH
 Datadog Inc.,US,TECH
 Dell Technologies Inc.,US,TECH
+Digi International Inc.,US,TECH
 DigitalOcean Holdings Inc.,US,TECH
 Diodes Incorporated,US,TECH
 Docusign Inc.,US,TECH
 Dolby Laboratories Inc.,US,TECH
+Domo Inc.,US,TECH
 DoorDash Inc.,US,TECH
 DoubleVerify Holdings Inc.,US,TECH
 Dropbox Inc.,US,TECH
@@ -10192,6 +10289,7 @@ GitLab Inc.,US,TECH
 GlobalFoundries Inc.,US,TECH
 GoDaddy Inc.,US,TECH
 Guidewire Software Inc.,US,TECH
+Harmonic Inc.,US,TECH
 Hewlett Packard Enterprise Company,US,TECH
 HP Inc.,US,TECH
 HubSpot Inc.,US,TECH
@@ -10230,11 +10328,13 @@ Motorola Solutions Inc.,US,TECH
 Navitas Semiconductor Corporation,US,TECH
 NetApp Inc.,US,TECH
 Netflix Inc.,US,TECH
+NETGEAR Inc.,US,TECH
 Netskope Inc.,US,TECH
 Nutanix Inc.,US,TECH
 NVIDIA Corporation,US,TECH
 Okta Inc.,US,TECH
 ON Semiconductor Corporation,US,TECH
+OneSpan Inc.,US,TECH
 Onto Innovation Inc.,US,TECH
 Oracle Corporation,US,TECH
 PagerDuty Inc.,US,TECH
@@ -10243,6 +10343,7 @@ Palo Alto Networks Inc.,US,TECH
 Paycom Software Inc.,US,TECH
 Paylocity Holding Corporation,US,TECH
 Pegasystems Inc.,US,TECH
+Photronics Inc.,US,TECH
 Pinterest Inc.,US,TECH
 Plexus Corp.,US,TECH
 Power Integrations Inc.,US,TECH
@@ -10252,9 +10353,11 @@ PTC Inc.,US,TECH
 Qorvo Inc.,US,TECH
 QUALCOMM Incorporated,US,TECH
 Qualys Inc.,US,TECH
+Rackspace Technology Inc.,US,TECH
 Rambus Inc.,US,TECH
 Rapid7 Inc.,US,TECH
 Reddit Inc.,US,TECH
+Ribbon Communications Inc.,US,TECH
 Rigetti Computing Inc.,US,TECH
 RingCentral Inc.,US,TECH
 Roblox Corporation,US,TECH
@@ -10277,12 +10380,14 @@ Snap Inc.,US,TECH
 Snowflake Inc.,US,TECH
 SoundHound AI Inc.,US,TECH
 Sprinklr Inc.,US,TECH
+Sprout Social Inc.,US,TECH
 SPS Commerce Inc.,US,TECH
 Strategy Inc,US,TECH
 Super Micro Computer Inc.,US,TECH
 Synaptics Incorporated,US,TECH
 Synopsys Inc.,US,TECH
 Take-Two Interactive Software Inc.,US,TECH
+Telos Corporation,US,TECH
 Tenable Holdings Inc.,US,TECH
 Teradata Corporation,US,TECH
 Teradyne Inc.,US,TECH
@@ -10662,6 +10767,7 @@ South African Police Service,ZA,GOV
 South African Revenue Service,ZA,GOV
 The Presidency,ZA,GOV
 AfroCentric Investment Corporation Limited,ZA,HEALTH
+Bankmed Medical Scheme,ZA,HEALTH
 Bestmed Medical Scheme,ZA,HEALTH
 Bonitas Medical Fund,ZA,HEALTH
 Council for Medical Schemes,ZA,HEALTH
@@ -10669,6 +10775,7 @@ Discovery Health Medical Scheme,ZA,HEALTH
 Fedhealth Medical Scheme,ZA,HEALTH
 Government Employees Medical Scheme,ZA,HEALTH
 KeyHealth Medical Scheme,ZA,HEALTH
+Lenmed Health,ZA,HEALTH
 Life Healthcare Group Holdings Limited,ZA,HEALTH
 Mediclinic Southern Africa,ZA,HEALTH
 Medihelp Medical Scheme,ZA,HEALTH
@@ -10676,9 +10783,13 @@ Medshield Medical Scheme,ZA,HEALTH
 Momentum Medical Scheme,ZA,HEALTH
 National Department of Health,ZA,HEALTH
 National Health Laboratory Service,ZA,HEALTH
+National Institute for Communicable Diseases,ZA,HEALTH
 Netcare Limited,ZA,HEALTH
 POLMED Medical Scheme,ZA,HEALTH
+Profmed Medical Scheme,ZA,HEALTH
+RH Bophelo Limited,ZA,HEALTH
 South African Health Products Regulatory Authority,ZA,HEALTH
+South African Medical Research Council,ZA,HEALTH
 Astron Energy (Pty) Ltd,ZA,OIL_GAS
 Central Energy Fund SOC Ltd,ZA,OIL_GAS
 Engen Petroleum Limited,ZA,OIL_GAS
