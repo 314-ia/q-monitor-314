@@ -54,7 +54,7 @@ What sets the method apart: **it does not scan, it asks once**. A single handsha
 ## What the dashboard shows
 
 <!-- figures:begin · rewritten from reproduce/published/qmonitor-tls-aggregates.json every time the dashboard is updated -->
-Cut-off of 2026-12-31: 11,427 institutions, 11,277 websites, 68 countries, 8 industries. 8,934 websites have a conclusive measurement; the percentages are over those.
+Cut-off of 2027-01-01: 11,427 institutions, 11,277 websites, 68 countries, 8 industries. 8,934 websites have a conclusive measurement; the percentages are over those.
 
 | What the website negotiated | Websites | Share |
 |---|---|---|
