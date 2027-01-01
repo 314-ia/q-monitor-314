@@ -620,6 +620,14 @@ class Page(unittest.TestCase):
         for words in ('<dt>31 Dec 2027</dt>', '<dt>31 Dec 2032</dt>', '<dt>31 Dec 2030</dt>', '<dt>31 Dec 2035</dt>', '<dt>2031</dt>', '<dt>2035</dt>', '<dt>End of 2031</dt>', '<dt>End of 2035</dt>'): self.assertIn(words, block)
         self.assertIn('by 1 January 2031', board.read_text())                            # the day the United Kingdom's date is counted to
 
+    def test_the_page_says_it_is_for_your_own_domains_and_why_the_record_is_asked(self):
+        # Asked by the operator on 2026-12-31, after visitors typed the name of a site that was not theirs: said at the
+        # top, under the field, where the record is asked for, and when the record is not found (either answer of the DNS).
+        for words in ('This tool analyses your own domains, not those of third parties: that is why it asks for a TXT record', 'La herramienta analiza dominios propios, no de terceros: por eso pide un registro TXT',
+                      'A ferramenta analisa domínios próprios, não de terceiros: por isso pede um registro TXT', 'it has to be a domain of yours', 'tiene que ser un dominio suyo', 'tem de ser um domínio seu',
+                      'the site of a third party is neither contacted nor analysed', 'el sitio de un tercero no se contacta ni se analiza', 'o site de um terceiro não é contatado nem analisado'): self.assertEqual(self.js.count(words), 1, words)
+        for words in ('If the domain is not yours, this tool cannot analyse it.', 'Si el dominio no es suyo, esta herramienta no puede analizarlo.', 'Se o domínio não é seu, esta ferramenta não pode analisá-lo.'): self.assertEqual(self.js.count(words), 2, words)
+
     def test_a_printed_result_is_the_result_alone_and_dark_on_white(self):
         self.assertEqual(sorted(re.findall(r'<button type="button" class="ghost" data-print="(\w+)" data-t="print"></button>', self.html)), ['certResult', 'planResult', 'result'])
         paper = self.css[self.css.index('@media print{'):]
