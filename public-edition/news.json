@@ -100,7 +100,7 @@
    },
    "text": {
     "en": "ENISA is monitoring how frontier AI could affect the robustness of certain post-quantum algorithms. It recommends a risk-based approach: ICT vendors should invest in crypto agility, combine two or more algorithms in hybrid schemes, map cryptographic dependencies and promote migration roadmaps. It is working with the European Commission and Member States to prepare the EU's Agreed Cryptographic Mechanisms for the post-quantum era.",
-    "es": "ENISA sigue de cerca cómo la IA de frontera podría afectar a la robustez de ciertos algoritmos poscuánticos. Recomienda un enfoque basado en el riesgo: que los proveedores de TIC inviertan en agilidad criptográfica, combinar dos o más algoritmos en esquemas híbridos, mapear las dependencias criptográficas y promover hojas de ruta de migración. Trabaja con la Comisión Europea y los Estados miembros para preparar los mecanismos criptográficos acordados de la UE para la era poscuántica.",
+    "es": "ENISA sigue de cerca cómo la IA de frontera podría afectar a la robustez de ciertos algoritmos post-cuánticos. Recomienda un enfoque basado en el riesgo: que los proveedores de TIC inviertan en agilidad criptográfica, combinar dos o más algoritmos en esquemas híbridos, mapear las dependencias criptográficas y promover hojas de ruta de migración. Trabaja con la Comisión Europea y los Estados miembros para preparar los mecanismos criptográficos acordados de la UE para la era post-cuántica.",
     "pt": "A ENISA acompanha como a IA de fronteira pode afetar a robustez de certos algoritmos pós-quânticos. Recomenda uma abordagem baseada em risco: que os fornecedores de TIC invistam em agilidade criptográfica, combinar dois ou mais algoritmos em esquemas híbridos, mapear as dependências criptográficas e promover roteiros de migração. Trabalha com a Comissão Europeia e os Estados-Membros para preparar os mecanismos criptográficos acordados da UE para a era pós-quântica."
    },
    "source": "ENISA",
@@ -137,12 +137,12 @@
    },
    "title": {
     "en": "NSA tells national security system owners to accelerate the move to post-quantum cryptography",
-    "es": "La NSA pide acelerar ya la migración poscuántica de los sistemas de seguridad nacional",
+    "es": "La NSA pide acelerar ya la migración post-cuántica de los sistemas de seguridad nacional",
     "pt": "A NSA pede acelerar já a migração pós-quântica dos sistemas de segurança nacional"
    },
    "text": {
     "en": "The NSA advises owners, operators and vendors of US National Security Systems to accelerate the transition to post-quantum cryptography immediately. Owners and operators must prioritize the CNSA 2.0 suite, inventory cryptographic dependencies, put firmware signatures and hardware roots of trust first, and specify CNSA 2.0 in acquisitions. It cites recent findings that affect the security of some cryptographic systems in use.",
-    "es": "La NSA aconseja a propietarios, operadores y proveedores de los sistemas de seguridad nacional de EE. UU. acelerar de inmediato la transición a la criptografía poscuántica. Propietarios y operadores deben priorizar la suite CNSA 2.0, inventariar dependencias criptográficas, anteponer las firmas de firmware y las raíces de confianza de hardware y exigir CNSA 2.0 en las compras. Cita hallazgos recientes que afectan a la seguridad de algunos sistemas criptográficos en uso.",
+    "es": "La NSA aconseja a propietarios, operadores y proveedores de los sistemas de seguridad nacional de EE. UU. acelerar de inmediato la transición a la criptografía post-cuántica. Propietarios y operadores deben priorizar la suite CNSA 2.0, inventariar dependencias criptográficas, anteponer las firmas de firmware y las raíces de confianza de hardware y exigir CNSA 2.0 en las compras. Cita hallazgos recientes que afectan a la seguridad de algunos sistemas criptográficos en uso.",
     "pt": "A NSA aconselha proprietários, operadores e fornecedores dos sistemas de segurança nacional dos EUA a acelerar de imediato a transição para a criptografia pós-quântica. Proprietários e operadores devem priorizar a suíte CNSA 2.0, inventariar dependências criptográficas, dar precedência às assinaturas de firmware e às raízes de confiança de hardware e exigir CNSA 2.0 nas compras. Cita descobertas recentes que afetam a segurança de alguns sistemas criptográficos em uso."
    },
    "source": "NSA",
@@ -158,12 +158,12 @@
    },
    "title": {
     "en": "NCSC calls for urgent action on post-quantum migration, with priority work done by 2031",
-    "es": "El NCSC pide actuar con urgencia en la migración poscuántica, con lo prioritario listo en 2031",
+    "es": "El NCSC pide actuar con urgencia en la migración post-cuántica, con lo prioritario listo en 2031",
     "pt": "O NCSC pede ação urgente na migração pós-quântica, com o prioritário concluído até 2031"
    },
    "text": {
     "en": "Responding to an NSA advisory on a threat to certain cryptographic systems in use, the NCSC calls on organisations with high-value data, critical systems or complex technical dependencies to take urgent action in line with its post-quantum migration timelines. The highest-priority actions should be completed by 1 January 2031. It advises adopting its recommended PQC profiles for TLS now and understanding cloud providers' PQC plans.",
-    "es": "En respuesta a un aviso de la NSA sobre una amenaza a ciertos sistemas criptográficos en uso, el NCSC pide a las organizaciones con datos de alto valor, sistemas críticos o dependencias técnicas complejas que actúen con urgencia según sus plazos de migración poscuántica. Las acciones de máxima prioridad deben completarse antes del 1 de enero de 2031. Aconseja adoptar ya sus perfiles PQC recomendados para TLS y conocer los planes PQC de los proveedores de nube.",
+    "es": "En respuesta a un aviso de la NSA sobre una amenaza a ciertos sistemas criptográficos en uso, el NCSC pide a las organizaciones con datos de alto valor, sistemas críticos o dependencias técnicas complejas que actúen con urgencia según sus plazos de migración post-cuántica. Las acciones de máxima prioridad deben completarse antes del 1 de enero de 2031. Aconseja adoptar ya sus perfiles PQC recomendados para TLS y conocer los planes PQC de los proveedores de nube.",
     "pt": "Em resposta a um alerta da NSA sobre uma ameaça a certos sistemas criptográficos em uso, o NCSC pede às organizações com dados de alto valor, sistemas críticos ou dependências técnicas complexas que ajam com urgência conforme seus prazos de migração pós-quântica. As ações de maior prioridade devem ser concluídas até 1º de janeiro de 2031. Aconselha adotar já seus perfis PQC recomendados para TLS e conhecer os planos PQC dos provedores de nuvem."
    },
    "source": "NCSC",
@@ -200,12 +200,12 @@
    },
    "title": {
     "en": "EU Quantum Act proposal adds a post-quantum requirement to public procurement",
-    "es": "La propuesta de Ley Cuántica de la UE exige criptografía poscuántica en compras públicas",
+    "es": "La propuesta de Ley Cuántica de la UE exige criptografía post-cuántica en compras públicas",
     "pt": "Proposta de Lei Quântica da UE exige criptografia pós-quântica em compras públicas"
    },
    "text": {
     "en": "The European Commission's Quantum Act proposal would introduce a post-quantum cryptography requirement for certain digital procurements by public administrations subject to NIS2. It would apply to procedures initiated six months after the Regulation enters into force, without requiring every existing system to be replaced. Where no suitable solution exists, a documented migration plan would be needed. Parliament and Council will examine the proposal.",
-    "es": "La propuesta de Ley Cuántica de la Comisión Europea introduciría un requisito de criptografía poscuántica en ciertas compras digitales de las administraciones públicas sujetas a NIS2. Se aplicaría a los procedimientos iniciados seis meses después de la entrada en vigor del Reglamento, sin obligar a sustituir todos los sistemas existentes. Si no hay solución adecuada, se exigiría un plan de migración documentado. El Parlamento y el Consejo examinarán la propuesta.",
+    "es": "La propuesta de Ley Cuántica de la Comisión Europea introduciría un requisito de criptografía post-cuántica en ciertas compras digitales de las administraciones públicas sujetas a NIS2. Se aplicaría a los procedimientos iniciados seis meses después de la entrada en vigor del Reglamento, sin obligar a sustituir todos los sistemas existentes. Si no hay solución adecuada, se exigiría un plan de migración documentado. El Parlamento y el Consejo examinarán la propuesta.",
     "pt": "A proposta de Lei Quântica da Comissão Europeia introduziria um requisito de criptografia pós-quântica em certas compras digitais das administrações públicas sujeitas à NIS2. Ele se aplicaria a procedimentos iniciados seis meses após a entrada em vigor do Regulamento, sem obrigar a substituir todos os sistemas existentes. Se não houver solução adequada, seria exigido um plano de migração documentado. O Parlamento e o Conselho examinarão a proposta."
    },
    "source": "European Commission",
@@ -221,12 +221,12 @@
    },
    "title": {
     "en": "Spain publishes its post-quantum roadmap with milestones in 2027, 2030 and 2035",
-    "es": "España publica su hoja de ruta poscuántica con hitos en 2027, 2030 y 2035",
+    "es": "España publica su hoja de ruta post-cuántica con hitos en 2027, 2030 y 2035",
     "pt": "Espanha publica seu roteiro pós-quântico com marcos em 2027, 2030 e 2035"
    },
    "text": {
     "en": "The CCN has published Spain's roadmap for the transition to post-quantum cryptography, a national framework to coordinate and follow the migration. It calls for starting at once, with a calendar up to 2035: governance, policies and an initial inventory before 31 May 2027; high-risk systems migrated by 31 December 2030; medium-risk systems and, as far as possible, low-risk ones by 31 December 2035.",
-    "es": "El CCN publicó la hoja de ruta de España para la transición a la criptografía poscuántica, un marco nacional para coordinar y seguir la migración. Pide iniciar el plan de inmediato, con un calendario hasta 2035: gobernanza, políticas e inventario inicial antes del 31 de mayo de 2027; sistemas de riesgo alto migrados al 31 de diciembre de 2030; los de riesgo medio y, en lo posible, los de riesgo bajo al 31 de diciembre de 2035.",
+    "es": "El CCN publicó la hoja de ruta de España para la transición a la criptografía post-cuántica, un marco nacional para coordinar y seguir la migración. Pide iniciar el plan de inmediato, con un calendario hasta 2035: gobernanza, políticas e inventario inicial antes del 31 de mayo de 2027; sistemas de riesgo alto migrados al 31 de diciembre de 2030; los de riesgo medio y, en lo posible, los de riesgo bajo al 31 de diciembre de 2035.",
     "pt": "O CCN publicou o roteiro da Espanha para a transição à criptografia pós-quântica, um marco nacional para coordenar e acompanhar a migração. Pede iniciar o plano de imediato, com um calendário até 2035: governança, políticas e inventário inicial antes de 31 de maio de 2027; sistemas de alto risco migrados até 31 de dezembro de 2030; os de médio risco e, na medida do possível, os de baixo risco até 31 de dezembro de 2035."
    },
    "source": "CCN",
@@ -242,12 +242,12 @@
    },
    "title": {
     "en": "CISA, NSA and Australia's ASD publish post-quantum questions to ask vendors",
-    "es": "CISA, NSA y la ASD de Australia publican preguntas poscuánticas para proveedores",
+    "es": "CISA, NSA y la ASD de Australia publican preguntas post-cuánticas para proveedores",
     "pt": "CISA, NSA e a ASD da Austrália publicam perguntas pós-quânticas para fornecedores"
    },
    "text": {
     "en": "CISA, the NSA and Australia's ASD have released joint guidance and a quick-reference list for assessing whether vendors are ready for post-quantum cryptography. Its vendor-neutral questions help organizations determine whether a vendor understands quantum-related risks, is transparent about its cryptographic implementations and can support a secure, cost-effective and timely transition. The agencies call early, structured engagement with vendors critical to planning.",
-    "es": "CISA, la NSA y la ASD de Australia han publicado una guía conjunta y una lista de consulta rápida para evaluar si los proveedores están preparados para la criptografía poscuántica. Sus preguntas, neutrales respecto al proveedor, ayudan a determinar si este comprende los riesgos cuánticos, es transparente sobre sus implementaciones criptográficas y puede apoyar una transición segura, rentable y oportuna. Las agencias consideran crucial el contacto temprano y estructurado.",
+    "es": "CISA, la NSA y la ASD de Australia han publicado una guía conjunta y una lista de consulta rápida para evaluar si los proveedores están preparados para la criptografía post-cuántica. Sus preguntas, neutrales respecto al proveedor, ayudan a determinar si este comprende los riesgos cuánticos, es transparente sobre sus implementaciones criptográficas y puede apoyar una transición segura, rentable y oportuna. Las agencias consideran crucial el contacto temprano y estructurado.",
     "pt": "CISA, NSA e a ASD da Austrália publicaram um guia conjunto e uma lista de consulta rápida para avaliar se os fornecedores estão prontos para a criptografia pós-quântica. Suas perguntas, neutras em relação ao fornecedor, ajudam a determinar se ele compreende os riscos quânticos, é transparente sobre suas implementações criptográficas e pode apoiar uma transição segura, econômica e oportuna. As agências consideram crucial o contato antecipado e estruturado."
    },
    "source": "CISA",
