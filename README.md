@@ -60,7 +60,7 @@ Cut-off of 2027-01-01: 11,558 institutions, 11,407 websites, 68 countries, 8 ind
 |---|---|---|
 | ✳️ Post-quantum key exchange on a **non-shared address**: possibly the institution's own deployment | 1,671 | **18.5%** |
 | 🔷 Post-quantum key exchange on **shared infrastructure**: usually enabled by a provider for all its clients | 3,558 | **39.4%** |
-| Classical key exchange only, or TLS 1.3 rejected | 3,792 | **42.0%** |
+| Classical key exchange only, or no TLS 1.3 | 3,792 | **42.0%** |
 | Post-quantum authentication (ML-DSA signature in the handshake) | 0 | 0.0% |
 <!-- figures:end -->
 

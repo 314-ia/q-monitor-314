@@ -60,7 +60,7 @@ Corte del 2027-01-01: 11.558 instituciones, 11.407 sitios web, 68 países, 8 ind
 |---|---|---|
 | ✳️ Intercambio de claves post-cuántico en una **dirección no compartida**: posiblemente un despliegue propio de la institución | 1.671 | **18,5%** |
 | 🔷 Intercambio de claves post-cuántico en **infraestructura compartida**: por lo general lo activó un proveedor para todos sus clientes | 3.558 | **39,4%** |
-| Solo intercambio de claves clásico, o TLS 1.3 rechazado | 3.792 | **42,0%** |
+| Solo intercambio de claves clásico, o sin TLS 1.3 | 3.792 | **42,0%** |
 | Autenticación post-cuántica (firma ML-DSA en el saludo) | 0 | 0,0% |
 <!-- figures:end -->
 
