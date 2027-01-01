@@ -87,6 +87,27 @@
    "added": "2027-01-01"
   },
   {
+   "date": "2026-12-14",
+   "place": {
+    "en": "Spain",
+    "es": "España",
+    "pt": "Espanha"
+   },
+   "title": {
+    "en": "CCN updates its cryptography guides and creates a Quantum-Resistant label for products",
+    "es": "El CCN actualiza sus guías de criptografía y crea un sello Quantum-Resistant para productos",
+    "pt": "O CCN atualiza seus guias de criptografia e cria um selo Quantum-Resistant para produtos"
+   },
+   "text": {
+    "en": "The CCN has updated its two reference cryptography guides: CCN-STIC 221 (version 3.0), on authorised mechanisms, and CCN-STIC 807, on cryptography in Spain's National Security Framework (ENS). Guide 807 creates a Quantum-Resistant label for products and services that can be configured to use only mechanisms rated as Recommended. The CCN urges public bodies, manufacturers and vendors to address the post-quantum transition.",
+    "es": "El CCN ha actualizado sus dos guías de referencia en criptografía: la CCN-STIC 221 (versión 3.0), sobre mecanismos autorizados, y la CCN-STIC 807, sobre criptología en el Esquema Nacional de Seguridad (ENS). La guía 807 crea un sello Quantum-Resistant para productos y servicios que puedan configurarse para usar solo mecanismos categorizados como Recomendados. El CCN insta a organismos públicos, fabricantes y proveedores a abordar la transición post-cuántica.",
+    "pt": "O CCN atualizou seus dois guias de referência em criptografia: o CCN-STIC 221 (versão 3.0), sobre mecanismos autorizados, e o CCN-STIC 807, sobre criptografia no Esquema Nacional de Segurança (ENS) da Espanha. O guia 807 cria um selo Quantum-Resistant para produtos e serviços que possam ser configurados para usar apenas mecanismos classificados como Recomendados. O CCN insta órgãos públicos, fabricantes e fornecedores a tratar da transição pós-quântica."
+   },
+   "source": "CCN",
+   "url": "https://www.ccn.cni.es/es/actualidad-ccn/1424-el-ccn-actualiza-sus-guias-de-criptografia-y-lanza-el-sello-quantum-resistant-para-facilitar-la-transicion-a-la-criptografia-postcuantica",
+   "added": "2027-01-01"
+  },
+  {
    "date": "2026-12-07",
    "place": {
     "en": "European Union",
@@ -105,6 +126,27 @@
    },
    "source": "ENISA",
    "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-05",
+   "place": {
+    "en": "Italy",
+    "es": "Italia",
+    "pt": "Itália"
+   },
+   "title": {
+    "en": "ACN asks public bodies and companies to start post-quantum migration and warns on deadlines",
+    "es": "La ACN pide a administraciones y empresas iniciar la migración post-cuántica y alerta sobre plazos",
+    "pt": "A ACN pede a órgãos públicos e empresas que iniciem a migração pós-quântica e alerta sobre prazos"
+   },
+   "text": {
+    "en": "The ACN recommends that public administrations and companies start four priority actions at once: inventory their cryptographic solutions and mechanisms, assess risks and rank upgrades, begin migration to the post-quantum algorithms recommended in its guidelines, and ensure cryptographic agility. It warns that further AI progress could make it necessary to bring forward significantly the deadlines set so far by the European NIS cooperation group.",
+    "es": "La ACN recomienda a administraciones públicas y empresas activar de inmediato cuatro acciones prioritarias: inventariar sus soluciones y mecanismos criptográficos, evaluar riesgos y ordenar prioridades, iniciar la migración a los algoritmos post-cuánticos recomendados en sus guías y garantizar la agilidad criptográfica. Advierte que nuevos avances de la IA podrían obligar a adelantar de forma significativa los plazos fijados hasta ahora por el grupo europeo de cooperación NIS.",
+    "pt": "A ACN recomenda que administrações públicas e empresas ativem de imediato quatro ações prioritárias: inventariar suas soluções e mecanismos criptográficos, avaliar riscos e ordenar prioridades, iniciar a migração para os algoritmos pós-quânticos recomendados em suas diretrizes e garantir a agilidade criptográfica. Adverte que novos avanços da IA podem exigir a antecipação significativa dos prazos definidos até agora pelo grupo europeu de cooperação NIS."
+   },
+   "source": "ACN",
+   "url": "https://www.acn.gov.it/portale/w/sicurezza-cyber-l-acn-invita-a-rafforzare-i-sistemi-digitali-protetti-dalla-crittografia-di-fronte-alle-insidie-dell-intelligenza-artificiale-e-dei-computer-quantistici",
    "added": "2027-01-01"
   },
   {
