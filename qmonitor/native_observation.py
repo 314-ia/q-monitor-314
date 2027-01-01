@@ -21,6 +21,16 @@ def sha(data): return hashlib.sha256(data).hexdigest()
 def canonical(obj): return json.dumps(obj,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False).encode('utf-8')
 def now(): return datetime.now(timezone.utc).isoformat()
 
+def peer_matches(peer, expected_hostname):
+    """The verified name is the one asked for, or the single-label wildcard that covers it."""
+    hostname=expected_hostname.lower()
+    return bool(peer and (peer.lower()==hostname or (peer.startswith('*.') and peer.count('*')==1 and hostname.count('.')==peer.count('.') and hostname.split('.',1)[1]==peer[2:].lower())))
+
+# Standard ML-KEM groups of TLS 1.3 (FIPS 203): the three hybrids and, since 0.9.22, ML-KEM alone. A record made with
+# any of them carries the class HYBRID_PQC_OBSERVED, which since then means "ML-KEM key exchange observed, hybrid or
+# pure"; the `group` field says which. No record made before 0.9.22 can name a pure group: it was never offered.
+ML_KEM_GROUPS=frozenset({'X25519MLKEM768','SecP256r1MLKEM768','SecP384r1MLKEM1024','MLKEM512','MLKEM768','MLKEM1024'})
+
 def parse_summary(raw, returncode, expected_hostname="localhost"):
     text=raw.decode('utf-8','replace')
     def field(label):
@@ -35,10 +45,9 @@ def parse_summary(raw, returncode, expected_hostname="localhost"):
     elif group and temp: group=None
     peer=field('Verified peername')
     # OpenSSL may report the matching wildcard SAN rather than the requested hostname.
-    hostname=expected_hostname.lower()
-    peer_ok=bool(peer and (peer.lower()==hostname or (peer.startswith('*.') and peer.count('*')==1 and hostname.count('.')==peer.count('.') and hostname.split('.',1)[1]==peer[2:].lower())))
+    peer_ok=peer_matches(peer,expected_hostname)
     ok=(returncode==0 and 'CONNECTION ESTABLISHED' in text.splitlines() and field('Verification')=='OK' and peer_ok and protocol=='TLSv1.3' and bool(cipher and group and sig))
-    hybrid={'X25519MLKEM768','SecP256r1MLKEM768','SecP384r1MLKEM1024'}
+    hybrid=ML_KEM_GROUPS
     exchange=('HYBRID_PQC_OBSERVED' if group in hybrid else 'CLASSICAL_OBSERVED' if group in {'X25519','X448','secp256r1','secp384r1','secp521r1','P-256','P-384','P-521'} else 'INDETERMINATE') if ok else 'INDETERMINATE'
     auth=('ML_DSA_OBSERVED' if sig.lower() in {'mldsa44','mldsa65','mldsa87','ml-dsa-44','ml-dsa-65','ml-dsa-87'} else 'CLASSICAL_OBSERVED' if sig.lower().startswith(('rsa_pss_','rsa_pkcs1_','ecdsa_','ed25519','ed448')) else 'INDETERMINATE') if ok else 'INDETERMINATE'
     return {'verified_handshake':bool(ok),'protocol':protocol,'cipher':cipher,'group':group,'handshake_signature_scheme':sig,'key_exchange':exchange,'authentication':auth}

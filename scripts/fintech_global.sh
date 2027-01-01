@@ -4,7 +4,7 @@ set -euo pipefail
 umask 077
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
-[[ "$(cat VERSION)" == '0.9.21' ]] || { echo 'Se requiere Q-MONITOR-314 v0.9.21.' >&2; exit 1; }
+[[ "$(cat VERSION)" == '0.9.22' ]] || { echo 'Se requiere Q-MONITOR-314 v0.9.22.' >&2; exit 1; }
 [[ "${QMONITOR_MODE:-research}" == research ]] || { echo 'Solo modo research.' >&2; exit 1; }
 PY="$ROOT/.venv/bin/python"
 SECTOR="${QMONITOR_CAMPAIGN_SECTOR:-FINTECH}"

@@ -6,7 +6,7 @@ QUÉ VAS A HACER
 
   1. Tomar la lista de sitios web que mide el observatorio. Está en este repositorio
      y se actualiza cada vez que se actualiza el tablero.
-  2. Abrir una conexión TLS 1.3 a cada sitio, con el mismo colector del observatorio.
+  2. Abrir una conexión TLS a cada sitio, con el mismo colector del observatorio.
   3. Calcular los indicadores con el mismo código que arma el tablero.
   4. Comparar tus números con los publicados.
 
@@ -76,8 +76,10 @@ QUÉ VAS A HACER
 
   Con cada sitio el programa hace exactamente esto, y nada más:
       - resuelve el nombre del sitio;
-      - abre UNA sesión TLS 1.3 en el puerto 443, ofreciendo los grupos por defecto de
-        OpenSSL 3.5, que incluyen el grupo híbrido post-cuántico X25519MLKEM768;
+      - abre UNA sesión TLS en el puerto 443. Su saludo admite TLS 1.2 y 1.3 y ofrece
+        los seis grupos ML-KEM de OpenSSL 3.5, híbridos y puros, junto a los clásicos,
+        con claves para X25519MLKEM768 y X25519 (antes del 2 de enero de 2027: solo
+        TLS 1.3, y X25519MLKEM768 como único grupo ML-KEM);
       - verifica el certificado contra tu almacén de certificados;
       - anota qué grupo de intercambio de claves y qué firma eligió el servidor;
       - cierra la conexión y espera 3 segundos.
@@ -154,9 +156,10 @@ QUÉ VAS A HACER
      Un sitio que no responde en 15 segundos cuenta como «sin resultado», para vos y
      para nosotros. No hay reintentos. Cuando el nombre de un sitio no resuelve, la única
      sesión va a «www.» seguido de ese nombre; si tampoco resuelve, el sitio cuenta como
-     «sin resultado». Un sitio que rechaza TLS 1.3 sí es un resultado: sin TLS 1.3 no
-     puede negociarse ningún estándar post-cuántico, por eso cuenta como sin PQC (nivel 0
-     de la escalera de adopción).
+     «sin resultado». Un sitio sin TLS 1.3 sí es un resultado: negocia TLS 1.2 con un
+     certificado válido (la línea dice TLS12_NEGOTIATED) o rechaza la sesión con una
+     alerta de versión de protocolo. Sin TLS 1.3 no puede negociarse ningún estándar
+     post-cuántico, por eso cuenta como sin PQC (nivel 0 de la escalera de adopción).
 
   Un archivo más interviene en la separación entre no compartida y compartida:
   public-edition/edge_networks.json contiene los rangos de direcciones que publica un
@@ -175,7 +178,7 @@ QUÉ VAS A HACER
   organizaciones.
 
   PQC, cualquier dirección      El servidor eligió un grupo de intercambio de claves que
-                                incluye ML-KEM (NIST FIPS 203), como X25519MLKEM768.
+                                incluye ML-KEM (NIST FIPS 203), como X25519MLKEM768 o MLKEM1024.
   PQC, dirección no compartida  Lo mismo, y la dirección que respondió no se comparte
                                 con otras instituciones de la lista. Puede ser un
                                 despliegue propio de la institución, o un proveedor que

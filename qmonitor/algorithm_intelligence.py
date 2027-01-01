@@ -2,9 +2,9 @@
 from collections import Counter, defaultdict
 from . import advanced_science as s, native_ledger as l
 
-GROUPS = {'X25519MLKEM768','SecP256r1MLKEM768','SecP384r1MLKEM1024','X25519','X448','P-256','P-384','P-521','secp256r1','secp384r1','secp521r1'}
+GROUPS = {'X25519MLKEM768','SecP256r1MLKEM768','SecP384r1MLKEM1024','MLKEM512','MLKEM768','MLKEM1024','X25519','X448','P-256','P-384','P-521','secp256r1','secp384r1','secp521r1'}
 GROUP_ALIASES = {'secp256r1':'P-256','secp384r1':'P-384','secp521r1':'P-521'}
-HYBRID = {'X25519MLKEM768','SecP256r1MLKEM768','SecP384r1MLKEM1024'}
+HYBRID = {'X25519MLKEM768','SecP256r1MLKEM768','SecP384r1MLKEM1024','MLKEM512','MLKEM768','MLKEM1024'}   # ML-KEM, hybrid or pure (0.9.22)
 SIG_ALIASES = {f'{p}{n}':f'ML-DSA-{n}' for p in ('mldsa','ml-dsa-') for n in (44,65,87)}
 CLASSICAL_SIG = {'rsa_pss_'+k+'_'+h for k in ('rsae','pss') for h in ('sha256','sha384','sha512')} | {'ecdsa_secp256r1_sha256','ecdsa_secp384r1_sha384','ecdsa_secp521r1_sha512','ed25519','ed448'}
 CIPHERS = {'TLS_AES_128_GCM_SHA256','TLS_AES_256_GCM_SHA384','TLS_CHACHA20_POLY1305_SHA256','TLS_AES_128_CCM_SHA256','TLS_AES_128_CCM_8_SHA256'}

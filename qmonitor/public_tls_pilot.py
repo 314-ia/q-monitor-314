@@ -1,5 +1,6 @@
-"""Bounded public HTTPS TLS 1.3 observation pilot; research only, never a scanner.
+"""Bounded public HTTPS TLS observation pilot; research only, never a scanner.
 No HTTP requests, alternate ports, endpoint discovery, retries, or publication.
+One session per site. Since 0.9.22 its hello admits TLS 1.2 and 1.3 and lists every ML-KEM group of the library.
 """
 import argparse
 import json
@@ -26,7 +27,22 @@ ECDH_CURVES = {'prime256v1':'secp256r1','secp384r1':'secp384r1','secp521r1':'sec
 # A new sector is appended at the end: the cumulative ceilings of the earlier ones depend only on what precedes them.
 GLOBAL_CAMPAIGN_SECTORS = ('FINTECH','BANKING','HEALTH','OIL_GAS','GOV','ENERGY','TELECOM','TECH')
 MAX_OUTPUT = 1_000_000
-PROFILE = 'OPENSSL_DEFAULT_GROUPS_TLS13_ONLY_NO_HTTP'
+# Client profiles. A record names the profile it was made with, and is verified under that profile's rules.
+#   LEGACY_PROFILE  until 0.9.21. TLS 1.3 only, the library's default groups: X25519MLKEM768 was the only ML-KEM group
+#                   offered, so a server that accepts only another one (ML-KEM-1024, a NIST-curve hybrid) was read as
+#                   classical or left without a group; and a server without TLS 1.3 could only answer with an alert.
+#   PROFILE         since 0.9.22. Still one session and one hello per site, with the same two key shares
+#                   (X25519MLKEM768 and X25519). The hello admits TLS 1.2 and 1.3 and lists every ML-KEM group of
+#                   OpenSSL 3.5, hybrid and pure, then the classical groups in the library's own order. The list is
+#                   written out, so a change of the library's defaults cannot change what is offered.
+LEGACY_PROFILE = 'OPENSSL_DEFAULT_GROUPS_TLS13_ONLY_NO_HTTP'
+PROFILE = 'OPENSSL_MLKEM_GROUPS_TLS12_TLS13_NO_HTTP'
+PROFILES = (LEGACY_PROFILE, PROFILE)
+GROUPS = ('*X25519MLKEM768:SecP256r1MLKEM768:SecP384r1MLKEM1024:MLKEM768:MLKEM1024:MLKEM512'
+          '/*X25519:secp256r1/X448:secp384r1:secp521r1/ffdhe2048:ffdhe3072')
+# A verified session in which the server chose TLS 1.2 although TLS 1.3 was offered. It is recorded as a terminal
+# observation with this code and nothing else: no ML-KEM group and no ML-DSA signature exists outside TLS 1.3.
+TLS12_CODE = 'TLS12_NEGOTIATED'
 
 
 def utc(value):
@@ -94,7 +110,8 @@ def command(exe,host,address,ca):
     endpoint=f'[{ip}]:443' if ip.version==6 else f'{ip}:443'
     return [exe,'s_client','-connect',endpoint,'-servername',host,
             '-verify_hostname',host,'-verify_return_error','-CAfile',str(ca),
-            '-no-CApath','-no-CAstore','-tls1_3','-showcerts','-no_ign_eof','-no_ticket']
+            '-no-CApath','-no-CAstore','-min_protocol','TLSv1.2','-max_protocol','TLSv1.3','-groups',GROUPS,
+            '-showcerts','-no_ign_eof','-no_ticket']
 
 
 def decode_session(raw,rc,host):
@@ -112,8 +129,22 @@ def decode_session(raw,rc,host):
         if not m: raise ValueError(error)
         return m.group(1)
     field('Verification','OK','Verificación TLS no concluyente')
+    protocol=field('Protocol',r'TLSv1\.[23]','Protocolo TLS ambiguo o ausente')
+    if protocol=='TLSv1.2':
+        # OpenSSL prints a TLS 1.2 session differently: the verify code sits inside the session block, and the "New,"
+        # line names the version the cipher comes from. Every selected line is still required exactly once, and the
+        # verified name must be the one asked for. Anything else stays a format failure, as before.
+        codes=[line for line in lines if 'Verify return code' in line]
+        if len(codes)!=1 or not re.fullmatch(r'[ \t]+Verify return code[ \t]*:[ \t]*0 \(ok\)[ \t]*',codes[0]):
+            raise ValueError('Verificación TLS no concluyente')
+        ciphers=[line for line in lines if re.match(r'^New,',line)]
+        if len(ciphers)!=1 or not re.fullmatch(r'New,[ \t]*(?:SSLv3|TLSv1(?:\.[0-2])?)(?:/SSLv3)?,[ \t]*Cipher is[ \t]+[A-Za-z0-9_-]+[ \t]*',ciphers[0]):
+            raise ValueError('Cifrado TLS ambiguo o ausente')
+        if any(re.match(r'^Negotiated TLS1\.3 group[ \t]*:',line) for line in lines): raise ValueError('Grupo TLS ambiguo o ausente')
+        if not n.peer_matches(field('Verified peername',r'[A-Za-z0-9.*-]+','Identidad TLS ambigua o ausente'),host):
+            raise ValueError('Identidad TLS ambigua o ausente')
+        raise ValueError('TLS 1.2 negociado')
     field('Verify return code',r'0 \(ok\)','Verificación TLS no concluyente')
-    protocol=field('Protocol',r'TLSv1\.3','Protocolo TLS ambiguo o ausente')
     cipher_lines=[line for line in lines if re.match(r'^New,',line)]
     if len(cipher_lines)!=1: raise ValueError('Cifrado TLS ambiguo o ausente')
     m=re.fullmatch(r'New,[ \t]*TLSv1\.3,[ \t]*Cipher is[ \t]+([A-Za-z0-9_]+)[ \t]*',cipher_lines[0])
@@ -165,6 +196,7 @@ FAILURE_CODES = {
     'Cadena de certificados ambigua':'CERT_CHAIN_AMBIGUOUS',
     'Certificado hoja no identificado':'CERT_LEAF_UNIDENTIFIED', 'Certificado hoja ausente':'CERT_LEAF_MISSING',
     'Certificado demasiado grande':'CERT_SIZE_LIMIT',
+    'TLS 1.2 negociado':TLS12_CODE,
 }
 # These are hints from the client, not proven remote causes or authorization conclusions.
 TLS_HINTS = {
@@ -190,6 +222,7 @@ def failure_diagnostic(exc,stage,result):
         if stage in ('TLS_PROCESS','TLS_DECODE') and isinstance(result.stderr,bytes):
             content=result.stderr[:65536].decode('utf-8','replace').lower()
             hints=sorted({v for k,v in TLS_HINTS.items() if k in content})
+    if code==TLS12_CODE: hints=[]   # a verified session, not a failure of the client: no hint applies
     return {'schema':1,'stage':stage,'code':code,'process_returncode':rc,'client_hints':hints}
 
 # A domain with no address of its own often publishes its website only under www. When the name of the domain does not
@@ -271,7 +304,7 @@ def verify_record(instance,env,plan,review,objects,now=None):
     if (body['engine']!=ENGINE or body['scope']!=SCOPE or body['plan_sha256']!=a.sha(a.canonical(plan)) or
         body['review_sha256']!=a.sha(a.canonical(review)) or body['hostname'] not in {r['hostname'] for r in plan['items']} or
         body['port']!=443 or body['publication_eligible'] is not False or body['http_requests']!=0 or body['llm_calls']!=0 or
-        body['client_profile']!=PROFILE or body['origin_protection']!='UNKNOWN' or body['attribution']!='UNDETERMINED' or
+        body['client_profile'] not in PROFILES or body['origin_protection']!='UNKNOWN' or body['attribution']!='UNDETERMINED' or
         not utc(plan['created_at'])<=utc(review['reviewed_at'])<=utc(body['started_at'])<=utc(body['finished_at'])<=now or
         utc(body['started_at'])>=utc(plan['expires_at']) or not a.HEX.fullmatch(body['ca_bundle_sha256'])):
         raise ValueError('Alcance, tiempo o perfil inválido')
@@ -296,6 +329,10 @@ def verify_record(instance,env,plan,review,objects,now=None):
             d['code'] not in set(FAILURE_CODES.values())|{'PROCESS_TIMEOUT','OUTPUT_ENCODING_ERROR','LOCAL_OS_ERROR','UNCLASSIFIED_VALUE_ERROR'} or
             (d['process_returncode'] is not None and type(d['process_returncode']) is not int) or
             not isinstance(d['client_hints'],list) or any(h not in TLS_HINTS.values() for h in d['client_hints'])):
+            raise ValueError('Diagnóstico inválido')
+        # The TLS 1.2 observation exists only in the profile that offers TLS 1.2, and only in its one exact shape.
+        if d['code']==TLS12_CODE and (body['client_profile']!=PROFILE or body['state']!='TLS_INDETERMINATE' or d['stage']!='TLS_DECODE' or
+                                      d['process_returncode']!=0 or d['client_hints'] or body['session_attempts']!=1):
             raise ValueError('Diagnóstico inválido')
     return body
 

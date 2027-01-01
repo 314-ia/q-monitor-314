@@ -135,3 +135,41 @@ What does not change: the address is still refused, no session is opened to it a
 The wrapper registers V6 in new frequency policies and in reviewed recoveries; a policy already registered under V5 finishes under V5. The policy declares the additional control (`own_health_control_on_non_admissible_address`). The exclusions made in the four reviews are not lifted.
 
 Validation: 607 engine tests (13 new in `tests/test_non_admissible_address_v6.py`, one of them with a resolver that answers private addresses for everything). Offline replay of the 2,918 recorded batches: V5 and V6 differ only in the four that caused those stops. The existing policies of the current catalogue still validate.
+
+## v0.9.22 — One hello for TLS 1.2 and 1.3, every ML-KEM group (January 2027)
+
+Two gaps of the client profile, measured on 1 January 2027 before any change:
+
+- The hello offered a single ML-KEM group, X25519MLKEM768. A server that accepts only another one was read as classical or
+  left without a group. Of 823 sites measured again with the wider list, one negotiated SecP384r1MLKEM1024.
+- The hello offered TLS 1.3 only. A server without TLS 1.3 could answer with the protocol-version alert (counted as
+  classical in the Public Edition since 2026-12-12) or with a handshake failure (left indeterminate). Of the 643 sites
+  with a handshake failure, 594 negotiated TLS 1.2 when the hello admitted it, 524 of them with a valid certificate.
+- Control: 600 sites with a conclusive record (400 X25519MLKEM768, 200 X25519) measured with the new hello. 592 completed
+  the handshake, all in TLS 1.3; 591 negotiated the group of their last record.
+
+What changes, in `public_tls_pilot`:
+
+- `PROFILE` is `OPENSSL_MLKEM_GROUPS_TLS12_TLS13_NO_HTTP`; the one before is `LEGACY_PROFILE`. A record is verified under
+  the profile it names, so every record made before verifies as before.
+- `command()` admits TLS 1.2 and 1.3 (`-min_protocol TLSv1.2 -max_protocol TLSv1.3`) and writes the group list out
+  (`GROUPS`): the three hybrids, then MLKEM768, MLKEM1024 and MLKEM512, then the classical groups in the library's order.
+  Key shares as before: X25519MLKEM768 and X25519. Still one session per site, one hello (a server may ask for another
+  key share inside the same handshake), no retry.
+- A verified session in TLS 1.2 (name and chain verified, return code 0) is recorded as `TLS_INDETERMINATE` with the
+  diagnostic code `TLS12_NEGOTIATED`, stage `TLS_DECODE`, return code 0 and no hints. Nothing else of that session is kept.
+  The code is valid only in the new profile and only in that shape. A TLS 1.2 session whose certificate does not verify is
+  what it was before: `TLS_PROCESS_FAILED` with its certificate hints.
+- `native_observation.parse_summary` classes MLKEM512, MLKEM768 and MLKEM1024 with the hybrids: since this version
+  `HYBRID_PQC_OBSERVED` means "ML-KEM key exchange observed, hybrid or pure", and `group` says which. No earlier record can
+  name a pure group, which was never offered.
+- Rules `INDEPENDENT_ENDPOINT_V5` and `V6`: the new diagnostic is the individual result `VERIFIED_TLS12`. It never pauses
+  a campaign, and a batch that holds one does not need the own-domain control. Any other shape of that code asks for
+  review, as every unknown diagnostic does. Older rules count it as an unknown result.
+
+Known limit, kept on purpose: with two key shares, a server that holds ML-KEM without a classical part at the same level
+as X25519 takes the share it was sent and is read as classical (`tests/test_profile_v0922.py`, which also holds the strict
+configurations of the scanner lab as loopback servers). A third key share would add more than a kilobyte to every hello.
+
+The Public Edition counts `TLS12_NEGOTIATED` with the sites that reject TLS 1.3: inside the base, without PQC. The
+verification cache is rebuilt once after the install, because its context includes the code of these modules.

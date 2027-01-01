@@ -163,6 +163,9 @@ def endpoint_disposition(item):
         if stage=='TLS_DECODE' and code=='TLS_PROCESS_FAILED' and rc==1:
             # No diagnosis of the peer's intent. No fallback, reattempt or relaxed verification.
             return 'NOT_ANALYZED_TLS'
+        if stage=='TLS_DECODE' and rc==0 and not hints and code==pilot.TLS12_CODE:
+            # Since 0.9.22: a verified session in which the server chose TLS 1.2. A terminal individual observation.
+            return 'VERIFIED_TLS12'
         if stage=='TLS_DECODE' and rc==0 and not hints and code in {
             'TLS_OUTPUT_EMPTY','TLS_SUMMARY_MISSING_OR_AMBIGUOUS','TLS_VERIFICATION_INCONCLUSIVE',
             'TLS_PROTOCOL_MISSING_OR_AMBIGUOUS','TLS_CIPHER_MISSING_OR_AMBIGUOUS',
@@ -205,7 +208,7 @@ def independent_batch_evaluation(results,rule=RULE_V5):
         if disposition=='STOP' and hard is None: hard=item
     return {'rule':rule,'trailing_unknown':0,'peak_unknown':0,'threshold_seen':False,
             'categories':dict(categories),'decision':'PAUSED_DIAGNOSTIC_REVIEW' if hard is not None else None,
-            'trigger':hard,'own_health_control_required':bool(results) and hard is None and (not categories['VERIFIED_HANDSHAKE'] or bool(categories['NOT_ANALYZED_ADDRESS']))}
+            'trigger':hard,'own_health_control_required':bool(results) and hard is None and (not (categories['VERIFIED_HANDSHAKE'] or categories['VERIFIED_TLS12']) or bool(categories['NOT_ANALYZED_ADDRESS']))}
 
 
 def batch_evaluation(results,consecutive,rule):

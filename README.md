@@ -24,7 +24,7 @@ This repository holds the measurement engine of the observatory and everything n
 ## How the measurement works
 
 <p align="center">
-  <img src="assets/how-the-measurement-works.svg" width="100%" alt="Animation of the measurement. One TLS 1.3 hello is sent to the public website of an institution, offering the hybrid post-quantum group X25519MLKEM768 next to a classical one. The group the server chooses is the measurement. A hybrid group with ML-KEM counts as post-quantum key exchange. The address that answered tells shared infrastructure from an address that is not shared. Only aggregates are published.">
+  <img src="assets/how-the-measurement-works.svg" width="100%" alt="Animation of the measurement. One TLS hello is sent to the public website of an institution, offering the post-quantum ML-KEM groups next to classical ones. The group the server chooses is the measurement. A group with ML-KEM counts as post-quantum key exchange. The address that answered tells shared infrastructure from an address that is not shared. Only aggregates are published.">
 </p>
 
 The animation is redrawn from the published figures every time they change; the cut-off date is in its top right corner. The same path, step by step:
@@ -39,11 +39,11 @@ sequenceDiagram
     participant A as Aggregator
 
     L->>C: one website at a time, 3 seconds apart
-    C->>W: ClientHello, TLS 1.3 only<br/>offers X25519MLKEM768 and classical groups
+    C->>W: ClientHello, TLS 1.2 and 1.3<br/>offers the ML-KEM groups and classical groups
     W->>C: ServerHello with the group it chose,<br/>certificate and handshake signature
     Note over C,W: one session · no web request · no login · no retry
     C->>K: negotiated group, signature scheme,<br/>verified identity, address that answered
-    Note over K: group with ML-KEM: post-quantum key exchange<br/>X25519, P-256, P-384: classical<br/>not verified or not decoded: indeterminate
+    Note over K: group with ML-KEM: post-quantum key exchange<br/>X25519, P-256, P-384, or TLS 1.2: classical<br/>not verified or not decoded: indeterminate
     K->>A: latest result of each website, last 30 days
     Note over A: shared infrastructure or non-shared address<br/>totals by country and industry<br/>small segments are withheld
     A->>A: published aggregates (JSON and CSV)
@@ -81,7 +81,7 @@ Whoever made the check can also ask for a **badge**: a small picture that names 
 - **A website with PQC is not an organization that migrated.** The measurement sees the public front door. Internal systems, APIs, email, VPNs and stored data are not measured.
 - **The non-shared share is a ceiling, not a count.** "Non-shared address" includes providers the catalog cannot detect, so it overstates the institutions' own deployments.
 - **A website without PQC is not insecure for that reason.** Classical TLS 1.3 is the norm today. The question the hybrid group answers is about data recorded now and decrypted later.
-- **One group, one vantage point, one attempt.** The client offers X25519MLKEM768 only; a server that supports only another hybrid is missed. Sites that block the client's network, time out or fail certificate validation are "no result", not "no PQC". A substantial part of the catalog has no conclusive measurement: the dashboard shows the coverage of every segment.
+- **Two key shares, one vantage point, one attempt.** Since 2 January 2027 (engine 0.9.22) one hello admits TLS 1.2 and 1.3 and names six ML-KEM groups, hybrid and pure, with key shares for X25519MLKEM768 and X25519. A server that holds pure ML-KEM at the same level as a classical group takes the classical share and reads as classical. A site that negotiates TLS 1.2 with a valid certificate counts as classical: before that date most of these sites were left without a result, so the share of websites with PQC goes down by about three points as they are measured again, without any site having changed. Sites that block the client's network, time out or fail certificate validation are "no result", not "no PQC". A substantial part of the catalog has no conclusive measurement: the dashboard shows the coverage of every segment.
 - **The catalog is a list, not a sample.** It is curated by country and industry and it grows every night. The figures describe the list; they do not estimate adoption across all organizations.
 - **Aggregates only.** Segments with fewer than five conclusive websites are withheld; a country joins the published figures once 25 of its websites have a conclusive measurement, and an industry added later once 100 do (`minimum`, `country_minimum` and `sector_minimum` in the published JSON). Institutions whose segment has a uniform result are not even named.
 

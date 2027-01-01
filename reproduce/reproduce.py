@@ -6,7 +6,7 @@
     python3 reproduce/reproduce.py aggregate
     python3 reproduce/reproduce.py compare
 
-measure    one TLS 1.3 session to each website of the target list, with the collector of the observatory
+measure    one TLS session to each website of the target list, with the collector of the observatory
            (qmonitor/public_tls_pilot.py: same client, same checks), at least 3 seconds apart and never twice.
            Results go to reproduce/work/observations.jsonl, one line per website. It can be stopped and run again:
            websites already in the file are skipped.

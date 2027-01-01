@@ -47,9 +47,9 @@ def spanish_names(names,codes):
     return {**names,**COUNTRY_ES}
 EDITION='0.9.20'
 # What makes a result count as post-quantum: the negotiated parameter must itself be a NIST standard.
-# Key exchange: a group that includes ML-KEM (FIPS 203). Authentication: an ML-DSA handshake signature (FIPS 204).
-# TLS 1.3 with classical parameters only is never counted as PQC.
-NIST_KEM_GROUPS=frozenset({'X25519MLKEM768','SecP256r1MLKEM768','SecP384r1MLKEM1024'})
+# Key exchange: a group that includes ML-KEM (FIPS 203), hybrid or, since the engine offers it (0.9.22), alone.
+# Authentication: an ML-DSA handshake signature (FIPS 204). TLS 1.3 with classical parameters only is never counted as PQC.
+NIST_KEM_GROUPS=frozenset({'X25519MLKEM768','SecP256r1MLKEM768','SecP384r1MLKEM1024','MLKEM512','MLKEM768','MLKEM1024'})
 NIST_SIGNATURES=frozenset({'ML-DSA-44','ML-DSA-65','ML-DSA-87'})
 def without_standard(selected,params):
     """Conclusive domains classified as post-quantum whose recorded parameter is not a NIST standard. Must be empty."""
@@ -127,6 +127,9 @@ def reason(record):
     if not isinstance(d,dict): return 'OTHER'
     hints=set(h for h in (d.get('client_hints') or ()) if isinstance(h,str)); code=d.get('code')
     if d.get('stage')=='DNS': return 'DNS'
+    # Since engine 0.9.22 the hello admits TLS 1.2: a verified session in which the server chose it is a site without
+    # TLS 1.3, the same class as the one that answers a TLS 1.3 hello with the protocol-version alert.
+    if code=='TLS12_NEGOTIATED' and d.get('stage')=='TLS_DECODE' and d.get('process_returncode')==0 and not hints: return 'TLS13_REJECTED'
     if 'ALERT_PROTOCOL_VERSION' in hints: return 'TLS13_REJECTED'
     if hints & CERT_HINTS: return 'CERTIFICATE'
     if 'ALERT_HANDSHAKE_FAILURE' in hints: return 'HANDSHAKE_FAILURE'

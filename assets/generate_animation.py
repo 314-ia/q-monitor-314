@@ -14,33 +14,33 @@ LOOP = 24   # seconds
 
 TEXT = {
     'en': dict(file='how-the-measurement-works.svg', title='How the measurement works', head='Q-MONITOR-314 · HOW THE MEASUREMENT WORKS',
-               desc='One TLS 1.3 hello is sent to the public website of an institution, offering the hybrid post-quantum group X25519MLKEM768 next to a classical one. '
-                    'The group the server chooses is the measurement. A hybrid group with ML-KEM counts as post-quantum key exchange. The address that answered tells shared '
+               desc='One TLS hello is sent to the public website of an institution, offering the post-quantum ML-KEM groups next to classical ones. '
+                    'The group the server chooses is the measurement. A group with ML-KEM counts as post-quantum key exchange. The address that answered tells shared '
                     'infrastructure from an address that is not shared. Only aggregates are published: {own} of the measured websites negotiate it on a non-shared address, '
                     '{third} on shared infrastructure and {none} negotiate a classical group only.',
                client='Observatory', client2='one vantage point', server='Public website', server2='port 443 · nothing behind it',
-               hello='ClientHello · TLS 1.3', offers='offers', answer='ServerHello', chooses='chooses',
+               hello='Hello · TLS 1.2 / 1.3', offers='+ 5 ML-KEM, classical', answer='ServerHello', chooses='chooses',
                decoded='negotiated group', hybrid='hybrid: classical + post-quantum', fips='ML-KEM-768 · NIST FIPS 203', lattice='lattice-based',
                where='which address answered?', own='not shared: possibly the institution’s own', third='shared infrastructure: a provider’s',
                measured='{valid} measured websites', legend=('PQC · non-shared address', 'PQC · shared infrastructure', 'no PQC'),
                foot='{countries} countries · {sectors} industries · aggregates only',
-               steps=('1 · One TLS 1.3 hello to the public website, offering a hybrid post-quantum group next to a classical one.',
+               steps=('1 · One TLS hello to the public website, offering the post-quantum ML-KEM groups next to classical ones.',
                       '2 · The server chooses one. That choice is the whole measurement: no web request, no login, no retry.',
                       '3 · X25519MLKEM768 chosen: post-quantum key exchange on a NIST standard. X25519 or P-256: classical.',
                       '4 · Who enabled it? A provider’s shared infrastructure, or an address that may be the institution’s own.',
                       '5 · Only aggregates are published, by country and industry: never the result of a single institution.')),
     'es': dict(file='como-funciona-la-medicion.svg', title='Cómo funciona la medición', head='Q-MONITOR-314 · CÓMO FUNCIONA LA MEDICIÓN',
-               desc='Se envía un saludo TLS 1.3 al sitio web público de una institución, ofreciendo el grupo híbrido post-cuántico X25519MLKEM768 junto a uno clásico. '
-                    'El grupo que elige el servidor es la medición. Un grupo híbrido con ML-KEM cuenta como intercambio de claves post-cuántico. La dirección que respondió '
+               desc='Se envía un saludo TLS al sitio web público de una institución, ofreciendo los grupos post-cuánticos ML-KEM junto a los clásicos. '
+                    'El grupo que elige el servidor es la medición. Un grupo con ML-KEM cuenta como intercambio de claves post-cuántico. La dirección que respondió '
                     'distingue infraestructura compartida de una dirección no compartida. Solo se publican agregados: {own} de los sitios medidos lo negocia en una dirección '
                     'no compartida, {third} en infraestructura compartida y {none} negocia solo un grupo clásico.',
                client='Observatorio', client2='un solo punto de medición', server='Sitio web público', server2='puerto 443 · nada detrás',
-               hello='ClientHello · TLS 1.3', offers='ofrece', answer='ServerHello', chooses='elige',
+               hello='Hello · TLS 1.2 / 1.3', offers='+ 5 ML-KEM, clásicos', answer='ServerHello', chooses='elige',
                decoded='grupo negociado', hybrid='híbrido: clásico + post-cuántico', fips='ML-KEM-768 · NIST FIPS 203', lattice='basado en retículos',
                where='¿qué dirección respondió?', own='no compartida: posiblemente propia', third='infraestructura compartida: de un proveedor',
                measured='{valid} sitios web medidos', legend=('PQC · dirección no compartida', 'PQC · infraestructura compartida', 'sin PQC'),
                foot='{countries} países · {sectors} industrias · solo agregados',
-               steps=('1 · Un saludo TLS 1.3 al sitio web público, que ofrece un grupo híbrido post-cuántico junto a uno clásico.',
+               steps=('1 · Un saludo TLS al sitio web público, que ofrece los grupos post-cuánticos ML-KEM junto a los clásicos.',
                       '2 · El servidor elige uno. Esa elección es toda la medición: sin solicitudes web, sin inicio de sesión.',
                       '3 · Eligió X25519MLKEM768: intercambio post-cuántico sobre un estándar del NIST. X25519 o P-256: clásico.',
                       '4 · ¿Quién lo activó? La infraestructura compartida de un proveedor, o una dirección que puede ser propia.',
@@ -129,7 +129,7 @@ def draw(lang, f):
 <g class="c ida"><rect x="178" y="100" width="150" height="84" rx="12" fill="#10243b" stroke="{ACCENT}" stroke-width="1.3"/>
   <text x="253" y="120" text-anchor="middle" fill="{INK}" font-size="12" font-weight="700">{esc(t['hello'])} →</text>
   {chip(186, 130, 134, 'X25519MLKEM768', '#b9d4f7')}
-  <text x="253" y="172" text-anchor="middle" fill="{MUTED}" font-size="11.5">{esc(t['offers'])} + X25519</text></g>
+  <text x="253" y="172" text-anchor="middle" fill="{MUTED}" font-size="11.5">{esc(t['offers'])}</text></g>
 <!-- 2 · the answer and what it chose -->
 <g class="c vuelta"><rect x="348" y="100" width="150" height="84" rx="12" fill="#10243b" stroke="{ACCENT}" stroke-width="1.3"/>
   <text x="423" y="120" text-anchor="middle" fill="{INK}" font-size="12" font-weight="700">← {esc(t['answer'])}</text>

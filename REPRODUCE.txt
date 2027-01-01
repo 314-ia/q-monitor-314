@@ -6,7 +6,7 @@ WHAT YOU WILL DO
 
   1. Take the list of websites the observatory measures. It is in this repository,
      and it is refreshed every time the dashboard is.
-  2. Open one TLS 1.3 connection to each website, with the observatory's own collector.
+  2. Open one TLS connection to each website, with the observatory's own collector.
   3. Compute the indicators with the same code that builds the dashboard.
   4. Compare your numbers with the published ones.
 
@@ -73,8 +73,10 @@ WHAT YOU WILL DO
 
   For each website the program does exactly this, and nothing else:
       - resolves the name of the site;
-      - opens ONE TLS 1.3 session on port 443, offering the default groups of
-        OpenSSL 3.5, which include the hybrid post-quantum group X25519MLKEM768;
+      - opens ONE TLS session on port 443. Its hello admits TLS 1.2 and 1.3 and
+        offers the six ML-KEM groups of OpenSSL 3.5, hybrid and pure, next to the
+        classical ones, with key shares for X25519MLKEM768 and X25519 (before
+        2 January 2027: TLS 1.3 only, and X25519MLKEM768 the only ML-KEM group);
       - checks the certificate against your certificate store;
       - writes down which key exchange group and which signature the server chose;
       - closes the connection and waits 3 seconds.
@@ -150,9 +152,10 @@ WHAT YOU WILL DO
      A site that does not answer in 15 seconds counts as "no result", for you and for
      us. There are no retries. When the name of a site does not resolve, the single
      session goes to "www." followed by that name; if that does not resolve either, the
-     site counts as "no result". A site that rejects TLS 1.3 is a result: no
-     post-quantum standard can be negotiated without TLS 1.3, so it counts as without
-     PQC (level 0 of the adoption ladder).
+     site counts as "no result". A site without TLS 1.3 is a result: it negotiates
+     TLS 1.2 with a valid certificate (the line says TLS12_NEGOTIATED) or rejects the
+     session with a protocol-version alert. No post-quantum standard can be negotiated
+     without TLS 1.3, so it counts as without PQC (level 0 of the adoption ladder).
 
   One more file takes part in the split between non-shared and shared:
   public-edition/edge_networks.json holds the address ranges that one edge-network
@@ -171,7 +174,7 @@ WHAT YOU WILL DO
   organizations.
 
   PQC, any address           The server chose a key exchange group that includes ML-KEM
-                             (NIST FIPS 203), such as X25519MLKEM768.
+                             (NIST FIPS 203), such as X25519MLKEM768 or MLKEM1024.
   PQC, non-shared address    The same, and the address that answered is not shared with
                              other institutions of the list. It may be the institution's
                              own deployment, or a provider the list does not reveal.
