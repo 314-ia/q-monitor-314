@@ -59,9 +59,9 @@ const T = {
     'Se le ofreció {0} y su sitio lo aceptó: las claves de la sesión se acuerdan con ML-KEM-768 combinado con X25519. NIST: su parte ML-KEM está admitida, sin fecha de fin.',
     'Foi oferecido {0} e o seu site aceitou: as chaves da sessão são acordadas com ML-KEM-768 combinado com X25519. NIST: sua parte ML-KEM é admitida, sem data de término.'],
   kexOther: ['Post-quantum, another group', 'Post-cuántico, otro grupo', 'Pós-quântica, outro grupo'],
-  kexOtherText: ['Offered X25519MLKEM768, your site asked for {0} instead: a group with ML-KEM, but not the one the observatory offers.',
-    'Se le ofreció X25519MLKEM768 y su sitio pidió {0}: un grupo con ML-KEM, pero no el que ofrece el observatorio.',
-    'Foi oferecido X25519MLKEM768 e o seu site pediu {0}: um grupo com ML-KEM, mas não o que o observatório oferece.'],
+  kexOtherText: ['Offered every ML-KEM group, your site asked for {0}: the keys of the session are agreed with ML-KEM, so the exchange is post-quantum. The group offered first was X25519MLKEM768, which your site did not take.',
+    'Se le ofrecieron todos los grupos ML-KEM y su sitio pidió {0}: las claves de la sesión se acuerdan con ML-KEM, así que el intercambio es post-cuántico. El primer grupo ofrecido era X25519MLKEM768, y su sitio no lo tomó.',
+    'Foram oferecidos todos os grupos ML-KEM e o seu site pediu {0}: as chaves da sessão são acordadas com ML-KEM, portanto a troca é pós-quântica. O primeiro grupo oferecido era X25519MLKEM768, e o seu site não o aceitou.'],
   kexClassic: ['Classical', 'Clásico', 'Clássica'],
   kexClassicText: ['Offered a post-quantum exchange, your site chose {0}. That exchange is not post-quantum: traffic recorded today stays exposed to a future quantum computer able to break it.',
     'Se le ofreció un intercambio post-cuántico y su sitio eligió {0}. Ese intercambio no es post-cuántico: el tráfico que se grabe hoy queda expuesto a una futura computadora cuántica capaz de romperlo.',
@@ -89,10 +89,9 @@ const T = {
   self_signed: ['it is self-signed', 'es autofirmado', 'é autoassinado'], unknown_issuer: ['its issuer is not recognized', 'no se reconoce a su emisor', 'seu emissor não é reconhecido'],
   name_mismatch: ['it is for another name', 'es para otro nombre', 'é para outro nome'], not_valid: ['the validation failed', 'la validación falló', 'a validação falhou'],
   obs: ['In the observatory', 'En el observatorio', 'No observatório'],
-  obsPqc: ['With PQC', 'Con PQC', 'Com PQC'], obsNo: ['Without PQC', 'Sin PQC', 'Sem PQC'], obsMaybe: ['Uncertain', 'Incierto', 'Incerto'], obsNone: ['Not conclusive', 'No concluyente', 'Não conclusivo'],
+  obsPqc: ['With PQC', 'Con PQC', 'Com PQC'], obsNo: ['Without PQC', 'Sin PQC', 'Sem PQC'], obsNone: ['Not conclusive', 'No concluyente', 'Não conclusivo'],
   obsPqcText: ['With this result, the nightly measurement would count a site like this one as having basic PQC.', 'Con este resultado, la medición nocturna contaría un sitio como este entre los que tienen PQC básico.', 'Com este resultado, a medição noturna contaria um site como este entre os que têm PQC básica.'],
   obsNoText: ['With this result, the nightly measurement would count a site like this one as not having PQC.', 'Con este resultado, la medición nocturna contaría un sitio como este entre los que no tienen PQC.', 'Com este resultado, a medição noturna contaria um site como este entre os que não têm PQC.'],
-  obsMaybeText: ['The nightly measurement offers X25519MLKEM768 only: a site like this one may not be counted as having PQC.', 'La medición nocturna ofrece solo X25519MLKEM768: un sitio como este puede no contarse entre los que tienen PQC.', 'A medição noturna oferece apenas X25519MLKEM768: um site como este pode não ser contado entre os que têm PQC.'],
   obsNoneText: ['The nightly measurement needs a verified identity and a readable answer: a site like this one would not reach a conclusive result.', 'La medición nocturna necesita una identidad verificada y una respuesta legible: un sitio como este no llegaría a un resultado concluyente.', 'A medição noturna precisa de uma identidade verificada e de uma resposta legível: um site como este não chegaria a um resultado conclusivo.'],
   quick: ['This is a quick check, from one place and at one moment, not the verified measurement behind the observatory. What your site negotiates is shown here only: it is not stored, not published and does not enter any figure. The one exception is a badge, if you ask for one.',
     'Este es un chequeo rápido, desde un solo lugar y en un solo momento, no la medición verificada del observatorio. Lo que negocia su sitio se muestra solo acá: no se guarda, no se publica y no entra en ninguna cifra. La única excepción es una insignia, si usted la pide.',
@@ -136,9 +135,9 @@ const T = {
   kexClassicNext: ['Turn on the hybrid group X25519MLKEM768 where TLS ends for your site. It needs TLS 1.3 and a library with ML-KEM, such as OpenSSL 3.5 or later. If a provider ends TLS for you (a content network, a load balancer, a hosting service), the change is theirs: ask them for it.',
     'Active el grupo híbrido X25519MLKEM768 donde termina el TLS de su sitio. Hace falta TLS 1.3 y una biblioteca con ML-KEM, como OpenSSL 3.5 o posterior. Si el TLS lo termina un proveedor (una red de distribución, un balanceador, un servicio de hosting), el cambio es de ellos: pídaselo.',
     'Ative o grupo híbrido X25519MLKEM768 onde termina o TLS do seu site. É preciso TLS 1.3 e uma biblioteca com ML-KEM, como o OpenSSL 3.5 ou posterior. Se um provedor termina o TLS por você (uma rede de distribuição, um balanceador, um serviço de hospedagem), a mudança é dele: peça.'],
-  kexOtherNext: ['Add X25519MLKEM768 to the groups your server accepts: it is the one the nightly measurement offers and the one RFC 10024 marks as recommended.',
-    'Agregue X25519MLKEM768 a los grupos que acepta su servidor: es el que ofrece la medición nocturna y el que la RFC 10024 marca como recomendado.',
-    'Acrescente X25519MLKEM768 aos grupos que o seu servidor aceita: é o que a medição noturna oferece e o que a RFC 10024 marca como recomendado.'],
+  kexOtherNext: ['Nothing is required. Consider accepting X25519MLKEM768 as well: it is the one RFC 10024 marks as recommended, and a client that offers no other ML-KEM group gets no post-quantum exchange from a server that does not accept it.',
+    'No hace falta nada. Considere aceptar también X25519MLKEM768: es el que la RFC 10024 marca como recomendado, y un cliente que no ofrece otro grupo ML-KEM no obtiene un intercambio post-cuántico de un servidor que no lo acepta.',
+    'Nada é necessário. Considere aceitar também X25519MLKEM768: é o que a RFC 10024 marca como recomendado, e um cliente que não oferece outro grupo ML-KEM não obtém uma troca pós-quântica de um servidor que não o aceita.'],
   kexOldNext: ['Turn on TLS 1.3 first; the hybrid group comes after it.', 'Active primero TLS 1.3; el grupo híbrido viene después.', 'Ative primeiro o TLS 1.3; o grupo híbrido vem depois.'],
   kexNoneNext: ['Run the check again. If the answer repeats, something in front of the site (a firewall, a load balancer) may be dropping the greetings it does not know: review it with whoever runs it.',
     'Repita el chequeo. Si la respuesta se repite, algo delante del sitio (un firewall, un balanceador) puede estar descartando los saludos que no conoce: revíselo con quien lo administra.',
@@ -452,14 +451,14 @@ const SIGNATURE = {pqc: ['good', '✓', 'sigPqc'], small: ['warn', '!', 'sigSmal
 const signature = c => c ? SIGNATURE[c.status] || ['none', '?', 'sigUnlisted'] : ['none', '?', 'sigNone'];
 function findings(r) {
   const x = r.key_exchange, c = r.certificate, tls = r.tls, out = [], version = tls.version.replace('TLSv', 'TLS ');
-  const kex = {hybrid: ['good', '✓', 'kexHybrid'], other_hybrid: ['warn', '!', 'kexOther'], classical: ['warn', '!', 'kexClassic'], no_tls13: ['warn', '!', 'kexOld']}[x.result] || ['none', '?', 'kexNone'];
+  const kex = {hybrid: ['good', '✓', 'kexHybrid'], other_mlkem: ['good', '✓', 'kexOther'], classical: ['warn', '!', 'kexClassic'], no_tls13: ['warn', '!', 'kexOld']}[x.result] || ['none', '?', 'kexNone'];
   out.push(finding(t('kex'), kex[0], kex[1], t(kex[2]), x.group, t(`${kex[2]}Text`, x.group), step(kex[2])));
   const sig = signature(c);
   out.push(finding(t('sig'), sig[0], sig[1], t(sig[2]), c && c.key, t(`${sig[2]}Text`), step(sig[2])));
   out.push(tls.certificate_valid
     ? finding(t('tls'), 'good', '✓', t('tlsValid'), version, t('tlsValidText', version, c ? day(c.not_after) : '–'))
     : finding(t('tls'), 'warn', '!', t('tlsInvalid'), version, t('tlsInvalidText', version, t(T[tls.certificate_error] ? tls.certificate_error : 'not_valid')), step('tlsInvalid')));
-  const obs = {pqc: ['good', '✓', 'obsPqc'], no_pqc: ['warn', '!', 'obsNo'], uncertain: ['none', '?', 'obsMaybe']}[r.observatory] || ['none', '?', 'obsNone'];
+  const obs = {pqc: ['good', '✓', 'obsPqc'], no_pqc: ['warn', '!', 'obsNo']}[r.observatory] || ['none', '?', 'obsNone'];
   out.push(finding(t('obs'), obs[0], obs[1], t(obs[2]), '', t(`${obs[2]}Text`)));
   return out;
 }
@@ -598,7 +597,7 @@ function paint() {
     $('measured').textContent = t('measured', r.domain, r.address, day(r.checked_at, true)); $('findings').replaceChildren(...findings(r)); compare();
   }
   // The badge: offered for a real result that settles something, made only when its button is pressed.
-  const em = state.embed, can = Boolean(r) && !state.example && ['pqc', 'uncertain', 'no_pqc'].includes(r.observatory), made = Boolean(can && em && em.path);
+  const em = state.embed, can = Boolean(r) && !state.example && ['pqc', 'no_pqc'].includes(r.observatory), made = Boolean(can && em && em.path);
   $('embed').hidden = !can; $('embedAsk').hidden = made; $('embedAsk').disabled = state.busy; $('embedMade').hidden = !made;
   $('embedStatus').hidden = !em || made; $('embedStatus').textContent = em && em.busy ? t('embedWorking') : em && em.error ? t(em.error) : ''; $('embedStatus').className = em && em.error ? 'msg bad' : 'msg';
   if (made) {

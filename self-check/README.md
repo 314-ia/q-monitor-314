@@ -28,11 +28,17 @@ The service keeps no keys and no sessions: every request carries what is needed 
 
 ## How the key exchange is read
 
-[`check.py`](check.py) builds a TLS 1.3 ClientHello by hand, with the Python standard library only. It lists the
-ML-KEM hybrids and the classical groups and carries one key share, for X25519MLKEM768, and reads the server's first
-message: a ServerHello with that group, or a HelloRetryRequest that names the group the server wants instead. The
-connection is dropped there, so nothing is completed or decrypted. The share has the form of an ML-KEM-768
-encapsulation key (FIPS 203), because a server checks it before it answers, but no key pair stands behind it.
+[`check.py`](check.py) builds a TLS 1.3 ClientHello by hand, with the Python standard library only. It offers what the
+observatory's collector offers since engine 0.9.22 (2 January 2027): the six groups with ML-KEM, hybrid and pure, then
+the classical ones, in the same order, with a key share for X25519MLKEM768 and one for X25519. It reads the server's
+first message: a ServerHello with one of those two groups, or a HelloRetryRequest that names the group the server
+wants instead. The connection is dropped there, so nothing is completed or decrypted. The first share has the form of
+an ML-KEM-768 encapsulation key (FIPS 203), because a server checks it before it answers, but no key pair stands
+behind either share.
+
+Any group with ML-KEM counts as post-quantum, as in the nightly measurement. A site that does not negotiate TLS 1.3
+gets no such greeting: it is reported as having no TLS 1.3, which the observatory counts as classical. A test compares
+the groups and the key shares of this greeting with those of the engine.
 
 This is why the service runs where OpenSSL 3.5 is not installed, which the observatory's own collector needs. The
 certificate comes from an ordinary handshake with the system's TLS library; its key and expiry are read from the DER

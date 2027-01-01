@@ -7,7 +7,7 @@
 [![OpenSSL](https://img.shields.io/badge/OpenSSL-3.5%2B-721412.svg)](https://www.openssl.org/)
 [![TLS 1.3](https://img.shields.io/badge/TLS-1.3-0F62FE.svg)](https://www.rfc-editor.org/rfc/rfc8446)
 [![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-529a63.svg)](https://csrc.nist.gov/pubs/fips/203/final)
-[![tests](https://img.shields.io/badge/tests-570%20passing-brightgreen.svg)](#run-the-tests)
+[![tests](https://img.shields.io/badge/tests-629%20passing-brightgreen.svg)](#run-the-tests)
 [![reproducible](https://img.shields.io/badge/figures-reproducible-5c8ec9.svg)](REPRODUCE.txt)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216931.svg)](https://doi.org/10.5281/zenodo.25216931)
 
@@ -15,7 +15,7 @@
 
 > The figures describe **public websites, not organizations**. Part of what is observed is switched on by the shared infrastructure that serves a site, not by the institution behind it. No result of any individual institution is published, here or on the dashboard, with one exception: a [badge](#check-your-own-site) shows the result of a single site because whoever controls its DNS asked for it. See [What can and cannot be claimed](#what-can-and-cannot-be-claimed).
 
-Which post-quantum cryptography do the public websites of banks, fintechs, hospitals, governments, energy and telecom companies negotiate **today**? Q-MONITOR-314 asks each website directly: it opens one TLS 1.3 connection, offers a hybrid post-quantum key exchange next to a classical one, and writes down which one the server chooses.
+Which post-quantum cryptography do the public websites of banks, fintechs, hospitals, governments, energy and telecom companies negotiate **today**? Q-MONITOR-314 asks each website directly: it opens one TLS connection, offers the post-quantum key exchanges with ML-KEM next to the classical ones, and writes down which one the server chooses.
 
 This repository holds the measurement engine of the observatory and everything needed to **repeat the measurement and check the published figures yourself**.
 
@@ -121,7 +121,7 @@ Checked on 12 December 2026: running the last two steps on the observatory's own
 | [`reproduce/`](reproduce/) | `reproduce.py` (check, measure, aggregate, compare), the target list and a copy of the published aggregates |
 | [`qmonitor/`](qmonitor/) | The engine. The collector is [`public_tls_pilot.py`](qmonitor/public_tls_pilot.py); the classifier, [`native_observation.py`](qmonitor/native_observation.py); the selection of the latest result per site, [`public_pilot_science.py`](qmonitor/public_pilot_science.py) |
 | [`public-edition/`](public-edition/) | [`generate.py`](public-edition/generate.py): how the published indicators are computed (shared infrastructure, thresholds, what is withheld). `edge_networks.json`: the address ranges one edge-network operator publishes, used to recognize shared infrastructure; their `retrieved` date, repeated in the published JSON, is when those ranges were downloaded, not when the websites were measured |
-| [`tests/`](tests/) | 570 tests of the engine, offline or against a loopback server |
+| [`tests/`](tests/) | 629 tests of the engine, offline or against a loopback server |
 | [`docs/`](docs/) | Design notes of each module, in the order they were written |
 | [`catalog-growth/`](catalog-growth/) | How the catalog grows and how measurements are renewed inside a daily quota |
 | [`scripts/`](scripts/) | The wrappers the observatory uses to run reviewed campaigns |

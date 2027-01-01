@@ -41,6 +41,7 @@ DAY = re.compile(r'\d{4}-\d{2}-\d{2}')
 # colour has a contrast of at least 4.5:1 (the test computes it).
 STATES = {
     'pqc': ('PQC key exchange', '#1d5fa8', 'it negotiates a post-quantum key exchange ({group})'),
+    # A badge made before 2 January 2027 for a site that prefers another ML-KEM group: its next daily look makes it 'pqc'.
     'pqc_other': ('PQC key exchange', '#1d5fa8', 'it asks for a post-quantum key exchange with another group ({group})'),
     'classical': ('classical key exchange', '#5b6472', 'it negotiates a classical key exchange ({group}), not a post-quantum one'),
     'no_tls13': ('no TLS 1.3', '#5b6472', 'it does not speak TLS 1.3, so it has no post-quantum key exchange'),
@@ -55,7 +56,6 @@ def state_of(result):
     counted, exchange = result.get('observatory'), result.get('key_exchange') or {}
     group = exchange.get('group') if isinstance(exchange.get('group'), str) else None
     if counted == 'pqc': return 'pqc', group
-    if counted == 'uncertain': return 'pqc_other', group
     if counted == 'no_pqc': return ('no_tls13', None) if exchange.get('result') == 'no_tls13' else ('classical', group)
     return None
 

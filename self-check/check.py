@@ -261,8 +261,10 @@ def handshake(host, address, timeout=TIMEOUT, port=443):
 
 # ---- The key exchange, from the server's first answer ----
 
-HYBRID = {0x11EC: 'X25519MLKEM768', 0x11EB: 'SecP256r1MLKEM768', 0x11ED: 'SecP384r1MLKEM1024'}
-CLASSICAL = {0x001D: 'X25519', 0x0017: 'P-256', 0x0018: 'P-384', 0x0019: 'P-521', 0x001E: 'X448'}
+# The groups of the greeting, in the order of the observatory's engine since its version 0.9.22 (2 January 2027):
+# every group with ML-KEM that OpenSSL 3.5 knows, hybrid and pure, then the classical ones.
+MLKEM = {0x11EC: 'X25519MLKEM768', 0x11EB: 'SecP256r1MLKEM768', 0x11ED: 'SecP384r1MLKEM1024', 0x0201: 'MLKEM768', 0x0202: 'MLKEM1024', 0x0200: 'MLKEM512'}
+CLASSICAL = {0x001D: 'X25519', 0x0017: 'P-256', 0x001E: 'X448', 0x0018: 'P-384', 0x0019: 'P-521', 0x0100: 'ffdhe2048', 0x0101: 'ffdhe3072'}
 RETRY = hashlib.sha256(b'HelloRetryRequest').digest()     # the random of a HelloRetryRequest (RFC 8446, 4.1.3)
 
 
@@ -276,11 +278,14 @@ def _mlkem768_key():
 
 
 def client_hello(host):
-    """A TLS 1.3 ClientHello that lists the ML-KEM hybrids and the classical groups, with one key share: X25519MLKEM768."""
+    """A TLS 1.3 ClientHello with the groups and the key shares of the observatory's greeting: every ML-KEM group and
+    the classical ones, and a key for X25519MLKEM768 and for X25519. A server answers it as it answers the nightly
+    measurement, which also admits TLS 1.2; a site without TLS 1.3 never gets this greeting (see `check`)."""
     ext = lambda kind, body: struct.pack('!HH', kind, len(body)) + body
     vec = lambda fmt, body: struct.pack(fmt, len(body)) + body
-    share = _mlkem768_key() + secrets.token_bytes(32)      # the ML-KEM key, then the X25519 one
-    groups = b''.join(struct.pack('!H', g) for g in (0x11EC, 0x11EB, 0x11ED, 0x001D, 0x0017, 0x0018))
+    hybrid = _mlkem768_key() + secrets.token_bytes(32)     # the ML-KEM key, then the X25519 one
+    shares = struct.pack('!HH', 0x11EC, len(hybrid)) + hybrid + struct.pack('!HH', 0x001D, 32) + secrets.token_bytes(32)
+    groups = b''.join(struct.pack('!H', g) for g in (*MLKEM, *CLASSICAL))
     schemes = b''.join(struct.pack('!H', s) for s in (0x0403, 0x0804, 0x0401, 0x0503, 0x0805, 0x0501, 0x0806, 0x0601, 0x0807))
     extensions = b''.join((
         ext(0, vec('!H', b'\0' + vec('!H', host.encode('ascii')))),            # server_name
@@ -289,7 +294,7 @@ def client_hello(host):
         ext(16, vec('!H', vec('!B', b'h2') + vec('!B', b'http/1.1'))),         # application protocols
         ext(43, vec('!B', b'\x03\x04')),                                       # supported_versions: TLS 1.3 only
         ext(45, vec('!B', b'\x01')),                                           # psk_key_exchange_modes
-        ext(51, vec('!H', struct.pack('!HH', 0x11EC, len(share)) + share))))   # key_share
+        ext(51, vec('!H', shares))))                                           # key_share
     body = (b'\x03\x03' + secrets.token_bytes(32) + vec('!B', secrets.token_bytes(32)) + vec('!H', b'\x13\x01\x13\x02\x13\x03')
             + b'\x01\x00' + vec('!H', extensions))
     message = b'\x01' + len(body).to_bytes(3, 'big') + body
@@ -327,11 +332,11 @@ def read_hello(message):
 
 
 def probe(host, address, timeout=TIMEOUT, port=443):
-    """What the server chooses when the only key share on offer is X25519MLKEM768. The connection is dropped after
-    its first message: nothing is decrypted.
+    """What the server chooses from the observatory's greeting (`client_hello`). The connection is dropped after its
+    first message: nothing is decrypted.
 
     result: hybrid        it took X25519MLKEM768
-            other_hybrid  it asked for another group with ML-KEM
+            other_mlkem   it asked for another group with ML-KEM, hybrid or pure
             classical     it chose or asked for a classical group
             no_tls13      it does not speak TLS 1.3
             inconclusive  no readable answer"""
@@ -345,8 +350,8 @@ def probe(host, address, timeout=TIMEOUT, port=443):
         return out('inconclusive', detail='no answer')
     if version != 0x0304: return out('no_tls13', detail='older version')
     if group is None: return out('inconclusive', detail='no group')
-    name = HYBRID.get(group) or CLASSICAL.get(group) or '0x%04x' % group
-    return out('hybrid' if group == 0x11EC else 'other_hybrid' if group in HYBRID else 'classical', name, 'retry' if retry else 'hello')
+    name = MLKEM.get(group) or CLASSICAL.get(group) or '0x%04x' % group
+    return out('hybrid' if group == 0x11EC else 'other_mlkem' if group in MLKEM else 'classical', name, 'retry' if retry else 'hello')
 
 
 # ---- The whole check ----
@@ -359,9 +364,9 @@ def check(domain, *, resolve=addresses, connect=handshake, ask=probe):
         if first['version']: break
     if not first or not first['version']: raise Refused('unreachable', (first or {}).get('error') or '')
     exchange = ask(domain, address) if first['version'] == 'TLSv1.3' else {'result': 'no_tls13', 'group': None, 'detail': first['version']}
-    # How the nightly measurement would count this site: it needs a verified identity and offers X25519MLKEM768 only.
+    # How the nightly measurement would count this site: it needs a verified identity, and any group with ML-KEM is PQC.
     counted = ('not_conclusive' if not first['valid'] or exchange['result'] == 'inconclusive' else
-               {'hybrid': 'pqc', 'other_hybrid': 'uncertain'}.get(exchange['result'], 'no_pqc'))
+               {'hybrid': 'pqc', 'other_mlkem': 'pqc'}.get(exchange['result'], 'no_pqc'))
     return {'domain': domain, 'address': address, 'checked_at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
             'tls': {'version': first['version'], 'certificate_valid': first['valid'], 'certificate_error': None if first['valid'] else first['error']},
             'key_exchange': exchange, 'certificate': first['certificate'], 'observatory': counted}

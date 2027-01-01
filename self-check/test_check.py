@@ -203,18 +203,35 @@ def server_hello(group=None, version=0x0304, retry=False, extensions=True):
 
 
 class Hello(unittest.TestCase):
-    def test_the_greeting_offers_one_key_share_and_only_tls_13(self):
+    def test_the_greeting_offers_every_mlkem_group_two_key_shares_and_only_tls_13(self):
         suites, ext = parse_hello(check.client_hello('www.example.org'))
         self.assertEqual(suites, b'\x13\x01\x13\x02\x13\x03')
         self.assertEqual(ext[0], b'\x00\x12\x00\x00\x0fwww.example.org'); self.assertEqual(ext[43], b'\x02\x03\x04')
-        groups = struct.unpack('!6H', ext[10][2:]); self.assertEqual(groups[0], 0x11EC); self.assertIn(0x001D, groups); self.assertIn(0x0017, groups)
-        size, group, length = struct.unpack('!HHH', ext[51][:6]); share = ext[51][6:]
+        groups = struct.unpack('!13H', ext[10][2:]); self.assertEqual(struct.unpack('!H', ext[10][:2])[0], 26)
+        self.assertEqual(groups, (0x11EC, 0x11EB, 0x11ED, 0x0201, 0x0202, 0x0200, 0x001D, 0x0017, 0x001E, 0x0018, 0x0019, 0x0100, 0x0101))      # the codes of the IANA register
+        size, group, length = struct.unpack('!HHH', ext[51][:6]); share, second = ext[51][6:6 + length], ext[51][6 + length:]
         self.assertEqual((group, length, size), (0x11EC, 1184 + 32, len(ext[51]) - 2)); self.assertEqual(len(share), 1216)
+        self.assertEqual(struct.unpack('!HH', second[:4]), (0x001D, 32)); self.assertEqual(len(second), 4 + 32)              # the second key share: X25519
         packed = share[:1152]                                                       # every ML-KEM coefficient below q, as a server checks
         for j in range(0, 1152, 3):
             a, b = packed[j] | ((packed[j + 1] & 0x0F) << 8), (packed[j + 1] >> 4) | (packed[j + 2] << 4)
             self.assertLess(a, 3329); self.assertLess(b, 3329)
         self.assertNotEqual(check.client_hello('www.example.org'), check.client_hello('www.example.org'))
+
+    def test_the_greeting_is_the_one_of_the_engine(self):
+        # The check says how the nightly measurement would count a site, so it offers what the engine offers: the same
+        # groups in the same order, and a key for the same ones (those the engine marks with `*`).
+        engine = HERE.parent / 'qmonitor' / 'public_tls_pilot.py'
+        if not engine.is_file(): self.skipTest('the engine is not beside this folder')
+        spec = re.search(r"^GROUPS\s*=\s*\(?((?:\s*'[^'\n]*')+)", engine.read_text(encoding='utf-8'), re.M)
+        names = [name for part in ''.join(re.findall(r"'([^']*)'", spec.group(1))).split('/') for name in part.split(':')]
+        ours = {'secp256r1': 'P-256', 'secp384r1': 'P-384', 'secp521r1': 'P-521'}; known = {**check.MLKEM, **check.CLASSICAL}
+        self.assertEqual(len(names), 13); self.assertEqual(len(known), 13)
+        _, ext = parse_hello(check.client_hello('www.example.org'))
+        self.assertEqual([known[g] for g in struct.unpack('!13H', ext[10][2:])], [ours.get(n.lstrip('*'), n.lstrip('*')) for n in names])
+        shares, rest = [], ext[51][2:]
+        while rest: group, length = struct.unpack('!HH', rest[:4]); shares.append(known[group]); rest = rest[4 + length:]
+        self.assertEqual(shares, [ours.get(n[1:], n[1:]) for n in names if n.startswith('*')]); self.assertEqual(shares, ['X25519MLKEM768', 'X25519'])
 
     def test_the_first_answer_of_a_server_is_read(self):
         self.assertEqual(check.read_hello(server_hello(0x11EC)), (False, 0x0304, 0x11EC))
@@ -245,7 +262,9 @@ class Hello(unittest.TestCase):
     def test_what_the_server_chose_becomes_the_result(self):
         record = lambda message, kind=0x16: struct.pack('!BHH', kind, 0x0303, len(message)) + message
         self.assertEqual(self.probe_of(record(server_hello(0x11EC))), {'result': 'hybrid', 'group': 'X25519MLKEM768', 'detail': 'hello'})
-        self.assertEqual(self.probe_of(record(server_hello(0x11EB, retry=True))), {'result': 'other_hybrid', 'group': 'SecP256r1MLKEM768', 'detail': 'retry'})
+        self.assertEqual(self.probe_of(record(server_hello(0x11EB, retry=True))), {'result': 'other_mlkem', 'group': 'SecP256r1MLKEM768', 'detail': 'retry'})
+        self.assertEqual(self.probe_of(record(server_hello(0x0202, retry=True))), {'result': 'other_mlkem', 'group': 'MLKEM1024', 'detail': 'retry'})          # pure ML-KEM is ML-KEM
+        self.assertEqual(self.probe_of(record(server_hello(0x001D))), {'result': 'classical', 'group': 'X25519', 'detail': 'hello'})                            # it took the second key share
         self.assertEqual(self.probe_of(record(server_hello(0x001D, retry=True))), {'result': 'classical', 'group': 'X25519', 'detail': 'retry'})
         self.assertEqual(self.probe_of(record(server_hello(0x4242)))['group'], '0x4242')
         self.assertEqual(self.probe_of(record(server_hello(version=None)))['result'], 'no_tls13')
@@ -314,7 +333,13 @@ class Certificates(unittest.TestCase):
 
     def test_a_real_server_answers_the_hand_made_greeting(self):
         for options, result, group in ((('-groups', 'X25519MLKEM768'), 'hybrid', 'X25519MLKEM768'), (('-groups', 'X25519'), 'classical', 'X25519'),
-                                       (('-groups', 'SecP256r1MLKEM768'), 'other_hybrid', 'SecP256r1MLKEM768'), (('-groups', 'P-384'), 'classical', 'P-384'), (('-tls1_2',), 'no_tls13', None)):
+                                       (('-groups', 'SecP256r1MLKEM768'), 'other_mlkem', 'SecP256r1MLKEM768'), (('-groups', 'P-384'), 'classical', 'P-384'), (('-tls1_2',), 'no_tls13', None),
+                                       (('-groups', 'SecP384r1MLKEM1024'), 'other_mlkem', 'SecP384r1MLKEM1024'), (('-groups', 'MLKEM768'), 'other_mlkem', 'MLKEM768'),
+                                       (('-groups', 'MLKEM1024'), 'other_mlkem', 'MLKEM1024'), (('-groups', 'MLKEM512'), 'other_mlkem', 'MLKEM512'),
+                                       (('-groups', 'X25519MLKEM768:X25519'), 'hybrid', 'X25519MLKEM768'), (('-groups', 'X448'), 'classical', 'X448'),
+                                       # As with the engine's greeting: a server that lists a pure group beside X25519 takes the X25519 key it was
+                                       # sent; one that puts the pure group in a tuple of its own asks for it.
+                                       (('-groups', 'MLKEM1024:X25519'), 'classical', 'X25519'), (('-groups', 'MLKEM1024/X25519'), 'other_mlkem', 'MLKEM1024')):
             with self.subTest(options):
                 found = check.probe('www.example.org', '127.0.0.1', timeout=4, port=self.serve(*options))
                 self.assertEqual((found['result'], found['group']), (result, group), found)
@@ -341,7 +366,7 @@ class Whole(unittest.TestCase):
         return check.check('www.example.org', resolve=lambda host: list(addresses), connect=connect, ask=ask)
 
     def test_how_the_observatory_would_count_the_site(self):
-        for kwargs, counted in (({}, 'pqc'), ({'result': 'classical'}, 'no_pqc'), ({'result': 'no_tls13'}, 'no_pqc'), ({'result': 'other_hybrid'}, 'uncertain'),
+        for kwargs, counted in (({}, 'pqc'), ({'result': 'classical'}, 'no_pqc'), ({'result': 'no_tls13'}, 'no_pqc'), ({'result': 'other_mlkem'}, 'pqc'),
                                 ({'result': 'inconclusive'}, 'not_conclusive'), ({'valid': False}, 'not_conclusive'), ({'version': 'TLSv1.2'}, 'no_pqc')):
             with self.subTest(kwargs): self.assertEqual(self.run_check(**kwargs)['observatory'], counted)
 
@@ -553,7 +578,8 @@ class Page(unittest.TestCase):
         for code in ('rate_limited', 'busy', 'no_address', 'no_public_address', 'unreachable', 'dns_unavailable', 'invalid_domain', 'failed', 'not_valid', *check.INVALID.values()): self.assertIn(code, T)
 
     def test_the_page_handles_every_result_the_check_can_give(self):
-        for word in ('hybrid:', 'other_hybrid:', 'classical:', 'no_tls13:', 'pqc:', 'small:', 'large:', 'weak:', 'no_pqc:', 'uncertain:'): self.assertIn(word, self.js)
+        for word in ('hybrid:', 'other_mlkem:', 'classical:', 'no_tls13:', 'pqc:', 'small:', 'large:', 'weak:', 'no_pqc:'): self.assertIn(word, self.js)
+        for word in ('other_hybrid', 'uncertain', 'obsMaybe'): self.assertNotIn(word, self.js)                  # since engine 0.9.22 any group with ML-KEM is PQC: nothing is «uncertain»
         self.assertEqual({check.status(k) for k in ('ML-DSA-65', 'ECDSA P-256', 'Ed25519', 'ECDSA P-384', 'RSA 2048', 'RSA 1024', 'DSA', 'other')}, {'pqc', 'small', 'large', 'weak', 'unlisted'})
 
     def test_the_page_keeps_nothing_and_loads_nothing_from_elsewhere(self):

@@ -7,7 +7,7 @@
 [![OpenSSL](https://img.shields.io/badge/OpenSSL-3.5%2B-721412.svg)](https://www.openssl.org/)
 [![TLS 1.3](https://img.shields.io/badge/TLS-1.3-0F62FE.svg)](https://www.rfc-editor.org/rfc/rfc8446)
 [![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-529a63.svg)](https://csrc.nist.gov/pubs/fips/203/final)
-[![pruebas](https://img.shields.io/badge/pruebas-570%20correctas-brightgreen.svg)](#correr-las-pruebas)
+[![pruebas](https://img.shields.io/badge/pruebas-629%20correctas-brightgreen.svg)](#correr-las-pruebas)
 [![reproducible](https://img.shields.io/badge/cifras-reproducibles-5c8ec9.svg)](REPRODUCIR.txt)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216931.svg)](https://doi.org/10.5281/zenodo.25216931)
 
@@ -15,7 +15,7 @@
 
 > Las cifras describen **sitios web públicos, no organizaciones**. Parte de lo observado lo activa la infraestructura compartida que sirve al sitio, no la institución que está detrás. No se publica el resultado de ninguna institución, ni acá ni en el tablero, con una excepción: una [insignia](#chequee-su-propio-sitio) muestra el resultado de un solo sitio porque lo pidió quien controla su DNS. Ver [Qué se puede afirmar y qué no](#qué-se-puede-afirmar-y-qué-no).
 
-¿Qué criptografía post-cuántica negocian **hoy** los sitios web públicos de bancos, fintech, hospitales, gobiernos y empresas de energía y telecomunicaciones? Q-MONITOR-314 se lo pregunta a cada sitio directamente: abre una conexión TLS 1.3, ofrece un intercambio de claves híbrido post-cuántico junto a uno clásico y anota cuál elige el servidor.
+¿Qué criptografía post-cuántica negocian **hoy** los sitios web públicos de bancos, fintech, hospitales, gobiernos y empresas de energía y telecomunicaciones? Q-MONITOR-314 se lo pregunta a cada sitio directamente: abre una conexión TLS, ofrece los intercambios de claves post-cuánticos con ML-KEM junto a los clásicos y anota cuál elige el servidor.
 
 Este repositorio contiene el motor de medición del observatorio y todo lo necesario para **repetir la medición y comprobar las cifras publicadas por tu cuenta**.
 
@@ -24,7 +24,7 @@ Este repositorio contiene el motor de medición del observatorio y todo lo neces
 ## Cómo funciona la medición
 
 <p align="center">
-  <img src="assets/como-funciona-la-medicion.svg" width="100%" alt="Animación de la medición. Se envía un saludo TLS 1.3 al sitio web público de una institución, ofreciendo el grupo híbrido post-cuántico X25519MLKEM768 junto a uno clásico. El grupo que elige el servidor es la medición. Un grupo híbrido con ML-KEM cuenta como intercambio de claves post-cuántico. La dirección que respondió distingue infraestructura compartida de una dirección no compartida. Solo se publican agregados.">
+  <img src="assets/como-funciona-la-medicion.svg" width="100%" alt="Animación de la medición. Se envía un saludo TLS al sitio web público de una institución, ofreciendo los grupos post-cuánticos ML-KEM junto a los clásicos. El grupo que elige el servidor es la medición. Un grupo con ML-KEM cuenta como intercambio de claves post-cuántico. La dirección que respondió distingue infraestructura compartida de una dirección no compartida. Solo se publican agregados.">
 </p>
 
 La animación se vuelve a dibujar con las cifras publicadas cada vez que cambian; la fecha de corte está arriba a la derecha. El mismo recorrido, paso a paso:
@@ -39,11 +39,11 @@ sequenceDiagram
     participant A as Agregador
 
     L->>C: un sitio por vez, cada 3 segundos
-    C->>W: ClientHello, solo TLS 1.3<br/>ofrece X25519MLKEM768 y grupos clásicos
+    C->>W: ClientHello, TLS 1.2 y 1.3<br/>ofrece los grupos ML-KEM y grupos clásicos
     W->>C: ServerHello con el grupo que eligió,<br/>certificado y firma del saludo
     Note over C,W: una sesión · sin solicitudes web · sin inicio de sesión · sin reintentos
     C->>K: grupo negociado, esquema de firma,<br/>identidad verificada, dirección que respondió
-    Note over K: grupo con ML-KEM: intercambio post-cuántico<br/>X25519, P-256, P-384: clásico<br/>sin verificar o sin decodificar: indeterminado
+    Note over K: grupo con ML-KEM: intercambio post-cuántico<br/>X25519, P-256, P-384 o TLS 1.2: clásico<br/>sin verificar o sin decodificar: indeterminado
     K->>A: último resultado de cada sitio, últimos 30 días
     Note over A: infraestructura compartida o dirección no compartida<br/>totales por país e industria<br/>los segmentos chicos se retienen
     A->>A: agregados publicados (JSON y CSV)
@@ -81,7 +81,7 @@ Quien hizo el chequeo puede además pedir una **insignia**: una imagen chica que
 - **Un sitio web con PQC no es una organización que migró.** La medición ve la puerta de entrada pública. Los sistemas internos, las API, el correo, las VPN y los datos guardados no se miden.
 - **La proporción no compartida es un techo, no un conteo.** «Dirección no compartida» incluye proveedores que el catálogo no puede detectar, así que sobrestima los despliegues propios de las instituciones.
 - **Un sitio sin PQC no es inseguro por eso.** TLS 1.3 clásico es hoy la norma. La pregunta que responde el grupo híbrido es por los datos que se graban ahora y se descifran más adelante.
-- **Un grupo, un punto de medición, un intento.** El cliente ofrece solo X25519MLKEM768; un servidor que admite únicamente otro híbrido no se detecta. Los sitios que bloquean la red del cliente, demoran o no pasan la validación del certificado son «sin resultado», no «sin PQC». Una parte importante del catálogo no tiene medición concluyente: el tablero muestra la cobertura de cada segmento.
+- **Dos claves, un punto de medición, un intento.** Desde el 2 de enero de 2027 (motor 0.9.22) un solo saludo admite TLS 1.2 y 1.3 y nombra seis grupos ML-KEM, híbridos y puros, con claves para X25519MLKEM768 y X25519. Un servidor que pone ML-KEM puro al mismo nivel que un grupo clásico toma la clave clásica y se lee como clásico. Un sitio que negocia TLS 1.2 con certificado válido cuenta como clásico: antes de esa fecha la mayoría de esos sitios quedaba sin resultado, así que la proporción de sitios web con PQC baja unos tres puntos a medida que se los vuelve a medir, sin que ningún sitio haya cambiado. Los sitios que bloquean la red del cliente, demoran o no pasan la validación del certificado son «sin resultado», no «sin PQC». Una parte importante del catálogo no tiene medición concluyente: el tablero muestra la cobertura de cada segmento.
 - **El catálogo es una lista, no una muestra.** Está curado por país e industria y crece todas las noches. Las cifras describen la lista; no estiman la adopción en todas las organizaciones.
 - **Solo agregados.** Los segmentos con menos de cinco sitios concluyentes se retienen; un país entra en las cifras publicadas cuando 25 de sus sitios tienen medición concluyente, y una industria que se suma después cuando la tienen 100 (`minimum`, `country_minimum` y `sector_minimum` en el JSON publicado). A las instituciones de un segmento con resultado uniforme ni siquiera se las nombra.
 
@@ -121,7 +121,7 @@ Comprobado el 12 de diciembre de 2026: corriendo los dos últimos pasos sobre lo
 | [`reproduce/`](reproduce/) | `reproduce.py` (check, measure, aggregate, compare), la lista de objetivos y una copia de los agregados publicados |
 | [`qmonitor/`](qmonitor/) | El motor. El colector es [`public_tls_pilot.py`](qmonitor/public_tls_pilot.py); el clasificador, [`native_observation.py`](qmonitor/native_observation.py); la selección del último resultado de cada sitio, [`public_pilot_science.py`](qmonitor/public_pilot_science.py) |
 | [`public-edition/`](public-edition/) | [`generate.py`](public-edition/generate.py): cómo se calculan los indicadores publicados (infraestructura compartida, umbrales, qué se retiene). `edge_networks.json`: los rangos de direcciones que publica un operador de red de borde, usados para reconocer infraestructura compartida; su fecha `retrieved`, repetida en el JSON publicado, es cuándo se descargaron esos rangos, no cuándo se midieron los sitios |
-| [`tests/`](tests/) | 570 pruebas del motor, sin red o contra un servidor local |
+| [`tests/`](tests/) | 629 pruebas del motor, sin red o contra un servidor local |
 | [`docs/`](docs/) | Notas de diseño de cada módulo, en el orden en que se escribieron |
 | [`catalog-growth/`](catalog-growth/) | Cómo crece el catálogo y cómo se renuevan las mediciones dentro de un cupo diario |
 | [`scripts/`](scripts/) | Los envoltorios con los que el observatorio corre sus campañas revisadas |

@@ -15,7 +15,7 @@ KEY = '0123456789abcdef0123456789abcdef'
 VALUE = check.record('mine.example.org', KEY)[1]
 DAY = 86400
 RESULT = {'pqc': {'observatory': 'pqc', 'key_exchange': {'result': 'hybrid', 'group': 'X25519MLKEM768'}},
-          'other': {'observatory': 'uncertain', 'key_exchange': {'result': 'other_hybrid', 'group': 'SecP256r1MLKEM768'}},
+          'other': {'observatory': 'pqc', 'key_exchange': {'result': 'other_mlkem', 'group': 'SecP256r1MLKEM768'}},
           'classical': {'observatory': 'no_pqc', 'key_exchange': {'result': 'classical', 'group': 'X25519'}},
           'old': {'observatory': 'no_pqc', 'key_exchange': {'result': 'no_tls13', 'group': None}},
           'unsettled': {'observatory': 'not_conclusive', 'key_exchange': {'result': 'inconclusive', 'group': None}},
@@ -30,16 +30,18 @@ class Clock:
 
 class States(unittest.TestCase):
     def test_a_badge_says_how_the_observatory_would_count_the_site(self):
-        self.assertEqual(badge.state_of(RESULT['pqc']), ('pqc', 'X25519MLKEM768')); self.assertEqual(badge.state_of(RESULT['other']), ('pqc_other', 'SecP256r1MLKEM768'))
+        self.assertEqual(badge.state_of(RESULT['pqc']), ('pqc', 'X25519MLKEM768')); self.assertEqual(badge.state_of(RESULT['other']), ('pqc', 'SecP256r1MLKEM768'))
         self.assertEqual(badge.state_of(RESULT['classical']), ('classical', 'X25519')); self.assertEqual(badge.state_of(RESULT['old']), ('no_tls13', None))
         # An identity that does not validate, or no readable answer, settles nothing: no badge is made or changed from it.
         self.assertIsNone(badge.state_of(RESULT['unsettled'])); self.assertIsNone(badge.state_of(RESULT['bad_identity'])); self.assertIsNone(badge.state_of({}))
-        self.assertEqual({s for s in (badge.state_of(r) for r in RESULT.values()) if s} and {s[0] for s in (badge.state_of(r) for r in RESULT.values()) if s}, set(badge.STATES))
+        # Every state but one comes from a result. 'pqc_other' is no longer made (since engine 0.9.22 any group with ML-KEM
+        # is 'pqc'); it stays drawable for a badge registered before, until its next daily look.
+        self.assertEqual({s[0] for s in (badge.state_of(r) for r in RESULT.values()) if s}, set(badge.STATES) - {'pqc_other'})
 
     def test_every_result_of_a_real_check_is_covered(self):
-        # check.check answers one of four ways in `observatory`; each has its badge or, on purpose, none.
+        # check.check answers one of three ways in `observatory`; each has its badge or, on purpose, none.
         source = (HERE / 'check.py').read_text()
-        self.assertIn("'not_conclusive' if not first['valid'] or exchange['result'] == 'inconclusive'", source); self.assertIn("{'hybrid': 'pqc', 'other_hybrid': 'uncertain'}.get(exchange['result'], 'no_pqc')", source)
+        self.assertIn("'not_conclusive' if not first['valid'] or exchange['result'] == 'inconclusive'", source); self.assertIn("{'hybrid': 'pqc', 'other_mlkem': 'pqc'}.get(exchange['result'], 'no_pqc')", source)
 
 
 class Kept(unittest.TestCase):
@@ -356,7 +358,7 @@ class Told(unittest.TestCase):
         self.assertLess(block.index('data-t="embedKeeps"'), block.index('id="embedAsk"')); self.assertEqual(self.html.count('id="embedAsk"'), 1); self.assertEqual(self.html.count('data-t="about9"'), 1)
         self.assertEqual(self.js.count('badge: true'), 1); self.assertEqual(self.js.count('run(true)'), 1); self.assertIn("$('embedAsk').addEventListener('click', () => run(true));", self.js)
         self.assertIn("const embed = forBadge === true;", self.js)                              # a click on «Check now» passes its event, which is not true
-        self.assertIn("can = Boolean(r) && !state.example && ['pqc', 'uncertain', 'no_pqc'].includes(r.observatory)", self.js)          # never offered for an example or for a result that settles nothing
+        self.assertIn("can = Boolean(r) && !state.example && ['pqc', 'no_pqc'].includes(r.observatory)", self.js)          # never offered for an example or for a result that settles nothing
         self.assertIn('#embed,', self.css.split('@media print{')[1])                             # a printed result does not carry the offer
 
     def test_the_snippets_point_at_this_service_and_at_nothing_else(self):
