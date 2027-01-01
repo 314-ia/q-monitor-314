@@ -1,0 +1,279 @@
+{
+ "schema": "qmonitor-news-v1",
+ "checked": "2027-01-01",
+ "items": [
+  {
+   "date": "2026-12-30",
+   "place": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "pt": "Estados Unidos"
+   },
+   "title": {
+    "en": "Five US agencies name the algorithms to replace first",
+    "es": "Cinco agencias de EE. UU. señalan qué algoritmos reemplazar primero",
+    "pt": "Cinco agências dos EUA indicam quais algoritmos substituir primeiro"
+   },
+   "text": {
+    "en": "ODNI, ONCD, NSA, CISA and NIST list what should move to post-quantum cryptography sooner. DSA, the deprecated Diffie-Hellman groups and pairing-based cryptography should be mitigated immediately. Prime-field elliptic curves other than P-384 and P-521, such as P-256 and Ed25519, should migrate on an accelerated timeline. The reason given is recent mathematical discoveries that put some traditional public-key cryptography at risk.",
+    "es": "ODNI, ONCD, NSA, CISA y NIST enumeran qué debe pasar antes a criptografía post-cuántica. DSA, los grupos Diffie-Hellman ya desaconsejados y la criptografía de emparejamientos deben mitigarse de inmediato. Las curvas elípticas de campo primo distintas de P-384 y P-521, como P-256 y Ed25519, deben migrar en un plazo acelerado. El motivo que dan son hallazgos matemáticos recientes que ponen en riesgo parte de la criptografía de clave pública tradicional.",
+    "pt": "ODNI, ONCD, NSA, CISA e NIST listam o que deve passar antes para a criptografia pós-quântica. DSA, os grupos Diffie-Hellman já desaconselhados e a criptografia de emparelhamentos devem ser mitigados imediatamente. As curvas elípticas de corpo primo diferentes de P-384 e P-521, como P-256 e Ed25519, devem migrar em prazo acelerado. O motivo apresentado são descobertas matemáticas recentes que põem em risco parte da criptografia de chave pública tradicional."
+   },
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "place": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "pt": "Estados Unidos"
+   },
+   "title": {
+    "en": "NIST brings forward the end of today’s public-key algorithms",
+    "es": "NIST acelera el retiro de los algoritmos de clave pública actuales",
+    "pt": "NIST acelera a retirada dos algoritmos de chave pública atuais"
+   },
+   "text": {
+    "en": "A new page replaces the dates of SP 800-131A and IR 8547. Elliptic curves under 384 bits are disallowed after 2027; the rest of the quantum-vulnerable public-key algorithms are planned to be disallowed after 2032. NIST states that it remains confident in the security of its post-quantum standards.",
+    "es": "Una página nueva reemplaza las fechas de SP 800-131A e IR 8547. Las curvas elípticas de menos de 384 bits dejan de admitirse después de 2027; para el resto de los algoritmos de clave pública vulnerables a la computación cuántica, el retiro está previsto después de 2032. NIST afirma que mantiene su confianza en la seguridad de sus estándares post-cuánticos.",
+    "pt": "Uma nova página substitui as datas da SP 800-131A e do IR 8547. As curvas elípticas com menos de 384 bits deixam de ser admitidas depois de 2027; para os demais algoritmos de chave pública vulneráveis à computação quântica, a retirada está prevista para depois de 2032. O NIST afirma que mantém a confiança na segurança de seus padrões pós-quânticos."
+   },
+   "source": "NIST",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "place": {
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "pt": "Reino Unido"
+   },
+   "title": {
+    "en": "The United Kingdom keeps its dates and asks for urgency",
+    "es": "El Reino Unido mantiene sus fechas y pide urgencia",
+    "pt": "O Reino Unido mantém suas datas e pede urgência"
+   },
+   "text": {
+    "en": "The NCSC says the US update does not change its advice. Organisations with high-value data, critical systems or complex technical dependencies should work urgently towards its timelines, with the highest-priority actions completed by 1 January 2031.",
+    "es": "El NCSC dice que la actualización de EE. UU. no cambia su recomendación. Las organizaciones con datos de alto valor, sistemas críticos o dependencias técnicas complejas deben trabajar con urgencia hacia su calendario y completar las acciones de mayor prioridad para el 1 de enero de 2031.",
+    "pt": "O NCSC diz que a atualização dos EUA não muda sua recomendação. As organizações com dados de alto valor, sistemas críticos ou dependências técnicas complexas devem trabalhar com urgência rumo ao seu calendário e concluir as ações de maior prioridade até 1º de janeiro de 2031."
+   },
+   "source": "NCSC",
+   "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-18",
+   "place": {
+    "en": "Germany",
+    "es": "Alemania",
+    "pt": "Alemanha"
+   },
+   "title": {
+    "en": "BSI advises replacing 256-bit elliptic curves with curves of at least 384 bits",
+    "es": "El BSI aconseja sustituir las curvas elípticas de 256 bits por curvas de al menos 384 bits",
+    "pt": "BSI recomenda substituir curvas elípticas de 256 bits por curvas de pelo menos 384 bits"
+   },
+   "text": {
+    "en": "In an update on AI models and cryptography, the BSI sees no acute threat but repeats its call for a swift move to quantum-safe cryptography. Where that is not possible in the short term, it advises longer keys for classical asymmetric methods: as a precaution, 256-bit elliptic curves should soon give way to curves of at least 384 bits. Longer keys do not replace the migration. The advice is for companies, authorities and organizations that use cryptography.",
+    "es": "En una actualización sobre modelos de IA y criptografía, el BSI no ve una amenaza aguda, pero reitera su llamado a pasar con rapidez a la criptografía resistente a la computación cuántica. Si no es posible a corto plazo, aconseja claves más largas en los métodos asimétricos clásicos: por precaución, las curvas elípticas de 256 bits deben reemplazarse pronto por otras de al menos 384 bits. Esto no sustituye la migración. Se dirige a empresas, autoridades y organizaciones.",
+    "pt": "Em uma atualização sobre modelos de IA e criptografia, o BSI não vê ameaça aguda, mas reitera o apelo por uma transição rápida para a criptografia resistente à computação quântica. Se isso não for possível no curto prazo, recomenda chaves maiores em métodos assimétricos clássicos: por precaução, curvas elípticas de 256 bits devem dar lugar em breve a curvas de pelo menos 384 bits. Isso não substitui a migração. Destina-se a empresas, autoridades e organizações."
+   },
+   "source": "BSI",
+   "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html",
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-07",
+   "place": {
+    "en": "European Union",
+    "es": "Unión Europea",
+    "pt": "União Europeia"
+   },
+   "title": {
+    "en": "ENISA recommends crypto agility and hybrid cryptography in response to frontier AI",
+    "es": "ENISA recomienda agilidad criptográfica y criptografía híbrida ante la IA de frontera",
+    "pt": "A ENISA recomenda agilidade criptográfica e criptografia híbrida diante da IA de fronteira"
+   },
+   "text": {
+    "en": "ENISA is monitoring how frontier AI could affect the robustness of certain post-quantum algorithms. It recommends a risk-based approach: ICT vendors should invest in crypto agility, combine two or more algorithms in hybrid schemes, map cryptographic dependencies and promote migration roadmaps. It is working with the European Commission and Member States to prepare the EU's Agreed Cryptographic Mechanisms for the post-quantum era.",
+    "es": "ENISA sigue de cerca cómo la IA de frontera podría afectar a la robustez de ciertos algoritmos poscuánticos. Recomienda un enfoque basado en el riesgo: que los proveedores de TIC inviertan en agilidad criptográfica, combinar dos o más algoritmos en esquemas híbridos, mapear las dependencias criptográficas y promover hojas de ruta de migración. Trabaja con la Comisión Europea y los Estados miembros para preparar los mecanismos criptográficos acordados de la UE para la era poscuántica.",
+    "pt": "A ENISA acompanha como a IA de fronteira pode afetar a robustez de certos algoritmos pós-quânticos. Recomenda uma abordagem baseada em risco: que os fornecedores de TIC invistam em agilidade criptográfica, combinar dois ou mais algoritmos em esquemas híbridos, mapear as dependências criptográficas e promover roteiros de migração. Trabalha com a Comissão Europeia e os Estados-Membros para preparar os mecanismos criptográficos acordados da UE para a era pós-quântica."
+   },
+   "source": "ENISA",
+   "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-03",
+   "place": {
+    "en": "Germany",
+    "es": "Alemania",
+    "pt": "Alemanha"
+   },
+   "title": {
+    "en": "BSI advises a swift and consistent switch to quantum-safe cryptography",
+    "es": "El BSI aconseja un cambio rápido y consecuente a la criptografía resistente a la cuántica",
+    "pt": "O BSI aconselha uma mudança rápida e consequente para a criptografia resistente à quântica"
+   },
+   "text": {
+    "en": "The BSI recommends that companies, authorities and organisations move swiftly and consistently to quantum-safe cryptography. It sees no immediate, large-scale threat to current methods, but says one cannot be reliably ruled out in the foreseeable future. High-risk use cases should migrate as early as possible. The steps are to inventory dependencies, assess risks, set priorities and begin implementation. Existing timelines may have to be shortened considerably.",
+    "es": "El BSI recomienda a empresas, autoridades y organizaciones pasar de forma rápida y consecuente a la criptografía resistente a la cuántica. No ve una amenaza inmediata y a gran escala para los métodos actuales, pero no puede descartarla con fiabilidad en un futuro previsible. Los casos de alto riesgo deben migrar cuanto antes. Los pasos son inventariar dependencias, evaluar riesgos, fijar prioridades y empezar. Los plazos actuales podrían tener que acortarse de forma notable.",
+    "pt": "O BSI recomenda que empresas, autoridades e organizações passem de forma rápida e consequente à criptografia resistente à quântica. Não vê ameaça imediata e em larga escala aos métodos atuais, mas não pode descartá-la com segurança em um futuro previsível. Os casos de alto risco devem migrar o quanto antes. Os passos são inventariar dependências, avaliar riscos, definir prioridades e começar. Os prazos atuais podem ter de ser encurtados de forma considerável."
+   },
+   "source": "BSI",
+   "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-02",
+   "place": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "pt": "Estados Unidos"
+   },
+   "title": {
+    "en": "NSA tells national security system owners to accelerate the move to post-quantum cryptography",
+    "es": "La NSA pide acelerar ya la migración poscuántica de los sistemas de seguridad nacional",
+    "pt": "A NSA pede acelerar já a migração pós-quântica dos sistemas de segurança nacional"
+   },
+   "text": {
+    "en": "The NSA advises owners, operators and vendors of US National Security Systems to accelerate the transition to post-quantum cryptography immediately. Owners and operators must prioritize the CNSA 2.0 suite, inventory cryptographic dependencies, put firmware signatures and hardware roots of trust first, and specify CNSA 2.0 in acquisitions. It cites recent findings that affect the security of some cryptographic systems in use.",
+    "es": "La NSA aconseja a propietarios, operadores y proveedores de los sistemas de seguridad nacional de EE. UU. acelerar de inmediato la transición a la criptografía poscuántica. Propietarios y operadores deben priorizar la suite CNSA 2.0, inventariar dependencias criptográficas, anteponer las firmas de firmware y las raíces de confianza de hardware y exigir CNSA 2.0 en las compras. Cita hallazgos recientes que afectan a la seguridad de algunos sistemas criptográficos en uso.",
+    "pt": "A NSA aconselha proprietários, operadores e fornecedores dos sistemas de segurança nacional dos EUA a acelerar de imediato a transição para a criptografia pós-quântica. Proprietários e operadores devem priorizar a suíte CNSA 2.0, inventariar dependências criptográficas, dar precedência às assinaturas de firmware e às raízes de confiança de hardware e exigir CNSA 2.0 nas compras. Cita descobertas recentes que afetam a segurança de alguns sistemas criptográficos em uso."
+   },
+   "source": "NSA",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-02",
+   "place": {
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "pt": "Reino Unido"
+   },
+   "title": {
+    "en": "NCSC calls for urgent action on post-quantum migration, with priority work done by 2031",
+    "es": "El NCSC pide actuar con urgencia en la migración poscuántica, con lo prioritario listo en 2031",
+    "pt": "O NCSC pede ação urgente na migração pós-quântica, com o prioritário concluído até 2031"
+   },
+   "text": {
+    "en": "Responding to an NSA advisory on a threat to certain cryptographic systems in use, the NCSC calls on organisations with high-value data, critical systems or complex technical dependencies to take urgent action in line with its post-quantum migration timelines. The highest-priority actions should be completed by 1 January 2031. It advises adopting its recommended PQC profiles for TLS now and understanding cloud providers' PQC plans.",
+    "es": "En respuesta a un aviso de la NSA sobre una amenaza a ciertos sistemas criptográficos en uso, el NCSC pide a las organizaciones con datos de alto valor, sistemas críticos o dependencias técnicas complejas que actúen con urgencia según sus plazos de migración poscuántica. Las acciones de máxima prioridad deben completarse antes del 1 de enero de 2031. Aconseja adoptar ya sus perfiles PQC recomendados para TLS y conocer los planes PQC de los proveedores de nube.",
+    "pt": "Em resposta a um alerta da NSA sobre uma ameaça a certos sistemas criptográficos em uso, o NCSC pede às organizações com dados de alto valor, sistemas críticos ou dependências técnicas complexas que ajam com urgência conforme seus prazos de migração pós-quântica. As ações de maior prioridade devem ser concluídas até 1º de janeiro de 2031. Aconselha adotar já seus perfis PQC recomendados para TLS e conhecer os planos PQC dos provedores de nuvem."
+   },
+   "source": "NCSC",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-02",
+   "place": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "pt": "Estados Unidos"
+   },
+   "title": {
+    "en": "First joint statement on recent cryptographic advances",
+    "es": "Primera declaración conjunta sobre los avances criptográficos recientes",
+    "pt": "Primeira declaração conjunta sobre os avanços criptográficos recentes"
+   },
+   "text": {
+    "en": "ONCD, NSA and CISA report discoveries that affect the security of some cryptography in use. Their assessment is that they are not an immediate and widespread threat to it, but that digital infrastructure has to be upgraded without delay.",
+    "es": "ONCD, NSA y CISA informan hallazgos que afectan la seguridad de parte de la criptografía en uso. Su evaluación es que no representan una amenaza inmediata y generalizada, pero que la infraestructura digital debe actualizarse sin demora.",
+    "pt": "ONCD, NSA e CISA relatam descobertas que afetam a segurança de parte da criptografia em uso. A avaliação é que não representam uma ameaça imediata e generalizada, mas que a infraestrutura digital deve ser atualizada sem demora."
+   },
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-11-27",
+   "place": {
+    "en": "European Union",
+    "es": "Unión Europea",
+    "pt": "União Europeia"
+   },
+   "title": {
+    "en": "EU Quantum Act proposal adds a post-quantum requirement to public procurement",
+    "es": "La propuesta de Ley Cuántica de la UE exige criptografía poscuántica en compras públicas",
+    "pt": "Proposta de Lei Quântica da UE exige criptografia pós-quântica em compras públicas"
+   },
+   "text": {
+    "en": "The European Commission's Quantum Act proposal would introduce a post-quantum cryptography requirement for certain digital procurements by public administrations subject to NIS2. It would apply to procedures initiated six months after the Regulation enters into force, without requiring every existing system to be replaced. Where no suitable solution exists, a documented migration plan would be needed. Parliament and Council will examine the proposal.",
+    "es": "La propuesta de Ley Cuántica de la Comisión Europea introduciría un requisito de criptografía poscuántica en ciertas compras digitales de las administraciones públicas sujetas a NIS2. Se aplicaría a los procedimientos iniciados seis meses después de la entrada en vigor del Reglamento, sin obligar a sustituir todos los sistemas existentes. Si no hay solución adecuada, se exigiría un plan de migración documentado. El Parlamento y el Consejo examinarán la propuesta.",
+    "pt": "A proposta de Lei Quântica da Comissão Europeia introduziria um requisito de criptografia pós-quântica em certas compras digitais das administrações públicas sujeitas à NIS2. Ele se aplicaria a procedimentos iniciados seis meses após a entrada em vigor do Regulamento, sem obrigar a substituir todos os sistemas existentes. Se não houver solução adequada, seria exigido um plano de migração documentado. O Parlamento e o Conselho examinarão a proposta."
+   },
+   "source": "European Commission",
+   "url": "https://digital-strategy.ec.europa.eu/en/faqs/quantum-act-explained",
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-11-19",
+   "place": {
+    "en": "Spain",
+    "es": "España",
+    "pt": "Espanha"
+   },
+   "title": {
+    "en": "Spain publishes its post-quantum roadmap with milestones in 2027, 2030 and 2035",
+    "es": "España publica su hoja de ruta poscuántica con hitos en 2027, 2030 y 2035",
+    "pt": "Espanha publica seu roteiro pós-quântico com marcos em 2027, 2030 e 2035"
+   },
+   "text": {
+    "en": "The CCN has published Spain's roadmap for the transition to post-quantum cryptography, a national framework to coordinate and follow the migration. It calls for starting at once, with a calendar up to 2035: governance, policies and an initial inventory before 31 May 2027; high-risk systems migrated by 31 December 2030; medium-risk systems and, as far as possible, low-risk ones by 31 December 2035.",
+    "es": "El CCN publicó la hoja de ruta de España para la transición a la criptografía poscuántica, un marco nacional para coordinar y seguir la migración. Pide iniciar el plan de inmediato, con un calendario hasta 2035: gobernanza, políticas e inventario inicial antes del 31 de mayo de 2027; sistemas de riesgo alto migrados al 31 de diciembre de 2030; los de riesgo medio y, en lo posible, los de riesgo bajo al 31 de diciembre de 2035.",
+    "pt": "O CCN publicou o roteiro da Espanha para a transição à criptografia pós-quântica, um marco nacional para coordenar e acompanhar a migração. Pede iniciar o plano de imediato, com um calendário até 2035: governança, políticas e inventário inicial antes de 31 de maio de 2027; sistemas de alto risco migrados até 31 de dezembro de 2030; os de médio risco e, na medida do possível, os de baixo risco até 31 de dezembro de 2035."
+   },
+   "source": "CCN",
+   "url": "https://www.ccn.cni.es/es/actualidad-ccn/1411-el-centro-criptologico-nacional-publica-la-hoja-de-ruta-de-la-transicion-a-la-criptografia-postcuantica-en-espana",
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-11-05",
+   "place": {
+    "en": "International",
+    "es": "Internacional",
+    "pt": "Internacional"
+   },
+   "title": {
+    "en": "CISA, NSA and Australia's ASD publish post-quantum questions to ask vendors",
+    "es": "CISA, NSA y la ASD de Australia publican preguntas poscuánticas para proveedores",
+    "pt": "CISA, NSA e a ASD da Austrália publicam perguntas pós-quânticas para fornecedores"
+   },
+   "text": {
+    "en": "CISA, the NSA and Australia's ASD have released joint guidance and a quick-reference list for assessing whether vendors are ready for post-quantum cryptography. Its vendor-neutral questions help organizations determine whether a vendor understands quantum-related risks, is transparent about its cryptographic implementations and can support a secure, cost-effective and timely transition. The agencies call early, structured engagement with vendors critical to planning.",
+    "es": "CISA, la NSA y la ASD de Australia han publicado una guía conjunta y una lista de consulta rápida para evaluar si los proveedores están preparados para la criptografía poscuántica. Sus preguntas, neutrales respecto al proveedor, ayudan a determinar si este comprende los riesgos cuánticos, es transparente sobre sus implementaciones criptográficas y puede apoyar una transición segura, rentable y oportuna. Las agencias consideran crucial el contacto temprano y estructurado.",
+    "pt": "CISA, NSA e a ASD da Austrália publicaram um guia conjunto e uma lista de consulta rápida para avaliar se os fornecedores estão prontos para a criptografia pós-quântica. Suas perguntas, neutras em relação ao fornecedor, ajudam a determinar se ele compreende os riscos quânticos, é transparente sobre suas implementações criptográficas e pode apoiar uma transição segura, econômica e oportuna. As agências consideram crucial o contato antecipado e estruturado."
+   },
+   "source": "CISA",
+   "url": "https://www.cisa.gov/resources-tools/resources/post-quantum-questions-ask-your-vendors",
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-06-22",
+   "place": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "pt": "Estados Unidos"
+   },
+   "title": {
+    "en": "Executive Order 14412 on advanced cryptographic attacks",
+    "es": "Orden ejecutiva 14412 sobre ataques criptográficos avanzados",
+    "pt": "Ordem executiva 14412 sobre ataques criptográficos avançados"
+   },
+   "text": {
+    "en": "The order “Securing the Nation Against Advanced Cryptographic Attacks” calls for an urgent migration to post-quantum cryptography. The December statements and the new NIST dates refer to it.",
+    "es": "La orden «Securing the Nation Against Advanced Cryptographic Attacks» pide una migración urgente a la criptografía post-cuántica. Las declaraciones de diciembre y las nuevas fechas de NIST se remiten a ella.",
+    "pt": "A ordem “Securing the Nation Against Advanced Cryptographic Attacks” pede uma migração urgente para a criptografia pós-quântica. As declarações de dezembro e as novas datas do NIST remetem a ela."
+   },
+   "source": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks",
+   "added": "2026-12-31"
+  }
+ ]
+}
