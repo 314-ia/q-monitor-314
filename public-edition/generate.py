@@ -6,6 +6,7 @@ ROOT=pathlib.Path(__file__).resolve().parent.parent
 HERE=pathlib.Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
 import segment_pages   # adoption by country and by industry, each at an address of its own (2026-12-25)
+import news
 # Disclosure thresholds, in conclusive domains.
 MIN=5           # a segment (cell, country, industry or region) below this is withheld
 MIN_GROUP=10    # global breakdowns (algorithm categories, reason classes, edge networks) pool or drop groups below this
@@ -105,17 +106,15 @@ CODE_LINK=re.compile(r'<a class="dl repo" href="'+re.escape(CODE_URL)+r'"[^>]*>.
 # Official sources of «News & deadlines» (2026-12-31): government pages, cited by their exact address. Their addresses may
 # contain the host of a catalogued source (gov.uk, for one); only the opening tag of a link to exactly one of these pages
 # is left out of the name guard. The text of the link and everything around it are still checked.
-OFFICIAL=('https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography',
-          'https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities',
-          'https://csrc.nist.gov/projects/crypto-transitions',
-          'https://csrc.nist.gov/projects/crypto-transitions/timelines',
-          'https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration',
-          'https://www.ncsc.gov.uk/guidance/pqc-migration-timelines',
-          'https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks',
-          'https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography',
-          'https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001',
-          'https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization',
-          'https://datatracker.ietf.org/wg/tls/documents/')
+# Since 1 January 2027 the news are kept in news.json (news.py): their addresses come from there, each on an official host.
+# The pages cited by the deadlines and the standards are fixed here.
+OFFICIAL_FIXED=('https://csrc.nist.gov/projects/crypto-transitions/timelines',
+                'https://www.ncsc.gov.uk/guidance/pqc-migration-timelines',
+                'https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography',
+                'https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001',
+                'https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization',
+                'https://datatracker.ietf.org/wg/tls/documents/')
+OFFICIAL=tuple(news.urls())+OFFICIAL_FIXED
 OFFICIAL_LINK=re.compile(r'<a href="(?:'+'|'.join(map(re.escape,OFFICIAL))+r')" target="_blank" rel="noopener noreferrer">')
 VENDORS=('Cloudflare','Akamai','Fastly','Amazon','AWS','CloudFront','Google','Microsoft','Azure','DigiCert','Sectigo','GlobalSign','GoDaddy','Entrust',"Let's Encrypt",'LetsEncrypt','Imperva','Incapsula','Oracle','IBM','Cisco','Apple','Verisign','Comodo','Mozilla','Chrome','Firefox','Safari','Huawei','Alibaba','Tencent')
 EDGE_SCHEMA='qmonitor-edge-networks-v1'
