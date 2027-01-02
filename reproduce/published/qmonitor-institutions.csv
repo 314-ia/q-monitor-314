@@ -913,13 +913,18 @@ Van Raak,BE,OIL_GAS
 Agfa-Gevaert,BE,TECH
 Barco,BE,TECH
 Cegeka,BE,TECH
+Collibra,BE,TECH
 EVS Broadcast Equipment,BE,TECH
+Guardsquare,BE,TECH
 Intigriti,BE,TECH
 Materialise,BE,TECH
 Melexis,BE,TECH
+NRB,BE,TECH
 NVISO,BE,TECH
 Odoo,BE,TECH
+Showpad,BE,TECH
 Smals,BE,TECH
+Unifiedpost Group,BE,TECH
 Citymesh,BE,TELECOM
 Digi Communications Belgium,BE,TELECOM
 Orange Belgium,BE,TELECOM
@@ -1149,16 +1154,21 @@ Agência Nacional do Petróleo Gás Natural e Biocombustíveis,BR,GOV
 Conselho Nacional de Justiça,BR,GOV
 Conselho Nacional do Ministério Público,BR,GOV
 Câmara dos Deputados,BR,GOV
+Defensoria Pública da União,BR,GOV
 Exército Brasileiro,BR,GOV
 Força Aérea Brasileira,BR,GOV
+Governo do Estado de São Paulo,BR,GOV
 Instituto Brasileiro de Geografia e Estatística,BR,GOV
 Marinha do Brasil,BR,GOV
 Ministério Público Federal,BR,GOV
+Presidência da República,BR,GOV
 Senado Federal,BR,GOV
 Superior Tribunal de Justiça,BR,GOV
 Superior Tribunal Militar,BR,GOV
 Supremo Tribunal Federal,BR,GOV
 Tribunal de Contas da União,BR,GOV
+Tribunal de Justiça de São Paulo,BR,GOV
+Tribunal Regional Federal da 1ª Região,BR,GOV
 Tribunal Superior do Trabalho,BR,GOV
 Tribunal Superior Eleitoral,BR,GOV
 Alliança Saúde e Participações S.A.,BR,HEALTH
@@ -1204,21 +1214,28 @@ Transportadora Brasileira Gasoduto Bolívia-Brasil S.A.,BR,OIL_GAS
 Ultrapar Participações S.A.,BR,OIL_GAS
 Vibra Energia S.A.,BR,OIL_GAS
 Bemobi Mobile Tech S.A.,BR,TECH
+BRQ Soluções em Informática S.A.,BR,TECH
 CI&T Software S.A.,BR,TECH
+Economatica S.A.,BR,TECH
 Empresa de Tecnologia e Informações da Previdência Social - Dataprev,BR,TECH
 Enjoei S.A.,BR,TECH
 GetNinjas S.A.,BR,TECH
+Hotmart Company,BR,TECH
 Infracommerce CXaaS S.A.,BR,TECH
 Intelbras S.A.,BR,TECH
+Livetech da Bahia Indústria e Comércio S.A.,BR,TECH
 Locaweb Serviços de Internet S.A.,BR,TECH
 Multilaser Industrial S.A.,BR,TECH
 Padtec Holding S.A.,BR,TECH
 Positivo Tecnologia S.A.,BR,TECH
+Quality Software S.A.,BR,TECH
 Semantix Tecnologia em Sistema de Informação S.A.,BR,TECH
 Serviço Federal de Processamento de Dados - Serpro,BR,TECH
 Sinqia S.A.,BR,TECH
+TIVIT Terceirização de Processos Serviços e Tecnologia S.A.,BR,TECH
 TOTVS S.A.,BR,TECH
 Valid S.A.,BR,TECH
+Zenvia Inc.,BR,TECH
 Alares Internet S.A.,BR,TELECOM
 Algar Telecom S/A,BR,TELECOM
 Brasil Tecpar Serviços de Telecomunicações S.A.,BR,TELECOM
@@ -1256,18 +1273,25 @@ Royal Bank of Canada,CA,BANKING
 The Bank of Nova Scotia,CA,BANKING
 The Toronto-Dominion Bank,CA,BANKING
 VersaBank,CA,BANKING
+Alberta Electric System Operator,CA,ENERGY
 British Columbia Hydro and Power Authority,CA,ENERGY
 Canada Energy Regulator,CA,ENERGY
 Canadian Niagara Power Inc.,CA,ENERGY
+Capital Power Corporation,CA,ENERGY
 FortisAlberta Inc.,CA,ENERGY
 FortisBC Inc.,CA,ENERGY
 Hydro One Inc.,CA,ENERGY
+Hydro Ottawa Limited,CA,ENERGY
 Hydro-Québec,CA,ENERGY
 Manitoba Hydro,CA,ENERGY
 New Brunswick Power Corporation,CA,ENERGY
+Newfoundland and Labrador Hydro,CA,ENERGY
 Nova Scotia Power Inc.,CA,ENERGY
+Ontario Energy Board,CA,ENERGY
 Ontario Power Generation Inc.,CA,ENERGY
 SaskPower,CA,ENERGY
+Toronto Hydro Corporation,CA,ENERGY
+TransAlta Corporation,CA,ENERGY
 Borrowell Inc.,CA,FINTECH
 Brim Financial Inc.,CA,FINTECH
 Coinsquare Capital Markets Ltd.,CA,FINTECH
@@ -1319,18 +1343,24 @@ Unity Health Toronto,CA,HEALTH
 University Health Network,CA,HEALTH
 Vancouver Coastal Health,CA,HEALTH
 William Osler Health System,CA,HEALTH
+Alberta Energy Regulator,CA,OIL_GAS
+AltaGas Ltd.,CA,OIL_GAS
 Canadian Natural Resources Limited,CA,OIL_GAS
 Cenovus Energy Inc.,CA,OIL_GAS
 Enbridge Pipelines Inc.,CA,OIL_GAS
+Gibson Energy Inc.,CA,OIL_GAS
 Imperial Oil Limited,CA,OIL_GAS
+Keyera Corp.,CA,OIL_GAS
 Maritimes & Northeast Pipeline Management Ltd.,CA,OIL_GAS
 Pembina Pipeline Corporation,CA,OIL_GAS
+Peyto Exploration & Development Corp.,CA,OIL_GAS
 South Bow Corporation,CA,OIL_GAS
 Suncor Energy Inc.,CA,OIL_GAS
 Tourmaline Oil Corp.,CA,OIL_GAS
 Trans Mountain Pipeline ULC,CA,OIL_GAS
 Trans-Northern Pipelines Inc.,CA,OIL_GAS
 TransCanada PipeLines Limited,CA,OIL_GAS
+Whitecap Resources Inc.,CA,OIL_GAS
 BlackBerry Limited,CA,TECH
 Celestica Inc.,CA,TECH
 CGI Inc.,CA,TECH
@@ -1549,15 +1579,6 @@ STMicroelectronics N.V.,CH,TECH
 Temenos AG,CH,TECH
 u-blox Holding AG,CH,TECH
 VAT Group AG,CH,TECH
-Bundesamt für Kommunikation,CH,TELECOM
-green.ch AG,CH,TELECOM
-Init7 (Switzerland) AG,CH,TELECOM
-iWay AG,CH,TELECOM
-Monzoon Networks AG,CH,TELECOM
-Quickline AG,CH,TELECOM
-Salt Mobile SA,CH,TELECOM
-Sunrise Communications AG,CH,TELECOM
-Swisscom AG,CH,TELECOM
 AFG Bank Côte d'Ivoire,CI,BANKING
 Afrika Banque Côte d'Ivoire,CI,BANKING
 Afriland First Bank Côte d'Ivoire,CI,BANKING
@@ -3393,10 +3414,20 @@ Repsol,ES,OIL_GAS
 Shell España,ES,OIL_GAS
 Tamoil España,ES,OIL_GAS
 Amadeus IT Group S.A.,ES,TECH
+Cabify,ES,TECH
+Factorial,ES,TECH
 Gigas Hosting S.A.,ES,TECH
 GMV Innovating Solutions S.L.,ES,TECH
+idealista,ES,TECH
 Indra Sistemas S.A.,ES,TECH
 Izertis S.A.,ES,TECH
+Lleida.net,ES,TECH
+Multiverse Computing S.L.,ES,TECH
+Paradigma Digital,ES,TECH
+S2 Grupo,ES,TECH
+Sngular,ES,TECH
+Tarlogic Security S.L.,ES,TECH
+Wallapop,ES,TECH
 Wallbox N.V.,ES,TECH
 Adamo,ES,TELECOM
 Aire Networks,ES,TELECOM
@@ -6500,8 +6531,10 @@ Vodafone Italia,IT,TELECOM
 Welcome Italia (Vianova),IT,TELECOM
 WINDTRE,IT,TELECOM
 Aozora Bank Ltd.,JP,BANKING
+auじぶん銀行株式会社,JP,BANKING
 Concordia Financial Group Ltd.,JP,BANKING
 Fukuoka Financial Group Inc.,JP,BANKING
+Mitsubishi UFJ Financial Group Inc.,JP,BANKING
 Mizuho Financial Group Inc.,JP,BANKING
 Resona Holdings Inc.,JP,BANKING
 Shizuoka Financial Group Inc.,JP,BANKING
@@ -6522,7 +6555,10 @@ The Chiba Bank Ltd.,JP,BANKING
 株式会社ドコモSMTBネット銀行,JP,BANKING
 株式会社七十七銀行,JP,BANKING
 株式会社三井住友銀行,JP,BANKING
+株式会社中国銀行,JP,BANKING
 株式会社京都銀行,JP,BANKING
+株式会社伊予銀行,JP,BANKING
+株式会社群馬銀行,JP,BANKING
 株式会社西日本フィナンシャルホールディングス,JP,BANKING
 楽天銀行株式会社,JP,BANKING
 農林中央金庫,JP,BANKING
@@ -6769,26 +6805,6 @@ Savanna Fibre (Kenya) Limited,KE,TELECOM
 Telkom Kenya Limited,KE,TELECOM
 Vilcom Networks Limited,KE,TELECOM
 Wananchi Group (Kenya) Limited,KE,TELECOM
-Busan Bank,KR,BANKING
-Citibank Korea,KR,BANKING
-Export-Import Bank of Korea,KR,BANKING
-Hana Bank,KR,BANKING
-iM Bank,KR,BANKING
-Industrial Bank of Korea,KR,BANKING
-Jeju Bank,KR,BANKING
-Jeonbuk Bank,KR,BANKING
-K Bank,KR,BANKING
-KakaoBank,KR,BANKING
-KB Kookmin Bank,KR,BANKING
-Korea Development Bank,KR,BANKING
-Kwangju Bank,KR,BANKING
-Kyongnam Bank,KR,BANKING
-NH NongHyup Bank,KR,BANKING
-SC First Bank,KR,BANKING
-Sh Suhyup Bank,KR,BANKING
-Shinhan Bank,KR,BANKING
-Toss Bank,KR,BANKING
-Woori Bank,KR,BANKING
 Doosan Enerbility,KR,ENERGY
 Hanwha Qcells,KR,ENERGY
 Hyundai Electric,KR,ENERGY
@@ -7628,15 +7644,30 @@ Hands-on B.V.,NL,FINTECH
 Mollie B.V.,NL,FINTECH
 MultiSafepay B.V.,NL,FINTECH
 Pay. B.V.,NL,FINTECH
+Algemene Rekenkamer,NL,GOV
 Autoriteit Financiële Markten,NL,GOV
+Autoriteit Nucleaire Veiligheid en Stralingsbescherming,NL,GOV
 Autoriteit Persoonsgegevens,NL,GOV
 Belastingdienst,NL,GOV
 Centraal Bureau voor de Statistiek,NL,GOV
+Centraal Justitieel Incassobureau,NL,GOV
+Dienst Uitvoering Onderwijs,NL,GOV
 Dienst voor het kadaster en de openbare registers,NL,GOV
 Eerste Kamer der Staten-Generaal,NL,GOV
 Hoge Raad der Nederlanden,NL,GOV
+Immigratie- en Naturalisatiedienst,NL,GOV
+Kamer van Koophandel,NL,GOV
+Kiesraad,NL,GOV
+Koninklijk Nederlands Meteorologisch Instituut,NL,GOV
+Nationaal Cyber Security Centrum,NL,GOV
+Nationale ombudsman,NL,GOV
+Nederlandse Voedsel- en Warenautoriteit,NL,GOV
+Openbaar Ministerie,NL,GOV
+Politie,NL,GOV
 Raad van State,NL,GOV
+Raad voor de rechtspraak,NL,GOV
 RDW,NL,GOV
+Rijksdienst voor Ondernemend Nederland,NL,GOV
 Rijkswaterstaat,NL,GOV
 Sociale Verzekeringsbank,NL,GOV
 Tweede Kamer der Staten-Generaal,NL,GOV
@@ -8039,12 +8070,29 @@ National Power Corporation,PH,ENERGY
 Philippine Electricity Market Corporation,PH,ENERGY
 Power Sector Assets and Liabilities Management Corporation,PH,ENERGY
 San Miguel Global Power Holdings Corp.,PH,ENERGY
+Awtoridad sa Estadistika ng Pilipinas,PH,GOV
+Kagawaran ng Agham at Teknolohiya,PH,GOV
+Kagawaran ng Agrikultura,PH,GOV
+Kagawaran ng Badyet at Pamamahala,PH,GOV
+Kagawaran ng Edukasyon,PH,GOV
 Kagawaran ng Impormasyon at Komunikasyong Teknolohiya,PH,GOV
 Kagawaran ng Kalakalan at Industriya,PH,GOV
+Kagawaran ng Kapakanang Panlipunan at Pagpapaunlad,PH,GOV
+Kagawaran ng Kapaligiran at Likas-yaman,PH,GOV
 Kagawaran ng Katarungan,PH,GOV
+Kagawaran ng Pagawaing Bayan at Lansangan,PH,GOV
+Kagawaran ng Paggawa at Empleo,PH,GOV
+Kagawaran ng Pambansang Depensa,PH,GOV
 Kagawaran ng Pananalapi,PH,GOV
+Kagawaran ng Panloob at Pamahalaang Lokal,PH,GOV
+Kagawaran ng Transportasyon,PH,GOV
+Kagawaran ng Ugnayang Panlabas,PH,GOV
 Kapulungan ng mga Kinatawan ng Pilipinas,PH,GOV
+Kawanihan ng Rentas Internas,PH,GOV
+Komisyon sa Audit,PH,GOV
+Komisyon sa Halalan,PH,GOV
 Korte Suprema ng Pilipinas,PH,GOV
+Securities and Exchange Commission,PH,GOV
 Senado ng Pilipinas,PH,GOV
 Tanggapan ng Pangulo ng Pilipinas,PH,GOV
 East Avenue Medical Center,PH,HEALTH
@@ -8981,6 +9029,32 @@ M1 Limited,SG,TELECOM
 Simba Telecom Pte Ltd,SG,TELECOM
 Singapore Telecommunications Limited,SG,TELECOM
 StarHub Ltd,SG,TELECOM
+Agro Africa Bank,SO,BANKING
+Amal Bank,SO,BANKING
+Amana Bank,SO,BANKING
+Bulsho Bank,SO,BANKING
+Bushra Business Bank,SO,BANKING
+Dahabshiil International Bank,SO,BANKING
+Daryeel Bank,SO,BANKING
+Galaxy International Bank,SO,BANKING
+Idman Community Bank,SO,BANKING
+International Bank of Somalia,SO,BANKING
+Mybank Limited,SO,BANKING
+Premier Bank,SO,BANKING
+Sombank,SO,BANKING
+Ministry of Communications and Technology of the Federal Government of Somalia,SO,GOV
+Ministry of Education Culture and Higher Education of the Federal Government of Somalia,SO,GOV
+Ministry of Finance of the Federal Government of Somalia,SO,GOV
+Ministry of Foreign Affairs and International Cooperation of the Federal Government of Somalia,SO,GOV
+Ministry of Interior Federal Affairs and Reconciliation of the Federal Government of Somalia,SO,GOV
+Ministry of Planning Investment and Economic Development of the Federal Government of Somalia,SO,GOV
+National Communications Authority of Somalia,SO,GOV
+National Identification and Registration Authority,SO,GOV
+Office of the Attorney General of the Federal Government of Somalia,SO,GOV
+Somali Civil Aviation Authority,SO,GOV
+Somali Disaster Management Agency,SO,GOV
+Somali National Bureau of Statistics,SO,GOV
+Somali Ports Authority,SO,GOV
 ธนาคาร ซีไอเอ็มบี ไทย จำกัด (มหาชน),TH,BANKING
 ธนาคารกรุงศรีอยุธยา,TH,BANKING
 ธนาคารกรุงเทพ,TH,BANKING
@@ -9369,15 +9443,24 @@ Turknet İletişim Hizmetleri A.Ş.,TR,TELECOM
 Türk Telekomünikasyon A.Ş.,TR,TELECOM
 Türksat Uydu Haberleşme Kablo TV ve İşletme A.Ş.,TR,TELECOM
 Vodafone Telekomünikasyon A.Ş.,TR,TELECOM
+上海商業儲蓄銀行股份有限公司,TW,BANKING
 中國信託商業銀行股份有限公司,TW,BANKING
 中央銀行,TW,BANKING
+元大商業銀行股份有限公司,TW,BANKING
 兆豐國際商業銀行股份有限公司,TW,BANKING
+台新國際商業銀行股份有限公司,TW,BANKING
 合作金庫商業銀行股份有限公司,TW,BANKING
 國泰世華商業銀行股份有限公司,TW,BANKING
+彰化商業銀行股份有限公司,TW,BANKING
+玉山商業銀行股份有限公司,TW,BANKING
 第一商業銀行股份有限公司,TW,BANKING
+聯邦商業銀行股份有限公司,TW,BANKING
+臺灣中小企業銀行股份有限公司,TW,BANKING
 臺灣土地銀行股份有限公司,TW,BANKING
 臺灣銀行股份有限公司,TW,BANKING
 華南商業銀行股份有限公司,TW,BANKING
+遠東國際商業銀行股份有限公司,TW,BANKING
+高雄銀行股份有限公司,TW,BANKING
 台灣汽電共生股份有限公司,TW,ENERGY
 台灣電力股份有限公司,TW,ENERGY
 和平電力股份有限公司,TW,ENERGY
@@ -9634,6 +9717,7 @@ Roke Telkom Limited,UG,TELECOM
 Savannah Fibre Limited,UG,TELECOM
 Tangerine Uganda (Lyca Mobile),UG,TELECOM
 Uganda Communications Commission,UG,TELECOM
+ACNB Corporation,US,BANKING
 Ally Bank,US,BANKING
 Amalgamated Financial Corp.,US,BANKING
 Amerant Bancorp Inc.,US,BANKING
@@ -9647,8 +9731,10 @@ BancFirst Corporation,US,BANKING
 Bank of America National Association,US,BANKING
 Bank of Hawaii Corporation,US,BANKING
 Bank OZK,US,BANKING
+Bank7 Corp.,US,BANKING
 BankUnited Inc.,US,BANKING
 Banner Corporation,US,BANKING
+Bar Harbor Bankshares,US,BANKING
 Beacon Financial Corporation,US,BANKING
 Board of Governors of the Federal Reserve System,US,BANKING
 BOK Financial Corporation,US,BANKING
@@ -9668,6 +9754,7 @@ Columbia Banking System Inc.,US,BANKING
 Columbia Financial Inc.,US,BANKING
 Commerce Bancshares Inc.,US,BANKING
 Community Financial System Inc.,US,BANKING
+Community Trust Bancorp Inc.,US,BANKING
 ConnectOne Bancorp Inc.,US,BANKING
 Cullen/Frost Bankers Inc.,US,BANKING
 Customers Bancorp Inc.,US,BANKING
@@ -9680,10 +9767,12 @@ Enterprise Financial Services Corp,US,BANKING
 Equity Bancshares Inc.,US,BANKING
 Esquire Financial Holdings Inc.,US,BANKING
 F.N.B. Corporation,US,BANKING
+Farmers National Banc Corp.,US,BANKING
 FB Financial Corporation,US,BANKING
 Fifth Third Bank N.A.,US,BANKING
 First Bancorp,US,BANKING
 First Busey Corporation,US,BANKING
+First Business Financial Services Inc.,US,BANKING
 First Commonwealth Financial Corporation,US,BANKING
 First Financial Bancorp,US,BANKING
 First Financial Bankshares Inc.,US,BANKING
@@ -9692,20 +9781,26 @@ First Horizon Corporation,US,BANKING
 First Interstate BancSystem Inc,US,BANKING
 First Merchants Corporation,US,BANKING
 First Mid Bancshares Inc.,US,BANKING
+First of Long Island Corporation,US,BANKING
 First-Citizens Bank and Trust Company,US,BANKING
 FirstSun Capital Bancorp,US,BANKING
 Flagstar Bank N.A.,US,BANKING
+Flushing Financial Corporation,US,BANKING
 Fulton Financial Corporation,US,BANKING
 German American Bancorp Inc.,US,BANKING
 Glacier Bancorp Inc.,US,BANKING
 Goldman Sachs Bank USA,US,BANKING
 Great Southern Bancorp Inc.,US,BANKING
+Guaranty Bancshares Inc.,US,BANKING
 Hancock Whitney Corporation,US,BANKING
 Hanmi Financial Corporation,US,BANKING
 Heritage Financial Corporation,US,BANKING
 Hilltop Holdings Inc.,US,BANKING
+Hingham Institution for Savings,US,BANKING
 Home BancShares Inc.,US,BANKING
+HomeTrust Bancshares Inc.,US,BANKING
 Hope Bancorp Inc,US,BANKING
+Horizon Bancorp Inc.,US,BANKING
 Huntington National Bank,US,BANKING
 Independent Bank Corp.,US,BANKING
 International Bancshares Corporation,US,BANKING
@@ -9720,16 +9815,21 @@ Mercantile Bank Corporation,US,BANKING
 Merchants Bancorp,US,BANKING
 Metropolitan Bank Holding Corp.,US,BANKING
 Mid Penn Bancorp Inc.,US,BANKING
+Midland States Bancorp Inc.,US,BANKING
+MidWestOne Financial Group Inc.,US,BANKING
 Morgan Stanley Bank N.A.,US,BANKING
 National Bank Holdings Corporation,US,BANKING
 NBT Bancorp Inc.,US,BANKING
 Nicolet Bankshares Inc.,US,BANKING
 Northern Trust Company,US,BANKING
 Northfield Bancorp Inc.,US,BANKING
+Northrim BanCorp Inc.,US,BANKING
 Northwest Bancshares Inc.,US,BANKING
 OceanFirst Financial Corp.,US,BANKING
 OFG Bancorp,US,BANKING
 Old National Bancorp,US,BANKING
+Old Second Bancorp Inc.,US,BANKING
+Orange County Bancorp Inc.,US,BANKING
 Park National Corporation,US,BANKING
 Pathward Financial Inc.,US,BANKING
 Peapack-Gladstone Financial Corporation,US,BANKING
@@ -9741,8 +9841,10 @@ Preferred Bank,US,BANKING
 Prosperity Bancshares Inc.,US,BANKING
 Provident Financial Services Inc.,US,BANKING
 QCR Holdings Inc.,US,BANKING
+RBB Bancorp,US,BANKING
 Regions Financial Corporation,US,BANKING
 Renasant Corporation,US,BANKING
+Republic Bancorp Inc.,US,BANKING
 S&T Bancorp Inc.,US,BANKING
 Seacoast Banking Corporation of Florida,US,BANKING
 ServisFirst Bancshares Inc.,US,BANKING
@@ -9770,6 +9872,7 @@ U.S. Bank National Association,US,BANKING
 UMB Financial Corporation,US,BANKING
 United Bankshares Inc.,US,BANKING
 United Community Banks Inc.,US,BANKING
+Unity Bancorp Inc.,US,BANKING
 Univest Financial Corporation,US,BANKING
 Valley National Bancorp,US,BANKING
 WaFd Inc.,US,BANKING
@@ -9777,6 +9880,7 @@ Washington Trust Bancorp Inc.,US,BANKING
 Webster Financial Corporation,US,BANKING
 Wells Fargo Bank National Association,US,BANKING
 WesBanco Inc,US,BANKING
+West Bancorporation Inc.,US,BANKING
 Westamerica Bancorporation,US,BANKING
 Western Alliance Bancorporation,US,BANKING
 Wintrust Financial Corporation,US,BANKING
@@ -9946,21 +10050,29 @@ Waystar Holding Corp.,US,FINTECH
 Wealthfront Corporation,US,FINTECH
 Webull Corporation,US,FINTECH
 WEX Inc.,US,FINTECH
+Administrative Office of the United States Courts,US,GOV
 Central Intelligence Agency,US,GOV
+Consumer Financial Protection Bureau,US,GOV
 Department of Housing and Urban Development,US,GOV
 Department of Labor,US,GOV
 Department of the Air Force,US,GOV
 Department of the Army,US,GOV
 Department of the Interior,US,GOV
 Environmental Protection Agency,US,GOV
+Federal Deposit Insurance Corporation,US,GOV
+Federal Emergency Management Agency,US,GOV
 Federal Trade Commission,US,GOV
+General Services Administration,US,GOV
+Government Accountability Office,US,GOV
 Library of Congress,US,GOV
 National Aeronautics and Space Administration,US,GOV
 National Science Foundation,US,GOV
+Office of Personnel Management,US,GOV
 Securities and Exchange Commission,US,GOV
 Small Business Administration,US,GOV
 Social Security Administration,US,GOV
 Supreme Court of the United States,US,GOV
+The White House,US,GOV
 U.S. Department of Agriculture,US,GOV
 U.S. Department of Commerce,US,GOV
 U.S. Department of Education,US,GOV
@@ -9974,7 +10086,10 @@ United States Department of the Treasury,US,GOV
 United States Department of Transportation,US,GOV
 United States Department of Veterans Affairs,US,GOV
 United States House of Representatives,US,GOV
+United States Marine Corps,US,GOV
+United States Navy,US,GOV
 United States Senate,US,GOV
+United States Space Force,US,GOV
 Acadia Healthcare Company Inc.,US,HEALTH
 Addus HomeCare Corporation,US,HEALTH
 Agilon Health Inc,US,HEALTH
@@ -10054,6 +10169,7 @@ Archrock Inc.,US,OIL_GAS
 Atlas Energy Solutions Inc.,US,OIL_GAS
 Atmos Energy Corporation,US,OIL_GAS
 Baker Hughes Company,US,OIL_GAS
+Barnwell Industries Inc.,US,OIL_GAS
 BKV Corporation,US,OIL_GAS
 Black Stone Minerals L.P.,US,OIL_GAS
 Cactus Inc.,US,OIL_GAS
@@ -10091,6 +10207,7 @@ Expand Energy Corporation,US,OIL_GAS
 Expro Group Holdings N.V.,US,OIL_GAS
 Exxon Mobil Corporation,US,OIL_GAS
 Flotek Industries Inc.,US,OIL_GAS
+Flowco Holdings Inc.,US,OIL_GAS
 Forum Energy Technologies Inc.,US,OIL_GAS
 Genesis Energy L.P.,US,OIL_GAS
 Geospace Technologies Corporation,US,OIL_GAS
@@ -10104,6 +10221,7 @@ Hess Midstream LP,US,OIL_GAS
 HF Sinclair Corporation,US,OIL_GAS
 HighPeak Energy Inc.,US,OIL_GAS
 Hornbeck Offshore Services Inc.,US,OIL_GAS
+Houston American Corp.,US,OIL_GAS
 Infinity Natural Resources Inc.,US,OIL_GAS
 Innovex International Inc.,US,OIL_GAS
 Kimbell Royalty Partners LP,US,OIL_GAS
@@ -10119,6 +10237,7 @@ Mammoth Energy Services Inc.,US,OIL_GAS
 Marathon Petroleum Corporation,US,OIL_GAS
 Martin Midstream Partners L.P.,US,OIL_GAS
 Matador Resources Company,US,OIL_GAS
+Mexco Energy Corporation,US,OIL_GAS
 MPLX LP,US,OIL_GAS
 MRC Global Inc.,US,OIL_GAS
 Murphy Oil Corporation,US,OIL_GAS
@@ -10134,6 +10253,7 @@ Noble Corporation,US,OIL_GAS
 Northern Oil & Gas Inc,US,OIL_GAS
 Northwest Natural Holding Company,US,OIL_GAS
 NOV Inc,US,OIL_GAS
+NPK International Inc.,US,OIL_GAS
 Occidental Petroleum Corporation,US,OIL_GAS
 Oceaneering International Inc.,US,OIL_GAS
 Oil States International Inc.,US,OIL_GAS
@@ -10143,6 +10263,7 @@ Ovintiv Inc.,US,OIL_GAS
 Par Pacific Holdings Inc.,US,OIL_GAS
 Patterson-UTI Energy Inc,US,OIL_GAS
 PBF Energy Inc.,US,OIL_GAS
+PEDEVCO Corp.,US,OIL_GAS
 Permian Resources Corporation,US,OIL_GAS
 Phillips 66 Company,US,OIL_GAS
 PHX Minerals Inc.,US,OIL_GAS
@@ -10160,6 +10281,7 @@ Ring Energy Inc.,US,OIL_GAS
 RPC Inc.,US,OIL_GAS
 Sable Offshore Corp.,US,OIL_GAS
 SandRidge Energy Inc.,US,OIL_GAS
+SEACOR Marine Holdings Inc.,US,OIL_GAS
 Select Water Solutions Inc.,US,OIL_GAS
 SLB Limited,US,OIL_GAS
 SM Energy Company,US,OIL_GAS
@@ -10167,6 +10289,7 @@ Smart Sand Inc.,US,OIL_GAS
 Solaris Energy Infrastructure Inc.,US,OIL_GAS
 Southwest Gas Holdings Inc.,US,OIL_GAS
 Spire Inc.,US,OIL_GAS
+Stabilis Solutions Inc.,US,OIL_GAS
 Star Group L.P.,US,OIL_GAS
 Suburban Propane Partners L.P.,US,OIL_GAS
 Summit Midstream Corporation,US,OIL_GAS
@@ -10204,6 +10327,7 @@ Amazon.com Inc.,US,TECH
 Ambarella Inc.,US,TECH
 Amkor Technology Inc.,US,TECH
 Amphenol Corporation,US,TECH
+Amplitude Inc.,US,TECH
 Analog Devices Inc.,US,TECH
 AppFolio Inc.,US,TECH
 Appian Corporation,US,TECH
@@ -10245,6 +10369,7 @@ Cognex Corporation,US,TECH
 Cognizant Technology Solutions Corporation,US,TECH
 Coherent Corp.,US,TECH
 Cohu Inc.,US,TECH
+CommScope Holding Company Inc.,US,TECH
 Commvault Systems Inc.,US,TECH
 Conduent Incorporated,US,TECH
 Core Scientific Inc.,US,TECH
@@ -10256,6 +10381,7 @@ D-Wave Quantum Inc.,US,TECH
 Datadog Inc.,US,TECH
 Dell Technologies Inc.,US,TECH
 Digi International Inc.,US,TECH
+Digital Turbine Inc.,US,TECH
 DigitalOcean Holdings Inc.,US,TECH
 Diodes Incorporated,US,TECH
 Docusign Inc.,US,TECH
@@ -10270,6 +10396,7 @@ Dynatrace Inc.,US,TECH
 eBay Inc.,US,TECH
 Entegris Inc.,US,TECH
 EPAM Systems Inc.,US,TECH
+ePlus inc.,US,TECH
 Etsy Inc.,US,TECH
 Everpure Inc.,US,TECH
 ExlService Holdings Inc.,US,TECH
@@ -10288,12 +10415,16 @@ Gen Digital Inc.,US,TECH
 GitLab Inc.,US,TECH
 GlobalFoundries Inc.,US,TECH
 GoDaddy Inc.,US,TECH
+Grid Dynamics Holdings Inc.,US,TECH
 Guidewire Software Inc.,US,TECH
 Harmonic Inc.,US,TECH
 Hewlett Packard Enterprise Company,US,TECH
 HP Inc.,US,TECH
 HubSpot Inc.,US,TECH
+Ichor Holdings Ltd.,US,TECH
 Impinj Inc.,US,TECH
+indie Semiconductor Inc.,US,TECH
+Innodata Inc.,US,TECH
 Insight Enterprises Inc.,US,TECH
 Intapp Inc.,US,TECH
 Intel Corporation,US,TECH
@@ -10310,6 +10441,7 @@ Kyndryl Holdings Inc.,US,TECH
 Lam Research Corporation,US,TECH
 Lattice Semiconductor Corporation,US,TECH
 Leidos Holdings Inc.,US,TECH
+LiveRamp Holdings Inc.,US,TECH
 Lumentum Holdings Inc.,US,TECH
 Lyft Inc.,US,TECH
 MACOM Technology Solutions Holdings Inc.,US,TECH
@@ -10325,11 +10457,14 @@ MKS Inc.,US,TECH
 MongoDB Inc.,US,TECH
 Monolithic Power Systems Inc.,US,TECH
 Motorola Solutions Inc.,US,TECH
+N-able Inc.,US,TECH
 Navitas Semiconductor Corporation,US,TECH
 NetApp Inc.,US,TECH
 Netflix Inc.,US,TECH
 NETGEAR Inc.,US,TECH
+NetScout Systems Inc.,US,TECH
 Netskope Inc.,US,TECH
+Nextdoor Holdings Inc.,US,TECH
 Nutanix Inc.,US,TECH
 NVIDIA Corporation,US,TECH
 Okta Inc.,US,TECH
@@ -10342,6 +10477,7 @@ Palantir Technologies Inc.,US,TECH
 Palo Alto Networks Inc.,US,TECH
 Paycom Software Inc.,US,TECH
 Paylocity Holding Corporation,US,TECH
+PDF Solutions Inc.,US,TECH
 Pegasystems Inc.,US,TECH
 Photronics Inc.,US,TECH
 Pinterest Inc.,US,TECH
@@ -10375,6 +10511,7 @@ SentinelOne Inc.,US,TECH
 ServiceNow Inc.,US,TECH
 Silicon Laboratories Inc.,US,TECH
 SiTime Corporation,US,TECH
+SkyWater Technology Inc.,US,TECH
 Skyworks Solutions Inc.,US,TECH
 Snap Inc.,US,TECH
 Snowflake Inc.,US,TECH
@@ -10402,10 +10539,12 @@ Ubiquiti Inc.,US,TECH
 UiPath Inc.,US,TECH
 Unisys Corporation,US,TECH
 Unity Software Inc.,US,TECH
+Universal Display Corporation,US,TECH
 Varonis Systems Inc.,US,TECH
 Veeco Instruments Inc.,US,TECH
 Veeva Systems Inc.,US,TECH
 VeriSign Inc.,US,TECH
+Veritone Inc.,US,TECH
 Vertex Inc.,US,TECH
 Vertiv Holdings Co,US,TECH
 Viavi Solutions Inc.,US,TECH
@@ -10415,10 +10554,12 @@ Western Digital Corporation,US,TECH
 Wolfspeed Inc.,US,TECH
 Workday Inc.,US,TECH
 Workiva Inc.,US,TECH
+Xerox Holdings Corporation,US,TECH
 Yelp Inc.,US,TECH
 Zebra Technologies Corporation,US,TECH
 Zeta Global Holdings Corp.,US,TECH
 Zoom Communications Inc.,US,TECH
+ZoomInfo Technologies Inc.,US,TECH
 Zscaler Inc.,US,TECH
 8x8 Inc.,US,TELECOM
 Altice USA Inc.,US,TELECOM

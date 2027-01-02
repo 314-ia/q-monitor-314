@@ -2131,26 +2131,6 @@ CN-TELECOM-012,AsiaInfo,CN,TELECOM,PRIVATE,asiainfo.com,https://asiainfo.com/,tr
 CN-TELECOM-013,China Satellite Communications,CN,TELECOM,MIXED,chinasatcom.com,https://chinasatcom.com/,true,,Asia
 CN-TELECOM-014,GDS Holdings,CN,TELECOM,PRIVATE,gds-services.com,https://gds-services.com/,true,,Asia
 CN-TELECOM-015,VNET Group,CN,TELECOM,PRIVATE,vnet.com,https://vnet.com/,true,,Asia
-KR-BANK-001,KB Kookmin Bank,KR,BANKING,PRIVATE,kbstar.com,https://kbstar.com/,true,,Asia
-KR-BANK-002,Shinhan Bank,KR,BANKING,PRIVATE,shinhan.com,https://shinhan.com/,true,,Asia
-KR-BANK-003,Hana Bank,KR,BANKING,PRIVATE,kebhana.com,https://kebhana.com/,true,,Asia
-KR-BANK-004,Woori Bank,KR,BANKING,PRIVATE,wooribank.com,https://wooribank.com/,true,,Asia
-KR-BANK-005,NH NongHyup Bank,KR,BANKING,PRIVATE,nonghyup.com,https://nonghyup.com/,true,,Asia
-KR-BANK-006,Industrial Bank of Korea,KR,BANKING,MIXED,ibk.co.kr,https://ibk.co.kr/,true,,Asia
-KR-BANK-007,Korea Development Bank,KR,BANKING,PUBLIC,kdb.co.kr,https://kdb.co.kr/,true,,Asia
-KR-BANK-008,Export-Import Bank of Korea,KR,BANKING,PUBLIC,koreaexim.go.kr,https://koreaexim.go.kr/,true,,Asia
-KR-BANK-009,SC First Bank,KR,BANKING,PRIVATE,standardchartered.co.kr,https://standardchartered.co.kr/,true,,Asia
-KR-BANK-010,Citibank Korea,KR,BANKING,PRIVATE,citibank.co.kr,https://citibank.co.kr/,true,,Asia
-KR-BANK-011,KakaoBank,KR,BANKING,PRIVATE,kakaobank.com,https://kakaobank.com/,true,,Asia
-KR-BANK-012,K Bank,KR,BANKING,PRIVATE,kbanknow.com,https://kbanknow.com/,true,,Asia
-KR-BANK-013,Toss Bank,KR,BANKING,PRIVATE,tossbank.com,https://tossbank.com/,true,,Asia
-KR-BANK-014,Busan Bank,KR,BANKING,PRIVATE,busanbank.co.kr,https://busanbank.co.kr/,true,,Asia
-KR-BANK-015,Kyongnam Bank,KR,BANKING,PRIVATE,knbank.co.kr,https://knbank.co.kr/,true,,Asia
-KR-BANK-016,iM Bank,KR,BANKING,PRIVATE,imbank.co.kr,https://imbank.co.kr/,true,,Asia
-KR-BANK-017,Jeonbuk Bank,KR,BANKING,PRIVATE,jbbank.co.kr,https://jbbank.co.kr/,true,,Asia
-KR-BANK-018,Kwangju Bank,KR,BANKING,PRIVATE,kjbank.com,https://kjbank.com/,true,,Asia
-KR-BANK-019,Jeju Bank,KR,BANKING,PRIVATE,e-jejubank.com,https://e-jejubank.com/,true,,Asia
-KR-BANK-020,Sh Suhyup Bank,KR,BANKING,PRIVATE,suhyup-bank.com,https://suhyup-bank.com/,true,,Asia
 KR-FINTECH-001,Kakao Pay,KR,FINTECH,PRIVATE,kakaopay.com,https://kakaopay.com/,true,WALLET,Asia
 KR-FINTECH-002,Naver Pay,KR,FINTECH,PRIVATE,pay.naver.com,https://pay.naver.com/,true,WALLET,Asia
 KR-FINTECH-003,Viva Republica (Toss),KR,FINTECH,PRIVATE,toss.im,https://toss.im/,true,WALLET,Asia
@@ -4175,6 +4155,8 @@ KR-TECH-010,Douzone Bizon,KR,TECH,PRIVATE,douzone.com,https://douzone.com/,true,
 BR-TELECOM-011,Giga Mais Fibra Telecomunicações S.A.,BR,TELECOM,PRIVATE,gigamaisfibra.com.br,https://gigamaisfibra.com.br/,true,,LATAM
 BR-TELECOM-012,Alares Internet S.A.,BR,TELECOM,PRIVATE,alaresinternet.com.br,https://alaresinternet.com.br/,true,,LATAM
 BR-GOVERNMENT-012,Exército Brasileiro,BR,GOV,PUBLIC,eb.mil.br,https://eb.mil.br/,true,,LATAM
+CA-ENERGY-013,Newfoundland and Labrador Hydro,CA,ENERGY,PUBLIC,nlhydro.com,https://nlhydro.com/,true,,NORTH_AMERICA
+CA-OILGAS-013,Whitecap Resources Inc.,CA,OIL_GAS,PRIVATE,wcap.ca,https://wcap.ca/,true,,NORTH_AMERICA
 CA-BANK-013,Royal Bank of Canada,CA,BANKING,PRIVATE,rbc.com,https://rbc.com/,true,,NORTH_AMERICA
 BR-TELECOM-013,Brasil Tecpar Serviços de Telecomunicações S.A.,BR,TELECOM,PRIVATE,evo.digital,https://evo.digital/,true,,LATAM
 BR-GOVERNMENT-013,Marinha do Brasil,BR,GOV,PUBLIC,marinha.mil.br,https://marinha.mil.br/,true,,LATAM
@@ -4190,6 +4172,8 @@ US-GOVERNMENT-014,United States Department of Justice,US,GOV,PUBLIC,justice.gov,
 US-BANK-014,TD Bank N.A.,US,BANKING,PRIVATE,tdbank.com,https://tdbank.com/,true,,NORTH_AMERICA
 CA-FINTECH-014,Questrade Inc.,CA,FINTECH,PRIVATE,questrade.com,https://questrade.com/,true,WEALTHTECH,NORTH_AMERICA
 CA-HEALTH-014,Children's Hospital of Eastern Ontario,CA,HEALTH,PUBLIC,cheo.on.ca,https://cheo.on.ca/,true,,NORTH_AMERICA
+CA-ENERGY-014,TransAlta Corporation,CA,ENERGY,PRIVATE,transalta.com,https://transalta.com/,true,,NORTH_AMERICA
+CA-OILGAS-014,Keyera Corp.,CA,OIL_GAS,PRIVATE,keyera.com,https://keyera.com/,true,,NORTH_AMERICA
 CA-BANK-014,The Toronto-Dominion Bank,CA,BANKING,PRIVATE,td.com,https://td.com/,true,,NORTH_AMERICA
 US-OILGAS-014,Halliburton Company,US,OIL_GAS,PRIVATE,halliburton.com,https://halliburton.com/,true,,NORTH_AMERICA
 BR-TELECOM-014,Sercomtel S.A. Telecomunicações,BR,TELECOM,PRIVATE,sercomtel.com.br,https://sercomtel.com.br/,true,,LATAM
@@ -4203,6 +4187,8 @@ US-ENERGY-015,Tennessee Valley Authority,US,ENERGY,PUBLIC,tva.com,https://tva.co
 US-GOVERNMENT-015,United States Department of State,US,GOV,PUBLIC,state.gov,https://state.gov/,true,,NORTH_AMERICA
 US-BANK-015,Fifth Third Bank N.A.,US,BANKING,PRIVATE,53.com,https://53.com/,true,,NORTH_AMERICA
 CA-FINTECH-015,Borrowell Inc.,CA,FINTECH,PRIVATE,borrowell.com,https://borrowell.com/,true,LENDING,NORTH_AMERICA
+CA-ENERGY-015,Capital Power Corporation,CA,ENERGY,PRIVATE,capitalpower.com,https://capitalpower.com/,true,,NORTH_AMERICA
+CA-OILGAS-015,Gibson Energy Inc.,CA,OIL_GAS,PRIVATE,gibsonenergy.com,https://gibsonenergy.com/,true,,NORTH_AMERICA
 CA-BANK-015,Banque Nationale du Canada,CA,BANKING,PRIVATE,nbc.ca,https://nbc.ca/,true,,NORTH_AMERICA
 US-FINTECH-015,Stripe Inc.,US,FINTECH,PRIVATE,stripe.com,https://stripe.com/,true,PAYMENTS,NORTH_AMERICA
 US-OILGAS-015,Baker Hughes Company,US,OIL_GAS,PRIVATE,bakerhughes.com,https://bakerhughes.com/,true,,NORTH_AMERICA
@@ -4242,7 +4228,6 @@ CH-HEALTH-001,Bundesamt für Gesundheit,CH,HEALTH,PUBLIC,bag.admin.ch,https://ba
 CH-ENERGY-001,Swissgrid AG,CH,ENERGY,MIXED,swissgrid.ch,https://swissgrid.ch/,true,,Europa
 CH-OILGAS-001,Shell (Switzerland) AG,CH,OIL_GAS,PRIVATE,shell.ch,https://shell.ch/,true,,Europa
 CH-GOVERNMENT-001,Bundesversammlung,CH,GOV,PUBLIC,parlament.ch,https://parlament.ch/,true,,Europa
-CH-TELECOM-001,Swisscom AG,CH,TELECOM,MIXED,swisscom.ch,https://swisscom.ch/,true,,Europa
 CH-TECH-001,Temenos AG,CH,TECH,PRIVATE,temenos.com,https://temenos.com/,true,SOFTWARE,Europa
 BE-OILGAS-001,TotalEnergies Raffinerie Anvers,BE,OIL_GAS,PRIVATE,corporate.totalenergies.be,https://corporate.totalenergies.be/,true,,Europa
 BE-TELECOM-001,Proximus,BE,TELECOM,MIXED,proximus.be,https://proximus.be/,true,,Europa
@@ -4423,7 +4408,6 @@ CH-HEALTH-002,Universitätsspital Zürich,CH,HEALTH,PUBLIC,usz.ch,https://usz.ch
 CH-ENERGY-002,Eidgenössische Elektrizitätskommission,CH,ENERGY,PUBLIC,elcom.admin.ch,https://elcom.admin.ch/,true,,Europa
 CH-OILGAS-002,Tamoil SA,CH,OIL_GAS,PRIVATE,tamoil.ch,https://tamoil.ch/,true,,Europa
 CH-GOVERNMENT-002,Bundesgericht,CH,GOV,PUBLIC,bger.ch,https://bger.ch/,true,,Europa
-CH-TELECOM-002,Sunrise Communications AG,CH,TELECOM,PRIVATE,sunrise.ch,https://sunrise.ch/,true,,Europa
 CH-TECH-002,Logitech International S.A.,CH,TECH,PRIVATE,logitech.com,https://logitech.com/,true,HARDWARE,Europa
 BE-OILGAS-002,ExxonMobil Petroleum & Chemical,BE,OIL_GAS,PRIVATE,exxonmobil.be,https://exxonmobil.be/,true,,Europa
 BE-TELECOM-002,Telenet,BE,TELECOM,PRIVATE,telenet.be,https://telenet.be/,true,,Europa
@@ -4605,7 +4589,6 @@ CH-HEALTH-003,Hôpitaux Universitaires de Genève,CH,HEALTH,PUBLIC,hug.ch,https:
 CH-ENERGY-003,Axpo Holding AG,CH,ENERGY,PUBLIC,axpo.com,https://axpo.com/,true,,Europa
 CH-OILGAS-003,Migrol AG,CH,OIL_GAS,PRIVATE,migrol.ch,https://migrol.ch/,true,,Europa
 CH-GOVERNMENT-003,Eidgenössisches Departement für auswärtige Angelegenheiten,CH,GOV,PUBLIC,eda.admin.ch,https://eda.admin.ch/,true,,Europa
-CH-TELECOM-003,Salt Mobile SA,CH,TELECOM,PRIVATE,salt.ch,https://salt.ch/,true,,Europa
 CH-TECH-003,SoftwareONE Holding AG,CH,TECH,PRIVATE,softwareone.com,https://softwareone.com/,true,IT_SERVICES,Europa
 BE-OILGAS-003,Kuwait Petroleum Belgium,BE,OIL_GAS,PUBLIC,q8.be,https://q8.be/,true,,Europa
 BE-TELECOM-003,Orange Belgium,BE,TELECOM,PRIVATE,orange.be,https://orange.be/,true,,Europa
@@ -4784,7 +4767,6 @@ CH-HEALTH-004,Insel Gruppe AG,CH,HEALTH,PUBLIC,insel.ch,https://insel.ch/,true,,
 CH-ENERGY-004,Alpiq Holding AG,CH,ENERGY,MIXED,alpiq.com,https://alpiq.com/,true,,Europa
 CH-OILGAS-004,Agrola AG,CH,OIL_GAS,PRIVATE,agrola.ch,https://agrola.ch/,true,,Europa
 CH-GOVERNMENT-004,Eidgenössisches Departement des Innern,CH,GOV,PUBLIC,edi.admin.ch,https://edi.admin.ch/,true,,Europa
-CH-TELECOM-004,Quickline AG,CH,TELECOM,MIXED,quickline.ch,https://quickline.ch/,true,,Europa
 CH-TECH-004,Infomaniak Group SA,CH,TECH,PRIVATE,infomaniak.com,https://infomaniak.com/,true,CLOUD,Europa
 BE-OILGAS-004,Fluxys Belgium,BE,OIL_GAS,MIXED,fluxys.com,https://fluxys.com/,true,,Europa
 BE-TELECOM-004,Digi Communications Belgium,BE,TELECOM,PRIVATE,digi-belgium.be,https://digi-belgium.be/,true,,Europa
@@ -4957,7 +4939,6 @@ CH-HEALTH-005,Centre Hospitalier Universitaire Vaudois,CH,HEALTH,PUBLIC,chuv.ch,
 CH-ENERGY-005,BKW AG,CH,ENERGY,MIXED,bkw.ch,https://bkw.ch/,true,,Europa
 CH-OILGAS-005,SOCAR Energy Switzerland GmbH,CH,OIL_GAS,PUBLIC,socarenergy.ch,https://socarenergy.ch/,true,,Europa
 CH-GOVERNMENT-005,Eidgenössisches Justiz- und Polizeidepartement,CH,GOV,PUBLIC,ejpd.admin.ch,https://ejpd.admin.ch/,true,,Europa
-CH-TELECOM-005,iWay AG,CH,TELECOM,PRIVATE,iway.ch,https://iway.ch/,true,,Europa
 CH-TECH-005,Kudelski SA,CH,TECH,PRIVATE,nagra.com,https://nagra.com/,true,CYBERSECURITY,Europa
 BE-OILGAS-005,ASEVA,BE,OIL_GAS,PUBLIC,aseva.be,https://aseva.be/,true,,Europa
 BE-TELECOM-005,Citymesh,BE,TELECOM,PRIVATE,citymesh.com,https://citymesh.com/,true,,Europa
@@ -5317,7 +5298,6 @@ CH-HEALTH-006,Hirslanden AG,CH,HEALTH,PRIVATE,hirslanden.ch,https://hirslanden.c
 CH-ENERGY-006,Elektrizitätswerk der Stadt Zürich,CH,ENERGY,PUBLIC,ewz.ch,https://ewz.ch/,true,,Europa
 CH-OILGAS-006,TotalEnergies Marketing Suisse SA,CH,OIL_GAS,PRIVATE,totalenergies.ch,https://totalenergies.ch/,true,,Europa
 CH-GOVERNMENT-006,Eidgenössisches Finanzdepartement,CH,GOV,PUBLIC,efd.admin.ch,https://efd.admin.ch/,true,,Europa
-CH-TELECOM-006,green.ch AG,CH,TELECOM,MIXED,green.ch,https://green.ch/,true,,Europa
 CH-TECH-006,VAT Group AG,CH,TECH,PRIVATE,vatgroup.com,https://vatgroup.com/,true,HARDWARE,Europa
 BE-OILGAS-006,Commission de Régulation de l'Électricité et du Gaz,BE,OIL_GAS,PUBLIC,creg.be,https://creg.be/,true,,Europa
 BE-GOVERNMENT-006,Service public fédéral Chancellerie du Premier Ministre,BE,GOV,PUBLIC,chancellerie.belgium.be,https://chancellerie.belgium.be/,true,,Europa
@@ -5622,7 +5602,6 @@ CH-HEALTH-007,CSS Kranken-Versicherung AG,CH,HEALTH,PRIVATE,css.ch,https://css.c
 CH-ENERGY-007,Elektrizitätswerke des Kantons Zürich,CH,ENERGY,PUBLIC,ekz.ch,https://ekz.ch/,true,,Europa
 CH-OILGAS-007,VAROPreem AG,CH,OIL_GAS,PRIVATE,varopreem.com,https://varopreem.com/,true,,Europa
 CH-GOVERNMENT-007,Eidgenössisches Departement für Verteidigung Bevölkerungsschutz und Sport,CH,GOV,PUBLIC,vbs.admin.ch,https://vbs.admin.ch/,true,,Europa
-CH-TELECOM-007,Bundesamt für Kommunikation,CH,TELECOM,PUBLIC,bakom.admin.ch,https://bakom.admin.ch/,true,,Europa
 CH-TECH-007,u-blox Holding AG,CH,TECH,PRIVATE,u-blox.com,https://u-blox.com/,true,HARDWARE,Europa
 BE-GOVERNMENT-007,Service public fédéral Affaires étrangères Commerce extérieur et Coopération au Développement,BE,GOV,PUBLIC,diplomatie.belgium.be,https://diplomatie.belgium.be/,true,,Europa
 BE-TECH-007,Cegeka,BE,TECH,PRIVATE,cegeka.com,https://cegeka.com/,true,IT_SERVICES,Europa
@@ -6645,6 +6624,7 @@ UG-BANK-016,Bank of India (Uganda) Limited,UG,BANKING,PRIVATE,boiuganda.co.ug,ht
 TN-BANK-016,Banque Tuniso-Libyenne,TN,BANKING,MIXED,btl.com.tn,https://btl.com.tn/,true,,AFRICA
 AU-BANK-016,Beyond Bank Australia,AU,BANKING,PRIVATE,beyondbank.com.au,https://beyondbank.com.au/,true,,OCEANIA
 CA-BANK-017,Fairstone Bank of Canada,CA,BANKING,PRIVATE,fairstonebank.ca,https://fairstonebank.ca/,true,,NORTH_AMERICA
+BR-GOVERNMENT-017,Defensoria Pública da União,BR,GOV,PUBLIC,dpu.def.br,https://dpu.def.br/,true,,LATAM
 BR-ENERGY-017,Transmissora Aliança de Energia Elétrica S.A. - Taesa,BR,ENERGY,PRIVATE,taesa.com.br,https://taesa.com.br/,true,,LATAM
 BR-OILGAS-017,Companhia de Gás de Minas Gerais,BR,OIL_GAS,MIXED,gasmig.com.br,https://gasmig.com.br/,true,,LATAM
 BR-FINTECH-017,Cora Sociedade de Crédito Financiamento e Investimento S.A.,BR,FINTECH,PRIVATE,cora.com.br,https://cora.com.br/,true,LENDING,LATAM
@@ -9193,6 +9173,7 @@ EG-TECH-016,egabi Solutions,EG,TECH,PRIVATE,egabi.com,https://egabi.com/,true,IT
 UY-TECH-016,Sofis Solutions,UY,TECH,PRIVATE,sofis-solutions.com,https://sofis-solutions.com/,true,SOFTWARE,LATAM
 IE-FINTECH-016,Swoop Funding,IE,FINTECH,PRIVATE,swoopfunding.com,https://swoopfunding.com/,true,LENDING,Europa
 PL-OILGAS-016,Gaspol S.A.,PL,OIL_GAS,PRIVATE,gaspol.pl,https://gaspol.pl/,true,,Europa
+BR-TECH-017,Livetech da Bahia Indústria e Comércio S.A.,BR,TECH,PRIVATE,wdcnet.com.br,https://wdcnet.com.br/,true,HARDWARE,LATAM
 IL-ENERGY-017,סולאיר אנרגיות מתחדשות בעמ,IL,ENERGY,PRIVATE,solaer.co.il,https://solaer.co.il/,true,,Asia
 IL-FINTECH-017,שירותי בנק אוטומטיים בעמ (שבא),IL,FINTECH,PRIVATE,shva.co.il,https://shva.co.il/,true,PAYMENTS,Asia
 AU-OILGAS-017,Cue Energy Resources Limited,AU,OIL_GAS,PRIVATE,cuenrg.com.au,https://cuenrg.com.au/,true,,OCEANIA
@@ -9210,6 +9191,7 @@ EG-TECH-017,eSpace,EG,TECH,PRIVATE,espace.com.eg,https://espace.com.eg/,true,IT_
 UY-TECH-017,CodigoDelSur,UY,TECH,PRIVATE,codigodelsur.com,https://codigodelsur.com/,true,IT_SERVICES,LATAM
 IE-FINTECH-017,Kota,IE,FINTECH,PRIVATE,kota.io,https://kota.io/,true,INSURTECH,Europa
 PL-OILGAS-017,Flogas Polska Sp. z o.o.,PL,OIL_GAS,PRIVATE,flogas.pl,https://flogas.pl/,true,,Europa
+BR-TECH-018,BRQ Soluções em Informática S.A.,BR,TECH,PRIVATE,brq.com,https://brq.com/,true,IT_SERVICES,LATAM
 IL-ENERGY-018,סאנפלאואר השקעות מתחדשות בעמ,IL,ENERGY,PRIVATE,sunflower-sit.com,https://sunflower-sit.com/,true,,Asia
 IL-FINTECH-018,אס.אר. אקורד בעמ,IL,FINTECH,PRIVATE,sr-accord.com,https://sr-accord.com/,true,LENDING,Asia
 TH-FINTECH-018,บริษัท ราชธานีลิสซิ่ง จำกัด (มหาชน),TH,FINTECH,PRIVATE,ratchthani.com,https://ratchthani.com/,true,LENDING,Asia
@@ -9227,6 +9209,7 @@ EG-TECH-018,Brightskies,EG,TECH,PRIVATE,brightskiesinc.com,https://brightskiesin
 UY-TECH-018,Marvik,UY,TECH,PRIVATE,marvik.ai,https://marvik.ai/,true,AI,LATAM
 IE-FINTECH-018,Fenergo,IE,FINTECH,PRIVATE,fenergo.com,https://fenergo.com/,true,OPEN_FINANCE,Europa
 PL-OILGAS-018,Omne Energia S.A.,PL,OIL_GAS,PRIVATE,omneenergia.pl,https://omneenergia.pl/,true,,Europa
+BR-TECH-019,Quality Software S.A.,BR,TECH,PRIVATE,qualitydigital.global,https://qualitydigital.global/,true,IT_SERVICES,LATAM
 IL-ENERGY-019,זפירוס ווינג אנרג'יס בעמ,IL,ENERGY,PRIVATE,zephyrus.co.il,https://zephyrus.co.il/,true,,Asia
 IL-FINTECH-019,א.נ. שוהם ביזנס בעמ,IL,FINTECH,PRIVATE,shohambiz.com,https://shohambiz.com/,true,LENDING,Asia
 TH-FINTECH-019,บริษัท ฐิติกร จำกัด (มหาชน),TH,FINTECH,PRIVATE,tk.co.th,https://tk.co.th/,true,LENDING,Asia
@@ -9246,6 +9229,7 @@ ZA-TELECOM-020,Blu Label Unlimited Group Limited,ZA,TELECOM,PRIVATE,blug.co.za,h
 AU-OILGAS-020,88 Energy Limited,AU,OIL_GAS,PRIVATE,88energy.com,https://88energy.com/,true,,OCEANIA
 UG-GOVERNMENT-020,Ministry of Public Service,UG,GOV,PUBLIC,publicservice.go.ug,https://publicservice.go.ug/,true,,AFRICA
 NZ-GOVERNMENT-020,Ministry for Cities Environment Regions and Transport,NZ,GOV,PUBLIC,mcert.govt.nz,https://mcert.govt.nz/,true,,OCEANIA
+BR-TECH-020,Economatica S.A.,BR,TECH,PRIVATE,economatica.com,https://economatica.com/,true,SOFTWARE,LATAM
 IL-ENERGY-020,טראלייט בעמ,IL,ENERGY,PRIVATE,teralight.co.il,https://teralight.co.il/,true,,Asia
 IL-FINTECH-020,קבוצת פנינסולה בעמ,IL,FINTECH,PRIVATE,peninsula.co.il,https://peninsula.co.il/,true,LENDING,Asia
 BO-ENERGY-020,ISA Energía Bolivia S.A.,BO,ENERGY,PRIVATE,bolivia.isaenergia.com,https://bolivia.isaenergia.com/,true,,LATAM
@@ -10197,17 +10181,18 @@ US-BANK-098,Lakeland Financial Corporation,US,BANKING,PRIVATE,lakecitybank.com,h
 US-OILGAS-098,VAALCO Energy Inc.,US,OIL_GAS,PRIVATE,vaalco.com,https://vaalco.com/,true,,NORTH_AMERICA
 US-BANK-099,Hilltop Holdings Inc.,US,BANKING,PRIVATE,hilltop.com,https://hilltop.com/,true,,NORTH_AMERICA
 US-BANK-100,First Bancorp,US,BANKING,PRIVATE,localfirstbank.com,https://localfirstbank.com/,true,,NORTH_AMERICA
+ES-TECH-007,Tarlogic Security S.L.,ES,TECH,PRIVATE,tarlogic.com,https://tarlogic.com/,true,CYBERSECURITY,Europa
 NL-FINTECH-008,bunq B.V.,NL,FINTECH,PRIVATE,bunq.com,https://bunq.com/,true,PAYMENTS,Europa
-CH-TELECOM-008,Init7 (Switzerland) AG,CH,TELECOM,PRIVATE,init7.net,https://init7.net/,true,,Europa
 NO-ENERGY-008,Hafslund AS,NO,ENERGY,PUBLIC,hafslund.no,https://hafslund.no/,true,,Europa
 PL-HEALTH-008,Narodowy Instytut Kardiologii,PL,HEALTH,PUBLIC,ikard.pl,https://ikard.pl/,true,,Europa
 NL-FINTECH-009,Pay. B.V.,NL,FINTECH,PRIVATE,pay.nl,https://pay.nl/,true,PAYMENTS,Europa
-CH-TELECOM-009,Monzoon Networks AG,CH,TELECOM,PRIVATE,monzoon.net,https://monzoon.net/,true,,Europa
 NO-ENERGY-009,Eviny AS,NO,ENERGY,PUBLIC,eviny.no,https://eviny.no/,true,,Europa
 PL-HEALTH-009,Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie,PL,HEALTH,PUBLIC,nio.gov.pl,https://nio.gov.pl/,true,,Europa
+TW-BANK-010,玉山商業銀行股份有限公司,TW,BANKING,PRIVATE,esunbank.com,https://esunbank.com/,true,,Asia
 NL-FINTECH-010,Bitonic B.V.,NL,FINTECH,PRIVATE,bitonic.nl,https://bitonic.nl/,true,CRYPTO_EXCHANGE,Europa
 NO-ENERGY-010,Glitre Energi AS,NO,ENERGY,PUBLIC,glitreenergi.no,https://glitreenergi.no/,true,,Europa
 PL-HEALTH-010,Narodowy Instytut Zdrowia Publicznego PZH - Państwowy Instytut Badawczy,PL,HEALTH,PUBLIC,pzh.gov.pl,https://pzh.gov.pl/,true,,Europa
+TW-BANK-011,台新國際商業銀行股份有限公司,TW,BANKING,PRIVATE,taishinbank.com.tw,https://taishinbank.com.tw/,true,,Asia
 NO-ENERGY-011,Skagerak Energi AS,NO,ENERGY,PUBLIC,skagerakenergi.no,https://skagerakenergi.no/,true,,Europa
 US-ENERGY-063,NorthWestern Corporation,US,ENERGY,PRIVATE,northwesternenergy.com,https://northwesternenergy.com/,true,,NORTH_AMERICA
 US-HEALTH-068,Enhabit Inc.,US,HEALTH,PRIVATE,ehab.com,https://ehab.com/,true,,NORTH_AMERICA
@@ -10226,7 +10211,9 @@ US-OILGAS-105,Helix Energy Solutions Group Inc.,US,OIL_GAS,PRIVATE,helixesg.com,
 US-OILGAS-106,Oil States International Inc.,US,OIL_GAS,PRIVATE,oilstatesintl.com,https://oilstatesintl.com/,true,,NORTH_AMERICA
 US-OILGAS-107,Summit Midstream Corporation,US,OIL_GAS,PRIVATE,summitmidstream.com,https://summitmidstream.com/,true,,NORTH_AMERICA
 NO-TELECOM-008,Phonero AS,NO,TELECOM,PRIVATE,phonero.no,https://phonero.no/,true,,Europa
+PH-GOVERNMENT-009,Kagawaran ng Badyet at Pamamahala,PH,GOV,PUBLIC,dbm.gov.ph,https://dbm.gov.ph/,true,,Asia
 NO-TELECOM-009,Space Norway,NO,TELECOM,PUBLIC,spacenorway.com,https://spacenorway.com/,true,,Europa
+PH-GOVERNMENT-010,Kawanihan ng Rentas Internas,PH,GOV,PUBLIC,www.bir.gov.ph,https://www.bir.gov.ph/,true,,Asia
 NO-TELECOM-010,Tampnet,NO,TELECOM,PRIVATE,tampnet.com,https://tampnet.com/,true,,Europa
 NL-BANK-011,FMO,NL,BANKING,MIXED,fmo.nl,https://fmo.nl/,true,,Europa
 NL-BANK-012,Knab,NL,BANKING,PRIVATE,knab.nl,https://knab.nl/,true,,Europa
@@ -10256,12 +10243,15 @@ US-TECH-102,HubSpot Inc.,US,TECH,PRIVATE,hubspot.com,https://hubspot.com/,true,S
 US-OILGAS-108,New Fortress Energy Inc.,US,OIL_GAS,PRIVATE,newfortressenergy.com,https://newfortressenergy.com/,true,,NORTH_AMERICA
 PL-TECH-008,Ailleron S.A.,PL,TECH,PRIVATE,ailleron.com,https://ailleron.com/,true,SOFTWARE,Europa
 GH-FINTECH-008,Teksol Eganow Limited,GH,FINTECH,PRIVATE,eganow.com,https://eganow.com/,true,PAYMENTS,AFRICA
+ES-TECH-008,Multiverse Computing S.L.,ES,TECH,PRIVATE,multiversecomputing.com,https://multiversecomputing.com/,true,QUANTUM,Europa
 PL-TECH-009,Netguru S.A.,PL,TECH,PRIVATE,netguru.com,https://netguru.com/,true,IT_SERVICES,Europa
 GH-FINTECH-009,Moolre Limited,GH,FINTECH,PRIVATE,moolre.com,https://moolre.com/,true,PAYMENTS,AFRICA
+ES-TECH-009,Sngular,ES,TECH,PRIVATE,sngular.com,https://sngular.com/,true,IT_SERVICES,Europa
 BE-TECH-009,Smals,BE,TECH,PUBLIC,smals.be,https://smals.be/,true,IT_SERVICES,Europa
 PL-TECH-010,STX Next S.A.,PL,TECH,PRIVATE,stxnext.com,https://stxnext.com/,true,IT_SERVICES,Europa
 NL-GOVERNMENT-010,Dienst voor het kadaster en de openbare registers,NL,GOV,PUBLIC,kadaster.nl,https://kadaster.nl/,true,,Europa
 GH-FINTECH-010,PeoplesPay Limited,GH,FINTECH,PRIVATE,peoplespay.com.gh,https://peoplespay.com.gh/,true,PAYMENTS,AFRICA
+ES-TECH-010,Lleida.net,ES,TECH,PRIVATE,lleida.net,https://lleida.net/,true,SOFTWARE,Europa
 BE-TECH-010,Intigriti,BE,TECH,PRIVATE,intigriti.com,https://intigriti.com/,true,CYBERSECURITY,Europa
 PL-BANK-011,Credit Agricole Bank Polska S.A.,PL,BANKING,PRIVATE,credit-agricole.pl,https://credit-agricole.pl/,true,,Europa
 PL-TECH-011,Synerise S.A.,PL,TECH,PRIVATE,synerise.com,https://synerise.com/,true,AI,Europa
@@ -10356,6 +10346,19 @@ US-TECH-136,SoundHound AI Inc.,US,TECH,PRIVATE,soundhound.com,https://soundhound
 US-TECH-137,Rigetti Computing Inc.,US,TECH,PRIVATE,rigetti.com,https://rigetti.com/,true,QUANTUM,NORTH_AMERICA
 US-TECH-138,D-Wave Quantum Inc.,US,TECH,PRIVATE,dwavequantum.com,https://dwavequantum.com/,true,QUANTUM,NORTH_AMERICA
 US-TECH-139,Applied Digital Corporation,US,TECH,PRIVATE,applieddigital.com,https://applieddigital.com/,true,CLOUD,NORTH_AMERICA
+SO-BANK-001,Agro Africa Bank,SO,BANKING,PRIVATE,agrobank.so,https://agrobank.so/,true,,AFRICA
+SO-BANK-002,Amal Bank,SO,BANKING,PRIVATE,amalbankso.so,https://amalbankso.so/,true,,AFRICA
+SO-BANK-003,Amana Bank,SO,BANKING,PRIVATE,amanabank.so,https://amanabank.so/,true,,AFRICA
+SO-BANK-004,Bushra Business Bank,SO,BANKING,PRIVATE,bbbank.so,https://bbbank.so/,true,,AFRICA
+SO-BANK-005,Bulsho Bank,SO,BANKING,PRIVATE,bulshobank.com,https://bulshobank.com/,true,,AFRICA
+SO-BANK-006,Dahabshiil International Bank,SO,BANKING,PRIVATE,dahabshilbank.com,https://dahabshilbank.com/,true,,AFRICA
+SO-BANK-007,Daryeel Bank,SO,BANKING,PRIVATE,daryeelbank.com,https://daryeelbank.com/,true,,AFRICA
+SO-BANK-008,Galaxy International Bank,SO,BANKING,PRIVATE,gibbank.so,https://gibbank.so/,true,,AFRICA
+SO-BANK-009,Idman Community Bank,SO,BANKING,PRIVATE,icbank.so,https://icbank.so/,true,,AFRICA
+SO-BANK-010,International Bank of Somalia,SO,BANKING,PRIVATE,ibsbank.so,https://ibsbank.so/,true,,AFRICA
+SO-BANK-011,Mybank Limited,SO,BANKING,PRIVATE,mybank.so,https://mybank.so/,true,,AFRICA
+SO-BANK-012,Premier Bank,SO,BANKING,PRIVATE,premierbank.so,https://premierbank.so/,true,,AFRICA
+SO-BANK-013,Sombank,SO,BANKING,PRIVATE,sombank.so,https://sombank.so/,true,,AFRICA
 US-BANK-112,Amerant Bancorp Inc.,US,BANKING,PRIVATE,amerantbank.com,https://amerantbank.com/,true,,NORTH_AMERICA
 US-BANK-113,Capital City Bank Group Inc.,US,BANKING,PRIVATE,ccbg.com,https://ccbg.com/,true,,NORTH_AMERICA
 US-BANK-114,TrustCo Bank Corp NY,US,BANKING,PRIVATE,trustcobank.com,https://trustcobank.com/,true,,NORTH_AMERICA
@@ -10417,9 +10420,11 @@ US-GOVERNMENT-017,National Aeronautics and Space Administration,US,GOV,PUBLIC,na
 AU-TELECOM-017,Exetel,AU,TELECOM,PRIVATE,exetel.com.au,https://exetel.com.au/,true,,OCEANIA
 EG-BANK-017,First Abu Dhabi Bank Misr,EG,BANKING,PRIVATE,fabmisr.com.eg,https://fabmisr.com.eg/,true,,AFRICA
 US-GOVERNMENT-018,Social Security Administration,US,GOV,PUBLIC,ssa.gov,https://ssa.gov/,true,,NORTH_AMERICA
+BR-GOVERNMENT-018,Presidência da República,BR,GOV,PUBLIC,planalto.gov.br,https://planalto.gov.br/,true,,LATAM
 AU-TELECOM-018,Launtel,AU,TELECOM,PRIVATE,launtel.net.au,https://launtel.net.au/,true,,OCEANIA
 EG-BANK-018,Emirates NBD Egypt,EG,BANKING,PRIVATE,emiratesnbd.com.eg,https://emiratesnbd.com.eg/,true,,AFRICA
 US-GOVERNMENT-019,Department of the Interior,US,GOV,PUBLIC,doi.gov,https://doi.gov/,true,,NORTH_AMERICA
+BR-GOVERNMENT-019,Tribunal de Justiça de São Paulo,BR,GOV,PUBLIC,tjsp.jus.br,https://tjsp.jus.br/,true,,LATAM
 EG-BANK-019,Ahli Bank of Kuwait Egypt,EG,BANKING,PRIVATE,abkegypt.com,https://abkegypt.com/,true,,AFRICA
 US-GOVERNMENT-020,Department of Labor,US,GOV,PUBLIC,dol.gov,https://dol.gov/,true,,NORTH_AMERICA
 US-GOVERNMENT-021,Department of Housing and Urban Development,US,GOV,PUBLIC,hud.gov,https://hud.gov/,true,,NORTH_AMERICA
@@ -10819,6 +10824,11 @@ DE-BANK-039,Münchener Hypothekenbank,DE,BANKING,PRIVATE,muenchenerhyp.de,https:
 FR-GOVERNMENT-039,Région Pays de la Loire,FR,GOV,PUBLIC,paysdelaloire.fr,https://paysdelaloire.fr/,true,,Europa
 GB-BANK-039,C. Hoare & Co,GB,BANKING,PRIVATE,hoaresbank.co.uk,https://hoaresbank.co.uk/,true,,Europa
 DE-BANK-040,Sparkasse KölnBonn,DE,BANKING,PUBLIC,sparkasse-koelnbonn.de,https://sparkasse-koelnbonn.de/,true,,Europa
+US-OILGAS-146,NPK International Inc.,US,OIL_GAS,PRIVATE,npki.com,https://npki.com/,true,,NORTH_AMERICA
+US-OILGAS-147,Stabilis Solutions Inc.,US,OIL_GAS,PRIVATE,stabilis-solutions.com,https://stabilis-solutions.com/,true,,NORTH_AMERICA
+US-BANK-149,Horizon Bancorp Inc.,US,BANKING,PRIVATE,horizonbank.com,https://horizonbank.com/,true,,NORTH_AMERICA
+US-BANK-150,Bar Harbor Bankshares,US,BANKING,PRIVATE,barharbor.bank,https://barharbor.bank/,true,,NORTH_AMERICA
+US-BANK-151,Hingham Institution for Savings,US,BANKING,PRIVATE,hinghamsavings.com,https://hinghamsavings.com/,true,,NORTH_AMERICA
 US-TECH-215,NETGEAR Inc.,US,TECH,PRIVATE,netgear.com,https://netgear.com/,true,HARDWARE,NORTH_AMERICA
 US-TECH-216,Digi International Inc.,US,TECH,PRIVATE,digi.com,https://digi.com/,true,HARDWARE,NORTH_AMERICA
 US-TECH-217,Harmonic Inc.,US,TECH,PRIVATE,harmonicinc.com,https://harmonicinc.com/,true,HARDWARE,NORTH_AMERICA
@@ -10834,3 +10844,134 @@ US-TECH-226,Cohu Inc.,US,TECH,PRIVATE,cohu.com,https://cohu.com/,true,HARDWARE,N
 US-TECH-227,Photronics Inc.,US,TECH,PRIVATE,photronics.com,https://photronics.com/,true,HARDWARE,NORTH_AMERICA
 US-TECH-228,ACM Research Inc.,US,TECH,PRIVATE,www.acmrcsh.com,https://www.acmrcsh.com/,true,HARDWARE,NORTH_AMERICA
 US-TECH-229,Telos Corporation,US,TECH,PRIVATE,telos.com,https://telos.com/,true,CYBERSECURITY,NORTH_AMERICA
+JP-BANK-028,Mitsubishi UFJ Financial Group Inc.,JP,BANKING,PRIVATE,mufg.jp,https://mufg.jp/,true,,Asia
+SO-GOVERNMENT-001,Ministry of Communications and Technology of the Federal Government of Somalia,SO,GOV,PUBLIC,moct.gov.so,https://moct.gov.so/,true,,AFRICA
+SO-GOVERNMENT-002,Ministry of Education Culture and Higher Education of the Federal Government of Somalia,SO,GOV,PUBLIC,moe.gov.so,https://moe.gov.so/,true,,AFRICA
+SO-GOVERNMENT-003,Ministry of Foreign Affairs and International Cooperation of the Federal Government of Somalia,SO,GOV,PUBLIC,web.mfa.gov.so,https://web.mfa.gov.so/,true,,AFRICA
+SO-GOVERNMENT-004,Ministry of Interior Federal Affairs and Reconciliation of the Federal Government of Somalia,SO,GOV,PUBLIC,moifar.gov.so,https://moifar.gov.so/,true,,AFRICA
+SO-GOVERNMENT-005,Ministry of Planning Investment and Economic Development of the Federal Government of Somalia,SO,GOV,PUBLIC,mop.gov.so,https://mop.gov.so/,true,,AFRICA
+SO-GOVERNMENT-006,Ministry of Finance of the Federal Government of Somalia,SO,GOV,PUBLIC,mof.gov.so,https://mof.gov.so/,true,,AFRICA
+SO-GOVERNMENT-007,National Identification and Registration Authority,SO,GOV,PUBLIC,nira.gov.so,https://nira.gov.so/,true,,AFRICA
+SO-GOVERNMENT-008,National Communications Authority of Somalia,SO,GOV,PUBLIC,nca.gov.so,https://nca.gov.so/,true,,AFRICA
+SO-GOVERNMENT-009,Somali Civil Aviation Authority,SO,GOV,PUBLIC,scaa.gov.so,https://scaa.gov.so/,true,,AFRICA
+SO-GOVERNMENT-010,Somali National Bureau of Statistics,SO,GOV,PUBLIC,nbs.gov.so,https://nbs.gov.so/,true,,AFRICA
+PH-GOVERNMENT-011,Kagawaran ng Edukasyon,PH,GOV,PUBLIC,deped.gov.ph,https://deped.gov.ph/,true,,Asia
+BE-TECH-011,Collibra,BE,TECH,PRIVATE,collibra.com,https://collibra.com/,true,SOFTWARE,Europa
+ES-TECH-011,idealista,ES,TECH,PRIVATE,idealista.com,https://idealista.com/,true,PLATFORM,Europa
+SO-GOVERNMENT-011,Somali Disaster Management Agency,SO,GOV,PUBLIC,sodma.gov.so,https://sodma.gov.so/,true,,AFRICA
+TW-BANK-012,彰化商業銀行股份有限公司,TW,BANKING,MIXED,www.chb.com.tw,https://www.chb.com.tw/,true,,Asia
+PH-GOVERNMENT-012,Kagawaran ng Kapakanang Panlipunan at Pagpapaunlad,PH,GOV,PUBLIC,dswd.gov.ph,https://dswd.gov.ph/,true,,Asia
+BE-TECH-012,Showpad,BE,TECH,PRIVATE,showpad.com,https://showpad.com/,true,SOFTWARE,Europa
+ES-TECH-012,Cabify,ES,TECH,PRIVATE,cabify.com,https://cabify.com/,true,PLATFORM,Europa
+SO-GOVERNMENT-012,Office of the Attorney General of the Federal Government of Somalia,SO,GOV,PUBLIC,ago.gov.so,https://ago.gov.so/,true,,AFRICA
+TW-BANK-013,上海商業儲蓄銀行股份有限公司,TW,BANKING,PRIVATE,www.scsb.com.tw,https://www.scsb.com.tw/,true,,Asia
+PH-GOVERNMENT-013,Kagawaran ng Ugnayang Panlabas,PH,GOV,PUBLIC,dfa.gov.ph,https://dfa.gov.ph/,true,,Asia
+BE-TECH-013,Unifiedpost Group,BE,TECH,PRIVATE,unifiedpost.com,https://unifiedpost.com/,true,SOFTWARE,Europa
+ES-TECH-013,Wallapop,ES,TECH,PRIVATE,wallapop.com,https://wallapop.com/,true,PLATFORM,Europa
+SO-GOVERNMENT-013,Somali Ports Authority,SO,GOV,PUBLIC,spa.gov.so,https://spa.gov.so/,true,,AFRICA
+TW-BANK-014,臺灣中小企業銀行股份有限公司,TW,BANKING,PUBLIC,www.tbb.com.tw,https://www.tbb.com.tw/,true,,Asia
+NL-GOVERNMENT-014,Raad voor de rechtspraak,NL,GOV,PUBLIC,rechtspraak.nl,https://rechtspraak.nl/,true,,Europa
+PH-GOVERNMENT-014,Kagawaran ng Pagawaing Bayan at Lansangan,PH,GOV,PUBLIC,dpwh.gov.ph,https://dpwh.gov.ph/,true,,Asia
+BE-TECH-014,NRB,BE,TECH,PUBLIC,nrb.be,https://nrb.be/,true,IT_SERVICES,Europa
+ES-TECH-014,Factorial,ES,TECH,PRIVATE,factorialhr.com,https://factorialhr.com/,true,SOFTWARE,Europa
+TW-BANK-015,元大商業銀行股份有限公司,TW,BANKING,PRIVATE,yuantabank.com.tw,https://yuantabank.com.tw/,true,,Asia
+NL-GOVERNMENT-015,Politie,NL,GOV,PUBLIC,politie.nl,https://politie.nl/,true,,Europa
+PH-GOVERNMENT-015,Kagawaran ng Pambansang Depensa,PH,GOV,PUBLIC,dnd.gov.ph,https://dnd.gov.ph/,true,,Asia
+BE-TECH-015,Guardsquare,BE,TECH,PRIVATE,guardsquare.com,https://guardsquare.com/,true,CYBERSECURITY,Europa
+ES-TECH-015,S2 Grupo,ES,TECH,PRIVATE,s2grupo.es,https://s2grupo.es/,true,CYBERSECURITY,Europa
+TW-BANK-016,遠東國際商業銀行股份有限公司,TW,BANKING,PRIVATE,www.feib.com.tw,https://www.feib.com.tw/,true,,Asia
+NL-GOVERNMENT-016,Openbaar Ministerie,NL,GOV,PUBLIC,om.nl,https://om.nl/,true,,Europa
+PH-GOVERNMENT-016,Kagawaran ng Agrikultura,PH,GOV,PUBLIC,da.gov.ph,https://da.gov.ph/,true,,Asia
+ES-TECH-016,Paradigma Digital,ES,TECH,PRIVATE,paradigmadigital.com,https://paradigmadigital.com/,true,IT_SERVICES,Europa
+CA-ENERGY-016,Toronto Hydro Corporation,CA,ENERGY,PUBLIC,torontohydro.com,https://torontohydro.com/,true,,NORTH_AMERICA
+CA-OILGAS-016,Alberta Energy Regulator,CA,OIL_GAS,PUBLIC,aer.ca,https://aer.ca/,true,,NORTH_AMERICA
+TW-BANK-017,聯邦商業銀行股份有限公司,TW,BANKING,PRIVATE,www.ubot.com.tw,https://www.ubot.com.tw/,true,,Asia
+NL-GOVERNMENT-017,Algemene Rekenkamer,NL,GOV,PUBLIC,rekenkamer.nl,https://rekenkamer.nl/,true,,Europa
+PH-GOVERNMENT-017,Kagawaran ng Kapaligiran at Likas-yaman,PH,GOV,PUBLIC,denr.gov.ph,https://denr.gov.ph/,true,,Asia
+CA-ENERGY-017,Hydro Ottawa Limited,CA,ENERGY,PUBLIC,hydroottawa.com,https://hydroottawa.com/,true,,NORTH_AMERICA
+CA-OILGAS-017,Peyto Exploration & Development Corp.,CA,OIL_GAS,PUBLIC,peyto.com,https://peyto.com/,true,,NORTH_AMERICA
+TW-BANK-018,高雄銀行股份有限公司,TW,BANKING,PUBLIC,www.bok.com.tw,https://www.bok.com.tw/,true,,Asia
+NL-GOVERNMENT-018,Nationale ombudsman,NL,GOV,PUBLIC,nationaleombudsman.nl,https://nationaleombudsman.nl/,true,,Europa
+PH-GOVERNMENT-018,Kagawaran ng Paggawa at Empleo,PH,GOV,PUBLIC,dole.gov.ph,https://dole.gov.ph/,true,,Asia
+CA-ENERGY-018,Ontario Energy Board,CA,ENERGY,PUBLIC,oeb.ca,https://oeb.ca/,true,,NORTH_AMERICA
+CA-OILGAS-018,AltaGas Ltd.,CA,OIL_GAS,PRIVATE,altagas.ca,https://altagas.ca/,true,,NORTH_AMERICA
+NL-GOVERNMENT-019,Kiesraad,NL,GOV,PUBLIC,kiesraad.nl,https://kiesraad.nl/,true,,Europa
+PH-GOVERNMENT-019,Kagawaran ng Agham at Teknolohiya,PH,GOV,PUBLIC,dost.gov.ph,https://dost.gov.ph/,true,,Asia
+CA-ENERGY-019,Alberta Electric System Operator,CA,ENERGY,PUBLIC,aeso.ca,https://aeso.ca/,true,,NORTH_AMERICA
+NL-GOVERNMENT-020,Immigratie- en Naturalisatiedienst,NL,GOV,PUBLIC,ind.nl,https://ind.nl/,true,,Europa
+PH-GOVERNMENT-020,Kagawaran ng Transportasyon,PH,GOV,PUBLIC,dotr.gov.ph,https://dotr.gov.ph/,true,,Asia
+BR-GOVERNMENT-020,Tribunal Regional Federal da 1ª Região,BR,GOV,PUBLIC,trf1.jus.br,https://trf1.jus.br/,true,,LATAM
+NL-GOVERNMENT-021,Dienst Uitvoering Onderwijs,NL,GOV,PUBLIC,duo.nl,https://duo.nl/,true,,Europa
+PH-GOVERNMENT-021,Kagawaran ng Panloob at Pamahalaang Lokal,PH,GOV,PUBLIC,dilg.gov.ph,https://dilg.gov.ph/,true,,Asia
+BR-GOVERNMENT-021,Governo do Estado de São Paulo,BR,GOV,PUBLIC,sp.gov.br,https://sp.gov.br/,true,,LATAM
+BR-TECH-021,Zenvia Inc.,BR,TECH,PRIVATE,zenvia.com,https://zenvia.com/,true,SOFTWARE,LATAM
+NL-GOVERNMENT-022,Rijksdienst voor Ondernemend Nederland,NL,GOV,PUBLIC,rvo.nl,https://rvo.nl/,true,,Europa
+PH-GOVERNMENT-022,Komisyon sa Halalan,PH,GOV,PUBLIC,comelec.gov.ph,https://comelec.gov.ph/,true,,Asia
+BR-TECH-022,TIVIT Terceirização de Processos Serviços e Tecnologia S.A.,BR,TECH,PRIVATE,tivit.com,https://tivit.com/,true,IT_SERVICES,LATAM
+NL-GOVERNMENT-023,Koninklijk Nederlands Meteorologisch Instituut,NL,GOV,PUBLIC,knmi.nl,https://knmi.nl/,true,,Europa
+PH-GOVERNMENT-023,Komisyon sa Audit,PH,GOV,PUBLIC,coa.gov.ph,https://coa.gov.ph/,true,,Asia
+BR-TECH-023,Hotmart Company,BR,TECH,PRIVATE,hotmart.com,https://hotmart.com/,true,PLATFORM,LATAM
+NL-GOVERNMENT-024,Centraal Justitieel Incassobureau,NL,GOV,PUBLIC,cjib.nl,https://cjib.nl/,true,,Europa
+PH-GOVERNMENT-024,Awtoridad sa Estadistika ng Pilipinas,PH,GOV,PUBLIC,psa.gov.ph,https://psa.gov.ph/,true,,Asia
+NL-GOVERNMENT-025,Nationaal Cyber Security Centrum,NL,GOV,PUBLIC,ncsc.nl,https://ncsc.nl/,true,,Europa
+PH-GOVERNMENT-025,Securities and Exchange Commission,PH,GOV,PUBLIC,sec.gov.ph,https://sec.gov.ph/,true,,Asia
+NL-GOVERNMENT-026,Nederlandse Voedsel- en Warenautoriteit,NL,GOV,PUBLIC,nvwa.nl,https://nvwa.nl/,true,,Europa
+NL-GOVERNMENT-027,Autoriteit Nucleaire Veiligheid en Stralingsbescherming,NL,GOV,PUBLIC,autoriteitnvs.nl,https://autoriteitnvs.nl/,true,,Europa
+NL-GOVERNMENT-028,Kamer van Koophandel,NL,GOV,PUBLIC,kvk.nl,https://kvk.nl/,true,,Europa
+JP-BANK-029,株式会社群馬銀行,JP,BANKING,PRIVATE,www.gunmabank.co.jp,https://www.gunmabank.co.jp/,true,,Asia
+JP-BANK-030,株式会社中国銀行,JP,BANKING,PRIVATE,www.chugin.co.jp,https://www.chugin.co.jp/,true,,Asia
+US-GOVERNMENT-030,General Services Administration,US,GOV,PUBLIC,gsa.gov,https://gsa.gov/,true,,NORTH_AMERICA
+JP-BANK-031,株式会社伊予銀行,JP,BANKING,PRIVATE,www.iyobank.co.jp,https://www.iyobank.co.jp/,true,,Asia
+US-GOVERNMENT-031,Office of Personnel Management,US,GOV,PUBLIC,opm.gov,https://opm.gov/,true,,NORTH_AMERICA
+JP-BANK-032,auじぶん銀行株式会社,JP,BANKING,PRIVATE,www.jibunbank.co.jp,https://www.jibunbank.co.jp/,true,,Asia
+US-GOVERNMENT-032,Government Accountability Office,US,GOV,PUBLIC,gao.gov,https://gao.gov/,true,,NORTH_AMERICA
+US-GOVERNMENT-033,Federal Deposit Insurance Corporation,US,GOV,PUBLIC,fdic.gov,https://fdic.gov/,true,,NORTH_AMERICA
+US-GOVERNMENT-034,Consumer Financial Protection Bureau,US,GOV,PUBLIC,consumerfinance.gov,https://consumerfinance.gov/,true,,NORTH_AMERICA
+US-GOVERNMENT-035,Federal Emergency Management Agency,US,GOV,PUBLIC,fema.gov,https://fema.gov/,true,,NORTH_AMERICA
+US-GOVERNMENT-036,Administrative Office of the United States Courts,US,GOV,PUBLIC,uscourts.gov,https://uscourts.gov/,true,,NORTH_AMERICA
+US-GOVERNMENT-037,The White House,US,GOV,PUBLIC,whitehouse.gov,https://whitehouse.gov/,true,,NORTH_AMERICA
+US-GOVERNMENT-038,United States Navy,US,GOV,PUBLIC,www.navy.mil,https://www.navy.mil/,true,,NORTH_AMERICA
+US-GOVERNMENT-039,United States Marine Corps,US,GOV,PUBLIC,www.marines.mil,https://www.marines.mil/,true,,NORTH_AMERICA
+US-GOVERNMENT-040,United States Space Force,US,GOV,PUBLIC,www.spaceforce.mil,https://www.spaceforce.mil/,true,,NORTH_AMERICA
+US-OILGAS-148,Flowco Holdings Inc.,US,OIL_GAS,PRIVATE,flowco.com,https://flowco.com/,true,,NORTH_AMERICA
+US-OILGAS-149,SEACOR Marine Holdings Inc.,US,OIL_GAS,PRIVATE,seacormarine.com,https://seacormarine.com/,true,,NORTH_AMERICA
+US-OILGAS-150,PEDEVCO Corp.,US,OIL_GAS,PRIVATE,pedevco.com,https://pedevco.com/,true,,NORTH_AMERICA
+US-OILGAS-151,Mexco Energy Corporation,US,OIL_GAS,PRIVATE,mexcoenergy.com,https://mexcoenergy.com/,true,,NORTH_AMERICA
+US-BANK-152,Flushing Financial Corporation,US,BANKING,PRIVATE,flushingbank.com,https://flushingbank.com/,true,,NORTH_AMERICA
+US-OILGAS-152,Houston American Corp.,US,OIL_GAS,PRIVATE,houstonamerican.com,https://houstonamerican.com/,true,,NORTH_AMERICA
+US-BANK-153,First of Long Island Corporation,US,BANKING,PRIVATE,fnbli.com,https://fnbli.com/,true,,NORTH_AMERICA
+US-OILGAS-153,Barnwell Industries Inc.,US,OIL_GAS,PRIVATE,barnwellindustries.com,https://barnwellindustries.com/,true,,NORTH_AMERICA
+US-BANK-154,Old Second Bancorp Inc.,US,BANKING,PRIVATE,oldsecond.com,https://oldsecond.com/,true,,NORTH_AMERICA
+US-BANK-155,Midland States Bancorp Inc.,US,BANKING,PRIVATE,midlandsb.com,https://midlandsb.com/,true,,NORTH_AMERICA
+US-BANK-156,MidWestOne Financial Group Inc.,US,BANKING,PRIVATE,midwestone.com,https://midwestone.com/,true,,NORTH_AMERICA
+US-BANK-157,Republic Bancorp Inc.,US,BANKING,PRIVATE,republicbank.com,https://republicbank.com/,true,,NORTH_AMERICA
+US-BANK-158,Community Trust Bancorp Inc.,US,BANKING,PRIVATE,ctbi.com,https://ctbi.com/,true,,NORTH_AMERICA
+US-BANK-159,HomeTrust Bancshares Inc.,US,BANKING,PRIVATE,htb.com,https://htb.com/,true,,NORTH_AMERICA
+US-BANK-160,ACNB Corporation,US,BANKING,PRIVATE,acnb.com,https://acnb.com/,true,,NORTH_AMERICA
+US-BANK-161,Farmers National Banc Corp.,US,BANKING,PRIVATE,farmersbank.com,https://farmersbank.com/,true,,NORTH_AMERICA
+US-BANK-162,RBB Bancorp,US,BANKING,PRIVATE,rbbusa.com,https://rbbusa.com/,true,,NORTH_AMERICA
+US-BANK-163,Northrim BanCorp Inc.,US,BANKING,PRIVATE,northrim.com,https://northrim.com/,true,,NORTH_AMERICA
+US-BANK-164,Bank7 Corp.,US,BANKING,PRIVATE,bank7.com,https://bank7.com/,true,,NORTH_AMERICA
+US-BANK-165,Guaranty Bancshares Inc.,US,BANKING,PRIVATE,gnty.com,https://gnty.com/,true,,NORTH_AMERICA
+US-BANK-166,First Business Financial Services Inc.,US,BANKING,PRIVATE,firstbusiness.bank,https://firstbusiness.bank/,true,,NORTH_AMERICA
+US-BANK-167,Orange County Bancorp Inc.,US,BANKING,PRIVATE,orangebanktrust.com,https://orangebanktrust.com/,true,,NORTH_AMERICA
+US-BANK-168,Unity Bancorp Inc.,US,BANKING,PRIVATE,unitybank.com,https://unitybank.com/,true,,NORTH_AMERICA
+US-BANK-169,West Bancorporation Inc.,US,BANKING,PRIVATE,westbankstrong.com,https://westbankstrong.com/,true,,NORTH_AMERICA
+US-TECH-230,ZoomInfo Technologies Inc.,US,TECH,PRIVATE,zoominfo.com,https://zoominfo.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-231,Xerox Holdings Corporation,US,TECH,PRIVATE,xerox.com,https://xerox.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-232,CommScope Holding Company Inc.,US,TECH,PRIVATE,commscope.com,https://commscope.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-233,NetScout Systems Inc.,US,TECH,PRIVATE,netscout.com,https://netscout.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-234,Universal Display Corporation,US,TECH,PRIVATE,oled.com,https://oled.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-235,N-able Inc.,US,TECH,PRIVATE,n-able.com,https://n-able.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-236,LiveRamp Holdings Inc.,US,TECH,PRIVATE,liveramp.com,https://liveramp.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-237,Amplitude Inc.,US,TECH,PRIVATE,amplitude.com,https://amplitude.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-238,Nextdoor Holdings Inc.,US,TECH,PRIVATE,nextdoor.com,https://nextdoor.com/,true,PLATFORM,NORTH_AMERICA
+US-TECH-239,ePlus inc.,US,TECH,PRIVATE,eplus.com,https://eplus.com/,true,IT_SERVICES,NORTH_AMERICA
+US-TECH-240,Grid Dynamics Holdings Inc.,US,TECH,PRIVATE,griddynamics.com,https://griddynamics.com/,true,IT_SERVICES,NORTH_AMERICA
+US-TECH-241,Digital Turbine Inc.,US,TECH,PRIVATE,digitalturbine.com,https://digitalturbine.com/,true,SOFTWARE,NORTH_AMERICA
+US-TECH-242,Innodata Inc.,US,TECH,PRIVATE,innodata.com,https://innodata.com/,true,AI,NORTH_AMERICA
+US-TECH-243,Veritone Inc.,US,TECH,PRIVATE,veritone.com,https://veritone.com/,true,AI,NORTH_AMERICA
+US-TECH-244,Ichor Holdings Ltd.,US,TECH,PRIVATE,ichorsystems.com,https://ichorsystems.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-245,SkyWater Technology Inc.,US,TECH,PRIVATE,skywatertechnology.com,https://skywatertechnology.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-246,indie Semiconductor Inc.,US,TECH,PRIVATE,indiesemi.com,https://indiesemi.com/,true,HARDWARE,NORTH_AMERICA
+US-TECH-247,PDF Solutions Inc.,US,TECH,PRIVATE,pdf.com,https://pdf.com/,true,SOFTWARE,NORTH_AMERICA
