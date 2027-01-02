@@ -9,7 +9,7 @@
 [![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-529a63.svg)](https://csrc.nist.gov/pubs/fips/203/final)
 [![pruebas](https://img.shields.io/badge/pruebas-629%20correctas-brightgreen.svg)](#correr-las-pruebas)
 [![reproducible](https://img.shields.io/badge/cifras-reproducibles-5c8ec9.svg)](REPRODUCIR.txt)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216931.svg)](https://doi.org/10.5281/zenodo.25216931)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25885826.svg)](https://doi.org/10.5281/zenodo.25885826)
 
 **[Tablero en vivo](https://qmonitor.i-314.com/?lang=es)** · **[Chequee su propio sitio](https://qmonitor.i-314.com/check/?lang=es)** · **[Reproducir las cifras](REPRODUCIR.txt)** · **[Datos abiertos](reproduce/published/)** · **[Lista de objetivos](reproduce/targets.csv)**
 
@@ -143,18 +143,19 @@ El colector abre una sesión TLS por sitio y no envía nada más. Si repetís la
 
 ## Cómo citar
 
-El paper del método (corte de datos del 14 de diciembre de 2026, commit `d341dd3`):
+El paper del método, versión 1.1 de enero de 2027. Describe el método del motor 0.9.22 (commit `a450645`); los resultados que informa tienen corte al 14 de diciembre de 2026 (commit `d341dd3`). El PDF también está en [`research/`](research/). Todas las versiones: [doi:10.5281/zenodo.25216930](https://doi.org/10.5281/zenodo.25216930).
 
 ```bibtex
-@techreport{brana2026qmonitor,
+@techreport{brana2027qmonitor,
   author      = {Bra{\~n}a, Juan Pablo},
   title       = {{Q-MONITOR-314}: An Open, Reproducible Method for Measuring Post-Quantum Key Exchange on Institutional Websites, and the Effect of Shared Infrastructure},
   institution = {I-314, Research Division},
   type        = {Technical report},
-  year        = {2026},
+  number      = {Version 1.1},
+  year        = {2027},
   publisher   = {Zenodo},
-  doi         = {10.5281/zenodo.25216931},
-  url         = {https://doi.org/10.5281/zenodo.25216931}
+  doi         = {10.5281/zenodo.25885826},
+  url         = {https://doi.org/10.5281/zenodo.25885826}
 }
 ```
 

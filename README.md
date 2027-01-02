@@ -9,7 +9,7 @@
 [![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-529a63.svg)](https://csrc.nist.gov/pubs/fips/203/final)
 [![tests](https://img.shields.io/badge/tests-629%20passing-brightgreen.svg)](#run-the-tests)
 [![reproducible](https://img.shields.io/badge/figures-reproducible-5c8ec9.svg)](REPRODUCE.txt)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216931.svg)](https://doi.org/10.5281/zenodo.25216931)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25885826.svg)](https://doi.org/10.5281/zenodo.25885826)
 
 **[Live dashboard](https://qmonitor.i-314.com)** · **[Check your own site](https://qmonitor.i-314.com/check/)** · **[Reproduce the figures](REPRODUCE.txt)** · **[Open data](reproduce/published/)** · **[Target list](reproduce/targets.csv)**
 
@@ -143,18 +143,19 @@ The collector opens one TLS session per website and sends nothing else. If you r
 
 ## How to cite
 
-The method paper (data cut-off 14 December 2026, commit `d341dd3`):
+The method paper, version 1.1 of January 2027. It describes the method of engine 0.9.22 (commit `a450645`); the results it reports have cut-off 14 December 2026 (commit `d341dd3`). The PDF is also in [`research/`](research/). Every version: [doi:10.5281/zenodo.25216930](https://doi.org/10.5281/zenodo.25216930).
 
 ```bibtex
-@techreport{brana2026qmonitor,
+@techreport{brana2027qmonitor,
   author      = {Bra{\~n}a, Juan Pablo},
   title       = {{Q-MONITOR-314}: An Open, Reproducible Method for Measuring Post-Quantum Key Exchange on Institutional Websites, and the Effect of Shared Infrastructure},
   institution = {I-314, Research Division},
   type        = {Technical report},
-  year        = {2026},
+  number      = {Version 1.1},
+  year        = {2027},
   publisher   = {Zenodo},
-  doi         = {10.5281/zenodo.25216931},
-  url         = {https://doi.org/10.5281/zenodo.25216931}
+  doi         = {10.5281/zenodo.25885826},
+  url         = {https://doi.org/10.5281/zenodo.25885826}
 }
 ```
 

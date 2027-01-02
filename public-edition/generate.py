@@ -79,7 +79,9 @@ DATA_JSON='qmonitor-tls-aggregates.json';DATA_CSV='qmonitor-tls-aggregates.csv'
 LIST_FILE='qmonitor-institutions.csv'
 # Research section (2026-12-18): papers published as they were handed in, from the project's research/ folder. Each one is
 # pinned by its SHA-256, so a different file under the same name is refused until this list is changed on purpose.
-RESEARCH={'litterio-2026-pqc-white-paper.pdf':('research/Q-MONITOR-314_White_Paper_final.pdf','68a00468ae6bf546020efc578c13782449ff7659c05a4d86f31f1cb1a7e6cde6')}
+RESEARCH={'litterio-2026-pqc-white-paper.pdf':('research/Q-MONITOR-314_White_Paper_final.pdf','68a00468ae6bf546020efc578c13782449ff7659c05a4d86f31f1cb1a7e6cde6'),
+          # The method paper as published on Zenodo (version 1.1, doi:10.5281/zenodo.25885826), 2027-01-02.
+          'qmonitor-methodology-v1.1.pdf':('research/Q-MONITOR-314_Methodology_v1.1.pdf','b09f63b6d5a0d002103da44ef593c79a9d49fcb5f5045d638b0e72a38f754fa5')}
 FILES=('index.html','style.css','app.js','map.js','data.js',DATA_JSON,DATA_CSV,LIST_FILE,*RESEARCH,*segment_pages.PAGES,'MANIFEST.sha256')
 LIST_MIN=5      # new names of a country × industry join the list in groups of at least this many
 LIST_SAME=0.8   # a group is not named while this share of its sites, or more, was measured without PQC, nor while all of them have it
