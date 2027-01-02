@@ -7,7 +7,7 @@
 [![OpenSSL](https://img.shields.io/badge/OpenSSL-3.5%2B-721412.svg)](https://www.openssl.org/)
 [![TLS 1.3](https://img.shields.io/badge/TLS-1.3-0F62FE.svg)](https://www.rfc-editor.org/rfc/rfc8446)
 [![ML-KEM](https://img.shields.io/badge/ML--KEM-NIST%20FIPS%20203-529a63.svg)](https://csrc.nist.gov/pubs/fips/203/final)
-[![tests](https://img.shields.io/badge/tests-629%20passing-brightgreen.svg)](#run-the-tests)
+[![tests](https://img.shields.io/badge/tests-645%20passing-brightgreen.svg)](#run-the-tests)
 [![reproducible](https://img.shields.io/badge/figures-reproducible-5c8ec9.svg)](REPRODUCE.txt)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25885826.svg)](https://doi.org/10.5281/zenodo.25885826)
 
@@ -81,7 +81,7 @@ Whoever made the check can also ask for a **badge**: a small picture that names 
 - **A website with PQC is not an organization that migrated.** The measurement sees the public front door. Internal systems, APIs, email, VPNs and stored data are not measured.
 - **The non-shared share is a ceiling, not a count.** "Non-shared address" includes providers the catalog cannot detect, so it overstates the institutions' own deployments.
 - **A website without PQC is not insecure for that reason.** Classical TLS 1.3 is the norm today. The question the hybrid group answers is about data recorded now and decrypted later.
-- **Two key shares, one vantage point, one attempt.** Since 2 January 2027 (engine 0.9.22) one hello admits TLS 1.2 and 1.3 and names six ML-KEM groups, hybrid and pure, with key shares for X25519MLKEM768 and X25519. A server that holds pure ML-KEM at the same level as a classical group takes the classical share and reads as classical. A site that negotiates TLS 1.2 with a valid certificate counts as classical: before that date most of these sites were left without a result, so the share of websites with PQC goes down by about three points as they are measured again, without any site having changed. Sites that block the client's network, time out or fail certificate validation are "no result", not "no PQC". A substantial part of the catalog has no conclusive measurement: the dashboard shows the coverage of every segment.
+- **Two key shares, one vantage point, one attempt.** Since 2 January 2027 (engine 0.9.22) one hello admits TLS 1.2 and 1.3 and names six ML-KEM groups, hybrid and pure, with key shares for X25519MLKEM768 and X25519. A server that holds pure ML-KEM at the same level as a classical group takes the classical share and reads as classical. A site that negotiates TLS 1.2 with a valid certificate counts as classical: before that date most of these sites were left without a result, so the share of websites with PQC goes down by about three points as they are measured again, without any site having changed. Since 3 January 2027 (engine 0.9.23) a domain whose own address never opens port 443 is looked for under `www.`, still in one session; it used to end without a result. Sites that block the client's network, time out or fail certificate validation are "no result", not "no PQC". A substantial part of the catalog has no conclusive measurement: the dashboard shows the coverage of every segment.
 - **The catalog is a list, not a sample.** It is curated by country and industry and it grows every night. The figures describe the list; they do not estimate adoption across all organizations.
 - **Aggregates only.** Segments with fewer than five conclusive websites are withheld; a country joins the published figures once 25 of its websites have a conclusive measurement, and an industry added later once 100 do (`minimum`, `country_minimum` and `sector_minimum` in the published JSON). Institutions whose segment has a uniform result are not even named.
 
@@ -121,7 +121,7 @@ Checked on 12 December 2026: running the last two steps on the observatory's own
 | [`reproduce/`](reproduce/) | `reproduce.py` (check, measure, aggregate, compare), the target list and a copy of the published aggregates |
 | [`qmonitor/`](qmonitor/) | The engine. The collector is [`public_tls_pilot.py`](qmonitor/public_tls_pilot.py); the classifier, [`native_observation.py`](qmonitor/native_observation.py); the selection of the latest result per site, [`public_pilot_science.py`](qmonitor/public_pilot_science.py) |
 | [`public-edition/`](public-edition/) | [`generate.py`](public-edition/generate.py): how the published indicators are computed (shared infrastructure, thresholds, what is withheld). `edge_networks.json`: the address ranges one edge-network operator publishes, used to recognize shared infrastructure; their `retrieved` date, repeated in the published JSON, is when those ranges were downloaded, not when the websites were measured |
-| [`tests/`](tests/) | 629 tests of the engine, offline or against a loopback server |
+| [`tests/`](tests/) | 645 tests of the engine, offline or against a loopback server |
 | [`docs/`](docs/) | Design notes of each module, in the order they were written |
 | [`catalog-growth/`](catalog-growth/) | How the catalog grows and how measurements are renewed inside a daily quota |
 | [`scripts/`](scripts/) | The wrappers the observatory uses to run reviewed campaigns |

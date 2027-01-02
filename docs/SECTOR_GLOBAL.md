@@ -173,3 +173,21 @@ configurations of the scanner lab as loopback servers). A third key share would 
 
 The Public Edition counts `TLS12_NEGOTIATED` with the sites that reject TLS 1.3: inside the base, without PQC. The
 verification cache is rebuilt once after the install, because its context includes the code of these modules.
+
+## v0.9.23 — www when the domain's own address never opens port 443 (January 2027)
+
+Why. On 2 January 2027 the 899 sites the engine had left without a result for a timeout or a connection failure were tried at the same hour from two networks with a plain handshake. 256 of the 333 that answered from the measuring network did so only under `www.<domain>` (235 from both networks): the domain has an address, but nothing listens on its port 443. Since 2026-12-12 the engine goes to `www.` only when the domain does not resolve.
+
+What changes (`qmonitor/public_tls_pilot.py`).
+- `capture` looks at how the first process ended (`never_opened`). If the TCP connection never opened, because it was refused (`connect:errno`, no connection reported) or because the process was stopped at the 15-second limit without having connected, no TLS byte has been sent. Then, and only then, `www.<domain>` is resolved once (`www_elsewhere`) and, if it leads to another public address, the session goes there with SNI and hostname verification for that name: still one session and one hello per site.
+- The same address is never tried twice. When `www.` does not resolve, is not admissible, times out in the resolver or has the domain's address, the record is exactly the one 0.9.22 wrote.
+- A connection that opened is the session, whatever came next (mute server, reset, alert, certificate): nothing else is tried. Never from a name that already starts with `www.`, never after the fallback of 2026-12-12.
+- The record keeps the domain as `hostname`, says where the session went (`served_hostname`) and what came first: `domain_attempt = {address, result}` with `result` `REFUSED` or `NO_ANSWER`. `session_attempts` stays 1: it counts TLS sessions. `verify_record` accepts the field only in that shape, only with `served_hostname`, only under the profile in force, with a public address other than the one of the session.
+- How the client knows: `s_client` writes `Connecting to <address>` on stderr once `connect()` has returned (OpenSSL 3.2 and later) and `CONNECTED(` on stdout. Neither mark, and a refusal or a stop at the limit, means the socket never opened. `tests/test_www_silent_v0923.py` checks the marks against the installed library with loopback listeners, so a library that stops writing them fails the tests before it measures.
+
+Not changed: the hello, `PROFILE`, every diagnostic code, the evidence of existing records, the 24-hour rule (one record per domain), the pause rules and the control session. Records made by 0.9.22 verify as before, and 0.9.22 code still verifies records made by 0.9.23 (it ignores the new field), so going back is clean this time.
+
+Effect. Sites published only under `www.` whose bare domain is silent get a result instead of a timeout: about 250 of the roughly 900 silent sites, as they come up for renewal (non-conclusive sites first, 200 a night). Cost: a silent domain takes up to 15 seconds more when `www.` is tried.
+
+Validation: 645 engine tests (629 + 16 new: scripted cases, four real-client cases on loopback, the whole path with a closed port and a real TLS server, and what a signed record may and may not carry).
+

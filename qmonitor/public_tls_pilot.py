@@ -1,6 +1,7 @@
 """Bounded public HTTPS TLS observation pilot; research only, never a scanner.
 No HTTP requests, alternate ports, endpoint discovery, retries, or publication.
 One session per site. Since 0.9.22 its hello admits TLS 1.2 and 1.3 and lists every ML-KEM group of the library.
+Since 0.9.23 a domain whose own address never opens port 443 is looked for under www: still one session, one hello.
 """
 import argparse
 import json
@@ -235,6 +236,34 @@ def www_name(host):
     name='www.'+host
     return name if not host.startswith('www.') and core.valid_domain(name) else None
 
+# Since 0.9.23 the same happens when the domain has an address but its port 443 never opens: the connection is refused,
+# or the client is stopped at the time limit without having connected. No TLS byte has been sent in either case, so
+# the session (still the only one, with the only hello) goes to www.<domain>, and only when that name leads to
+# another public address: the same address is never tried twice. The record says what came first (domain_attempt:
+# the address of the domain, and REFUSED or NO_ANSWER). When www does not exist, is not admissible or has the same
+# address, the record is the one of before. A connection that opens and then stays mute, is reset or fails in TLS
+# is a session: nothing else is tried.
+DOMAIN_RESULTS = ('REFUSED','NO_ANSWER')
+# s_client writes the first mark on stderr once connect() has returned (apps/lib/s_socket.c, OpenSSL 3.2 and later) and
+# the second on stdout, which a pipe may hold back. tests/test_www_silent_v0923.py checks both against the library.
+TCP_OPENED = (b'Connecting to ',b'CONNECTED(')
+
+def never_opened(ended):
+    """REFUSED or NO_ANSWER when the client never got a TCP connection; None when it did, or when in doubt.
+    `ended` is the finished process, or the TimeoutExpired that stopped it."""
+    seen=b''.join(x[:65536] for x in (ended.stdout,ended.stderr) if isinstance(x,bytes))
+    if any(mark in seen for mark in TCP_OPENED): return None
+    if isinstance(ended,subprocess.TimeoutExpired): return 'NO_ANSWER'
+    return 'REFUSED' if ended.returncode and b'connection refused' in seen.lower() else None
+
+def www_elsewhere(host,address):
+    """(www.<domain>, its address) when that name exists and leads to another public address; None otherwise."""
+    name=www_name(host)
+    if name is None: return None
+    try: other=resolve(name)
+    except (ValueError,OSError,subprocess.TimeoutExpired,UnicodeError): return None
+    return None if other==address else (name,other)
+
 def capture(host,exe,version,ca_bytes):
     started=n.now(); attempts=0; address=None; served=host
     body={'hostname':host,'port':443,'started_at':started,'client_openssl':version,'client_profile':PROFILE,
@@ -251,8 +280,16 @@ def capture(host,exe,version,ca_bytes):
         with tempfile.TemporaryDirectory(prefix='qmonitor-public-tls-') as t:
             ca=Path(t)/'ca.pem'; a.write_atomic(ca,ca_bytes)
             args=command(exe,served,address,ca)
-            stage='TLS_PROCESS'; attempts=1
-            result=n.invoke(args,timeout=15)
+            stage='TLS_PROCESS'; attempts=1; late=None
+            try: result=n.invoke(args,timeout=15); closed=never_opened(result)
+            except subprocess.TimeoutExpired as exc: late=exc; closed=never_opened(exc)
+            other=www_elsewhere(host,address) if closed and served==host else None
+            if other:
+                body['domain_attempt']={'address':address,'result':closed}
+                served,address=other; body['served_hostname']=served
+                result=None; stage='LOCAL_SETUP'; args=command(exe,served,address,ca)
+                stage='TLS_PROCESS'; result=n.invoke(args,timeout=15)
+            elif late is not None: raise late
             stage='TLS_DECODE'
             raw,summary,params,inspection=decode_session(result.stdout,result.returncode,served)
         body.update(state='CLASSIFIED',certificate_sha256=a.sha(raw),summary=summary,
@@ -310,6 +347,14 @@ def verify_record(instance,env,plan,review,objects,now=None):
         raise ValueError('Alcance, tiempo o perfil inválido')
     served=body.get('served_hostname',body['hostname'])
     if 'served_hostname' in body and served!=www_name(body['hostname']): raise ValueError('Nombre servido inválido')
+    if 'domain_attempt' in body:
+        # Only in a record of the profile in force whose one session went to www, at another address, after the
+        # domain's own address never opened; fixed labels and a public address, nothing else.
+        d=body['domain_attempt']
+        if (not isinstance(d,dict) or set(d)!={'address','result'} or d['result'] not in DOMAIN_RESULTS or not isinstance(d['address'],str) or
+            'served_hostname' not in body or body['client_profile']!=PROFILE or body['session_attempts']!=1 or
+            d['address']==body['selected_address'] or str(f.public_address(d['address']))!=d['address']):
+            raise ValueError('Intento previo inválido')
     if body['session_attempts']==1: f.public_address(body['selected_address'])
     elif body['session_attempts']!=0 or body['selected_address'] is not None: raise ValueError('Intentos inválidos')
     if body['state']=='CLASSIFIED':

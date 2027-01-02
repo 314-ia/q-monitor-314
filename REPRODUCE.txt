@@ -152,10 +152,15 @@ WHAT YOU WILL DO
      A site that does not answer in 15 seconds counts as "no result", for you and for
      us. There are no retries. When the name of a site does not resolve, the single
      session goes to "www." followed by that name; if that does not resolve either, the
-     site counts as "no result". A site without TLS 1.3 is a result: it negotiates
-     TLS 1.2 with a valid certificate (the line says TLS12_NEGOTIATED) or rejects the
-     session with a protocol-version alert. No post-quantum standard can be negotiated
-     without TLS 1.3, so it counts as without PQC (level 0 of the adoption ladder).
+     site counts as "no result". Since engine 0.9.23 (3 January 2027) the same happens
+     when the name resolves but its port 443 never opens, because the connection is
+     refused or nothing answers in 15 seconds: nothing has been sent yet, so the single
+     session goes to "www." followed by that name, provided it leads to another address.
+     A connection that opened and then failed is the session: nothing else is tried.
+     A site without TLS 1.3 is a result: it negotiates TLS 1.2 with a valid certificate
+     (the line says TLS12_NEGOTIATED) or rejects the session with a protocol-version
+     alert. No post-quantum standard can be negotiated without TLS 1.3, so it counts as
+     without PQC (level 0 of the adoption ladder).
 
   One more file takes part in the split between non-shared and shared:
   public-edition/edge_networks.json holds the address ranges that one edge-network
